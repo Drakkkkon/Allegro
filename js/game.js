@@ -5,13 +5,45 @@
   var JUDGE_TEXT = { p: 'Идеально', g: 'Хорошо', m: 'Промах' };
   var ACCENT = '#8EE3C8';
 
+  /* Ограничение пальцев: одновременно не больше limit клавиш (вместе с удерживаемыми долгими). */
+  function limitFingers(raw, limit) {
+    if (!limit) return raw;
+    var out = [], holds = [], i = 0;
+    var arr = raw.slice().sort(function (a, b) { return a[0] - b[0]; });
+    while (i < arr.length) {
+      var t = arr[i][0], g = [];
+      while (i < arr.length && arr[i][0] - t < 0.002) g.push(arr[i++]);
+      holds = holds.filter(function (h) { return h[0] + h[3] > t + 0.01; });
+      var room = Math.max(1, limit - holds.length);
+      g.sort(function (a, b) { return (b[2] === 1) - (a[2] === 1); });
+      g.slice(0, room).forEach(function (n) { out.push(n); if (n[2] === 1) holds.push(n); });
+    }
+    return out;
+  }
+  /* Наибольший возможный счёт: всё «Идеально», долгие удержаны до конца. */
+  function maxScore(notes) {
+    var combo = 0, sc = 0;
+    var m = function () { return 1 + Math.min(10, Math.floor(combo / 20)) * 0.1; };
+    notes.forEach(function (n) {
+      combo++; sc += Math.round(100 * m());
+      if (n.type === 1) sc += Math.round(60 * Math.max(1, n.dur) * m());
+    });
+    return Math.max(1, sc);
+  }
+  var STAR_CUTS = [0.2, 0.4, 0.6, 0.8, 0.95];
+  function stars(score, max) {
+    var r = score / Math.max(1, max), k = 0;
+    STAR_CUTS.forEach(function (c) { if (r >= c) k++; });
+    return k;
+  }
+
   function Game(o) {
     this.o = o;
     this.cv = o.canvas; this.c2 = this.cv.getContext('2d');
     this.ctx = o.ctx; this.piano = o.piano;
     this.fall = 2.2 / o.speed;
     this.lat = (o.latency || 0) / 1000;
-    var raw = o.song[o.mode];
+    var raw = limitFingers(o.song[o.mode], o.mode === 'easy' ? 0 : (o.fingers || 0));
     this.notes = raw.map(function (n, i) {
       return { i: i, t: n[0], lane: n[1], type: n[2], dur: n[3] || 0, judged: null, holding: null, held: 0, done: false };
     });
@@ -33,6 +65,7 @@
     this.music.forEach(function (m) { last = Math.max(last, m[0] + m[1]); });
     this.end = last + 1.5;
     this.stats = { p: 0, g: 0, m: 0, combo: 0, maxCombo: 0, score: 0, total: this.notes.length };
+    this.stats.max = maxScore(this.notes);
     this.first = 0;            // первая ещё не завершённая клавиша
     this.flash = new Array(LANES).fill(0);
     this.pressed = new Array(LANES).fill(0);
@@ -342,12 +375,32 @@
     if (z <= 0) return { s: 1, y: by - dt * (by / this.fall) };
     var s1 = 1 / (1 + PA), top = this.H * 0.1;
     var hy = (top - by * s1) / (1 - s1);           // точка схода
+    this.hy = hy;
     var s = 1 / (1 + PA * z);
     return { s: s, y: hy + (by - hy) * s, z: z };
   };
+  /* Многоугольник со скруглёнными углами. */
+  function rpoly(c, pts, r) {
+    var n = pts.length;
+    c.beginPath();
+    var m0 = [(pts[0][0] + pts[n - 1][0]) / 2, (pts[0][1] + pts[n - 1][1]) / 2];
+    c.moveTo(m0[0], m0[1]);
+    for (var i = 0; i < n; i++) { var a = pts[i], b = pts[(i + 1) % n]; c.arcTo(a[0], a[1], b[0], b[1], r); }
+    c.closePath();
+  }
   Game.prototype.drawPersp = function (t, kh, pad) {
     var c = this.c2, lw = this.lw, by = this.barY, cx = this.W / 2, self = this;
     var X = function (lane, s) { return cx + (lane * lw + lw / 2 - cx) * s; };
+    this.proj(1);
+    var hy = this.hy;
+    var sAt = function (y) { return Math.max(0.02, (y - hy) / (by - hy)); };
+    // клавиша-трапеция между лучами дорожки: низ на y0, верх на y1, ширина доли fw от дорожки
+    var key = function (lane, y0, y1, fw, r) {
+      var s0 = sAt(y0), s1 = sAt(y1), half = (lw / 2 - pad) * fw;
+      var xc = lane * lw + lw / 2 - cx;
+      var L = function (s) { return cx + (xc - half) * s; }, R = function (s) { return cx + (xc + half) * s; };
+      rpoly(c, [[L(s1), y1], [R(s1), y1], [R(s0), y0], [L(s0), y0]], Math.max(1, r * s0));
+    };
     var far = function (z) { return z === undefined ? 1 : Math.max(0, Math.min(1, (1.12 - z) / 0.3)); };
     // лучи-дорожки
     var p1 = this.proj(this.fall * 1.05);
@@ -371,11 +424,11 @@
         var T = this.proj(n.t + n.dur - t), xt = X(n.lane, T.s);
         c.globalAlpha = (n.judged === 'm' || (n.done && !holding) ? 0.25 : 1) * Math.max(fade, far(T.z) * 0.6, holding ? 1 : 0);
         c.fillStyle = holding ? 'rgba(255,255,255,0.55)' : 'rgba(255,255,255,0.32)';
-        var hw1 = w0 * 0.32 * head.s, hw2 = w0 * 0.32 * T.s;
+        var hw1 = w0 * 0.32 * head.s, hw2 = w0 * 0.32 * T.s; xh = X(n.lane, head.s); xt = X(n.lane, T.s);
         c.beginPath(); c.moveTo(xh - hw1, head.y); c.lineTo(xh + hw1, head.y); c.lineTo(xt + hw2, T.y); c.lineTo(xt - hw2, T.y); c.closePath(); c.fill();
         c.fillStyle = '#fff';
-        rr(c, xt - w0 * T.s / 2, T.y - 4 * T.s, w0 * T.s, 8 * T.s, 4 * T.s); c.fill();
-        if (!holding) { rr(c, xc - w / 2, y - h, w, h, this.rad * s); c.fill(); }
+        key(n.lane, T.y + 4 * T.s, T.y - 4 * T.s, 1, 4); c.fill();
+        if (!holding) { key(n.lane, y, y - h, 1, this.rad); c.fill(); }
         else { c.fillStyle = 'rgba(255,255,255,0.9)'; rr(c, xh - w0 / 2 - 2, by - 10, w0 + 4, 10, 5); c.fill(); }
         c.globalAlpha = 1;
         continue;
@@ -391,11 +444,11 @@
           c.globalAlpha = (n.judged === 'm' ? 0.25 : 1) * fade;
         }
         var gh = h * 0.7;
-        c.fillStyle = gc; rr(c, xc - w * 0.42, y - gh, w * 0.84, gh, this.rad * s); c.fill();
+        c.fillStyle = gc; key(n.lane, y, y - gh, 0.84, this.rad); c.fill();
         c.fillStyle = 'rgba(255,255,255,0.55)';
-        rr(c, xc - w * 0.34, y - gh + 3 * s, w * 0.68, Math.max(1.5, gh * 0.22), 3 * s); c.fill();
+        key(n.lane, y - gh + 3 * s + Math.max(1.5, gh * 0.22), y - gh + 3 * s, 0.68, 3); c.fill();
       } else {
-        c.fillStyle = '#fff'; rr(c, xc - w / 2, y - h, w, h, this.rad * s); c.fill();
+        c.fillStyle = '#fff'; key(n.lane, y, y - h, 1, this.rad); c.fill();
       }
       if (n.pair && n.pair.i > n.i && !n.pair.done) {
         var x2 = X(n.pair.lane, s);
@@ -462,5 +515,8 @@
   };
   Game.prototype.keyUp = function (lane) { if (this.keysDown) this.keysDown[lane] = false; this.release(lane, 'k' + lane); };
 
+  Game.stars = stars;
+  Game.limitFingers = limitFingers;
+  Game.maxScore = maxScore;
   window.Game = Game;
 })();

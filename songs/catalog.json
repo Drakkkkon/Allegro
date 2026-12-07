@@ -10,7 +10,8 @@
   "source": "Mutopia Project, Beethoven WoO 59, Public Domain",
   "country": "Германия",
   "years": "1770–1827",
-  "license": "Public Domain"
+  "license": "Public Domain",
+  "pianista": true
  },
  {
   "id": "turca",
@@ -23,7 +24,8 @@
   "source": "Mutopia Project, Mozart KV 331, Public Domain",
   "country": "Австрия",
   "years": "1756–1791",
-  "license": "Public Domain"
+  "license": "Public Domain",
+  "pianista": true
  },
  {
   "id": "gymno",
@@ -48,7 +50,8 @@
   "years": "1810–1849",
   "factor": 1.0,
   "source": "Mutopia Project, ChopinFF/O9/chopin_nocturne_op9_n2, набор: Renato Biolcati Rinaldi",
-  "license": "Creative Commons Attribution-ShareAlike 3.0"
+  "license": "Creative Commons Attribution-ShareAlike 3.0",
+  "pianista": true
  },
  {
   "id": "minutewaltz",
@@ -59,7 +62,8 @@
   "years": "1810–1849",
   "factor": 1.0,
   "source": "Mutopia Project, ChopinFF/O64/chopin_valse_op64_no1, набор: Magnus Lewis-Smith",
-  "license": "Public Domain"
+  "license": "Public Domain",
+  "pianista": true
  },
  {
   "id": "fantaisie",
@@ -103,7 +107,8 @@
   "years": "1862–1918",
   "factor": 1.0,
   "source": "Mutopia Project, DebussyC/L66/debussy_Arabesque_1, набор: Keith OHara",
-  "license": "Public Domain"
+  "license": "Public Domain",
+  "pianista": true
  },
  {
   "id": "clairdelune",
@@ -114,7 +119,8 @@
   "years": "1862–1918",
   "factor": 1.0,
   "source": "Mutopia Project, DebussyC/L75/debussy_Ste_Bergamesq_Clair, набор: Keith OHara",
-  "license": "Public Domain"
+  "license": "Public Domain",
+  "pianista": true
  },
  {
   "id": "rumores",
@@ -171,7 +177,8 @@
   "years": "1797–1828",
   "factor": 1.0,
   "source": "Mutopia Project, SchubertF/D780/MomentsNo3, набор: Claude Chaudron",
-  "license": "Public Domain"
+  "license": "Public Domain",
+  "pianista": true
  },
  {
   "id": "brahms15",
@@ -182,7 +189,8 @@
   "years": "1833–1897",
   "factor": 1.0,
   "source": "Mutopia Project, BrahmsJ/O39/waltz-op39-15, набор: Brian D. Rude",
-  "license": "Public Domain"
+  "license": "Public Domain",
+  "pianista": true
  },
  {
   "id": "burgarabesque",
@@ -217,7 +225,8 @@
   "melody": 1,
   "bass": 3,
   "source": "Mutopia Project, RachmaninoffS/O3/rach-prelude-op3-no2, набор: Petro Kostandy",
-  "license": "Creative Commons Attribution-ShareAlike 4.0"
+  "license": "Creative Commons Attribution-ShareAlike 4.0",
+  "pianista": true
  },
  {
   "id": "scriabin21",
@@ -239,7 +248,8 @@
   "years": "1843–1907",
   "factor": 1.0,
   "source": "Mutopia Project, GriegE/O46/Dans_l_antre_du_roi_de_la_montagne, набор: Coyau",
-  "license": "Public Domain"
+  "license": "Public Domain",
+  "pianista": true
  },
  {
   "id": "gnossienne1",
@@ -283,7 +293,8 @@
   "years": "1756–1791",
   "factor": 1.0,
   "source": "Mutopia Project, MozartWA/KV545/K545-1, набор: Alejandro Sierra",
-  "license": "Creative Commons Attribution-ShareAlike 3.0"
+  "license": "Creative Commons Attribution-ShareAlike 3.0",
+  "pianista": true
  },
  {
   "id": "bachc",
@@ -310,7 +321,8 @@
   "years": "1770–1827",
   "factor": 1.0,
   "source": "Mutopia Project, BeethovenLv/O27/moonlight, набор: Stewart Holmes",
-  "license": "Creative Commons Attribution-ShareAlike 2.5"
+  "license": "Creative Commons Attribution-ShareAlike 2.5",
+  "pianista": true
  },
  {
   "id": "sakura",
@@ -324,5 +336,4160 @@
   "bass": null,
   "source": "Mutopia Project, Traditional/JPM037-Sakura-Miyotote, набор: patrick stanistreet",
   "license": "Public Domain"
+ },
+ {
+  "id": "bach_anh114",
+  "file": "bach_anh114.mid",
+  "title": "Менуэт соль мажор, BWV Анх. 114",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWVAnh114/anna-magdalena-04/, Public Domain"
+ },
+ {
+  "id": "bach_anh115",
+  "file": "bach_anh115.mid",
+  "title": "Менуэт соль минор, BWV Анх. 115",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWVAnh115/anna-magdalena-05/, Public Domain"
+ },
+ {
+  "id": "bach_anh116",
+  "file": "bach_anh116.mid",
+  "title": "Менуэт соль мажор, BWV Анх. 116",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWVAnh116/anna-magdalena-07/, Public Domain"
+ },
+ {
+  "id": "bach_anh113",
+  "file": "bach_anh113.mid",
+  "title": "Менуэт фа мажор, BWV Анх. 113",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWVAnh113/anna-magdalena-03/, Public Domain"
+ },
+ {
+  "id": "bach_anh118",
+  "file": "bach_anh118.mid",
+  "title": "Менуэт си-бемоль мажор, BWV Анх. 118",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWVAnh118/BWV-118/, Public Domain"
+ },
+ {
+  "id": "bach_anh120",
+  "file": "bach_anh120.mid",
+  "title": "Менуэт ля минор, BWV Анх. 120",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWVAnh120/BWV-120/, Public Domain"
+ },
+ {
+  "id": "bach_pol119",
+  "file": "bach_pol119.mid",
+  "title": "Полонез соль минор, BWV Анх. 119",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWVAnh119/BWV-119/, Public Domain"
+ },
+ {
+  "id": "bach_march127",
+  "file": "bach_march127.mid",
+  "title": "Марш ми-бемоль мажор, BWV Анх. 127",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWVAnh127/BWV-127/, Public Domain"
+ },
+ {
+  "id": "bach_inv1",
+  "file": "bach_inv1.mid",
+  "title": "Инвенция № 1 до мажор",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWV772/bach-invention-01/, CC BY-SA"
+ },
+ {
+  "id": "bach_inv2",
+  "file": "bach_inv2.mid",
+  "title": "Инвенция № 2 до минор",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWV773/bach-invention-02/, Public Domain"
+ },
+ {
+  "id": "bach_inv3",
+  "file": "bach_inv3.mid",
+  "title": "Инвенция № 3 ре мажор",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWV774/bach-invention-03/, Public Domain"
+ },
+ {
+  "id": "bach_inv4",
+  "file": "bach_inv4.mid",
+  "title": "Инвенция № 4 ре минор",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWV775/bach-invention-04/, Public Domain"
+ },
+ {
+  "id": "bach_inv5",
+  "file": "bach_inv5.mid",
+  "title": "Инвенция № 5 ми-бемоль мажор",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWV776/bach-invention-05/, Public Domain"
+ },
+ {
+  "id": "bach_inv6",
+  "file": "bach_inv6.mid",
+  "title": "Инвенция № 6 ми мажор",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWV777/bach-invention-06/, CC BY-SA"
+ },
+ {
+  "id": "bach_inv7",
+  "file": "bach_inv7.mid",
+  "title": "Инвенция № 7 ми минор",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWV778/bach-invention-07/, Public Domain"
+ },
+ {
+  "id": "bach_inv8",
+  "file": "bach_inv8.mid",
+  "title": "Инвенция № 8 фа мажор",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWV779/bach-invention-08/, Public Domain"
+ },
+ {
+  "id": "bach_inv9",
+  "file": "bach_inv9.mid",
+  "title": "Инвенция № 9 фа минор",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWV780/bach-invention-09/, CC BY-SA"
+ },
+ {
+  "id": "bach_inv10",
+  "file": "bach_inv10.mid",
+  "title": "Инвенция № 10 соль мажор",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWV781/bach-invention-10/, Public Domain"
+ },
+ {
+  "id": "bach_inv11",
+  "file": "bach_inv11.mid",
+  "title": "Инвенция № 11 соль минор",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWV782/bach-invention-11/, Public Domain"
+ },
+ {
+  "id": "bach_inv12",
+  "file": "bach_inv12.mid",
+  "title": "Инвенция № 12 ля мажор",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWV783/bach-invention-12/, CC BY-SA"
+ },
+ {
+  "id": "bach_inv13",
+  "file": "bach_inv13.mid",
+  "title": "Инвенция № 13 ля минор",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWV784/bach-invention-13/, Public Domain"
+ },
+ {
+  "id": "bach_inv14",
+  "file": "bach_inv14.mid",
+  "title": "Инвенция № 14 си-бемоль мажор",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWV785/bach-invention-14/, Public Domain"
+ },
+ {
+  "id": "bach_inv15",
+  "file": "bach_inv15.mid",
+  "title": "Инвенция № 15 си минор",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWV786/bach-invention-15/, Public Domain"
+ },
+ {
+  "id": "bach_sin1",
+  "file": "bach_sin1.mid",
+  "title": "Симфония (трёхголосная инвенция) № 1",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWV787/bwv787/, Public Domain"
+ },
+ {
+  "id": "bach_wtc2p",
+  "file": "bach_wtc2p.mid",
+  "title": "Прелюдия до минор, ХТК I, BWV 847",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWV847/bwv847a/, Public Domain"
+ },
+ {
+  "id": "bach_wtc2f",
+  "file": "bach_wtc2f.mid",
+  "title": "Фуга до минор, ХТК I, BWV 847",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWV847/fuga2/, CC BY-SA"
+ },
+ {
+  "id": "bach_wtc1f",
+  "file": "bach_wtc1f.mid",
+  "title": "Фуга до мажор, ХТК I, BWV 846",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWV846/wtk1-fugue1/, Public Domain"
+ },
+ {
+  "id": "bach_wtc6p",
+  "file": "bach_wtc6p.mid",
+  "title": "Прелюдия ре минор, ХТК I, BWV 851",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWV851/bwv851a/, Public Domain"
+ },
+ {
+  "id": "bach_lp926",
+  "file": "bach_lp926.mid",
+  "title": "Маленькая прелюдия ре минор, BWV 926",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWV926/bach-praeludium-02/, Public Domain"
+ },
+ {
+  "id": "bach_italian1",
+  "file": "bach_italian1.mid",
+  "title": "Итальянский концерт, часть I",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWV971/piano/, CC BY-SA"
+ },
+ {
+  "id": "bach_fr5gav",
+  "file": "bach_fr5gav.mid",
+  "title": "Французская сюита № 5: Гавот",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWV816/french-suite-5/, Public Domain"
+ },
+ {
+  "id": "bach_fr5bour",
+  "file": "bach_fr5bour.mid",
+  "title": "Французская сюита № 5: Бурре",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWV816/french-suite-5/, Public Domain"
+ },
+ {
+  "id": "bach_toccata",
+  "file": "bach_toccata.mid",
+  "title": "Токката и фуга ре минор, BWV 565",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": [
+   1,
+   2,
+   3
+  ],
+  "bass": null,
+  "split": 0,
+  "pianista": true,
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWV565/ToccataFugue/, Public Domain"
+ },
+ {
+  "id": "bach_air",
+  "file": "bach_air.mid",
+  "title": "Ария из Оркестровой сюиты № 3",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "bass": null,
+  "split": 60,
+  "pianista": true,
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWV1068/bach-air/, CC BY-SA"
+ },
+ {
+  "id": "bach_pol117",
+  "file": "bach_pol117.mid",
+  "title": "Полонез фа мажор, BWV Анх. 117а",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BachJS/BWV117a/BWV-117a/, Public Domain"
+ },
+ {
+  "id": "moonlight2",
+  "file": "moonlight2.mid",
+  "title": "Лунная соната, часть II",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BeethovenLv/O27/moonlight/, CC BY-SA"
+ },
+ {
+  "id": "pathetique1",
+  "file": "pathetique1.mid",
+  "title": "Патетическая соната, часть I",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BeethovenLv/O13/pathetique-1/, Public Domain"
+ },
+ {
+  "id": "pathetique2",
+  "file": "pathetique2.mid",
+  "title": "Патетическая соната, часть II",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BeethovenLv/O13/pathetique-2/, Public Domain"
+ },
+ {
+  "id": "pathetique3",
+  "file": "pathetique3.mid",
+  "title": "Патетическая соната, часть III (Рондо)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BeethovenLv/O13/pathetique-3/, Public Domain"
+ },
+ {
+  "id": "b_son19_1",
+  "file": "b_son19_1.mid",
+  "title": "Соната № 19, часть I",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BeethovenLv/O49/LVB_Sonate_49no1_1/, Public Domain"
+ },
+ {
+  "id": "b_son19_2",
+  "file": "b_son19_2.mid",
+  "title": "Соната № 19, часть II (Рондо)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BeethovenLv/O49/LVB_Sonate_49no1_2/, Public Domain"
+ },
+ {
+  "id": "b_son20_1",
+  "file": "b_son20_1.mid",
+  "title": "Соната № 20, часть I",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BeethovenLv/O49/LVB_Sonate_49no2_1/, Public Domain"
+ },
+ {
+  "id": "b_son20_2",
+  "file": "b_son20_2.mid",
+  "title": "Соната № 20, часть II (Менуэт)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BeethovenLv/O49/LVB_Sonate_49no2_2/, Public Domain"
+ },
+ {
+  "id": "b_son25_1",
+  "file": "b_son25_1.mid",
+  "title": "Соната № 25 «Кукушка», часть I",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BeethovenLv/O79/LVB_Sonate_79_1/, Public Domain"
+ },
+ {
+  "id": "b_son25_2",
+  "file": "b_son25_2.mid",
+  "title": "Соната № 25, часть II",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BeethovenLv/O79/LVB_Sonate_79_2/, Public Domain"
+ },
+ {
+  "id": "b_son25_3",
+  "file": "b_son25_3.mid",
+  "title": "Соната № 25, часть III",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BeethovenLv/O79/LVB_Sonate_79_3/, Public Domain"
+ },
+ {
+  "id": "b_son1_1",
+  "file": "b_son1_1.mid",
+  "title": "Соната № 1, часть I",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BeethovenLv/O2/LVB_Sonate_02no1_1/, Public Domain"
+ },
+ {
+  "id": "b_son1_2",
+  "file": "b_son1_2.mid",
+  "title": "Соната № 1, часть II (Адажио)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BeethovenLv/O2/LVB_Sonate_02no1_2/, CC BY-SA"
+ },
+ {
+  "id": "b_son1_3",
+  "file": "b_son1_3.mid",
+  "title": "Соната № 1, часть III (Менуэт)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BeethovenLv/O2/LVB_Sonate_02no1_3/, Public Domain"
+ },
+ {
+  "id": "b_son1_4",
+  "file": "b_son1_4.mid",
+  "title": "Соната № 1, часть IV (Престиссимо)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BeethovenLv/O2/LVB_Sonate_02no1_4/, Public Domain"
+ },
+ {
+  "id": "b_son6_1",
+  "file": "b_son6_1.mid",
+  "title": "Соната № 6, часть I",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BeethovenLv/O10/lvb_sonate_10no2_1/, Public Domain"
+ },
+ {
+  "id": "b_son6_2",
+  "file": "b_son6_2.mid",
+  "title": "Соната № 6, часть II",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BeethovenLv/O10/lvb_sonate_10no2_2/, Public Domain"
+ },
+ {
+  "id": "b_son6_3",
+  "file": "b_son6_3.mid",
+  "title": "Соната № 6, часть III (Престо)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BeethovenLv/O10/lvb_sonate_10no2_3/, Public Domain"
+ },
+ {
+  "id": "b_son5_1",
+  "file": "b_son5_1.mid",
+  "title": "Соната № 5, часть I",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BeethovenLv/O10/LVB_Sonate_10no1_1/, Public Domain"
+ },
+ {
+  "id": "b_son5_3",
+  "file": "b_son5_3.mid",
+  "title": "Соната № 5, часть III (Престиссимо)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BeethovenLv/O10/LVB_Sonate_10no1_3/, Public Domain"
+ },
+ {
+  "id": "b_son24_1",
+  "file": "b_son24_1.mid",
+  "title": "Соната № 24 «Тереза», часть I",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BeethovenLv/O78/LVB_Sonate_78_1/, Public Domain"
+ },
+ {
+  "id": "b_son24_2",
+  "file": "b_son24_2.mid",
+  "title": "Соната № 24, часть II",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BeethovenLv/O78/LVB_Sonate_78_2/, Public Domain"
+ },
+ {
+  "id": "tempest1",
+  "file": "tempest1.mid",
+  "title": "Соната № 17 «Буря», часть I",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BeethovenLv/O31/LVB_Sonate_31no2_1/, Public Domain"
+ },
+ {
+  "id": "tempest2",
+  "file": "tempest2.mid",
+  "title": "Соната № 17 «Буря», часть II",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BeethovenLv/O31/LVB_Sonate_31no2_2/, Public Domain"
+ },
+ {
+  "id": "appassionata2",
+  "file": "appassionata2.mid",
+  "title": "Аппассионата, часть II",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BeethovenLv/O57/LVB_Sonate_57_2/, Public Domain"
+ },
+ {
+  "id": "b_menuett82",
+  "file": "b_menuett82.mid",
+  "title": "Менуэт ми-бемоль мажор, WoO 82",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BeethovenLv/WoO82/menuett_WoO82/, Public Domain"
+ },
+ {
+  "id": "b_rondo129",
+  "file": "b_rondo129.mid",
+  "title": "Ярость по поводу утерянного гроша (Рондо-каприччио)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BeethovenLv/O129/beethoven_rondo_op129/, Public Domain"
+ },
+ {
+  "id": "b_sym5",
+  "file": "b_sym5.mid",
+  "title": "Симфония № 5 (переложение для фортепиано)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BeethovenLv/O67/beethoven_fifth_op67/, Public Domain"
+ },
+ {
+  "id": "b_prelude55",
+  "file": "b_prelude55.mid",
+  "title": "Прелюдия фа минор, WoO 55",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BeethovenLv/WoO55/prelude_WoO55/, Public Domain"
+ },
+ {
+  "id": "k545_2",
+  "file": "k545_2.mid",
+  "title": "Соната до мажор K. 545, часть II",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": 2,
+  "bass": [
+   3
+  ],
+  "pianista": true,
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/MozartWA/KV545/K545-2/, CC BY-SA"
+ },
+ {
+  "id": "k545_3",
+  "file": "k545_3.mid",
+  "title": "Соната до мажор K. 545, часть III",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/MozartWA/KV545/K545-3/, CC BY-SA"
+ },
+ {
+  "id": "k331_tema",
+  "file": "k331_tema.mid",
+  "title": "Соната K. 331: Тема с вариациями",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/MozartWA/KV331/KV331_1_1_tema/, Public Domain"
+ },
+ {
+  "id": "k331_v1",
+  "file": "k331_v1.mid",
+  "title": "Соната K. 331: Вариация 1",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/MozartWA/KV331/KV331_1_2_var1/, Public Domain"
+ },
+ {
+  "id": "k331_v2",
+  "file": "k331_v2.mid",
+  "title": "Соната K. 331: Вариация 2",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/MozartWA/KV331/KV331_1_3_var2/, Public Domain"
+ },
+ {
+  "id": "k331_v3",
+  "file": "k331_v3.mid",
+  "title": "Соната K. 331: Вариация 3",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/MozartWA/KV331/KV331_1_4_var3/, Public Domain"
+ },
+ {
+  "id": "k331_v4",
+  "file": "k331_v4.mid",
+  "title": "Соната K. 331: Вариация 4",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/MozartWA/KV331/KV331_1_5_var4/, Public Domain"
+ },
+ {
+  "id": "k331_v6",
+  "file": "k331_v6.mid",
+  "title": "Соната K. 331: Вариация 6",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/MozartWA/KV331/KV331_1_7_var6/, Public Domain"
+ },
+ {
+  "id": "m_fantasy397",
+  "file": "m_fantasy397.mid",
+  "title": "Фантазия ре минор, K. 397",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/MozartWA/KV397/Fantasia/, Public Domain"
+ },
+ {
+  "id": "k457_1",
+  "file": "k457_1.mid",
+  "title": "Соната до минор K. 457, часть I",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/MozartWA/KV457/sonata1/, Public Domain"
+ },
+ {
+  "id": "k309_1",
+  "file": "k309_1.mid",
+  "title": "Соната до мажор K. 309, часть I",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/MozartWA/KV309/KV309_1/, Public Domain"
+ },
+ {
+  "id": "m_gigue",
+  "file": "m_gigue.mid",
+  "title": "Жига соль мажор, K. 574",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/MozartWA/KV574/k574/, Public Domain"
+ },
+ {
+  "id": "m_funebre",
+  "file": "m_funebre.mid",
+  "title": "Траурный марш, K. 453a",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/MozartWA/KV453a/k453a/, Public Domain"
+ },
+ {
+  "id": "nachtmusik1",
+  "file": "nachtmusik1.mid",
+  "title": "Маленькая ночная серенада, часть I",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "bass": null,
+  "split": 60,
+  "pianista": true,
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/MozartWA/KV525/MozartWA-KV525/, Public Domain"
+ },
+ {
+  "id": "nachtmusik4",
+  "file": "nachtmusik4.mid",
+  "title": "Маленькая ночная серенада, часть IV",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "bass": null,
+  "split": 60,
+  "pianista": true,
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/MozartWA/KV525/MozartWA-KV525/, Public Domain"
+ },
+ {
+  "id": "m_sym25",
+  "file": "m_sym25.mid",
+  "title": "Симфония № 25, часть I",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "bass": null,
+  "split": 60,
+  "pianista": true,
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/MozartWA/KV183/Symphony25_1/, Public Domain"
+ },
+ {
+  "id": "ch_noct1",
+  "file": "ch_noct1.mid",
+  "title": "Ноктюрн си-бемоль минор, op. 9 № 1",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/O9/nocturne_in_b-flat_minor/, CC BY-SA"
+ },
+ {
+  "id": "ch_noct3",
+  "file": "ch_noct3.mid",
+  "title": "Ноктюрн си мажор, op. 9 № 3",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/O9/chopin_nocturne_op9_n3/, CC BY-SA"
+ },
+ {
+  "id": "ch_noct8",
+  "file": "ch_noct8.mid",
+  "title": "Ноктюрн ре-бемоль мажор, op. 27 № 2",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 3,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/O27/chopin-nocturne-8/, CC BY-SA"
+ },
+ {
+  "id": "ch_noct19",
+  "file": "ch_noct19.mid",
+  "title": "Ноктюрн ми минор, op. 72 № 1",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/O72/nocturne_in_e_minor/, CC BY-SA"
+ },
+ {
+  "id": "ch_waltz692",
+  "file": "ch_waltz692.mid",
+  "title": "Вальс си минор, op. 69 № 2",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/O69/w10-h-moll-cfi/, Public Domain"
+ },
+ {
+  "id": "ch_pr2",
+  "file": "ch_pr2.mid",
+  "title": "Прелюдия ля минор, op. 28 № 2",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-2/, CC BY-SA"
+ },
+ {
+  "id": "ch_pr3",
+  "file": "ch_pr3.mid",
+  "title": "Прелюдия соль мажор, op. 28 № 3",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-3/, CC BY-SA"
+ },
+ {
+  "id": "ch_pr4",
+  "file": "ch_pr4.mid",
+  "title": "Прелюдия ми минор, op. 28 № 4",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-4/, Public Domain"
+ },
+ {
+  "id": "ch_pr6",
+  "file": "ch_pr6.mid",
+  "title": "Прелюдия си минор, op. 28 № 6",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-6/, Public Domain"
+ },
+ {
+  "id": "ch_pr8",
+  "file": "ch_pr8.mid",
+  "title": "Прелюдия фа-диез минор, op. 28 № 8",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-8/, CC BY-SA"
+ },
+ {
+  "id": "ch_pr9",
+  "file": "ch_pr9.mid",
+  "title": "Прелюдия ми мажор, op. 28 № 9",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-9/, CC BY-SA"
+ },
+ {
+  "id": "ch_pr12",
+  "file": "ch_pr12.mid",
+  "title": "Прелюдия соль-диез минор, op. 28 № 12",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-12/, CC BY-SA"
+ },
+ {
+  "id": "ch_pr13",
+  "file": "ch_pr13.mid",
+  "title": "Прелюдия фа-диез мажор, op. 28 № 13",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-13/, CC BY-SA"
+ },
+ {
+  "id": "ch_pr15",
+  "file": "ch_pr15.mid",
+  "title": "Прелюдия «Капли дождя», op. 28 № 15",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-15/, Public Domain"
+ },
+ {
+  "id": "ch_pr16",
+  "file": "ch_pr16.mid",
+  "title": "Прелюдия си-бемоль минор, op. 28 № 16",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-16/, CC BY-SA"
+ },
+ {
+  "id": "ch_pr18",
+  "file": "ch_pr18.mid",
+  "title": "Прелюдия фа минор, op. 28 № 18",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-18/, CC BY-SA"
+ },
+ {
+  "id": "ch_pr19",
+  "file": "ch_pr19.mid",
+  "title": "Прелюдия ми-бемоль мажор, op. 28 № 19",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-19/, CC BY-SA"
+ },
+ {
+  "id": "ch_pr20",
+  "file": "ch_pr20.mid",
+  "title": "Прелюдия до минор, op. 28 № 20",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-20/, Public Domain"
+ },
+ {
+  "id": "ch_pr22",
+  "file": "ch_pr22.mid",
+  "title": "Прелюдия соль минор, op. 28 № 22",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-22/, CC BY-SA"
+ },
+ {
+  "id": "ch_pr23",
+  "file": "ch_pr23.mid",
+  "title": "Прелюдия фа мажор, op. 28 № 23",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-23/, CC BY-SA"
+ },
+ {
+  "id": "ch_pr24",
+  "file": "ch_pr24.mid",
+  "title": "Прелюдия ре минор, op. 28 № 24",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/O28/Chop-28-24/, CC BY-SA"
+ },
+ {
+  "id": "ch_pr45",
+  "file": "ch_pr45.mid",
+  "title": "Прелюдия до-диез минор, op. 45",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": null,
+  "split": 60,
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/O45/chopin_prelude_op45/, Public Domain"
+ },
+ {
+  "id": "ch_et101",
+  "file": "ch_et101.mid",
+  "title": "Этюд до мажор, op. 10 № 1",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/O10/chp-10-01/, Public Domain"
+ },
+ {
+  "id": "ch_et102",
+  "file": "ch_et102.mid",
+  "title": "Этюд ля минор, op. 10 № 2",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/O10/10-02-i/, Public Domain"
+ },
+ {
+  "id": "ch_et105",
+  "file": "ch_et105.mid",
+  "title": "Этюд «На чёрных клавишах», op. 10 № 5",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/O10/chp-10-05/, Public Domain"
+ },
+ {
+  "id": "ch_et109",
+  "file": "ch_et109.mid",
+  "title": "Этюд фа минор, op. 10 № 9",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/O10/chopin-op-10-09-wfi/, Public Domain"
+ },
+ {
+  "id": "ch_et1012",
+  "file": "ch_et1012.mid",
+  "title": "Революционный этюд, op. 10 № 12",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/O10/op-10-12-wfi/, Public Domain"
+ },
+ {
+  "id": "ch_et251",
+  "file": "ch_et251.mid",
+  "title": "Этюд «Эолова арфа», op. 25 № 1",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/O25/chopin-op-25-01/, Public Domain"
+ },
+ {
+  "id": "ch_et252",
+  "file": "ch_et252.mid",
+  "title": "Этюд фа минор, op. 25 № 2",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/O25/PS-chopin-25-02/, Public Domain"
+ },
+ {
+  "id": "ch_maz331",
+  "file": "ch_maz331.mid",
+  "title": "Мазурка соль-диез минор, op. 33 № 1",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/O33/Mazurka-Op33-No1/, CC BY"
+ },
+ {
+  "id": "ch_maz61",
+  "file": "ch_maz61.mid",
+  "title": "Мазурка фа-диез минор, op. 6 № 1",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/O6/Mazurka-Op6-No1/, CC BY"
+ },
+ {
+  "id": "ch_son2fin",
+  "file": "ch_son2fin.mid",
+  "title": "Соната № 2, финал",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/O35/chp-op-35-4-scholz-fi/, Public Domain"
+ },
+ {
+  "id": "ch_nouv1",
+  "file": "ch_nouv1.mid",
+  "title": "Новый этюд фа минор",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2,
+   3,
+   4
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ChopinFF/B130/TroisNouvellesEtudes_Chopin_n1/, Public Domain"
+ },
+ {
+  "id": "sch_kind1",
+  "file": "sch_kind1.mid",
+  "title": "Детские сцены: О чужих странах и людях",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SchumannR/O15/SchumannOp15No01/, Public Domain"
+ },
+ {
+  "id": "sch_kind2",
+  "file": "sch_kind2.mid",
+  "title": "Детские сцены: Курьёзная история",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SchumannR/O15/SchumannOp15No02/, CC BY"
+ },
+ {
+  "id": "sch_kind6",
+  "file": "sch_kind6.mid",
+  "title": "Детские сцены: Важное событие",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SchumannR/O15/SchumannOp15No06/, CC BY"
+ },
+ {
+  "id": "sch_alb1",
+  "file": "sch_alb1.mid",
+  "title": "Альбом для юношества: Мелодия",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SchumannR/O68/schumann-op68-01-melodie/, CC BY-SA"
+ },
+ {
+  "id": "sch_alb2",
+  "file": "sch_alb2.mid",
+  "title": "Альбом для юношества: Солдатский марш",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   3
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SchumannR/O68/schumann-op68-02-marche-militaire/, CC BY-SA"
+ },
+ {
+  "id": "sch_alb3",
+  "file": "sch_alb3.mid",
+  "title": "Альбом для юношества: Песенка",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SchumannR/O68/schumann-op68-03-chanson-fredonnee/, CC BY-SA"
+ },
+ {
+  "id": "sch_alb4",
+  "file": "sch_alb4.mid",
+  "title": "Альбом для юношества: Хорал",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SchumannR/O68/schumann-op68-04-choral/, CC BY-SA"
+ },
+ {
+  "id": "sch_alb5",
+  "file": "sch_alb5.mid",
+  "title": "Альбом для юношества: Пьеска",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SchumannR/O68/schumann-op68-05-petite-piece/, CC BY-SA"
+ },
+ {
+  "id": "sch_alb6",
+  "file": "sch_alb6.mid",
+  "title": "Альбом для юношества: Бедная сиротка",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   3
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SchumannR/O68/schumann-op68-06-pauvre-orpheline/, CC BY-SA"
+ },
+ {
+  "id": "sch_alb7",
+  "file": "sch_alb7.mid",
+  "title": "Альбом для юношества: Охотничья песенка",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   3
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SchumannR/O68/schumann-op68-07-chanson-du-chasseur/, CC BY-SA"
+ },
+ {
+  "id": "sch_alb9",
+  "file": "sch_alb9.mid",
+  "title": "Альбом для юношества: Народная песенка",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SchumannR/O68/schumann-op68-09-chanson-populaire/, CC BY-SA"
+ },
+ {
+  "id": "sch_alb10",
+  "file": "sch_alb10.mid",
+  "title": "Альбом для юношества: Весёлый крестьянин",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   3
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SchumannR/O68/schumann-op68-10-gai-laboureur/, CC BY-SA"
+ },
+ {
+  "id": "sch_alb11",
+  "file": "sch_alb11.mid",
+  "title": "Альбом для юношества: Сицилийская песенка",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SchumannR/O68/schumann-op68-11-sicilienne/, CC BY-SA"
+ },
+ {
+  "id": "sch_alb12",
+  "file": "sch_alb12.mid",
+  "title": "Альбом для юношества: Дед Мороз",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SchumannR/O68/schumann-op68-12-Pere-Fouettard/, CC BY-SA"
+ },
+ {
+  "id": "sch_alb13",
+  "file": "sch_alb13.mid",
+  "title": "Альбом для юношества: Май, милый май",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   3
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SchumannR/O68/schumann-op68-13-Mai-cher-Mai/, CC BY-SA"
+ },
+ {
+  "id": "sch_alb14",
+  "file": "sch_alb14.mid",
+  "title": "Альбом для юношества: Маленький этюд",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   3
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SchumannR/O68/schumann-op68-14-petite-etude/, CC BY-SA"
+ },
+ {
+  "id": "sch_alb16",
+  "file": "sch_alb16.mid",
+  "title": "Альбом для юношества: Первая утрата",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SchumannR/O68/schumann-op68-16-premier-chagrin/, CC BY-SA"
+ },
+ {
+  "id": "sch_alb18",
+  "file": "sch_alb18.mid",
+  "title": "Альбом для юношества: Песня жнецов",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   3
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SchumannR/O68/schumann-op68-18-moissonneurs/, CC BY-SA"
+ },
+ {
+  "id": "sch_alb36",
+  "file": "sch_alb36.mid",
+  "title": "Альбом для юношества: Песня итальянских моряков",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   3
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SchumannR/O68/schumann-op68-36-chant-de-marins-italiens/, CC BY-SA"
+ },
+ {
+  "id": "sch_romance",
+  "file": "sch_romance.mid",
+  "title": "Романс фа-диез мажор, op. 28 № 2",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": 3,
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SchumannR/O28/romanze-op28-2/, Public Domain"
+ },
+ {
+  "id": "sb_impr2",
+  "file": "sb_impr2.mid",
+  "title": "Экспромт ми-бемоль мажор, op. 90 № 2",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SchubertF/D899/SchubertF-D899-2-Impromptu/, Public Domain"
+ },
+ {
+  "id": "sb_impr3",
+  "file": "sb_impr3.mid",
+  "title": "Экспромт соль-бемоль мажор, op. 90 № 3",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "factor": 1.0,
+  "melody": 2,
+  "bass": 3,
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SchubertF/D899/SchubertF-D899-3-Impromptu/, Public Domain"
+ },
+ {
+  "id": "sb_impr1",
+  "file": "sb_impr1.mid",
+  "title": "Экспромт до минор, op. 90 № 1",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2,
+   3,
+   4
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SchubertF/D899/SchubertF-D899-1-Impromptu/, Public Domain"
+ },
+ {
+  "id": "sb_impr4",
+  "file": "sb_impr4.mid",
+  "title": "Экспромт ля-бемоль мажор, op. 90 № 4",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2,
+   3,
+   4
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SchubertF/D899/SchubertF-D899-4-Impromptu/, Public Domain"
+ },
+ {
+  "id": "sb_hung",
+  "file": "sb_hung.mid",
+  "title": "Венгерская мелодия, D. 817",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SchubertF/D817/Ungarische/, Public Domain"
+ },
+ {
+  "id": "sb_march1",
+  "file": "sb_march1.mid",
+  "title": "Военный марш № 1",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": 2,
+  "pianista": true,
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SchubertF/D733/SchubertF-D733-1-TroisMarches/, Public Domain"
+ },
+ {
+  "id": "sb_erlkonig",
+  "file": "sb_erlkonig.mid",
+  "title": "Лесной царь",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "factor": 1.0,
+  "melody": [
+   1,
+   2,
+   3
+  ],
+  "bass": null,
+  "split": 0,
+  "pianista": true,
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SchubertF/D328/Erlkoenig/, Public Domain"
+ },
+ {
+  "id": "br_int1182",
+  "file": "br_int1182.mid",
+  "title": "Интермеццо ля мажор, op. 118 № 2",
+  "composer": "Иоганнес Брамс",
+  "country": "Германия",
+  "years": "1833–1897",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BrahmsJ/O118/intermezzo/, Public Domain"
+ },
+ {
+  "id": "br_waltz10",
+  "file": "br_waltz10.mid",
+  "title": "Вальс № 10, op. 39",
+  "composer": "Иоганнес Брамс",
+  "country": "Германия",
+  "years": "1833–1897",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BrahmsJ/O39/waltz-op39-10/, Public Domain"
+ },
+ {
+  "id": "li_cons1",
+  "file": "li_cons1.mid",
+  "title": "Утешение № 1",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/LisztF/S.172/liszt-consolation-no1/, CC BY"
+ },
+ {
+  "id": "li_cons4",
+  "file": "li_cons4.mid",
+  "title": "Утешение № 4",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/LisztF/S.172/liszt-consolation-no4/, CC BY"
+ },
+ {
+  "id": "tch_jan",
+  "file": "tch_jan.mid",
+  "title": "Времена года: Январь. У камелька",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/TchaikovskyPI/O37/Tschaikowsky-op37.1/, Public Domain"
+ },
+ {
+  "id": "tch_feb",
+  "file": "tch_feb.mid",
+  "title": "Времена года: Февраль. Масленица",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   3
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/TchaikovskyPI/O37/Tschaikowsky-op37.2/, Public Domain"
+ },
+ {
+  "id": "tch_aug",
+  "file": "tch_aug.mid",
+  "title": "Времена года: Август. Жатва",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/TchaikovskyPI/O37/Tschaikowsky-op37.8/, Public Domain"
+ },
+ {
+  "id": "tch_prayer",
+  "file": "tch_prayer.mid",
+  "title": "Утренняя молитва",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/TchaikovskyPI/O39/01MorningPrayer/, Public Domain"
+ },
+ {
+  "id": "tch_napol",
+  "file": "tch_napol.mid",
+  "title": "Неаполитанский танец из «Лебединого озера»",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "factor": 1.0,
+  "melody": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "bass": null,
+  "split": 60,
+  "pianista": true,
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/TchaikovskyPI/dansenapolitaine/, Public Domain"
+ },
+ {
+  "id": "ra_23_1",
+  "file": "ra_23_1.mid",
+  "title": "Прелюдия фа-диез минор, op. 23 № 1",
+  "composer": "Сергей Рахманинов",
+  "country": "Россия",
+  "years": "1873–1943",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/RachmaninoffS/O23/rach-prelude23-01/, CC BY-SA"
+ },
+ {
+  "id": "ra_23_2",
+  "file": "ra_23_2.mid",
+  "title": "Прелюдия си-бемоль мажор, op. 23 № 2",
+  "composer": "Сергей Рахманинов",
+  "country": "Россия",
+  "years": "1873–1943",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/RachmaninoffS/O23/rach-prelude23-02/, CC BY-SA"
+ },
+ {
+  "id": "ra_23_4",
+  "file": "ra_23_4.mid",
+  "title": "Прелюдия ре мажор, op. 23 № 4",
+  "composer": "Сергей Рахманинов",
+  "country": "Россия",
+  "years": "1873–1943",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/RachmaninoffS/O23/rach-prelude23-04/, CC BY-SA"
+ },
+ {
+  "id": "ra_23_5",
+  "file": "ra_23_5.mid",
+  "title": "Прелюдия соль минор, op. 23 № 5",
+  "composer": "Сергей Рахманинов",
+  "country": "Россия",
+  "years": "1873–1943",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/RachmaninoffS/O23/rach-prelude23-05/, CC BY-SA"
+ },
+ {
+  "id": "ra_23_6",
+  "file": "ra_23_6.mid",
+  "title": "Прелюдия ми-бемоль мажор, op. 23 № 6",
+  "composer": "Сергей Рахманинов",
+  "country": "Россия",
+  "years": "1873–1943",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/RachmaninoffS/O23/rach-prelude23-06/, CC BY-SA"
+ },
+ {
+  "id": "ra_23_10",
+  "file": "ra_23_10.mid",
+  "title": "Прелюдия соль-бемоль мажор, op. 23 № 10",
+  "composer": "Сергей Рахманинов",
+  "country": "Россия",
+  "years": "1873–1943",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/RachmaninoffS/O23/rach-prelude23-10/, CC BY-SA"
+ },
+ {
+  "id": "scr_11",
+  "file": "scr_11.mid",
+  "title": "Прелюдия, op. 11",
+  "composer": "Александр Скрябин",
+  "country": "Россия",
+  "years": "1872–1915",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ScriabinA/O11/Scriabin_prelude_op11no1/, Public Domain"
+ },
+ {
+  "id": "scr_59",
+  "file": "scr_59.mid",
+  "title": "Прелюдия, op. 59 № 2",
+  "composer": "Александр Скрябин",
+  "country": "Россия",
+  "years": "1872–1915",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ScriabinA/O59/prelude/, Public Domain"
+ },
+ {
+  "id": "scr_16_1",
+  "file": "scr_16_1.mid",
+  "title": "Прелюдия, op. 16 № 1",
+  "composer": "Александр Скрябин",
+  "country": "Россия",
+  "years": "1872–1915",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ScriabinA/O16/scriabine-op16-no1/, CC BY-SA"
+ },
+ {
+  "id": "scr_16_2",
+  "file": "scr_16_2.mid",
+  "title": "Прелюдия, op. 16 № 2",
+  "composer": "Александр Скрябин",
+  "country": "Россия",
+  "years": "1872–1915",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ScriabinA/O16/scriabine-op16-no2/, CC BY-SA"
+ },
+ {
+  "id": "scr_16_3",
+  "file": "scr_16_3.mid",
+  "title": "Прелюдия, op. 16 № 3",
+  "composer": "Александр Скрябин",
+  "country": "Россия",
+  "years": "1872–1915",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ScriabinA/O16/scriabine-op16-no3/, CC BY-SA"
+ },
+ {
+  "id": "scr_16_4",
+  "file": "scr_16_4.mid",
+  "title": "Прелюдия, op. 16 № 4",
+  "composer": "Александр Скрябин",
+  "country": "Россия",
+  "years": "1872–1915",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ScriabinA/O16/scriabine-op16-no4/, CC BY-SA"
+ },
+ {
+  "id": "gr_ase",
+  "file": "gr_ase.mid",
+  "title": "Смерть Озе",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": 2,
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/GriegE/O46/02-lamortdase/, Public Domain"
+ },
+ {
+  "id": "gr_dwarfs",
+  "file": "gr_dwarfs.mid",
+  "title": "Шествие гномов",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/GriegE/O54/Troldtog/, Public Domain"
+ },
+ {
+  "id": "gr_wedding",
+  "file": "gr_wedding.mid",
+  "title": "Свадебный день в Трольхаугене",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/GriegE/O65/troldhaugen/, Public Domain"
+ },
+ {
+  "id": "gr_album",
+  "file": "gr_album.mid",
+  "title": "Листок из альбома ми минор",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/GriegE/O12/No03_Albumblatt/, CC BY-SA"
+ },
+ {
+  "id": "gr_lualat",
+  "file": "gr_lualat.mid",
+  "title": "Песня горца",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/GriegE/O73/7-MountaineersSong/, Public Domain"
+ },
+ {
+  "id": "deb_arab2",
+  "file": "deb_arab2.mid",
+  "title": "Арабеска № 2",
+  "composer": "Клод Дебюсси",
+  "country": "Франция",
+  "years": "1862–1918",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/DebussyC/L66/debussy_Arabesque_2/, CC BY-SA"
+ },
+ {
+  "id": "deb_prel4",
+  "file": "deb_prel4.mid",
+  "title": "Звуки и запахи реют в вечернем воздухе",
+  "composer": "Клод Дебюсси",
+  "country": "Франция",
+  "years": "1862–1918",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/DebussyC/L117/L117-prel-4/, CC BY-SA"
+ },
+ {
+  "id": "gymno2",
+  "file": "gymno2.mid",
+  "title": "Гимнопедия № 2",
+  "composer": "Эрик Сати",
+  "country": "Франция",
+  "years": "1866–1925",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SatieE/gymnopedie_2/, Public Domain"
+ },
+ {
+  "id": "gymno3",
+  "file": "gymno3.mid",
+  "title": "Гимнопедия № 3",
+  "composer": "Эрик Сати",
+  "country": "Франция",
+  "years": "1866–1925",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SatieE/gymnopedie_3/, Public Domain"
+ },
+ {
+  "id": "gnossienne2",
+  "file": "gnossienne2.mid",
+  "title": "Гносьенна № 2",
+  "composer": "Эрик Сати",
+  "country": "Франция",
+  "years": "1866–1925",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SatieE/Gnossienne/no_2/, CC BY-SA"
+ },
+ {
+  "id": "gnossienne3",
+  "file": "gnossienne3.mid",
+  "title": "Гносьенна № 3",
+  "composer": "Эрик Сати",
+  "country": "Франция",
+  "years": "1866–1925",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SatieE/Gnossienne/no_3/, CC BY-SA"
+ },
+ {
+  "id": "sat_danse",
+  "file": "sat_danse.mid",
+  "title": "Тощий танец",
+  "composer": "Эрик Сати",
+  "country": "Франция",
+  "years": "1866–1925",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SatieE/Croquis/Danse/, CC BY-SA"
+ },
+ {
+  "id": "sat_tyrol",
+  "file": "sat_tyrol.mid",
+  "title": "Турецкая тирольская",
+  "composer": "Эрик Сати",
+  "country": "Франция",
+  "years": "1866–1925",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SatieE/Croquis/Tyrolienne/, CC BY-SA"
+ },
+ {
+  "id": "bu_candeur",
+  "file": "bu_candeur.mid",
+  "title": "Искренность",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BurgmullerJFF/O100/25EF-01/, Public Domain"
+ },
+ {
+  "id": "bu_pastorale",
+  "file": "bu_pastorale.mid",
+  "title": "Пастораль",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BurgmullerJFF/O100/25EF-03/, Public Domain"
+ },
+ {
+  "id": "bu_reunion",
+  "file": "bu_reunion.mid",
+  "title": "Маленькое собрание",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BurgmullerJFF/O100/25EF-04/, Public Domain"
+ },
+ {
+  "id": "bu_chasse",
+  "file": "bu_chasse.mid",
+  "title": "Охота",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BurgmullerJFF/O100/25EF-09/, Public Domain"
+ },
+ {
+  "id": "bu_fleur",
+  "file": "bu_fleur.mid",
+  "title": "Нежный цветок",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BurgmullerJFF/O100/25EF-10/, Public Domain"
+ },
+ {
+  "id": "bu_adieu",
+  "file": "bu_adieu.mid",
+  "title": "Прощание",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BurgmullerJFF/O100/25EF-12/, Public Domain"
+ },
+ {
+  "id": "bu_consol",
+  "file": "bu_consol.mid",
+  "title": "Утешение",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BurgmullerJFF/O100/25EF-13/, Public Domain"
+ },
+ {
+  "id": "bu_styrienne",
+  "file": "bu_styrienne.mid",
+  "title": "Штирийский танец",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BurgmullerJFF/O100/25EF-14/, Public Domain"
+ },
+ {
+  "id": "bu_ballade",
+  "file": "bu_ballade.mid",
+  "title": "Баллада",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BurgmullerJFF/O100/25EF-15/, Public Domain"
+ },
+ {
+  "id": "jo_elite",
+  "file": "jo_elite.mid",
+  "title": "Элитные синкопы",
+  "composer": "Скотт Джоплин",
+  "country": "США",
+  "years": "1868–1917",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/JoplinS/EliteSyncopations/, Public Domain"
+ },
+ {
+  "id": "jo_something",
+  "file": "jo_something.mid",
+  "title": "Что-то происходит",
+  "composer": "Скотт Джоплин",
+  "country": "США",
+  "years": "1868–1917",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/JoplinS/SomethingDoing/, Public Domain"
+ },
+ {
+  "id": "jo_wallst",
+  "file": "jo_wallst.mid",
+  "title": "Регтайм Уолл-стрит",
+  "composer": "Скотт Джоплин",
+  "country": "США",
+  "years": "1868–1917",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/JoplinS/WallStreetRag/, Public Domain"
+ },
+ {
+  "id": "jo_pineapple",
+  "file": "jo_pineapple.mid",
+  "title": "Ананасовый регтайм",
+  "composer": "Скотт Джоплин",
+  "country": "США",
+  "years": "1868–1917",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/JoplinS/PineappleRag/, Public Domain"
+ },
+ {
+  "id": "jo_search",
+  "file": "jo_search.mid",
+  "title": "Регтайм прожектора",
+  "composer": "Скотт Джоплин",
+  "country": "США",
+  "years": "1868–1917",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/JoplinS/search/, Public Domain"
+ },
+ {
+  "id": "jo_peach",
+  "file": "jo_peach.mid",
+  "title": "Регтайм Персик",
+  "composer": "Скотт Джоплин",
+  "country": "США",
+  "years": "1868–1917",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/JoplinS/peacherine/, Public Domain"
+ },
+ {
+  "id": "jo_easy",
+  "file": "jo_easy.mid",
+  "title": "Лёгкие победители",
+  "composer": "Скотт Джоплин",
+  "country": "США",
+  "years": "1868–1917",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/JoplinS/winners/, Public Domain"
+ },
+ {
+  "id": "jo_bethena",
+  "file": "jo_bethena.mid",
+  "title": "Бетина, вальс",
+  "composer": "Скотт Джоплин",
+  "country": "США",
+  "years": "1868–1917",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/JoplinS/bethena/, Public Domain"
+ },
+ {
+  "id": "jo_sunflower",
+  "file": "jo_sunflower.mid",
+  "title": "Подсолнух",
+  "composer": "Скотт Джоплин",
+  "country": "США",
+  "years": "1868–1917",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/JoplinS/sun-flower-slow-drag/, Public Domain"
+ },
+ {
+  "id": "jo_sugar",
+  "file": "jo_sugar.mid",
+  "title": "Сахарный тростник",
+  "composer": "Скотт Джоплин",
+  "country": "США",
+  "years": "1868–1917",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/JoplinS/sugar-cane/, Public Domain"
+ },
+ {
+  "id": "jo_solace",
+  "file": "jo_solace.mid",
+  "title": "Утешение",
+  "composer": "Скотт Джоплин",
+  "country": "США",
+  "years": "1868–1917",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/JoplinS/solace/, Public Domain"
+ },
+ {
+  "id": "jo_eugenia",
+  "file": "jo_eugenia.mid",
+  "title": "Евгения",
+  "composer": "Скотт Джоплин",
+  "country": "США",
+  "years": "1868–1917",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/JoplinS/eugenia/, Public Domain"
+ },
+ {
+  "id": "sw_folk2",
+  "file": "sw_folk2.mid",
+  "title": "Шведский народный танец № 2",
+  "composer": "Народная песня",
+  "country": "Швеция",
+  "years": "",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/Traditional/traditioner_af_swenska_folk_dansar.1.2/, CC BY"
+ },
+ {
+  "id": "sw_folk33",
+  "file": "sw_folk33.mid",
+  "title": "Шведский народный танец № 33",
+  "composer": "Народная песня",
+  "country": "Швеция",
+  "years": "",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/Traditional/traditioner_af_swenska_folk_dansar.1.33/, CC BY"
+ },
+ {
+  "id": "sw_folk215",
+  "file": "sw_folk215.mid",
+  "title": "Шведский народный танец (часть II, № 15)",
+  "composer": "Народная песня",
+  "country": "Швеция",
+  "years": "",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/Traditional/traditioner_af_swenska_folk_dansar.2.15/, CC BY"
+ },
+ {
+  "id": "sw_folk312",
+  "file": "sw_folk312.mid",
+  "title": "Шведский народный танец (часть III, № 12)",
+  "composer": "Народная песня",
+  "country": "Швеция",
+  "years": "",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/Traditional/traditioner_af_swenska_folk_dansar.3.12/, CC BY"
+ },
+ {
+  "id": "ha_gavotte",
+  "file": "ha_gavotte.mid",
+  "title": "Гавот",
+  "composer": "Георг Фридрих Гендель",
+  "country": "Германия",
+  "years": "1685–1759",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/HandelGF/Aylesford/03-gavotte/, Public Domain"
+ },
+ {
+  "id": "ha_menuet",
+  "file": "ha_menuet.mid",
+  "title": "Менуэт",
+  "composer": "Георг Фридрих Гендель",
+  "country": "Германия",
+  "years": "1685–1759",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/HandelGF/Aylesford/12-menuet/, Public Domain"
+ },
+ {
+  "id": "ha_air",
+  "file": "ha_air.mid",
+  "title": "Ария",
+  "composer": "Георг Фридрих Гендель",
+  "country": "Германия",
+  "years": "1685–1759",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/HandelGF/Aylesford/16-airmitvar/, Public Domain"
+ },
+ {
+  "id": "ha_allemande",
+  "file": "ha_allemande.mid",
+  "title": "Аллеманда",
+  "composer": "Георг Фридрих Гендель",
+  "country": "Германия",
+  "years": "1685–1759",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/HandelGF/Aylesford/17-allemande/, Public Domain"
+ },
+ {
+  "id": "ha_toccata",
+  "file": "ha_toccata.mid",
+  "title": "Токката",
+  "composer": "Георг Фридрих Гендель",
+  "country": "Германия",
+  "years": "1685–1759",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/HandelGF/Aylesford/04-toccata/, Public Domain"
+ },
+ {
+  "id": "ha_sonatina",
+  "file": "ha_sonatina.mid",
+  "title": "Сонатина",
+  "composer": "Георг Фридрих Гендель",
+  "country": "Германия",
+  "years": "1685–1759",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/HandelGF/Aylesford/20-sonatina/, Public Domain"
+ },
+ {
+  "id": "ha_fireworks",
+  "file": "ha_fireworks.mid",
+  "title": "Музыка фейерверка: Ликование",
+  "composer": "Георг Фридрих Гендель",
+  "country": "Германия",
+  "years": "1685–1759",
+  "factor": 1.0,
+  "melody": [
+   1,
+   2,
+   3
+  ],
+  "bass": null,
+  "split": 60,
+  "pianista": true,
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/HandelGF/BWV351/LaRej/, Public Domain"
+ },
+ {
+  "id": "sc_c",
+  "file": "sc_c.mid",
+  "title": "Соната до мажор",
+  "composer": "Доменико Скарлатти",
+  "country": "Италия",
+  "years": "1685–1757",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ScarlattiD/ds_sonate_c/, Public Domain"
+ },
+ {
+  "id": "sc_k11",
+  "file": "sc_k11.mid",
+  "title": "Соната до минор, K. 11",
+  "composer": "Доменико Скарлатти",
+  "country": "Италия",
+  "years": "1685–1757",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ScarlattiD/K11/sonatensatz/, Public Domain"
+ },
+ {
+  "id": "sc_k491",
+  "file": "sc_k491.mid",
+  "title": "Соната ре мажор, K. 491",
+  "composer": "Доменико Скарлатти",
+  "country": "Италия",
+  "years": "1685–1757",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ScarlattiD/K491/scarlatti-k491/, CC BY-SA"
+ },
+ {
+  "id": "sc_k455",
+  "file": "sc_k455.mid",
+  "title": "Соната соль мажор, K. 455",
+  "composer": "Доменико Скарлатти",
+  "country": "Италия",
+  "years": "1685–1757",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ScarlattiD/K455/scarlatti-k455/, CC BY-SA"
+ },
+ {
+  "id": "ra_sauvages",
+  "file": "ra_sauvages.mid",
+  "title": "Дикари",
+  "composer": "Жан-Филипп Рамо",
+  "country": "Франция",
+  "years": "1683–1764",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/RameauJP/sauvages/, Public Domain"
+ },
+ {
+  "id": "ra_plaintes",
+  "file": "ra_plaintes.mid",
+  "title": "Нежные жалобы",
+  "composer": "Жан-Филипп Рамо",
+  "country": "Франция",
+  "years": "1683–1764",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/RameauJP/plaintes/, Public Domain"
+ },
+ {
+  "id": "ra_tambourin",
+  "file": "ra_tambourin.mid",
+  "title": "Тамбурин",
+  "composer": "Жан-Филипп Рамо",
+  "country": "Франция",
+  "years": "1683–1764",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/RameauJP/tambourin/, Public Domain"
+ },
+ {
+  "id": "hy_27_1",
+  "file": "hy_27_1.mid",
+  "title": "Соната соль мажор, Hob. XVI:27, часть I",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/HaydnFJ/HOB-XVI-27/hob-xvi-27-i-allegro-con-brio/, Public Domain"
+ },
+ {
+  "id": "hy_27_2",
+  "file": "hy_27_2.mid",
+  "title": "Соната соль мажор, Hob. XVI:27, Менуэт",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/HaydnFJ/HOB-XVI-27/hob-xvi-27-ii-menuet-trio/, Public Domain"
+ },
+ {
+  "id": "hy_27_3",
+  "file": "hy_27_3.mid",
+  "title": "Соната соль мажор, Hob. XVI:27, Престо",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/HaydnFJ/HOB-XVI-27/hob-xvi-27-iii-presto/, Public Domain"
+ },
+ {
+  "id": "hy_28_1",
+  "file": "hy_28_1.mid",
+  "title": "Соната ми-бемоль мажор, Hob. XVI:28, часть I",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/HaydnFJ/HOB-XVI-28/hob-xvi-28-i-allegro-moderato/, Public Domain"
+ },
+ {
+  "id": "hy_28_3",
+  "file": "hy_28_3.mid",
+  "title": "Соната ми-бемоль мажор, Hob. XVI:28, Престо",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/HaydnFJ/HOB-XVI-28/hob-xvi-28-iii-presto/, Public Domain"
+ },
+ {
+  "id": "cl_36_1_1",
+  "file": "cl_36_1_1.mid",
+  "title": "Сонатина до мажор, op. 36 № 1, часть I",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ClementiM/O36/sonatina-1/, Public Domain"
+ },
+ {
+  "id": "cl_36_1_2",
+  "file": "cl_36_1_2.mid",
+  "title": "Сонатина до мажор, op. 36 № 1, часть II",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ClementiM/O36/sonatina-1/, Public Domain"
+ },
+ {
+  "id": "cl_36_1_3",
+  "file": "cl_36_1_3.mid",
+  "title": "Сонатина до мажор, op. 36 № 1, часть III",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ClementiM/O36/sonatina-1/, Public Domain"
+ },
+ {
+  "id": "cl_ahvous",
+  "file": "cl_ahvous.mid",
+  "title": "«Ах, скажу я вам, мама»",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ClementiM/O42/clementi-op42/, CC BY-SA"
+ },
+ {
+  "id": "cl_tamb",
+  "file": "cl_tamb.mid",
+  "title": "Тамбурин (по Рамо)",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/ClementiM/O42/clementi-op42/, CC BY-SA"
+ },
+ {
+  "id": "du_46_1",
+  "file": "du_46_1.mid",
+  "title": "Лёгкая соната № 1",
+  "composer": "Ян Ладислав Дусик",
+  "country": "Чехия",
+  "years": "1760–1812",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/DussekJL/O46/Dussek_Op46_1/, CC BY-SA"
+ },
+ {
+  "id": "du_46_2",
+  "file": "du_46_2.mid",
+  "title": "Лёгкая соната № 2",
+  "composer": "Ян Ладислав Дусик",
+  "country": "Чехия",
+  "years": "1760–1812",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/DussekJL/O46/Dussek_Op46_2/, CC BY-SA"
+ },
+ {
+  "id": "du_46_4",
+  "file": "du_46_4.mid",
+  "title": "Лёгкая соната № 4",
+  "composer": "Ян Ладислав Дусик",
+  "country": "Чехия",
+  "years": "1760–1812",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/DussekJL/O46/Dussek_Op46_4/, CC BY-SA"
+ },
+ {
+  "id": "du_46_5",
+  "file": "du_46_5.mid",
+  "title": "Лёгкая соната № 5",
+  "composer": "Ян Ладислав Дусик",
+  "country": "Чехия",
+  "years": "1760–1812",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/DussekJL/O46/Dussek_Op46_5/, CC BY-SA"
+ },
+ {
+  "id": "ku_20_1",
+  "file": "ku_20_1.mid",
+  "title": "Сонатина op. 20 № 1, Аллегро",
+  "composer": "Фридрих Кулау",
+  "country": "Дания",
+  "years": "1786–1832",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/KuhlauF/O20/sonatine-1-allegro/, Public Domain"
+ },
+ {
+  "id": "ku_20_2",
+  "file": "ku_20_2.mid",
+  "title": "Сонатина op. 20 № 1, Анданте",
+  "composer": "Фридрих Кулау",
+  "country": "Дания",
+  "years": "1786–1832",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/KuhlauF/O20/sonatine-1-andante/, Public Domain"
+ },
+ {
+  "id": "ku_20_3",
+  "file": "ku_20_3.mid",
+  "title": "Сонатина op. 20 № 1, Рондо",
+  "composer": "Фридрих Кулау",
+  "country": "Дания",
+  "years": "1786–1832",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/KuhlauF/O20/sonatine-1-rondo/, Public Domain"
+ },
+ {
+  "id": "cz_840_1",
+  "file": "cz_840_1.mid",
+  "title": "Мелодический этюд № 1, op. 840",
+  "composer": "Карл Черни",
+  "country": "Австрия",
+  "years": "1791–1857",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/CzernyC/O840/op840-1/, Public Domain"
+ },
+ {
+  "id": "cz_840_3",
+  "file": "cz_840_3.mid",
+  "title": "Мелодический этюд № 3, op. 840",
+  "composer": "Карл Черни",
+  "country": "Австрия",
+  "years": "1791–1857",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/CzernyC/O840/op840-3/, Public Domain"
+ },
+ {
+  "id": "cz_840_4",
+  "file": "cz_840_4.mid",
+  "title": "Мелодический этюд № 4, op. 840",
+  "composer": "Карл Черни",
+  "country": "Австрия",
+  "years": "1791–1857",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/CzernyC/O840/op840-4/, Public Domain"
+ },
+ {
+  "id": "cz_840_10",
+  "file": "cz_840_10.mid",
+  "title": "Мелодический этюд № 10, op. 840",
+  "composer": "Карл Черни",
+  "country": "Австрия",
+  "years": "1791–1857",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/CzernyC/O840/op840-10/, Public Domain"
+ },
+ {
+  "id": "me_gondola196",
+  "file": "me_gondola196.mid",
+  "title": "Песня без слов «Венецианская гондола», op. 19 № 6",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "CC BY",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/Mendelssohn-BartholdyF/O19/Lieder-ohne-Worte-Venetianisches-Gondellied-Op19-No6/, CC BY"
+ },
+ {
+  "id": "me_gondola306",
+  "file": "me_gondola306.mid",
+  "title": "Песня без слов «Венецианская гондола», op. 30 № 6",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/Mendelssohn-BartholdyF/O30/LiederOhneWorte_-_Op30_No6/, Public Domain"
+ },
+ {
+  "id": "me_851",
+  "file": "me_851.mid",
+  "title": "Песня без слов, op. 85 № 1",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/Mendelssohn-BartholdyF/O85/LiederOhneWorte_-_Op85_No1/, Public Domain"
+ },
+ {
+  "id": "me_1023",
+  "file": "me_1023.mid",
+  "title": "Песня без слов, op. 102 № 3",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/Mendelssohn-BartholdyF/O102/SongWW_opus102no3/, Public Domain"
+ },
+ {
+  "id": "me_535",
+  "file": "me_535.mid",
+  "title": "Песня без слов «Народная песня», op. 53 № 5",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/Mendelssohn-BartholdyF/O53/SongWW_opus53no5/, Public Domain"
+ },
+ {
+  "id": "me_wedding",
+  "file": "me_wedding.mid",
+  "title": "Свадебный марш",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "factor": 1.0,
+  "melody": [
+   1,
+   2,
+   3
+  ],
+  "bass": null,
+  "split": 0,
+  "pianista": true,
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/Mendelssohn-BartholdyF/O61/Sommernachtstraum-wedding-march/, CC BY-SA"
+ },
+ {
+  "id": "mu_prom",
+  "file": "mu_prom.mid",
+  "title": "Картинки с выставки: Прогулка",
+  "composer": "Модест Мусоргский",
+  "country": "Россия",
+  "years": "1839–1881",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/MussorgskyM/pictures-at-an-exhibition/, CC BY-SA"
+ },
+ {
+  "id": "mu_gnomus",
+  "file": "mu_gnomus.mid",
+  "title": "Картинки с выставки: Гном",
+  "composer": "Модест Мусоргский",
+  "country": "Россия",
+  "years": "1839–1881",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/MussorgskyM/pictures-at-an-exhibition/, CC BY-SA"
+ },
+ {
+  "id": "mu_castle",
+  "file": "mu_castle.mid",
+  "title": "Картинки с выставки: Старый замок",
+  "composer": "Модест Мусоргский",
+  "country": "Россия",
+  "years": "1839–1881",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/MussorgskyM/pictures-at-an-exhibition/, CC BY-SA"
+ },
+ {
+  "id": "mu_tuileries",
+  "file": "mu_tuileries.mid",
+  "title": "Картинки с выставки: Тюильрийский сад",
+  "composer": "Модест Мусоргский",
+  "country": "Россия",
+  "years": "1839–1881",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/MussorgskyM/pictures-at-an-exhibition/, CC BY-SA"
+ },
+ {
+  "id": "mu_bydlo",
+  "file": "mu_bydlo.mid",
+  "title": "Картинки с выставки: Быдло",
+  "composer": "Модест Мусоргский",
+  "country": "Россия",
+  "years": "1839–1881",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/MussorgskyM/pictures-at-an-exhibition/, CC BY-SA"
+ },
+ {
+  "id": "mu_chicks",
+  "file": "mu_chicks.mid",
+  "title": "Картинки с выставки: Балет невылупившихся птенцов",
+  "composer": "Модест Мусоргский",
+  "country": "Россия",
+  "years": "1839–1881",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/MussorgskyM/pictures-at-an-exhibition/, CC BY-SA"
+ },
+ {
+  "id": "mu_limoges",
+  "file": "mu_limoges.mid",
+  "title": "Картинки с выставки: Лиможский рынок",
+  "composer": "Модест Мусоргский",
+  "country": "Россия",
+  "years": "1839–1881",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/MussorgskyM/pictures-at-an-exhibition/, CC BY-SA"
+ },
+ {
+  "id": "mu_baba",
+  "file": "mu_baba.mid",
+  "title": "Картинки с выставки: Избушка на курьих ножках",
+  "composer": "Модест Мусоргский",
+  "country": "Россия",
+  "years": "1839–1881",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/MussorgskyM/pictures-at-an-exhibition/, CC BY-SA"
+ },
+ {
+  "id": "mu_gate",
+  "file": "mu_gate.mid",
+  "title": "Картинки с выставки: Богатырские ворота",
+  "composer": "Модест Мусоргский",
+  "country": "Россия",
+  "years": "1839–1881",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": 2,
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/MussorgskyM/pictures-at-an-exhibition/, CC BY-SA"
+ },
+ {
+  "id": "ri_impromptu",
+  "file": "ri_impromptu.mid",
+  "title": "Экспромт, op. 11 № 1",
+  "composer": "Николай Римский-Корсаков",
+  "country": "Россия",
+  "years": "1844–1908",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/Rimsky-KorsakovN/O11/rimsky-korsakov-op11-1/, CC BY-SA"
+ },
+ {
+  "id": "ri_scherzino",
+  "file": "ri_scherzino.mid",
+  "title": "Скерцино, op. 11 № 3",
+  "composer": "Николай Римский-Корсаков",
+  "country": "Россия",
+  "years": "1844–1908",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/Rimsky-KorsakovN/O11/rimsky-korsakov-op11-3/, CC BY-SA"
+ },
+ {
+  "id": "ri_etude",
+  "file": "ri_etude.mid",
+  "title": "Этюд, op. 11 № 4",
+  "composer": "Николай Римский-Корсаков",
+  "country": "Россия",
+  "years": "1844–1908",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/Rimsky-KorsakovN/O11/rimsky-korsakov-op11-4/, CC BY-SA"
+ },
+ {
+  "id": "ri_fugue",
+  "file": "ri_fugue.mid",
+  "title": "Фуга на тему B-A-C-H",
+  "composer": "Николай Римский-Корсаков",
+  "country": "Россия",
+  "years": "1844–1908",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/Rimsky-KorsakovN/Rimsky/, Public Domain"
+ },
+ {
+  "id": "al_prel1",
+  "file": "al_prel1.mid",
+  "title": "Прелюдия, op. 31 № 1",
+  "composer": "Шарль-Валантен Алькан",
+  "country": "Франция",
+  "years": "1813–1888",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/AlkanCV/O31/alkan-op31-1/, CC BY-SA"
+ },
+ {
+  "id": "al_toccatina",
+  "file": "al_toccatina.mid",
+  "title": "Токкатина, op. 75",
+  "composer": "Шарль-Валантен Алькан",
+  "country": "Франция",
+  "years": "1813–1888",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/AlkanCV/O75/toccatina/, CC BY-SA"
+ },
+ {
+  "id": "st_danube",
+  "file": "st_danube.mid",
+  "title": "На прекрасном голубом Дунае (тема)",
+  "composer": "Иоганн Штраус (сын)",
+  "country": "Австрия",
+  "years": "1825–1899",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/StraussJJ/O314/blue_danube/, CC BY-SA"
+ },
+ {
+  "id": "st_thunder",
+  "file": "st_thunder.mid",
+  "title": "Гром и молния, полька",
+  "composer": "Иоганн Штраус (сын)",
+  "country": "Австрия",
+  "years": "1825–1899",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/StraussJJ/O324/blitz/, Public Domain"
+ },
+ {
+  "id": "bi_carmen",
+  "file": "bi_carmen.mid",
+  "title": "Кармен: Увертюра",
+  "composer": "Жорж Бизе",
+  "country": "Франция",
+  "years": "1838–1875",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BizetG/prelude/, CC BY-SA"
+ },
+ {
+  "id": "bi_entracte",
+  "file": "bi_entracte.mid",
+  "title": "Антракт",
+  "composer": "Жорж Бизе",
+  "country": "Франция",
+  "years": "1838–1875",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/BizetG/actii/, CC BY-SA"
+ },
+ {
+  "id": "so_washington",
+  "file": "so_washington.mid",
+  "title": "Вашингтон пост",
+  "composer": "Джон Филип Соуза",
+  "country": "США",
+  "years": "1854–1932",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SousaJP/sousa_washington_post/, CC BY-SA"
+ },
+ {
+  "id": "so_stars",
+  "file": "so_stars.mid",
+  "title": "Звёзды и полосы навсегда",
+  "composer": "Джон Филип Соуза",
+  "country": "США",
+  "years": "1854–1932",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SousaJP/TheStarsAndStripesForever/, Public Domain"
+ },
+ {
+  "id": "so_liberty",
+  "file": "so_liberty.mid",
+  "title": "Колокол свободы",
+  "composer": "Джон Филип Соуза",
+  "country": "США",
+  "years": "1854–1932",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SousaJP/TheLibertyBell/, Public Domain"
+ },
+ {
+  "id": "so_capitan",
+  "file": "so_capitan.mid",
+  "title": "Эль Капитан",
+  "composer": "Джон Филип Соуза",
+  "country": "США",
+  "years": "1854–1932",
+  "factor": 1.0,
+  "melody": 2,
+  "bass": [
+   3
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/SousaJP/ElCapitanMarch/, Public Domain"
+ },
+ {
+  "id": "tu_stlouis",
+  "file": "tu_stlouis.mid",
+  "title": "Регтайм Сент-Луис",
+  "composer": "Том Тёрпин",
+  "country": "США",
+  "years": "1873–1922",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/TurpinT/turpin/, Public Domain"
+ },
+ {
+  "id": "tu_harlem",
+  "file": "tu_harlem.mid",
+  "title": "Гарлемский регтайм",
+  "composer": "Том Тёрпин",
+  "country": "США",
+  "years": "1873–1922",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/TurpinT/turpinhar/, Public Domain"
+ },
+ {
+  "id": "vi_spring",
+  "file": "vi_spring.mid",
+  "title": "Времена года: Весна, часть I",
+  "composer": "Антонио Вивальди",
+  "country": "Италия",
+  "years": "1678–1741",
+  "factor": 1.0,
+  "melody": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "bass": null,
+  "split": 60,
+  "pianista": true,
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/VivaldiA/O8/spring/, CC BY-SA"
+ },
+ {
+  "id": "vi_summer",
+  "file": "vi_summer.mid",
+  "title": "Времена года: Лето, часть III",
+  "composer": "Антонио Вивальди",
+  "country": "Италия",
+  "years": "1678–1741",
+  "factor": 1.0,
+  "melody": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "bass": null,
+  "split": 60,
+  "pianista": true,
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/VivaldiA/O8/summer/, CC BY-SA"
+ },
+ {
+  "id": "vi_autumn",
+  "file": "vi_autumn.mid",
+  "title": "Времена года: Осень, часть I",
+  "composer": "Антонио Вивальди",
+  "country": "Италия",
+  "years": "1678–1741",
+  "factor": 1.0,
+  "melody": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "bass": null,
+  "split": 60,
+  "pianista": true,
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/VivaldiA/O8/autumn/, CC BY-SA"
+ },
+ {
+  "id": "vi_winter",
+  "file": "vi_winter.mid",
+  "title": "Времена года: Зима, часть I",
+  "composer": "Антонио Вивальди",
+  "country": "Италия",
+  "years": "1678–1741",
+  "factor": 1.0,
+  "melody": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "bass": null,
+  "split": 60,
+  "pianista": true,
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/VivaldiA/O8/winter/, CC BY-SA"
+ },
+ {
+  "id": "ve_brindisi",
+  "file": "ve_brindisi.mid",
+  "title": "Застольная из «Травиаты»",
+  "composer": "Джузеппе Верди",
+  "country": "Италия",
+  "years": "1813–1901",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "Public Domain",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/VerdiG/Traviata_02/, Public Domain"
+ },
+ {
+  "id": "pa_caprice24",
+  "file": "pa_caprice24.mid",
+  "title": "Каприс № 24",
+  "composer": "Никколо Паганини",
+  "country": "Италия",
+  "years": "1782–1840",
+  "factor": 1.0,
+  "melody": [
+   1
+  ],
+  "bass": null,
+  "split": 0,
+  "pianista": true,
+  "license": "CC BY-SA",
+  "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/PaganiniN/O1/Caprice_24/, CC BY-SA"
  }
 ]

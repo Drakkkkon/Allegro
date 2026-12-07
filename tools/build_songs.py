@@ -394,8 +394,25 @@ def level(chart, dur):
         while ts[i] - ts[j] > 4:
             j += 1
         peak = max(peak, i - j + 1)
-    v = nps * 1.0 + peak / 4 * 0.45
-    return max(1, min(12, int(round(v))))
+    return round(nps * 1.0 + peak / 4 * 0.45, 3)
+
+
+# Сложность как в Pianista: «Простой» 1–4, «Сложный» 5–8, «Виртуоз» 9–10, 11 — суперсложный.
+# Пороги считаются по всему каталогу (доли), сохраняются в songs/bounds.json — их же использует импорт.
+SPLITS = {'easy': (1, [0.25, 0.5, 0.75]), 'hard': (5, [0.25, 0.5, 0.75]), 'virt': (9, [0.5, 0.92])}
+
+
+def make_bounds(raws):
+    out = {}
+    for m, (base, qs) in SPLITS.items():
+        v = sorted(raws[m])
+        out[m] = {'base': base, 'cut': [v[min(len(v) - 1, int(q * len(v)))] for q in qs]}
+    return out
+
+
+def to_level(bounds, mode, raw):
+    b = bounds[mode]
+    return b['base'] + sum(1 for c in b['cut'] if raw >= c)
 
 
 def express(music, mel_keys, beat):
@@ -466,34 +483,50 @@ def build_one(s):
         item[mode] = ch
     all_notes = [(n[0], n[1], n[2], n[3]) for tr in tracks for n in tr]
     item['virt'], cov = build_virtuoso(all_notes, beat)
-    item['level'] = {m: level(item[m], end) for m in ('easy', 'hard', 'virt')}
+    item['raw'] = {m: level(item[m], end) for m in ('easy', 'hard', 'virt')}
     h = item['hard']
-    print('%-15s %4.0f c  простой %4d (ур.%d)  сложный %4d (ур.%d)  виртуоз %4d (ур.%d, нот %d%%)  долгих %3d  глиссандо %3d  двойных %3d' % (
-        s['id'], end, len(item['easy']), item['level']['easy'], len(h), item['level']['hard'],
-        len(item['virt']), item['level']['virt'], round(cov * 100),
+    print('%-15s %4.0f c  простой %4d (%.1f)  сложный %4d (%.1f)  виртуоз %4d (%.1f, нот %d%%)  долгих %3d  глиссандо %3d  двойных %3d' % (
+        s['id'], end, len(item['easy']), item['raw']['easy'], len(h), item['raw']['hard'],
+        len(item['virt']), item['raw']['virt'], round(cov * 100),
         sum(1 for c in h if c[2] == 1), sum(1 for c in h if c[2] == 2),
         sum(1 for a, b in zip(h, h[1:]) if a[0] == b[0])), file=sys.stderr)
     return item
 
 
+def _job(s):
+    item = build_one(s)
+    with open(os.path.join(ROOT, 'songs', s['id'] + '.json'), 'w', encoding='utf-8') as f:
+        json.dump(item, f, ensure_ascii=False, separators=(',', ':'))
+    return s['id']
+
+
 def main():
+    from multiprocessing import Pool
     with open(CATALOG, encoding='utf-8') as f:
         catalog = json.load(f)
     only = set(sys.argv[1:])
+    todo = [s for s in catalog if not only or s['id'] in only]
+    with Pool(os.cpu_count() or 2) as p:
+        for _ in p.imap_unordered(_job, todo):
+            pass
+    items = {}
+    for s in catalog:
+        it = json.load(open(os.path.join(ROOT, 'songs', s['id'] + '.json'), encoding='utf-8'))
+        it.pop('music', None)
+        items[s['id']] = it
+    bounds = make_bounds({m: [it['raw'][m] for it in items.values()] for m in SPLITS})
+    with open(os.path.join(ROOT, 'songs', 'bounds.json'), 'w', encoding='utf-8') as f:
+        json.dump(bounds, f, indent=1)
     index = []
     for s in catalog:
-        path = os.path.join(ROOT, 'songs', s['id'] + '.json')
-        if not only or s['id'] in only:
-            item = build_one(s)
-            with open(path, 'w', encoding='utf-8') as f:
-                json.dump(item, f, ensure_ascii=False, separators=(',', ':'))
-        else:
-            item = json.load(open(path, encoding='utf-8'))
+        item = items[s['id']]
+        lv = {m: to_level(bounds, m, item['raw'][m]) for m in SPLITS}
         index.append(dict(id=item['id'], title=item['title'], composer=item['composer'],
                           country=s.get('country', ''), years=s.get('years', ''), duration=item['duration'],
-                          easy=len(item['easy']), hard=len(item['hard']), virt=len(item.get('virt', [])), level=item['level']))
+                          easy=len(item['easy']), hard=len(item['hard']), virt=len(item.get('virt', [])),
+                          level=lv, pianista=bool(s.get('pianista'))))
     with open(os.path.join(ROOT, 'songs', 'index.json'), 'w', encoding='utf-8') as f:
-        json.dump(index, f, ensure_ascii=False, indent=1)
+        json.dump(index, f, ensure_ascii=False, indent=0, separators=(',', ':'))
 
 
 if __name__ == '__main__':

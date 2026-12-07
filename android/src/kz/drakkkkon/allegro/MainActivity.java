@@ -43,7 +43,7 @@ public class MainActivity extends Activity {
     private static final String ORIGIN = "https://drakkkkon.github.io/Allegro/";
     private static final String APK_URL = "https://drakkkkon.github.io/maymani/allegro.html";
     /** версия оболочки и встроенной игры; поднимать вместе с versionCode */
-    private static final int SHELL = 10500;
+    private static final int SHELL = 10600;
     private static final String INSTALL_ACTION = "kz.drakkkkon.allegro.INSTALL";
 
     private WebView web;
@@ -127,7 +127,7 @@ public class MainActivity extends Activity {
             if (!safe(path)) throw new IOException("path");
             String ext = path.substring(path.lastIndexOf('.') + 1);
             String mime = ext.equals("html") ? "text/html" : ext.equals("js") ? "application/javascript" : ext.equals("css") ? "text/css"
-                    : ext.equals("png") ? "image/png" : ext.equals("json") ? "application/json" : ext.equals("woff2") ? "font/woff2" : ext.equals("mp3") ? "audio/mpeg" : ext.equals("ogg") ? "audio/ogg" : "application/octet-stream";
+                    : ext.equals("png") ? "image/png" : ext.equals("jpg") ? "image/jpeg" : ext.equals("json") ? "application/json" : ext.equals("woff2") ? "font/woff2" : ext.equals("mp3") ? "audio/mpeg" : ext.equals("ogg") ? "audio/ogg" : "application/octet-stream";
             WebResourceResponse r = new WebResourceResponse(mime, "UTF-8", source(dir, path));
             java.util.Map<String, String> h = new java.util.HashMap<>();
             h.put("Cache-Control", "no-store");

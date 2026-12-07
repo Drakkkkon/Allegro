@@ -9,7 +9,7 @@
 import argparse, hashlib, json, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-INCLUDE = ['index.html', 'icon.png', 'css', 'js', 'fonts', 'songs', 'sounds']
+INCLUDE = ['index.html', 'icon.png', 'css', 'js', 'fonts', 'img', 'songs', 'sounds']
 SKIP = {'songs/catalog.json'}
 
 

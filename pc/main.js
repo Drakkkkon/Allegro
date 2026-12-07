@@ -8,7 +8,7 @@ const crypto = require('crypto');
 
 const ORIGIN = 'https://drakkkkon.github.io/Allegro/';
 const HUB = 'https://drakkkkon.github.io/maymani/allegro.html';
-const SHELL = 10500;            // версия оболочки (main.js/preload.js); поднимать вместе с package.json
+const SHELL = 10600;            // версия оболочки (main.js/preload.js); поднимать вместе с package.json
 const BUNDLED = path.join(__dirname, 'web');
 // версия встроенной игры (папка web) — может быть старше оболочки, если оболочка обновилась сама
 let BUNDLED_CODE = SHELL;
@@ -35,7 +35,7 @@ function readGame(from, p) {
   if (from) { const f = path.join(from, p); if (fs.existsSync(f)) return fs.readFileSync(f); }
   return fs.readFileSync(path.join(BUNDLED, p));
 }
-const MIME = { html: 'text/html', js: 'text/javascript', css: 'text/css', json: 'application/json', png: 'image/png', woff2: 'font/woff2', mp3: 'audio/mpeg', ogg: 'audio/ogg', txt: 'text/plain' };
+const MIME = { html: 'text/html', js: 'text/javascript', css: 'text/css', json: 'application/json', png: 'image/png', jpg: 'image/jpeg', woff2: 'font/woff2', mp3: 'audio/mpeg', ogg: 'audio/ogg', txt: 'text/plain' };
 
 function tell(state, version, code) {
   if (win && !win.isDestroyed()) win.webContents.executeJavaScript(`window.onAllegroNative && onAllegroNative(${JSON.stringify(state)},${JSON.stringify(version)},${code})`).catch(() => {});
