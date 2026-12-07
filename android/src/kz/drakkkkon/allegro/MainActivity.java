@@ -3,7 +3,10 @@ package kz.drakkkkon.allegro;
 import android.app.Activity;
 import android.content.Intent;
 import android.content.SharedPreferences;
+import android.app.PendingIntent;
 import android.content.pm.ActivityInfo;
+import android.content.pm.PackageInstaller;
+import android.provider.Settings;
 import android.net.Uri;
 import android.os.Bundle;
 import android.view.View;
@@ -26,6 +29,7 @@ import java.io.FileInputStream;
 import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
+import java.io.OutputStream;
 import java.net.HttpURLConnection;
 import java.net.URL;
 import java.security.MessageDigest;
@@ -39,12 +43,15 @@ public class MainActivity extends Activity {
     private static final String ORIGIN = "https://drakkkkon.github.io/Allegro/";
     private static final String APK_URL = "https://drakkkkon.github.io/maymani/allegro.html";
     /** версия оболочки и встроенной игры; поднимать вместе с versionCode */
-    private static final int SHELL = 10400;
+    private static final int SHELL = 10500;
+    private static final String INSTALL_ACTION = "kz.drakkkkon.allegro.INSTALL";
 
     private WebView web;
     private SharedPreferences prefs;
     private volatile File dir;           // скачанная версия, которая сейчас открыта; null — встроенная
     private volatile boolean checking;
+    private volatile boolean installing;
+    private String pendingUrl, pendingSha, pendingVersion;   // ждём разрешения «Установка из этого источника»
 
     @Override
     protected void onCreate(Bundle state) {
@@ -190,7 +197,10 @@ public class MainActivity extends Activity {
                 delete(tmp);
                 JSONObject files = m.getJSONObject("files");
                 if (!files.has("index.html")) throw new IOException("нет index.html");
+                int total = files.length(), done = 0, lastPct = -1;
                 for (Iterator<String> it = files.keys(); it.hasNext(); ) {
+                    int pct = done++ * 100 / total;
+                    if (pct != lastPct) { lastPct = pct; tell("progress", version, pct); }
                     String path = it.next(), hash = files.getString(path);
                     if (!safe(path)) throw new IOException("path");
                     byte[] data = null;
@@ -223,6 +233,102 @@ public class MainActivity extends Activity {
         }
     }
 
+    /** Скачивает новый APK, сверяет SHA-256 и передаёт его установщику Android. */
+    private void installApk(String url, String sha, String version) {
+        try {
+            if (!getPackageManager().canRequestPackageInstalls()) {
+                // Android один раз спрашивает разрешение ставить приложения; после него продолжим сами (onResume)
+                pendingUrl = url; pendingSha = sha; pendingVersion = version;
+                tell("permission", version, 0);
+                runOnUiThread(() -> {
+                    try {
+                        startActivity(new Intent(Settings.ACTION_MANAGE_UNKNOWN_APP_SOURCES, Uri.parse("package:" + getPackageName())));
+                    } catch (Exception e) {
+                        browse(url);
+                    }
+                });
+                installing = false;
+                return;
+            }
+            File f = new File(getCacheDir(), "update.apk");
+            MessageDigest md = MessageDigest.getInstance("SHA-256");
+            HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();
+            c.setConnectTimeout(15000);
+            c.setReadTimeout(30000);
+            c.setUseCaches(false);
+            c.setInstanceFollowRedirects(true);
+            long size;
+            try {
+                if (c.getResponseCode() != 200) throw new IOException("HTTP " + c.getResponseCode());
+                size = c.getContentLengthLong();
+                try (InputStream in = c.getInputStream(); FileOutputStream out = new FileOutputStream(f)) {
+                    byte[] buf = new byte[65536];
+                    long got = 0;
+                    int n, last = -1;
+                    while ((n = in.read(buf)) > 0) {
+                        out.write(buf, 0, n);
+                        md.update(buf, 0, n);
+                        got += n;
+                        if (size > 0) {
+                            int pct = (int) (got * 100 / size);
+                            if (pct != last) { last = pct; tell("apkprogress", version, pct); }
+                        }
+                    }
+                }
+            } finally {
+                c.disconnect();
+            }
+            StringBuilder b = new StringBuilder();
+            for (byte x : md.digest()) b.append(String.format("%02x", x & 0xff));
+            if (sha != null && !sha.isEmpty() && !b.toString().equalsIgnoreCase(sha)) {
+                f.delete();
+                throw new IOException("контрольная сумма APK");
+            }
+            tell("apkinstall", version, 100);
+            PackageInstaller pi = getPackageManager().getPackageInstaller();
+            PackageInstaller.SessionParams params = new PackageInstaller.SessionParams(PackageInstaller.SessionParams.MODE_FULL_INSTALL);
+            params.setAppPackageName(getPackageName());
+            params.setSize(f.length());
+            int id = pi.createSession(params);
+            try (PackageInstaller.Session s = pi.openSession(id)) {
+                try (OutputStream o = s.openWrite("allegro.apk", 0, f.length()); InputStream in = new FileInputStream(f)) {
+                    byte[] buf = new byte[65536];
+                    int n;
+                    while ((n = in.read(buf)) > 0) o.write(buf, 0, n);
+                    s.fsync(o);
+                }
+                Intent cb = new Intent(this, MainActivity.class).setAction(INSTALL_ACTION);
+                PendingIntent pend = PendingIntent.getActivity(this, 7, cb,
+                        PendingIntent.FLAG_UPDATE_CURRENT | (android.os.Build.VERSION.SDK_INT >= 31 ? PendingIntent.FLAG_MUTABLE : 0));
+                s.commit(pend.getIntentSender());
+            }
+        } catch (Exception e) {
+            tell("apkerror", version, 0);
+            installing = false;
+        }
+    }
+
+    /** Ответ установщика: попросить подтверждение у пользователя или сообщить об ошибке. */
+    private void onInstallResult(Intent i) {
+        int st = i.getIntExtra(PackageInstaller.EXTRA_STATUS, PackageInstaller.STATUS_FAILURE);
+        if (st == PackageInstaller.STATUS_PENDING_USER_ACTION) {
+            Intent confirm = i.getParcelableExtra(Intent.EXTRA_INTENT);
+            if (confirm != null) {
+                confirm.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+                try { startActivity(confirm); } catch (Exception e) { tell("apkerror", "", 0); installing = false; }
+            }
+        } else if (st != PackageInstaller.STATUS_SUCCESS) {
+            installing = false;
+            tell(st == PackageInstaller.STATUS_FAILURE_ABORTED ? "apkcancel" : "apkerror", "", st);
+        }
+    }
+
+    @Override
+    protected void onNewIntent(Intent intent) {
+        super.onNewIntent(intent);
+        if (intent != null && INSTALL_ACTION.equals(intent.getAction())) onInstallResult(intent);
+    }
+
     private void browse(String url) {
         try {
             startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url)));
@@ -253,6 +359,20 @@ public class MainActivity extends Activity {
             runOnUiThread(() -> { web.clearCache(true); open(); });
         }
 
+        /** версия оболочки (APK) — чтобы игра знала, нужен ли новый APK */
+        @JavascriptInterface
+        public int shellCode() {
+            return SHELL;
+        }
+
+        /** скачать и установить новый APK прямо из игры */
+        @JavascriptInterface
+        public void installApk(String url, String sha, String version) {
+            if (installing || url == null || !url.startsWith("https://")) return;
+            installing = true;
+            new Thread(() -> installApk(url, sha, version)).start();
+        }
+
         @JavascriptInterface
         public void openApk() {
             runOnUiThread(() -> browse(APK_URL));
@@ -279,6 +399,15 @@ public class MainActivity extends Activity {
     protected void onResume() {
         super.onResume();
         web.onResume();
+        if (pendingUrl != null && getPackageManager().canRequestPackageInstalls()) {
+            String u = pendingUrl, h = pendingSha, v = pendingVersion;
+            pendingUrl = null;
+            installing = true;
+            new Thread(() -> installApk(u, h, v)).start();
+        } else if (pendingUrl != null) {
+            pendingUrl = null;
+            tell("apkdenied", pendingVersion, 0);
+        }
     }
 
     @Override

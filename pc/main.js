@@ -8,8 +8,11 @@ const crypto = require('crypto');
 
 const ORIGIN = 'https://drakkkkon.github.io/Allegro/';
 const HUB = 'https://drakkkkon.github.io/maymani/allegro.html';
-const SHELL = 10200;            // версия встроенной игры; поднимать вместе с package.json
+const SHELL = 10500;            // версия оболочки (main.js/preload.js); поднимать вместе с package.json
 const BUNDLED = path.join(__dirname, 'web');
+// версия встроенной игры (папка web) — может быть старше оболочки, если оболочка обновилась сама
+let BUNDLED_CODE = SHELL;
+try { BUNDLED_CODE = JSON.parse(fs.readFileSync(path.join(BUNDLED, 'update.json'), 'utf8')).code || SHELL; } catch (e) {}
 const DATA = app.getPath('userData');
 const PREFS = path.join(DATA, 'prefs.json');
 
@@ -23,8 +26,8 @@ const savePrefs = () => { try { fs.mkdirSync(DATA, { recursive: true }); fs.writ
 let dir = null, win = null, checking = false;
 function pickDir() {
   const code = prefs.webCode || 0, d = path.join(DATA, 'web-' + code);
-  if (code > SHELL && fs.existsSync(d) && (prefs.fails || 0) < 3) { dir = d; prefs.fails = (prefs.fails || 0) + 1; }
-  else { dir = null; if (code > SHELL) { prefs.badCode = code; delete prefs.webCode; prefs.fails = 0; } }
+  if (code > BUNDLED_CODE && fs.existsSync(d) && (prefs.fails || 0) < 3) { dir = d; prefs.fails = (prefs.fails || 0) + 1; }
+  else { dir = null; if (code > BUNDLED_CODE) { prefs.badCode = code; delete prefs.webCode; prefs.fails = 0; } }
   savePrefs();
 }
 const safe = p => /^[A-Za-z0-9_./-]+$/.test(p) && !p.includes('..') && !p.startsWith('/');
@@ -48,14 +51,17 @@ const rm = p => { try { fs.rmSync(p, { recursive: true, force: true }); } catch 
 async function update() {
   try {
     const m = JSON.parse((await download(ORIGIN + 'update.json?t=' + Date.now())).toString('utf8'));
-    const running = dir ? +path.basename(dir).slice(4) : SHELL;
+    const running = dir ? +path.basename(dir).slice(4) : BUNDLED_CODE;
     if (m.code <= running || m.code === prefs.badCode) return tell('latest', m.version, m.code);
     if ((m.minShell || 0) > SHELL) return tell('apk', m.version, m.code);
     const target = path.join(DATA, 'web-' + m.code);
     if (!(fs.existsSync(target) && prefs.webCode === m.code)) {
       const tmp = path.join(DATA, 'web-tmp'); rm(tmp);
       if (!m.files['index.html']) throw new Error('нет index.html');
-      for (const [p, hash] of Object.entries(m.files)) {
+      const list = Object.entries(m.files); let done = 0, lastPct = -1;
+      for (const [p, hash] of list) {
+        const pct = Math.floor(done++ * 100 / list.length);
+        if (pct !== lastPct) { lastPct = pct; tell('progress', m.version, pct); }
         if (!safe(p)) throw new Error('path');
         let data = null;
         try { const have = readGame(dir, p); if (sha(have) === hash) data = have; } catch (e) {}
@@ -75,6 +81,41 @@ async function update() {
   } catch (e) { tell('error', '', 0); }
   finally { checking = false; }
 }
+
+// Новая оболочка: скачиваем main.js, preload.js и package.json (SHA-256 из update.json → shell),
+// кладём их на место старых и перезапускаем программу. Electron при этом не меняется.
+let installing = false;
+async function installShell() {
+  let version = '';
+  try {
+    const m = JSON.parse((await download(ORIGIN + 'update.json?t=' + Date.now())).toString('utf8'));
+    version = m.version;
+    const files = m.shell || {};
+    const names = Object.keys(files);
+    if (!names.includes('pc/main.js')) throw new Error('нет pc/main.js');
+    const got = {};
+    let i = 0;
+    for (const p of names) {
+      tell('apkprogress', version, Math.floor(i++ * 100 / names.length));
+      const data = await download(ORIGIN + p + '?v=' + m.code);
+      if (sha(data) !== files[p]) throw new Error('контрольная сумма ' + p);
+      got[path.basename(p)] = data;
+    }
+    tell('apkinstall', version, 100);
+    for (const [name, data] of Object.entries(got)) fs.writeFileSync(path.join(__dirname, name + '.new'), data);
+    for (const name of Object.keys(got)) {
+      const f = path.join(__dirname, name);
+      try { fs.copyFileSync(f, f + '.old'); } catch (e) {}
+      fs.renameSync(f + '.new', f);
+    }
+    app.relaunch(); app.exit(0);
+  } catch (e) {
+    for (const name of ['main.js', 'preload.js', 'package.json']) rm(path.join(__dirname, name + '.new'));
+    tell('apkerror', version, 0);
+  } finally { installing = false; }
+}
+ipcMain.on('installShell', () => { if (!installing) { installing = true; installShell(); } });
+ipcMain.on('shellCode', e => { e.returnValue = SHELL; });
 
 ipcMain.on('booted', () => { prefs.fails = 0; savePrefs(); });
 ipcMain.on('check', () => { if (!checking) { checking = true; update(); } });

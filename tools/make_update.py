@@ -52,9 +52,15 @@ def main():
                     rel = os.path.relpath(os.path.join(dp, fn), ROOT).replace(os.sep, '/')
                     if rel not in SKIP and not fn.startswith('.'):
                         files[rel] = sha(os.path.join(dp, fn))
+    shell = {}
+    for rel in ('pc/main.js', 'pc/preload.js', 'pc/package.json'):
+        shell[rel] = sha(os.path.join(ROOT, rel))
     out = {'version': ver, 'code': code,
            'minShell': a.min_shell or old.get('minShell', 10000),
-           'files': dict(sorted(files.items()))}
+           'files': dict(sorted(files.items())),
+           'shell': shell,
+           'pcShell': int(re.search(r'const SHELL = (\d+)', open(os.path.join(ROOT, 'pc', 'main.js'), encoding='utf-8').read()).group(1)),
+           'pcZip': old.get('pcZip', '')}
     json.dump(out, open(upath, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('update.json: версия', ver, 'файлов', len(files))
 

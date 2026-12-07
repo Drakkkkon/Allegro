@@ -1,6 +1,6 @@
 {
- "version": "1.4.0",
- "code": 10400,
+ "version": "1.5.0",
+ "code": 10500,
  "minShell": 10100,
  "files": {
   "css/style.css": "6d24675559774c9fd85df09b982651cb5e1e4ca1a6eaba75d4b9f51be7ffafc0",
@@ -14,11 +14,11 @@
   "fonts/manrope-latin-700-normal.woff2": "37385e2895792faf23d0554ef420b2cd06dd043cb455bf63462e292bcd2eac54",
   "fonts/manrope-latin-800-normal.woff2": "b5ec27ebf81113e73b9909e7c7f6740c70419c73cc0294dfd8c95c713d684ef6",
   "icon.png": "26aef3378312e43966f83665e7f897ec6740a8f1bf72f1df0ebba68720bcb19b",
-  "index.html": "c9362280eb5f1999405dd0aa34344fa4a071d59487e136952799ac67e4598d06",
-  "js/app.js": "26ad8c518ae4fa08a309447a1a78031cc479a8ef2a14a7a2300f3ac63acc3278",
+  "index.html": "374b8922ab5213f64d759ef99d2aec1812582f9d8f5bc7c5d4c3c2968bde8a96",
+  "js/app.js": "ec6263dc338644f36e8ee1cd3e144349c042165cc05a77062fb82d32ad5afad7",
   "js/game.js": "6aa9149188fc022c1e82bb174fab1550ccae5ae3f00d8acadb11658af4c4bd75",
   "js/piano.js": "36a8bbcd78af4c4c0d7d309d99cb697d162d456bf82a15bcacf7fb23b647749d",
-  "js/version.js": "1415512620ac33dcd120b883a46d0b297708d6ec03e3ff7c8ac24f6e4f746f5f",
+  "js/version.js": "bc82b0f5da0e135a519fd0f83b001fe95e5a5e8d88d6031e211fb36540508594",
   "songs/arabesque1.json": "0830ee27e4c2fe5806ee0d5b5c0f2eaf924f7fa3125668fe4550356df9b2ba4c",
   "songs/bachc.json": "fe17ff08435e253d5749984cd87f79e9e2bbcf643cf94fd7418415a7a9b7ca01",
   "songs/brahms15.json": "16990cae83e4cf22e27e0037eb62222b3ef5e7e698c2cbd25c5270663b339985",
@@ -138,5 +138,12 @@
   "sounds/piano/Fs7_1.ogg": "597a1ae8bdd86690966fcab8c39ef08377d950d525b43c53c1b2c47fa7a7de9b",
   "sounds/piano/Fs7_2.ogg": "fc57510eaa6cf9b1a980209bfc8618abcdc3885903627eee275a5dc9f5d5ccf4",
   "sounds/piano/Fs7_3.ogg": "690b528ce1f34a7a0ab9b2142ab11a28a6f13a278185ed7ceb78b598b8aa234f"
- }
+ },
+ "shell": {
+  "pc/main.js": "746f27a5a69058a036b1dec53f79235dada67a37970eb07c5decc3255442f258",
+  "pc/preload.js": "5392c13da38afca048ceb9170735ab38a99883db351bd6cd847ad4c96d0d1d51",
+  "pc/package.json": "167b045e7440258e46aedcc4b5a54c0e1d457eb345653f90703040aece0416bc"
+ },
+ "pcShell": 10500,
+ "pcZip": "https://github.com/Drakkkkon/maymani/raw/archives/allegro/Allegro_v1.5.0_Windows.zip"
 }

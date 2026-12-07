@@ -321,23 +321,95 @@
   }
 
   /* ---------- обновления из облака ---------- */
-  var updState = '';
+  // Нажали «Обновить» — всё делается само: новая версия игры скачивается и сразу применяется,
+  // а если нужна новая оболочка (APK / программа для ПК), она скачивается и ставится из игры.
+  var GAME_UPD = 'https://drakkkkon.github.io/Allegro/update.json';
+  var APK_UPD = 'https://drakkkkon.github.io/maymani/updates/allegro.json';
+  var isAndroid = !!window.AllegroNative;
+  var updState = '', manual = false, shellInfo = null;
+  function shellCode() {
+    try { if (nat && nat.shellCode) return +nat.shellCode() || 0; } catch (e) {}
+    return isAndroid ? 10400 : 10200;          // старые оболочки не умеют сообщать версию
+  }
+  function getJSON(url) {
+    return fetch(url + '?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
+  }
+  // нужна ли новая оболочка: Android — по updates/allegro.json на Мое_сайты, ПК — по update.json игры
+  function checkShell() {
+    if (isAndroid) return getJSON(APK_UPD).then(function (j) {
+      return j.versionCode > shellCode() ? { version: j.version, url: j.url, sha: j.sha256 || '' } : null;
+    });
+    return getJSON(GAME_UPD).then(function (j) {
+      return (j.pcShell || 0) > shellCode() ? { version: j.version, url: j.pcZip || '' } : null;
+    });
+  }
+  function setUpd(text, btn) {
+    $('#upd-status').textContent = text;
+    if (btn) $('#b-update').textContent = btn;
+  }
+  function busy(on) { $('#b-update').disabled = !!on; $('#b-update').style.opacity = on ? '.5' : ''; }
+  function installShell(info) {
+    manual = true; busy(true);
+    if (isAndroid && nat.installApk) { setUpd('Скачиваю новую версию ' + info.version + '…'); nat.installApk(info.url, info.sha, info.version); return; }
+    if (!isAndroid && nat.installShell) { setUpd('Скачиваю новую версию ' + info.version + '…'); nat.installShell(); return; }
+    // старая оболочка: файл скачает браузер, установить его нужно один раз вручную
+    busy(false);
+    if (info.url) {
+      location.href = info.url;
+      setUpd(isAndroid ? 'APK скачивается в браузере. Откройте скачанный файл и нажмите «Установить» — дальше обновления будут ставиться сами.'
+        : 'Архив скачивается в браузере. Распакуйте его поверх папки с игрой — дальше обновления будут ставиться сами.', 'Скачать ещё раз');
+    } else { try { nat.openApk(); } catch (e) {} }
+  }
+  function runUpdate(byUser) {
+    if (!nat) return;
+    if (byUser) manual = true;
+    busy(true); setUpd('Проверяю…');
+    checkShell().then(function (info) {
+      shellInfo = info;
+      if (!info) { nat.check(); return; }
+      busy(false);
+      if (byUser) return installShell(info);
+      updState = 'shell';
+      setUpd('Вышла новая версия приложения ' + info.version + '.', 'Обновить до ' + info.version);
+      showToast('Новая версия ' + info.version, 'Обновить', function () { installShell(info); });
+    }).catch(function () { nat.check(); });
+  }
   window.onAllegroNative = function (state, version, code) {
     updState = state;
-    var st = $('#upd-status'), b = $('#b-update');
-    if (state === 'latest') { st.textContent = 'У вас последняя версия.'; b.textContent = 'Проверить сейчас'; }
+    if (state === 'progress') { setUpd('Скачиваю обновление ' + version + '… ' + code + '%'); return; }
+    if (state === 'apkprogress') { setUpd('Скачиваю новую версию ' + version + '… ' + code + '%'); return; }
+    if (state === 'apkinstall') { setUpd(isAndroid ? 'Подтвердите установку в окне Android.' : 'Устанавливаю и перезапускаю…'); return; }
+    busy(false);
+    if (state === 'latest') { manual = false; setUpd('У вас последняя версия.', 'Проверить обновления'); }
     else if (state === 'ready') {
-      st.textContent = 'Загружена версия ' + version + '. Перезапустите, чтобы применить.'; b.textContent = 'Перезапустить';
-      if (stack[stack.length - 1] !== 'game') showToast('Загружена версия ' + version, 'Применить', function () { nat.restart(); });
+      var onMenu = stack[stack.length - 1] === 'menu' || stack[stack.length - 1] === 'settings';
+      if (manual || (onMenu && !game)) {          // применяем сразу
+        try { localStorage.setItem('allegro.updated', version); } catch (e) {}
+        setUpd('Применяю версию ' + version + '…'); nat.restart(); return;
+      }
+      setUpd('Загружена версия ' + version + '.', 'Применить');
+      showToast('Загружена версия ' + version, 'Применить', function () { try { localStorage.setItem('allegro.updated', version); } catch (e) {} nat.restart(); });
     } else if (state === 'apk') {
-      st.textContent = 'Вышла новая версия приложения ' + version + '. Её нужно скачать заново.'; b.textContent = 'Скачать';
-      showToast('Новая версия приложения ' + version, 'Скачать', function () { nat.openApk(); });
-    } else if (state === 'error') { st.textContent = 'Не удалось проверить — нет интернета?'; b.textContent = 'Проверить сейчас'; }
+      // контент требует новой оболочки
+      checkShell().then(function (info) {
+        info = info || { version: version, url: '' };
+        if (manual) return installShell(info);
+        shellInfo = info; updState = 'shell';
+        setUpd('Вышла новая версия приложения ' + info.version + '.', 'Обновить до ' + info.version);
+        showToast('Новая версия ' + info.version, 'Обновить', function () { installShell(info); });
+      }).catch(function () { setUpd('Не удалось проверить — нет интернета?', 'Проверить обновления'); });
+    } else if (state === 'permission') {
+      setUpd('Разрешите «Аллегро» устанавливать приложения и вернитесь назад — установка продолжится сама.');
+      busy(true);
+    } else if (state === 'apkdenied') { manual = false; setUpd('Без разрешения Android не даст установить обновление. Нажмите «Обновить» ещё раз.', 'Обновить'); }
+    else if (state === 'apkcancel') { manual = false; setUpd('Установка отменена.', 'Обновить'); }
+    else if (state === 'apkerror') { manual = false; setUpd('Не удалось скачать новую версию. Проверьте интернет и нажмите ещё раз.', 'Обновить'); }
+    else if (state === 'error') { manual = false; setUpd('Не удалось проверить — нет интернета?', 'Проверить обновления'); }
   };
   $('#b-update').onclick = function () {
-    if (updState === 'ready') return nat.restart();
-    if (updState === 'apk') return nat.openApk();
-    $('#upd-status').textContent = 'Проверяю…'; nat.check();
+    if (updState === 'ready') { try { localStorage.setItem('allegro.updated', ''); } catch (e) {} return nat.restart(); }
+    if (updState === 'shell' && shellInfo) return installShell(shellInfo);
+    runUpdate(true);
   };
   function showToast(text, action, fn) {
     var t = $('#toast');
@@ -353,8 +425,12 @@
 
   if (nat) {
     try { nat.booted(); } catch (e) {}
-    setTimeout(function () { try { nat.check(); } catch (e) {} }, 2500);
+    setTimeout(function () { runUpdate(false); }, 2500);
   }
   applyLook();
   $('#ver').textContent = 'версия ' + window.APP.version;
+  try {
+    var upd = localStorage.getItem('allegro.updated');
+    if (upd !== null) { localStorage.removeItem('allegro.updated'); showToast('Игра обновлена до версии ' + window.APP.version); }
+  } catch (e) {}
 })();
