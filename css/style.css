@@ -52,6 +52,7 @@ body:not(.pc) .pc-only{display:none !important}
 
 /* Выбор */
 .song-list{display:flex;flex-direction:column;gap:10px}
+.song-list>*{flex:none}
 .song{text-align:left;padding:16px 18px;border-radius:16px;border:1px solid var(--line);background:var(--card);display:flex;justify-content:space-between;align-items:center;gap:10px}
 .song.sel{border:1.5px solid #fff}
 .song b{display:block;font-size:17px}
@@ -175,3 +176,29 @@ body.win11 .bar{background:#60CDFF;height:3px;border-radius:2px}
 .toast #toast-close{background:transparent;color:#9a9a9a;font-size:20px;padding:0 8px}
 body.win11 .toast{border-radius:8px;background:#2b2b2b;border-color:rgba(255,255,255,.08)}
 body.win11 .toast button{border-radius:4px;background:#60CDFF;font-weight:600}
+
+/* ===== 1.1: каталог, поиск, экран произведения ===== */
+body.pc .phone-only{display:none !important}
+.search{flex:none;display:flex;align-items:center;gap:10px;height:48px;padding:0 16px;border-radius:24px;border:1px solid var(--line2);background:var(--card)}
+.search svg{width:18px;height:18px;flex:none;fill:none;stroke:var(--muted);stroke-width:2;stroke-linecap:round}
+.search input{flex:1;min-width:0;height:100%;border:0;background:transparent;color:inherit;font:inherit;font-size:15px;outline:none}
+.search input::placeholder{color:var(--muted)}
+.search input::-webkit-search-cancel-button{filter:invert(1);opacity:.5}
+.chips{flex:none;min-height:38px;display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;margin:0 -2px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;height:34px;padding:0 14px;border-radius:17px;border:1px solid var(--line2);background:transparent;font-size:13px;font-weight:600;white-space:nowrap}
+.chip.sel{background:#fff;color:#000;border-color:#fff}
+.comp{flex:none;padding:14px 4px 2px}
+.comp b{display:block;font-size:13px;letter-spacing:1.5px;text-transform:uppercase}
+.comp small{display:block;font-size:12px;color:var(--muted);margin-top:3px}
+.comp:first-child{padding-top:2px}
+.piece{padding:6px 2px 4px}
+.piece h3{margin:0;font-size:24px;line-height:1.25;font-weight:700}
+.piece p{margin:8px 0 0;font-size:14px;color:var(--muted);line-height:1.5}
+body.win11 .search{border-radius:4px;height:36px;background:rgba(255,255,255,.0605);border:1px solid rgba(255,255,255,.0698);border-bottom-color:rgba(255,255,255,.54)}
+body.win11 .search:focus-within{border-bottom:2px solid #60CDFF}
+body.win11 .search input{font-size:14px}
+body.win11 .chip{border-radius:4px;height:30px;background:rgba(255,255,255,.0605);border-color:rgba(255,255,255,.0698);font-weight:400}
+body.win11 .chip.sel{background:#60CDFF;color:#000;border-color:#60CDFF}
+body.win11 .comp b{text-transform:none;letter-spacing:0;font-size:14px;font-weight:600}
+body.win11 .piece h3{font-size:20px;font-weight:600}

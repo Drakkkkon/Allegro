@@ -7,7 +7,10 @@
   "factor": 1.0,
   "melody": 1,
   "bass": 2,
-  "source": "Mutopia Project, Beethoven WoO 59, Public Domain"
+  "source": "Mutopia Project, Beethoven WoO 59, Public Domain",
+  "country": "Германия",
+  "years": "1770–1827",
+  "license": "Public Domain"
  },
  {
   "id": "turca",
@@ -17,7 +20,10 @@
   "factor": 1.75,
   "melody": 1,
   "bass": 2,
-  "source": "Mutopia Project, Mozart KV 331, Public Domain"
+  "source": "Mutopia Project, Mozart KV 331, Public Domain",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "license": "Public Domain"
  },
  {
   "id": "gymno",
@@ -28,6 +34,295 @@
   "melody": 1,
   "bass": 2,
   "source": "Mutopia Project, Satie Gymnopédie 1, Public Domain",
-  "split": 67
+  "split": 67,
+  "country": "Франция",
+  "years": "1866–1925",
+  "license": "Public Domain"
+ },
+ {
+  "id": "nocturne92",
+  "file": "nocturne92.mid",
+  "title": "Ноктюрн ми-бемоль мажор, op. 9 № 2",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "source": "Mutopia Project, ChopinFF/O9/chopin_nocturne_op9_n2, набор: Renato Biolcati Rinaldi",
+  "license": "Creative Commons Attribution-ShareAlike 3.0"
+ },
+ {
+  "id": "minutewaltz",
+  "file": "minutewaltz.mid",
+  "title": "Минутный вальс",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "source": "Mutopia Project, ChopinFF/O64/chopin_valse_op64_no1, набор: Magnus Lewis-Smith",
+  "license": "Public Domain"
+ },
+ {
+  "id": "fantaisie",
+  "file": "fantaisie.mid",
+  "title": "Фантазия-экспромт",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "source": "Mutopia Project, ChopinFF/O66/chopin_fantaisie-impromptu, набор: Guy D. Lederfein",
+  "license": "Public Domain"
+ },
+ {
+  "id": "woodensoldiers",
+  "file": "woodensoldiers.mid",
+  "title": "Марш деревянных солдатиков",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "factor": 1.0,
+  "source": "Mutopia Project, TchaikovskyPI/O39/05MarchOfTheWoodenSoldiers, набор: Anonymous",
+  "license": "Public Domain"
+ },
+ {
+  "id": "oldfrench",
+  "file": "oldfrench.mid",
+  "title": "Старинная французская песенка",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "factor": 1.0,
+  "source": "Mutopia Project, TchaikovskyPI/O39/16OldFrenchSong, набор: David McNamara",
+  "license": "Public Domain"
+ },
+ {
+  "id": "arabesque1",
+  "file": "arabesque1.mid",
+  "title": "Арабеска № 1",
+  "composer": "Клод Дебюсси",
+  "country": "Франция",
+  "years": "1862–1918",
+  "factor": 1.0,
+  "source": "Mutopia Project, DebussyC/L66/debussy_Arabesque_1, набор: Keith OHara",
+  "license": "Public Domain"
+ },
+ {
+  "id": "clairdelune",
+  "file": "clairdelune.mid",
+  "title": "Лунный свет",
+  "composer": "Клод Дебюсси",
+  "country": "Франция",
+  "years": "1862–1918",
+  "factor": 1.0,
+  "source": "Mutopia Project, DebussyC/L75/debussy_Ste_Bergamesq_Clair, набор: Keith OHara",
+  "license": "Public Domain"
+ },
+ {
+  "id": "rumores",
+  "file": "rumores.mid",
+  "title": "Шум прибоя (Rumores de la caleta)",
+  "composer": "Исаак Альбенис",
+  "country": "Испания",
+  "years": "1860–1909",
+  "factor": 1.0,
+  "source": "Mutopia Project, AlbenizIMF/O71/Rumores_de_la-caleta, набор: David Surtees",
+  "license": "Public Domain"
+ },
+ {
+  "id": "consolation3",
+  "file": "consolation3.mid",
+  "title": "Утешение № 3",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "factor": 1.0,
+  "source": "Mutopia Project, LisztF/S.172/liszt-consolation-no3, набор: Ryan Prince",
+  "license": "Creative Commons Attribution 3.0"
+ },
+ {
+  "id": "traumerei",
+  "file": "traumerei.mid",
+  "title": "Грёзы",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "source": "Mutopia Project, SchumannR/O15/SchumannOp15No07, набор: Ying-Chun Liu",
+  "license": "Public Domain"
+ },
+ {
+  "id": "wildrider",
+  "file": "wildrider.mid",
+  "title": "Смелый наездник",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": 3,
+  "source": "Mutopia Project, SchumannR/O68/schumann-op68-08-cavalier-sauvage, набор: Philippe Hézaine",
+  "license": "Creative Commons Attribution-ShareAlike 2.5"
+ },
+ {
+  "id": "moment3",
+  "file": "moment3.mid",
+  "title": "Музыкальный момент № 3",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "factor": 1.0,
+  "source": "Mutopia Project, SchubertF/D780/MomentsNo3, набор: Claude Chaudron",
+  "license": "Public Domain"
+ },
+ {
+  "id": "brahms15",
+  "file": "brahms15.mid",
+  "title": "Вальс ля-бемоль мажор, op. 39 № 15",
+  "composer": "Иоганнес Брамс",
+  "country": "Германия",
+  "years": "1833–1897",
+  "factor": 1.0,
+  "source": "Mutopia Project, BrahmsJ/O39/waltz-op39-15, набор: Brian D. Rude",
+  "license": "Public Domain"
+ },
+ {
+  "id": "burgarabesque",
+  "file": "burgarabesque.mid",
+  "title": "Арабеска",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "factor": 1.0,
+  "source": "Mutopia Project, BurgmullerJFF/O100/25EF-02, набор: Bas Wassink",
+  "license": "Public Domain"
+ },
+ {
+  "id": "fieldnocturne",
+  "file": "fieldnocturne.mid",
+  "title": "Ноктюрн № 5",
+  "composer": "Джон Филд",
+  "country": "Ирландия",
+  "years": "1782–1837",
+  "factor": 1.0,
+  "source": "Mutopia Project, FieldJ/H37/Field_Nocturne_5, набор: Alex Schreiber",
+  "license": "Creative Commons Attribution-ShareAlike 4.0"
+ },
+ {
+  "id": "rachprelude",
+  "file": "rachprelude.mid",
+  "title": "Прелюдия до-диез минор",
+  "composer": "Сергей Рахманинов",
+  "country": "Россия",
+  "years": "1873–1943",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": 3,
+  "source": "Mutopia Project, RachmaninoffS/O3/rach-prelude-op3-no2, набор: Petro Kostandy",
+  "license": "Creative Commons Attribution-ShareAlike 4.0"
+ },
+ {
+  "id": "scriabin21",
+  "file": "scriabin21.mid",
+  "title": "Этюд до-диез минор, op. 2 № 1",
+  "composer": "Александр Скрябин",
+  "country": "Россия",
+  "years": "1872–1915",
+  "factor": 1.0,
+  "source": "Mutopia Project, ScriabinA/O2/scriabin_etude_2_1, набор: Guy D. Lederfein",
+  "license": "Public Domain"
+ },
+ {
+  "id": "mountainking",
+  "file": "mountainking.mid",
+  "title": "В пещере горного короля",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "factor": 1.0,
+  "source": "Mutopia Project, GriegE/O46/Dans_l_antre_du_roi_de_la_montagne, набор: Coyau",
+  "license": "Public Domain"
+ },
+ {
+  "id": "gnossienne1",
+  "file": "gnossienne1.mid",
+  "title": "Гносьенна № 1",
+  "composer": "Эрик Сати",
+  "country": "Франция",
+  "years": "1866–1925",
+  "factor": 1.0,
+  "source": "Mutopia Project, SatieE/Gnossienne/no_1, набор: Knute Snortum",
+  "license": "Creative Commons Attribution-ShareAlike 4.0"
+ },
+ {
+  "id": "entertainer",
+  "file": "entertainer.mid",
+  "title": "Артист эстрады (The Entertainer)",
+  "composer": "Скотт Джоплин",
+  "country": "США",
+  "years": "1868–1917",
+  "factor": 1.0,
+  "source": "Mutopia Project, JoplinS/entertainer, набор: Chris Sawer",
+  "license": "Public Domain"
+ },
+ {
+  "id": "maple",
+  "file": "maple.mid",
+  "title": "Регтайм кленового листа",
+  "composer": "Скотт Джоплин",
+  "country": "США",
+  "years": "1868–1917",
+  "factor": 1.0,
+  "source": "Mutopia Project, JoplinS/maple, набор: Chris Sawer",
+  "license": "Public Domain"
+ },
+ {
+  "id": "k545",
+  "file": "k545.mid",
+  "title": "Соната до мажор K. 545, часть I",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "source": "Mutopia Project, MozartWA/KV545/K545-1, набор: Alejandro Sierra",
+  "license": "Creative Commons Attribution-ShareAlike 3.0"
+ },
+ {
+  "id": "bachc",
+  "file": "bachc.mid",
+  "title": "Прелюдия до мажор, BWV 846",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": [
+   1,
+   2
+  ],
+  "bass": null,
+  "source": "Mutopia Project, BachJS/BWV846/wtk1-prelude1, набор: Tobias Erbsland",
+  "license": "Public Domain"
+ },
+ {
+  "id": "moonlight1",
+  "file": "moonlight1.mid",
+  "title": "Лунная соната, часть I",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "source": "Mutopia Project, BeethovenLv/O27/moonlight, набор: Stewart Holmes",
+  "license": "Creative Commons Attribution-ShareAlike 2.5"
+ },
+ {
+  "id": "sakura",
+  "file": "sakura.mid",
+  "title": "Сакура",
+  "composer": "Народная песня",
+  "country": "Япония",
+  "years": "",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": null,
+  "source": "Mutopia Project, Traditional/JPM037-Sakura-Miyotote, набор: patrick stanistreet",
+  "license": "Public Domain"
  }
 ]

@@ -3,24 +3,392 @@
   "id": "elise",
   "title": "К Элизе",
   "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
   "duration": 135.4,
-  "easy": 225,
-  "hard": 497
+  "easy": 198,
+  "hard": 490,
+  "level": {
+   "easy": 3,
+   "hard": 6
+  }
  },
  {
   "id": "turca",
   "title": "Турецкий марш",
   "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
   "duration": 150.7,
-  "easy": 262,
-  "hard": 660
+  "easy": 279,
+  "hard": 674,
+  "level": {
+   "easy": 3,
+   "hard": 7
+  }
  },
  {
   "id": "gymno",
   "title": "Гимнопедия № 1",
   "composer": "Эрик Сати",
+  "country": "Франция",
+  "years": "1866–1925",
   "duration": 127.6,
-  "easy": 105,
-  "hard": 138
+  "easy": 73,
+  "hard": 102,
+  "level": {
+   "easy": 1,
+   "hard": 2
+  }
+ },
+ {
+  "id": "nocturne92",
+  "title": "Ноктюрн ми-бемоль мажор, op. 9 № 2",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 207.3,
+  "easy": 249,
+  "hard": 559,
+  "level": {
+   "easy": 2,
+   "hard": 5
+  }
+ },
+ {
+  "id": "minutewaltz",
+  "title": "Минутный вальс",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 94.8,
+  "easy": 212,
+  "hard": 506,
+  "level": {
+   "easy": 3,
+   "hard": 7
+  }
+ },
+ {
+  "id": "fantaisie",
+  "title": "Фантазия-экспромт",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 258.5,
+  "easy": 485,
+  "hard": 1239,
+  "level": {
+   "easy": 3,
+   "hard": 8
+  }
+ },
+ {
+  "id": "woodensoldiers",
+  "title": "Марш деревянных солдатиков",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "duration": 45.5,
+  "easy": 54,
+  "hard": 146,
+  "level": {
+   "easy": 2,
+   "hard": 5
+  }
+ },
+ {
+  "id": "oldfrench",
+  "title": "Старинная французская песенка",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "duration": 60.3,
+  "easy": 85,
+  "hard": 111,
+  "level": {
+   "easy": 2,
+   "hard": 3
+  }
+ },
+ {
+  "id": "arabesque1",
+  "title": "Арабеска № 1",
+  "composer": "Клод Дебюсси",
+  "country": "Франция",
+  "years": "1862–1918",
+  "duration": 181.2,
+  "easy": 301,
+  "hard": 655,
+  "level": {
+   "easy": 2,
+   "hard": 6
+  }
+ },
+ {
+  "id": "clairdelune",
+  "title": "Лунный свет",
+  "composer": "Клод Дебюсси",
+  "country": "Франция",
+  "years": "1862–1918",
+  "duration": 327.5,
+  "easy": 320,
+  "hard": 908,
+  "level": {
+   "easy": 2,
+   "hard": 5
+  }
+ },
+ {
+  "id": "rumores",
+  "title": "Шум прибоя (Rumores de la caleta)",
+  "composer": "Исаак Альбенис",
+  "country": "Испания",
+  "years": "1860–1909",
+  "duration": 267.0,
+  "easy": 283,
+  "hard": 999,
+  "level": {
+   "easy": 2,
+   "hard": 7
+  }
+ },
+ {
+  "id": "consolation3",
+  "title": "Утешение № 3",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "duration": 248.0,
+  "easy": 220,
+  "hard": 753,
+  "level": {
+   "easy": 2,
+   "hard": 6
+  }
+ },
+ {
+  "id": "traumerei",
+  "title": "Грёзы",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 115.7,
+  "easy": 136,
+  "hard": 196,
+  "level": {
+   "easy": 2,
+   "hard": 3
+  }
+ },
+ {
+  "id": "wildrider",
+  "title": "Смелый наездник",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 42.7,
+  "easy": 87,
+  "hard": 149,
+  "level": {
+   "easy": 2,
+   "hard": 6
+  }
+ },
+ {
+  "id": "moment3",
+  "title": "Музыкальный момент № 3",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "duration": 122.0,
+  "easy": 175,
+  "hard": 433,
+  "level": {
+   "easy": 2,
+   "hard": 6
+  }
+ },
+ {
+  "id": "brahms15",
+  "title": "Вальс ля-бемоль мажор, op. 39 № 15",
+  "composer": "Иоганнес Брамс",
+  "country": "Германия",
+  "years": "1833–1897",
+  "duration": 72.8,
+  "easy": 67,
+  "hard": 283,
+  "level": {
+   "easy": 2,
+   "hard": 7
+  }
+ },
+ {
+  "id": "burgarabesque",
+  "title": "Арабеска",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "duration": 31.1,
+  "easy": 54,
+  "hard": 107,
+  "level": {
+   "easy": 2,
+   "hard": 5
+  }
+ },
+ {
+  "id": "fieldnocturne",
+  "title": "Ноктюрн № 5",
+  "composer": "Джон Филд",
+  "country": "Ирландия",
+  "years": "1782–1837",
+  "duration": 262.0,
+  "easy": 242,
+  "hard": 545,
+  "level": {
+   "easy": 2,
+   "hard": 4
+  }
+ },
+ {
+  "id": "rachprelude",
+  "title": "Прелюдия до-диез минор",
+  "composer": "Сергей Рахманинов",
+  "country": "Россия",
+  "years": "1873–1943",
+  "duration": 168.8,
+  "easy": 230,
+  "hard": 580,
+  "level": {
+   "easy": 2,
+   "hard": 8
+  }
+ },
+ {
+  "id": "scriabin21",
+  "title": "Этюд до-диез минор, op. 2 № 1",
+  "composer": "Александр Скрябин",
+  "country": "Россия",
+  "years": "1872–1915",
+  "duration": 140.0,
+  "easy": 136,
+  "hard": 430,
+  "level": {
+   "easy": 2,
+   "hard": 6
+  }
+ },
+ {
+  "id": "mountainking",
+  "title": "В пещере горного короля",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "duration": 150.2,
+  "easy": 350,
+  "hard": 571,
+  "level": {
+   "easy": 3,
+   "hard": 7
+  }
+ },
+ {
+  "id": "gnossienne1",
+  "title": "Гносьенна № 1",
+  "composer": "Эрик Сати",
+  "country": "Франция",
+  "years": "1866–1925",
+  "duration": 201.7,
+  "easy": 263,
+  "hard": 420,
+  "level": {
+   "easy": 2,
+   "hard": 4
+  }
+ },
+ {
+  "id": "entertainer",
+  "title": "Артист эстрады (The Entertainer)",
+  "composer": "Скотт Джоплин",
+  "country": "США",
+  "years": "1868–1917",
+  "duration": 257.9,
+  "easy": 445,
+  "hard": 1154,
+  "level": {
+   "easy": 2,
+   "hard": 8
+  }
+ },
+ {
+  "id": "maple",
+  "title": "Регтайм кленового листа",
+  "composer": "Скотт Джоплин",
+  "country": "США",
+  "years": "1868–1917",
+  "duration": 149.0,
+  "easy": 175,
+  "hard": 650,
+  "level": {
+   "easy": 2,
+   "hard": 7
+  }
+ },
+ {
+  "id": "k545",
+  "title": "Соната до мажор K. 545, часть I",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 137.3,
+  "easy": 365,
+  "hard": 716,
+  "level": {
+   "easy": 3,
+   "hard": 8
+  }
+ },
+ {
+  "id": "bachc",
+  "title": "Прелюдия до мажор, BWV 846",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 145.0,
+  "easy": 137,
+  "hard": 546,
+  "level": {
+   "easy": 2,
+   "hard": 6
+  }
+ },
+ {
+  "id": "moonlight1",
+  "title": "Лунная соната, часть I",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 281.0,
+  "easy": 367,
+  "hard": 878,
+  "level": {
+   "easy": 2,
+   "hard": 5
+  }
+ },
+ {
+  "id": "sakura",
+  "title": "Сакура",
+  "composer": "Народная песня",
+  "country": "Япония",
+  "years": "",
+  "duration": 64.8,
+  "easy": 87,
+  "hard": 143,
+  "level": {
+   "easy": 2,
+   "hard": 4
+  }
  }
 ]

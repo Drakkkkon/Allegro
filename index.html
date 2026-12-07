@@ -33,14 +33,26 @@
   </section>
 
   <!-- Выбор произведения -->
-  <section id="scr-select" class="screen pad" aria-label="Выбор произведения">
-    <header class="top"><button class="round back" aria-label="Назад" data-back><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><h2>Произведение</h2></header>
+  <section id="scr-select" class="screen pad" aria-label="Каталог">
+    <header class="top"><button class="round back" aria-label="Назад" data-back><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><h2>Каталог</h2></header>
+    <label class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><input id="q" type="search" placeholder="Произведение или композитор" autocomplete="off"></label>
+    <div class="chips" id="chips"></div>
     <div id="song-list" class="song-list"></div>
+    <p class="note center" id="empty" hidden>Ничего не найдено</p>
+  </section>
+
+  <!-- Подготовка к игре -->
+  <section id="scr-setup" class="screen pad" aria-label="Выбор сложности">
+    <header class="top"><button class="round back" aria-label="Назад" data-back><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><h2>Произведение</h2></header>
+    <div class="piece">
+      <h3 id="su-title"></h3>
+      <p id="su-sub"></p>
+    </div>
     <div class="group">
       <p class="label">Сложность</p>
       <div class="seg two" id="diff">
-        <button data-v="easy">Простой<span>минимум клавиш</span></button>
-        <button data-v="hard">Сложный<span>все клавиши</span></button>
+        <button data-v="easy">Простой<span id="lv-easy">одна рука</span></button>
+        <button data-v="hard">Сложный<span id="lv-hard">обе руки</span></button>
       </div>
     </div>
     <div class="group">
@@ -105,6 +117,27 @@
       </div>
       <p class="lat-val" id="lat-val">0 мс</p>
     </div>
+    <div class="group">
+      <p class="label">Звук</p>
+      <div class="seg two" id="sound">
+        <button data-v="grand">Концертный рояль<span>записи настоящего рояля</span></button>
+        <button data-v="synth">Синтезатор<span>лёгкий, без загрузки</span></button>
+      </div>
+    </div>
+    <div class="group">
+      <p class="label">Частота кадров</p>
+      <div class="seg two" id="fps">
+        <button data-v="60">60 кадров<span>плавно</span></button>
+        <button data-v="30">30 кадров<span>бережёт батарею</span></button>
+      </div>
+    </div>
+    <div class="group phone-only">
+      <p class="label">Вибрация при нажатии</p>
+      <div class="seg two" id="vib">
+        <button data-v="on">Включена</button>
+        <button data-v="off">Выключена</button>
+      </div>
+    </div>
     <div class="group pc-only">
       <p class="label">Оформление</p>
       <div class="seg two" id="themes">
@@ -123,7 +156,7 @@
     </div>
     <div class="group pc-only">
       <p class="label">Клавиши дорожек</p>
-      <p class="sub">Нажмите на дорожку и затем нужную клавишу. Цветные клавиши на ПК тоже нажимаются, без свайпа.</p>
+      <p class="sub">Нажмите на дорожку и затем нужную клавишу. Мятные клавиши глиссандо можно нажимать по одной или держать клавишу, пока они проходят.</p>
       <div class="keymap" id="keymap"></div>
       <button class="btn ghost small" id="keys-reset">Вернуть S D F Пробел J K L</button>
     </div>

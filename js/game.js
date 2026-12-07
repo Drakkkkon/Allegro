@@ -20,6 +20,13 @@
       var a = this.notes[i - 1], b = this.notes[i];
       if (Math.abs(a.t - b.t) < 0.002) { a.pair = b; b.pair = a; }
     }
+    // цепочки глиссандо: соседние мятные клавиши связываем линией
+    var prevG = null;
+    this.notes.forEach(function (n) {
+      if (n.type !== 2) return;
+      if (prevG && n.t - prevG.t < 0.3) { prevG.next = n; n.prev = prevG; }
+      prevG = n;
+    });
     this.music = o.song.music; this.mi = 0;
     var last = 0;
     this.notes.forEach(function (n) { last = Math.max(last, n.t + n.dur); });
@@ -30,6 +37,12 @@
     this.flash = new Array(LANES).fill(0);
     this.pressed = new Array(LANES).fill(0);
     this.popups = [];
+    this.fx = [];                 // кольца и искры попаданий
+    this.pop = new Array(LANES).fill(0);
+    this.pulse = 0;
+    this.fps = o.fps === 30 ? 30 : 60;
+    this.vibrate = o.vibrate !== false && !!navigator.vibrate;
+    this.dt = 1 / 60;
     this.pointers = {};
     this.running = false; this.paused = false;
     this.rad = o.win11 ? 4 : 7;
@@ -43,6 +56,9 @@
     this.cv.width = Math.round(r.width * d); this.cv.height = Math.round(r.height * d);
     this.barY = Math.round(this.H * 0.83);
     this.lw = this.W / LANES;
+    var c = this.c2, by = this.barY;
+    this.glow = c.createLinearGradient(0, by - 220, 0, by);         // кешируем градиент подсветки
+    this.glow.addColorStop(0, 'rgba(255,255,255,0)'); this.glow.addColorStop(1, 'rgba(255,255,255,1)');
   };
 
   /* Время песни, которое слышит игрок (с учётом задержки вывода и настройки). */
@@ -63,7 +79,15 @@
     this.t0 = this.ctx.currentTime + 0.15;
     this.running = true;
     var self = this;
-    var loop = function () { if (!self.running) return; self.frame(); self.raf = requestAnimationFrame(loop); };
+    var last = 0, step = 1000 / this.fps;
+    var loop = function (ts) {
+      if (!self.running) return;
+      self.raf = requestAnimationFrame(loop);
+      if (last && ts - last < step - 2) return;                     // ограничение 60/30 кадров (и на 120 Гц экранах)
+      self.dt = last ? Math.min(0.1, (ts - last) / 1000) : 1 / self.fps;
+      last = ts;
+      self.frame();
+    };
     this.raf = requestAnimationFrame(loop);
   };
 
@@ -90,9 +114,26 @@
       s[kind]++; s.combo++; s.maxCombo = Math.max(s.maxCombo, s.combo);
       s.score += Math.round((kind === 'p' ? 100 : 50) * this.mult());
       this.flash[n.lane] = 1;
+      this.feedback(n.lane, kind, n.type);
     }
     this.popups.push({ text: JUDGE_TEXT[kind], kind: kind, lane: n.lane, age: 0 });
     if (this.popups.length > 6) this.popups.shift();
+  };
+
+  /* Отклик попадания: кольцо, искры, «прыжок» клавиши, пульс полоски, вибрация. */
+  Game.prototype.feedback = function (lane, kind, type) {
+    this.pop[lane] = 1;
+    this.pulse = Math.max(this.pulse, kind === 'p' ? 1 : 0.6);
+    var col = type === 2 ? (this.o.win11 ? '96,205,255' : '142,227,200') : '255,255,255';
+    this.fx.push({ k: 'ring', lane: lane, age: 0, col: col, big: kind === 'p' });
+    var cnt = kind === 'p' ? 7 : 4;
+    for (var i = 0; i < cnt; i++) {
+      var a = -Math.PI / 2 + (Math.random() - 0.5) * 2.2, v = 140 + Math.random() * 200;
+      this.fx.push({ k: 'spark', lane: lane, age: 0, col: col, x: (Math.random() - 0.5) * this.lw * 0.6,
+        vx: Math.cos(a) * v, vy: Math.sin(a) * v, y: 0 });
+    }
+    if (this.fx.length > 140) this.fx.splice(0, this.fx.length - 140);
+    if (this.vibrate) { try { navigator.vibrate(type === 2 ? 8 : kind === 'p' ? 16 : 10); } catch (e) {} }
   };
 
   /* Нажатие на дорожку (палец или клавиша). Возвращает клавишу, если попали. */
@@ -106,7 +147,6 @@
       if (Math.abs(n.t - t) <= CATCH) { best = n; break; }
     }
     if (!best) return null;
-    if (best.type === 2 && !allowSwipe) return { swipe: best, t: t };   // ждём свайп вверх
     this.hit(best, t, id);
     return best;
   };
@@ -133,6 +173,13 @@
     }
   };
 
+  /* Удерживается ли сейчас дорожка (палец лежит на ней или клавиша зажата). */
+  Game.prototype.held = function (lane) {
+    if (this.keysDown && this.keysDown[lane]) return true;
+    for (var id in this.pointers) if (this.pointers[id].lane === lane) return true;
+    return false;
+  };
+
   Game.prototype.holdBonus = function (n, frac) {
     this.stats.score += Math.round(60 * frac * Math.max(1, n.dur) * this.mult());
     this.flash[n.lane] = 1;
@@ -142,6 +189,7 @@
     for (var i = this.first; i < this.notes.length; i++) {
       var n = this.notes[i];
       if (n.t > t) break;
+      if (n.type === 2 && !n.judged && t >= n.t - 0.03 && this.held(n.lane)) { this.hit(n, n.t, null); continue; }
       if (!n.judged && t > n.t + GOOD) { this.judge(n, 'm'); n.done = true; }
       if (n.type === 1 && n.holding !== null && t >= n.t + n.dur) {
         n.holding = null; n.done = true; this.holdBonus(n, 1);
@@ -180,11 +228,10 @@
     for (var l = 0; l < LANES; l++) {
       var a = Math.max(this.pressed[l] ? 0.05 : 0, this.flash[l] * 0.16);
       if (a > 0.005) {
-        var g = c.createLinearGradient(0, by - 220, 0, by);
-        g.addColorStop(0, 'rgba(255,255,255,0)'); g.addColorStop(1, 'rgba(255,255,255,' + a + ')');
-        c.fillStyle = g; c.fillRect(l * lw, by - 220, lw, 220);
+        c.globalAlpha = a; c.fillStyle = this.glow; c.fillRect(l * lw, by - 220, lw, 220); c.globalAlpha = 1;
       }
-      this.flash[l] *= 0.88;
+      var k = Math.pow(0.88, this.dt * 60);
+      this.flash[l] *= k; this.pop[l] *= Math.pow(0.8, this.dt * 60);
     }
 
     // клавиши
@@ -214,12 +261,17 @@
       if (yHead < -kh) continue;
       c.globalAlpha = n.judged === 'm' ? 0.25 : 1;
       if (n.type === 2) {
-        c.fillStyle = this.o.win11 ? '#60CDFF' : ACCENT; rr(c, x, yHead - kh, w, kh, this.rad); c.fill();
-        if (!this.o.isPC) {     // стрелка вверх — свайп
-          c.strokeStyle = this.o.win11 ? '#003048' : '#0b2a22'; c.lineWidth = 2.4; c.lineCap = 'round'; c.lineJoin = 'round';
-          var cx = x + w / 2, cy = yHead - kh / 2, s = Math.min(7, kh * 0.25);
-          c.beginPath(); c.moveTo(cx - s, cy + s * 0.5); c.lineTo(cx, cy - s * 0.6); c.lineTo(cx + s, cy + s * 0.5); c.stroke();
+        var gc = this.o.win11 ? '#60CDFF' : ACCENT;
+        if (n.next && !n.next.done) {                     // линия к следующей ноте глиссандо
+          var ny = by - (n.next.t - t) * pxs - kh * 0.35;
+          c.strokeStyle = gc; c.globalAlpha *= 0.45; c.lineWidth = 3; c.lineCap = 'round';
+          c.beginPath(); c.moveTo(n.lane * lw + lw / 2, yHead - kh * 0.35); c.lineTo(n.next.lane * lw + lw / 2, ny); c.stroke();
+          c.globalAlpha = n.judged === 'm' ? 0.25 : 1;
         }
+        var gh = kh * 0.7;
+        c.fillStyle = gc; rr(c, x + w * 0.08, yHead - gh, w * 0.84, gh, this.rad); c.fill();
+        c.fillStyle = 'rgba(255,255,255,0.55)';            // блик
+        rr(c, x + w * 0.16, yHead - gh + 3, w * 0.68, Math.max(2, gh * 0.22), 3); c.fill();
       } else {
         c.fillStyle = '#fff'; rr(c, x, yHead - kh, w, kh, this.rad); c.fill();
       }
@@ -232,11 +284,31 @@
     }
 
     // белая полоска
-    c.fillStyle = this.o.win11 ? '#60CDFF' : '#fff'; c.fillRect(0, by, W, this.o.win11 ? 3 : 2);
-    for (l = 0; l < LANES; l++) if (this.flash[l] > 0.05) {
-      c.fillStyle = 'rgba(255,255,255,' + this.flash[l] + ')';
-      c.fillRect(l * lw + 4, by - 2, lw - 8, 6);
+    var bh = (this.o.win11 ? 3 : 2) + this.pulse * 2;
+    c.fillStyle = this.o.win11 ? '#60CDFF' : '#fff'; c.fillRect(0, by - (bh - 2) / 2, W, bh);
+    this.pulse *= Math.pow(0.85, this.dt * 60);
+    for (l = 0; l < LANES; l++) if (this.pop[l] > 0.04) {       // «прыжок» нажатой клавиши у полоски
+      var pw = (lw - pad * 2) * (1 + 0.12 * this.pop[l]), ph = kh * 0.55 * this.pop[l];
+      c.globalAlpha = this.pop[l] * 0.9; c.fillStyle = '#fff';
+      rr(c, l * lw + lw / 2 - pw / 2, by - ph - 2, pw, ph, this.rad); c.fill();
     }
+    c.globalAlpha = 1;
+    for (var f = this.fx.length - 1; f >= 0; f--) {
+      var e = this.fx[f]; e.age += this.dt;
+      var cx0 = e.lane * lw + lw / 2;
+      if (e.k === 'ring') {
+        var life = e.big ? 0.38 : 0.3; if (e.age > life) { this.fx.splice(f, 1); continue; }
+        var q = e.age / life;
+        c.globalAlpha = (1 - q) * 0.85; c.strokeStyle = 'rgb(' + e.col + ')'; c.lineWidth = 2.5 * (1 - q) + 0.5;
+        c.beginPath(); c.ellipse(cx0, by, lw * (0.3 + q * (e.big ? 0.75 : 0.55)), kh * (0.3 + q * 0.7), 0, 0, Math.PI * 2); c.stroke();
+      } else {
+        if (e.age > 0.45) { this.fx.splice(f, 1); continue; }
+        e.x += e.vx * this.dt; e.y += e.vy * this.dt; e.vy += 600 * this.dt;
+        c.globalAlpha = 1 - e.age / 0.45; c.fillStyle = 'rgb(' + e.col + ')';
+        c.fillRect(cx0 + e.x - 1.5, by + e.y - 1.5, 3, 3);
+      }
+    }
+    c.globalAlpha = 1;
 
     // подписи клавиш на ПК
     if (this.o.isPC && this.o.keyNames && t < 4.5) {
@@ -249,7 +321,7 @@
     // оценки
     c.textAlign = 'center'; c.font = '600 15px ' + this.font;
     for (var p = 0; p < this.popups.length; p++) {
-      var pp = this.popups[p]; pp.age += 1 / 60;
+      var pp = this.popups[p]; pp.age += this.dt;
       if (pp.age > 0.6) continue;
       c.globalAlpha = 1 - pp.age / 0.6;
       c.fillStyle = pp.kind === 'p' ? '#fff' : pp.kind === 'g' ? '#bdbdbd' : '#6b6b6b';
@@ -265,6 +337,7 @@
     this.paused = true;
     this.ctx.suspend();
     for (var id in this.pointers) delete this.pointers[id];
+    this.keysDown = {};
     this.pressed.fill(0);
     // отпущенные во время паузы долгие клавиши засчитываем как отпущенные
     var self = this;
@@ -283,16 +356,21 @@
   Game.prototype.pointerDown = function (e) {
     if (this.paused || !this.running) return;
     var lane = this.laneAt(e.clientX);
-    var res = this.press(lane, 'p' + e.pointerId, false);
-    this.pointers[e.pointerId] = { lane: lane, y0: e.clientY, swipe: res && res.swipe ? res : null };
+    this.pointers[e.pointerId] = { lane: lane };
+    this.press(lane, 'p' + e.pointerId);
   };
-  Game.prototype.pointerMove = function (e) {
+  Game.prototype.pointerMove = function (e) {          // палец скользит по дорожкам — для глиссандо
     var p = this.pointers[e.pointerId];
-    if (!p || !p.swipe) return;
-    if (p.y0 - e.clientY >= 30) {
-      var n = p.swipe.swipe;
-      if (!n.judged) this.hit(n, p.swipe.t, null);
-      p.swipe = null;
+    if (!p || this.paused) return;
+    var lane = this.laneAt(e.clientX);
+    if (lane === p.lane) return;
+    this.pressed[p.lane] = 0; p.lane = lane; this.pressed[lane] = 1;
+    // въезд пальцем в голову долгой клавиши тоже засчитываем
+    var t = this.now();
+    for (var i = this.first; i < this.notes.length; i++) {
+      var n = this.notes[i];
+      if (n.t > t + GOOD) break;
+      if (!n.judged && n.lane === lane && n.type === 1 && Math.abs(n.t - t) <= GOOD) { this.hit(n, t, 'p' + e.pointerId); break; }
     }
   };
   Game.prototype.pointerUp = function (e) {
@@ -305,9 +383,10 @@
   /* ===== Ввод с клавиатуры (ПК) ===== */
   Game.prototype.keyDown = function (lane) {
     if (this.paused || !this.running) return;
-    this.press(lane, 'k' + lane, true);
+    this.keysDown = this.keysDown || {}; this.keysDown[lane] = true;
+    this.press(lane, 'k' + lane);
   };
-  Game.prototype.keyUp = function (lane) { this.release(lane, 'k' + lane); };
+  Game.prototype.keyUp = function (lane) { if (this.keysDown) this.keysDown[lane] = false; this.release(lane, 'k' + lane); };
 
   window.Game = Game;
 })();

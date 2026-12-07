@@ -9,6 +9,6 @@ rm -f "$OUT/resources/default_app.asar"
 find "$OUT/locales" -name '*.pak' ! -name 'ru.pak' ! -name 'en-US.pak' -delete
 A="$OUT/resources/app"; mkdir -p "$A/web"
 cp "$ROOT/pc/main.js" "$ROOT/pc/preload.js" "$ROOT/pc/package.json" "$A/"
-(cd "$ROOT" && cp -r index.html icon.png update.json css js fonts songs "$A/web/")
+(cd "$ROOT" && cp -r index.html icon.png update.json css js fonts songs sounds "$A/web/")
 rm -f "$A/web/songs/catalog.json"
 echo "Готово: $OUT"

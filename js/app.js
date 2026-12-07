@@ -12,7 +12,7 @@
   if (isPC) document.body.classList.add('pc');
 
   var DEF_KEYS = ['KeyS', 'KeyD', 'KeyF', 'Space', 'KeyJ', 'KeyK', 'KeyL'];
-  var S = { latency: 0, bg: 'black', keys: DEF_KEYS.slice(), theme: 'silence', song: null, mode: 'easy', speed: 2, best: {} };
+  var S = { latency: 0, bg: 'black', keys: DEF_KEYS.slice(), theme: 'silence', sound: 'grand', fps: 60, vib: 'on', song: null, mode: 'easy', speed: 2, best: {} };
   try { var saved = JSON.parse(localStorage.getItem('allegro.settings') || '{}'); for (var k in saved) S[k] = saved[k]; } catch (e) {}
   if (!S.keys || S.keys.length !== 7) S.keys = DEF_KEYS.slice();
   function save() { try { localStorage.setItem('allegro.settings', JSON.stringify(S)); } catch (e) {} }
@@ -32,7 +32,8 @@
     if (cur === 'game') { if (game && !game.paused) pauseGame(); else if (game) quitGame(); return true; }
     if (stack.length <= 1) return false;
     stack.pop(); show(stack[stack.length - 1]);
-    if (stack[stack.length - 1] === 'select') renderSelect();
+    if (stack[stack.length - 1] === 'select') renderCatalog();
+    if (stack[stack.length - 1] === 'setup') renderSelect();
     return true;
   }
   window.allegroBack = back;          // кнопка «назад» на Андроиде
@@ -44,6 +45,9 @@
     document.body.classList.toggle('win11', isPC && S.theme === 'win11');
     $$('#bgs button').forEach(function (b) { b.classList.toggle('sel', b.dataset.v === S.bg); });
     $$('#themes button').forEach(function (b) { b.classList.toggle('sel', b.dataset.v === S.theme); });
+    $$('#sound button').forEach(function (b) { b.classList.toggle('sel', b.dataset.v === S.sound); });
+    $$('#fps button').forEach(function (b) { b.classList.toggle('sel', +b.dataset.v === S.fps); });
+    $$('#vib button').forEach(function (b) { b.classList.toggle('sel', b.dataset.v === S.vib); });
   }
 
   /* ---------- список произведений ---------- */
@@ -61,18 +65,60 @@
   }
   function mmss(sec) { sec = Math.round(sec); return Math.floor(sec / 60) + ':' + ('0' + sec % 60).slice(-2); }
 
-  function renderSelect() {
-    var list = $('#song-list'); list.innerHTML = '';
-    songs.forEach(function (s) {
+  /* ---------- каталог: поиск и композиторы ---------- */
+  var filter = { q: '', comp: '' };
+  function norm(x) { return (x || '').toLowerCase().replace(/ё/g, 'е'); }
+  function surname(c) { var p = c.split(' '); return c === 'Народная песня' ? 'Народные' : p[p.length - 1]; }
+  function renderCatalog() {
+    var counts = {};
+    songs.forEach(function (s) { counts[s.composer] = (counts[s.composer] || 0) + 1; });
+    var comps = Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a] || surname(a).localeCompare(surname(b), 'ru'); });
+    var ch = $('#chips'); ch.innerHTML = '';
+    [''].concat(comps).forEach(function (c) {
       var b = document.createElement('button');
-      b.className = 'song' + (s.id === S.song ? ' sel' : '');
-      b.innerHTML = '<div><b></b><small></small></div><span class="dur"></span>';
-      b.querySelector('b').textContent = s.title;
-      b.querySelector('small').textContent = s.composer;
-      b.querySelector('.dur').textContent = mmss(s.duration - 3);
-      b.onclick = function () { S.song = s.id; save(); renderSelect(); };
-      list.appendChild(b);
+      b.textContent = c ? surname(c) : 'Все';
+      b.className = 'chip' + (filter.comp === c ? ' sel' : '');
+      b.onclick = function () { filter.comp = filter.comp === c ? '' : c; renderCatalog(); };
+      ch.appendChild(b);
     });
+    var q = norm(filter.q).trim(), list = $('#song-list'); list.innerHTML = '';
+    var shown = songs.filter(function (s) {
+      if (filter.comp && s.composer !== filter.comp) return false;
+      return !q || norm(s.title + ' ' + s.composer + ' ' + (s.country || '')).indexOf(q) >= 0;
+    });
+    var groups = {};
+    shown.forEach(function (s) { (groups[s.composer] = groups[s.composer] || []).push(s); });
+    comps.filter(function (c) { return groups[c]; }).forEach(function (c) {
+      var g0 = groups[c][0], h = document.createElement('div'); h.className = 'comp';
+      h.innerHTML = '<b></b><small></small>';
+      h.querySelector('b').textContent = c;
+      h.querySelector('small').textContent = [g0.country, g0.years].filter(Boolean).join(' · ');
+      list.appendChild(h);
+      groups[c].forEach(function (s) {
+        var b = document.createElement('button');
+        b.className = 'song' + (s.id === S.song ? ' sel' : '');
+        b.innerHTML = '<div><b></b><small></small></div><span class="dur"></span>';
+        b.querySelector('b').textContent = s.title;
+        var lv = s.level || {}, best = S.best[s.id + '.hard'] || S.best[s.id + '.easy'];
+        b.querySelector('small').textContent = 'ур. ' + (lv.easy || '?') + ' / ' + (lv.hard || '?') + (best ? ' · рекорд ' + best.toLocaleString('ru-RU') : '');
+        b.querySelector('.dur').textContent = mmss(s.duration - 3);
+        b.onclick = function () { S.song = s.id; save(); renderSelect(); show('setup', true); };
+        list.appendChild(b);
+      });
+    });
+    $('#empty').hidden = shown.length > 0;
+  }
+  $('#q').addEventListener('input', function () { filter.q = this.value; renderCatalog(); });
+
+  function renderSelect() {
+    var cur = songs.filter(function (s) { return s.id === S.song; })[0];
+    if (cur) {
+      $('#su-title').textContent = cur.title;
+      $('#su-sub').textContent = [cur.composer, cur.country, cur.years].filter(Boolean).join(' · ') + ' · ' + mmss(cur.duration - 3);
+      var lv = cur.level || {};
+      $('#lv-easy').textContent = 'уровень ' + (lv.easy || '?') + ' · ' + cur.easy + ' клавиш';
+      $('#lv-hard').textContent = 'уровень ' + (lv.hard || '?') + ' · ' + cur.hard + ' клавиш';
+    }
     $$('#diff button').forEach(function (b) { b.classList.toggle('sel', b.dataset.v === S.mode); });
     var sp = $('#speed'); sp.innerHTML = '';
     sp.style.gridTemplateColumns = 'repeat(' + SPEEDS.length + ',minmax(0,1fr))';
@@ -82,9 +128,8 @@
       b.onclick = function () { S.speed = v; save(); renderSelect(); };
       sp.appendChild(b);
     });
-    var cur = songs.filter(function (s) { return s.id === S.song; })[0];
     var best = S.best[S.song + '.' + S.mode];
-    $('#best').textContent = cur ? (cur[S.mode] + ' клавиш' + (best ? ' · рекорд ' + best.toLocaleString('ru-RU') : '')) : '';
+    $('#best').textContent = best ? 'Рекорд ' + best.toLocaleString('ru-RU') : '';
   }
   $$('#diff button').forEach(function (b) { b.onclick = function () { S.mode = b.dataset.v; save(); renderSelect(); }; });
 
@@ -96,6 +141,7 @@
       actx = new AC({ latencyHint: 'interactive' });
       piano = new window.Piano(actx);
     }
+    piano.mode = S.sound;
     if (actx.state !== 'running') actx.resume();
     return actx;
   }
@@ -114,7 +160,11 @@
 
   function startGame() {
     var ctx = audio();
-    loadSong(S.song).then(function (song) {
+    var wait = setTimeout(function () { toast('Загружаю звук рояля…'); }, 400);
+    Promise.all([loadSong(S.song), piano.ready()]).then(function (r) {
+      clearTimeout(wait);
+      var song = r[0];
+      if (!r[1]) { piano.mode = 'synth'; toast('Не удалось загрузить рояль — играет синтезатор'); }
       current = song;
       if (game) game.stop();
       show('game', stack[stack.length - 1] !== 'game');
@@ -123,7 +173,7 @@
       $('#h-score').textContent = '0'; $('#h-combo').textContent = ''; $('#h-prog').style.width = '0';
       game = new window.Game({
         canvas: $('#cv'), ctx: ctx, piano: piano, song: song, mode: S.mode, speed: S.speed,
-        latency: S.latency, isPC: isPC, win11: isPC && S.theme === 'win11', keyNames: S.keys.map(keyName),
+        latency: S.latency, isPC: isPC, fps: S.fps, vibrate: !isPC && S.vib === 'on', win11: isPC && S.theme === 'win11', keyNames: S.keys.map(keyName),
         onHud: function (st, prog) {
           $('#h-score').textContent = st.score.toLocaleString('ru-RU');
           $('#h-combo').textContent = st.combo >= 5 ? '×' + st.combo : '';
@@ -147,7 +197,7 @@
   function quitGame() {
     if (game) { game.stop(); game = null; }
     if (actx && actx.state === 'suspended') actx.resume();
-    stack = ['menu', 'select']; show('select'); renderSelect();
+    stack = ['menu', 'select', 'setup']; show('setup'); renderSelect();
   }
 
   function showResult(st) {
@@ -162,18 +212,18 @@
     var acc = st.total ? (st.p + st.g * 0.5) / st.total * 100 : 0;
     $('#r-acc').textContent = 'Точность ' + acc.toFixed(1).replace('.', ',') + '% · попаданий ' + (st.p + st.g) + ' из ' + st.total;
     game = null;
-    stack = ['menu', 'select', 'result']; show('result');
+    stack = ['menu', 'select', 'setup', 'result']; show('result');
   }
 
-  $('#b-play').onclick = function () { audio(); loadIndex().then(function () { renderSelect(); show('select', true); }); };
+  $('#b-play').onclick = function () { audio(); loadIndex().then(function () { renderCatalog(); show('select', true); }); };
   $('#b-settings').onclick = function () { renderSettings(); show('settings', true); };
   $('#b-start').onclick = startGame;
   $('#b-pause').onclick = pauseGame;
   $('#b-resume').onclick = resumeGame;
   $('#b-restart').onclick = function () { $('#pause').hidden = true; if (game) { game.stop(); game = null; } actx.resume().then(startGame); };
   $('#b-quit').onclick = quitGame;
-  $('#b-again').onclick = function () { stack = ['menu', 'select']; startGame(); };
-  $('#b-tomenu').onclick = function () { stack = ['menu', 'select']; show('select'); renderSelect(); };
+  $('#b-again').onclick = function () { stack = ['menu', 'select', 'setup']; startGame(); };
+  $('#b-tomenu').onclick = function () { stack = ['menu', 'select']; show('select'); renderCatalog(); };
 
   var cv = $('#cv');
   cv.addEventListener('pointerdown', function (e) { e.preventDefault(); if (game) { try { cv.setPointerCapture(e.pointerId); } catch (x) {} game.pointerDown(e); } });
@@ -201,10 +251,11 @@
       if (e.code === 'Escape' || e.code === 'KeyP') { e.preventDefault(); if (game.paused) resumeGame(); else pauseGame(); }
       return;
     }
-    if (e.code === 'Escape' || e.code === 'Backspace') { if (back()) e.preventDefault(); return; }
+    var typing = document.activeElement && document.activeElement.tagName === 'INPUT' && document.activeElement.type !== 'range';
+    if (e.code === 'Escape' || (e.code === 'Backspace' && !typing)) { if (typing) document.activeElement.blur(); if (back()) e.preventDefault(); return; }
     if (e.code === 'Enter' || e.code === 'NumpadEnter') {
       if (cur === 'menu') { e.preventDefault(); $('#b-play').click(); }
-      else if (cur === 'select' && document.activeElement === document.body) { e.preventDefault(); startGame(); }
+      else if (cur === 'setup' && document.activeElement === document.body) { e.preventDefault(); startGame(); }
     }
   });
   document.addEventListener('keyup', function (e) {
@@ -219,6 +270,18 @@
   $('#lat-plus').onclick = function () { S.latency = Math.min(250, S.latency + 5); showLat(); save(); };
   $$('#bgs button').forEach(function (b) { b.onclick = function () { S.bg = b.dataset.v; save(); applyLook(); }; });
   $$('#themes button').forEach(function (b) { b.onclick = function () { S.theme = b.dataset.v; save(); applyLook(); }; });
+  $$('#fps button').forEach(function (b) { b.onclick = function () { S.fps = +b.dataset.v; save(); applyLook(); }; });
+  $$('#vib button').forEach(function (b) { b.onclick = function () {
+    S.vib = b.dataset.v; save(); applyLook();
+    if (S.vib === 'on' && navigator.vibrate) try { navigator.vibrate(20); } catch (e) {}
+  }; });
+  $$('#sound button').forEach(function (b) { b.onclick = function () {
+    S.sound = b.dataset.v; save(); applyLook();
+    var c = audio(); piano.ready().then(function (ok) {      // проба звука
+      if (!ok) { toast('Не удалось загрузить рояль'); return; }
+      var t = c.currentTime + 0.05; [60, 64, 67, 72].forEach(function (m, i) { piano.note(t + i * 0.12, 0.9, m, 85); });
+    });
+  }; });
 
   function renderKeys() {
     var km = $('#keymap'); km.innerHTML = '';
@@ -261,9 +324,12 @@
   function showToast(text, action, fn) {
     var t = $('#toast');
     t.querySelector('span').textContent = text;
-    var b = t.querySelector('button'); b.textContent = action; b.onclick = function () { t.hidden = true; fn(); };
+    var b = t.querySelector('button'); b.hidden = !action;
+    if (action) { b.textContent = action; b.onclick = function () { t.hidden = true; fn(); }; }
     t.hidden = false;
+    clearTimeout(t._h); if (!action) t._h = setTimeout(function () { t.hidden = true; }, 2600);
   }
+  function toast(text) { showToast(text); }
   $('#toast-close').onclick = function () { $('#toast').hidden = true; };
   window.allegroPause = function () { if (game && !game.paused) pauseGame(); };
 

@@ -6,7 +6,7 @@ OUT=$(realpath -m "$1")
 cd "$(dirname "$0")"
 T=$(mktemp -d)
 mkdir -p "$T/assets"
-(cd .. && cp -r index.html icon.png update.json css js fonts songs "$T/assets/")
+(cd .. && cp -r index.html icon.png update.json css js fonts songs sounds "$T/assets/")
 rm -f "$T/assets/songs/catalog.json"
 "$SDK_BT/aapt2" compile --dir res -o "$T/res.zip"
 "$SDK_BT/aapt2" link -o "$T/base.apk" -I "$SDK_JAR" --manifest AndroidManifest.xml -A "$T/assets" --java "$T/gen" "$T/res.zip"
