@@ -57,6 +57,8 @@
   function show(name, push) {
     $$('.screen').forEach(function (s) { s.classList.remove('active'); });
     $('#scr-' + name).classList.add('active');
+    if (name === 'setup') { var pb = $('#b-preview'); if (pb) pb.textContent = (prev.id && prev.id === S.song) ? '■ Остановить' : '▶ Прослушать отрывок'; }
+    if (typeof stopPreview === 'function' && name !== 'setup') { try { stopPreview(); if (piano) { piano.master.gain.cancelScheduledValues(0); piano.master.gain.setValueAtTime(0.9, actx.currentTime); } } catch (e) {} }
     try { if (window.AllegroNative && window.AllegroNative.setGame) window.AllegroNative.setGame(name === 'game'); } catch (e) {}
     if (push) stack.push(name); else stack[stack.length - 1] = name;
   }
@@ -164,6 +166,9 @@
     var sm = b.querySelector('small');
     if (withComp) sm.textContent = s.composer; else sm.remove();
     b.querySelector('.dur').textContent = mmss(s.duration - 3);
+    var pv = document.createElement('span'); pv.className = 'pv'; pv.textContent = '▶'; pv.setAttribute('role', 'button'); pv.setAttribute('aria-label', 'Прослушать отрывок');
+    pv.onclick = function (e) { e.stopPropagation(); togglePreview(s.id, pv); };
+    b.appendChild(pv);
     b.onclick = function () { S.song = s.id; save(); renderSelect(); show('setup', true); };
     return b;
   }
@@ -238,6 +243,7 @@
 
   function renderSelect() {
     var cur = findSong(S.song);
+    if (prev.id && prev.id !== S.song) stopPreview();
     $('#b-del-custom').hidden = !(cur && cur.custom);
     var cv0 = $('#su-cover'); cv0.innerHTML = '';
     if (cur && !cur.custom) cv0.appendChild(cover(cur.composer, '', true));
@@ -266,6 +272,50 @@
   }
   $$('#diff button').forEach(function (b) { b.onclick = function () { S.mode = b.dataset.v; save(); renderSelect(); }; });
 
+  /* ---------- прослушивание короткого отрывка ---------- */
+  var prev = { id: null, timer: 0 };
+  function stopPreview() {
+    if (prev.timer) { clearTimeout(prev.timer); prev.timer = 0; }
+    if (prev.id && piano) { try { piano.stopAll(); } catch (e) {} }
+    prev.id = null;
+    var b = $('#b-preview'); if (b) b.textContent = '▶ Прослушать отрывок';
+    $$('.pv.on').forEach(function (x) { x.classList.remove('on'); x.textContent = '▶'; });
+  }
+  function startPreview(id, from) {
+    stopPreview();
+    var ctx = audio();
+    prev.id = id;
+    if (from) { from.classList.add('on'); from.textContent = '■'; }
+    var b = $('#b-preview'); if (b && id === S.song) b.textContent = '■ Остановить';
+    Promise.all([loadSong(id), piano.ready()]).then(function (r) {
+      if (prev.id !== id) return;
+      var song = r[0], m = song.music, LEN = 20;
+      if (!r[1]) piano.mode = 'synth';
+      // отрывок: с начала мелодии, но не с пустого вступления; для длинных пьес — с самого насыщенного места первой трети
+      var t0 = m[0][0], best = t0, bestN = -1, lim = t0 + Math.max(10, (song.duration - t0) * 0.35);
+      for (var s = t0; s < lim; s += 4) {
+        var n = 0; for (var i = 0; i < m.length && m[i][0] < s + LEN; i++) if (m[i][0] >= s) n++;
+        if (n > bestN * 1.25) { bestN = n; best = s; }
+      }
+      var start = song.duration - t0 < 45 ? t0 : (best <= t0 + 1 ? t0 : best);
+      var base = ctx.currentTime + 0.12;
+      for (var j = 0; j < m.length; j++) {
+        if (m[j][0] < start) continue;
+        if (m[j][0] > start + LEN) break;
+        piano.note(base + (m[j][0] - start), Math.min(m[j][1], start + LEN - m[j][0] + 0.4), m[j][2], m[j][3]);
+      }
+      piano.master.gain.cancelScheduledValues(ctx.currentTime);
+      piano.master.gain.setValueAtTime(0.9, ctx.currentTime);
+      piano.master.gain.setValueAtTime(0.9, base + LEN - 1.5);
+      piano.master.gain.linearRampToValueAtTime(0.0001, base + LEN);
+      prev.timer = setTimeout(function () { stopPreview(); piano.master.gain.cancelScheduledValues(0); piano.master.gain.setValueAtTime(0.9, actx.currentTime); }, (LEN + 0.3) * 1000);
+    }).catch(function () { stopPreview(); });
+  }
+  function togglePreview(id, from) {
+    if (prev.id === id) { stopPreview(); piano.master.gain.cancelScheduledValues(0); piano.master.gain.setValueAtTime(0.9, actx.currentTime); }
+    else startPreview(id, from);
+  }
+
   /* ---------- игра ---------- */
   var actx = null, piano = null, game = null, current = null;
   function audio() {
@@ -292,6 +342,7 @@
   }
 
   function startGame() {
+    stopPreview();
     var ctx = audio();
     var wait = setTimeout(function () { toast('Загружаю звук рояля…'); }, 400);
     Promise.all([loadSong(S.song), piano.ready()]).then(function (r) {
@@ -409,6 +460,7 @@
   };
   $('#b-settings').onclick = function () { renderSettings(); show('settings', true); };
   $('#b-start').onclick = startGame;
+  $('#b-preview').onclick = function () { if (S.song) togglePreview(S.song, null); };
   $('#b-pause').onclick = pauseGame;
   $('#b-resume').onclick = resumeGame;
   $('#b-restart').onclick = function () { $('#pause').hidden = true; if (game) { game.stop(); game = null; } actx.resume().then(startGame); };

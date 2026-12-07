@@ -298,3 +298,5 @@ body.win11 #account input{border-radius:4px;height:36px;background:rgba(255,255,
 body.win11 #account button{border-radius:4px;height:32px;font-size:14px}
 body.win11 #account button.mma-main{background:var(--accent);border-color:var(--accent);color:#000}
 .seg.wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.seg.wrap button{height:56px;font-size:14px;padding:0 4px}.seg.wrap button span{font-size:10px}
+.song{position:relative}.song .pv{position:absolute;right:58px;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:17px;border:1px solid var(--line2);display:flex;align-items:center;justify-content:center;font-size:12px;color:#fff}.song .pv.on{background:#fff;color:#000}.song .dur{margin-right:44px}
+#b-preview{margin:10px auto 0}
