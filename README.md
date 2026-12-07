@@ -3,6 +3,12 @@
 Вертикальная музыкальная ритм-игра по классике (в духе Pianista) для Android и Windows.
 Играть в браузере: https://drakkkkon.github.io/Allegro/
 
+## Новое в 1.8.2
+
+- **Два пальца**: новая модель рук — у каждого пальца своя дорожка, учитывается время перемещения и удержание долгих нот. По умолчанию два пальца на всех уровнях (можно вернуть три пальца в настройках).
+- **«Только эта часть / Всё произведение»** на экране скорости: для сонат и сонатин, у которых есть несколько частей, можно сыграть всё подряд (склейки делает `tools/build_groups.py`).
+- **Новые пьесы** (ноты piano-midi.de, CC BY-SA 3.0 DE): Лунная соната III, Аппассионата III, Шопен (этюд op. 25 № 11, Героический полонез, Скерцо № 2, Большой блестящий вальс), Лист (Грёзы любви, Мазепа, Кампанелла, Венгерская рапсодия № 2), Дебюсси (Паспье, Менуэт, Прелюдия), Брамс (Соната № 1, Венгерский танец № 5), Чайковский (Декабрь), Шуберт (Соната D. 960 III, Фантазия «Скиталец» целиком).
+
 ## Новое в 1.8.1
 
 - **Прослушивание**: у каждой композиции кнопка ▶ (в списке и на экране выбора скорости) — играет короткий отрывок, пока не начал игру.
@@ -403,3 +409,24 @@ python3 tools/add_song.py путь/к/файлу.mid --title "Название" 
 - **Времена года: Зима, часть I** — Антонио Вивальди. Набор: [Mutopia Project № 351](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=351) (https://www.mutopiaproject.org/ftp/VivaldiA/O8/winter/). Лицензия: CC BY-SA.
 - **Застольная из «Травиаты»** — Джузеппе Верди. Набор: [Mutopia Project № 1215](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1215) (https://www.mutopiaproject.org/ftp/VerdiG/Traviata_02/). Лицензия: Public Domain.
 - **Каприс № 24** — Никколо Паганини. Набор: [Mutopia Project № 2000](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2000) (https://www.mutopiaproject.org/ftp/PaganiniN/O1/Caprice_24/). Лицензия: CC BY-SA.
+- **Лунная соната, часть III** — Людвиг ван Бетховен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: Creative Commons Attribution-ShareAlike 3.0 Germany (CC BY-SA 3.0 DE).
+- **Аппассионата, часть III** — Людвиг ван Бетховен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: Creative Commons Attribution-ShareAlike 3.0 Germany (CC BY-SA 3.0 DE).
+- **Этюд op. 25 № 11 («Зимний ветер»)** — Фредерик Шопен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: Creative Commons Attribution-ShareAlike 3.0 Germany (CC BY-SA 3.0 DE).
+- **Героический полонез op. 53** — Фредерик Шопен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: Creative Commons Attribution-ShareAlike 3.0 Germany (CC BY-SA 3.0 DE).
+- **Скерцо № 2, op. 31** — Фредерик Шопен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: Creative Commons Attribution-ShareAlike 3.0 Germany (CC BY-SA 3.0 DE).
+- **Большой блестящий вальс op. 18** — Фредерик Шопен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: Creative Commons Attribution-ShareAlike 3.0 Germany (CC BY-SA 3.0 DE).
+- **Грёзы любви № 3** — Ференц Лист. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: Creative Commons Attribution-ShareAlike 3.0 Germany (CC BY-SA 3.0 DE).
+- **Мазепа** — Ференц Лист. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: Creative Commons Attribution-ShareAlike 3.0 Germany (CC BY-SA 3.0 DE).
+- **Кампанелла** — Ференц Лист. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: Creative Commons Attribution-ShareAlike 3.0 Germany (CC BY-SA 3.0 DE).
+- **Венгерская рапсодия № 2** — Ференц Лист. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: Creative Commons Attribution-ShareAlike 3.0 Germany (CC BY-SA 3.0 DE).
+- **Паспье** — Клод Дебюсси. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: Creative Commons Attribution-ShareAlike 3.0 Germany (CC BY-SA 3.0 DE).
+- **Менуэт (Бергамасская сюита)** — Клод Дебюсси. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: Creative Commons Attribution-ShareAlike 3.0 Germany (CC BY-SA 3.0 DE).
+- **Прелюдия (Бергамасская сюита)** — Клод Дебюсси. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: Creative Commons Attribution-ShareAlike 3.0 Germany (CC BY-SA 3.0 DE).
+- **Соната № 1, часть I** — Иоганнес Брамс. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: Creative Commons Attribution-ShareAlike 3.0 Germany (CC BY-SA 3.0 DE).
+- **Венгерский танец № 5** — Иоганнес Брамс. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: Creative Commons Attribution-ShareAlike 3.0 Germany (CC BY-SA 3.0 DE).
+- **Времена года: Декабрь** — Пётр Чайковский. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: Creative Commons Attribution-ShareAlike 3.0 Germany (CC BY-SA 3.0 DE).
+- **Соната D. 960, часть III** — Франц Шуберт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: Creative Commons Attribution-ShareAlike 3.0 Germany (CC BY-SA 3.0 DE).
+- **Фантазия «Скиталец», часть I** — Франц Шуберт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: Creative Commons Attribution-ShareAlike 3.0 Germany (CC BY-SA 3.0 DE).
+- **Фантазия «Скиталец», часть II** — Франц Шуберт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: Creative Commons Attribution-ShareAlike 3.0 Germany (CC BY-SA 3.0 DE).
+- **Фантазия «Скиталец», часть III** — Франц Шуберт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: Creative Commons Attribution-ShareAlike 3.0 Germany (CC BY-SA 3.0 DE).
+- **Фантазия «Скиталец», часть IV** — Франц Шуберт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: Creative Commons Attribution-ShareAlike 3.0 Germany (CC BY-SA 3.0 DE).

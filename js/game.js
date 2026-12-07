@@ -6,17 +6,32 @@
   var ACCENT = '#8EE3C8';
 
   /* Ограничение пальцев: одновременно не больше limit клавиш (вместе с удерживаемыми долгими). */
+  /* Модель рук: у каждого пальца своя дорожка и время, когда он освободится. Нота попадает в игру,
+     только если есть свободный палец и он успевает до неё дотянуться (0.03 с на дорожку).
+     Долгие и скользящие ноты занимают палец на всё время. Лишние ноты отбрасываются:
+     сначала те, до которых дальше всего тянуться. */
   function limitFingers(raw, limit) {
     if (!limit) return raw;
-    var out = [], holds = [], i = 0;
-    var arr = raw.slice().sort(function (a, b) { return a[0] - b[0]; });
+    var arr = raw.slice().sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; });
+    var F = [], k, out = [], i = 0;
+    for (k = 0; k < limit; k++) F.push({ lane: -1, free: -1 });
     while (i < arr.length) {
       var t = arr[i][0], g = [];
-      while (i < arr.length && arr[i][0] - t < 0.002) g.push(arr[i++]);
-      holds = holds.filter(function (h) { return h[0] + h[3] > t + 0.01; });
-      var room = Math.max(1, limit - holds.length);
-      g.sort(function (a, b) { return (b[2] === 1) - (a[2] === 1); });
-      g.slice(0, room).forEach(function (n) { out.push(n); if (n[2] === 1) holds.push(n); });
+      while (i < arr.length && arr[i][0] - t < 0.02) g.push(arr[i++]);
+      g.sort(function (a, b) { return (b[2] === 1 || b[2] === 2) - (a[2] === 1 || a[2] === 2) || (b[3] || 0) - (a[3] || 0); });
+      g.forEach(function (n) {
+        var best = null, bd = 1e9;
+        F.forEach(function (f) {
+          if (f.free > t + 0.005) return;
+          var d = f.lane < 0 ? 0 : Math.abs(f.lane - n[1]);
+          if (f.lane >= 0 && f.free + d * 0.03 > t + 0.005) return;
+          if (d < bd) { bd = d; best = f; }
+        });
+        if (!best) return;
+        best.lane = n[1];
+        best.free = t + ((n[2] === 1 || n[2] === 2) ? (n[3] || 0) + 0.03 : 0.07);
+        out.push(n);
+      });
     }
     return out;
   }
@@ -43,7 +58,7 @@
     this.ctx = o.ctx; this.piano = o.piano;
     this.fall = 2.2 / o.speed;
     this.lat = (o.latency || 0) / 1000;
-    var raw = limitFingers(o.song[o.mode], o.mode === 'easy' ? 0 : (o.fingers || 0));
+    var raw = limitFingers(o.song[o.mode], o.fingers === 2 ? 2 : (o.mode === 'easy' ? 0 : 3));
     this.notes = raw.map(function (n, i) {
       return { i: i, t: n[0], lane: n[1], type: n[2], dur: n[3] || 0, judged: null, holding: null, held: 0, done: false };
     });

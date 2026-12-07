@@ -1,5085 +1,6002 @@
 [
-{
-"id":"elise",
-"title":"К Элизе",
-"composer":"Людвиг ван Бетховен",
-"country":"Германия",
-"years":"1770–1827",
-"duration":135.4,
-"easy":198,
-"hard":490,
-"virt":863,
-"level":{
-"easy":4,
-"hard":7,
-"virt":10
-},
-"pianista":true
-},
-{
-"id":"turca",
-"title":"Турецкий марш",
-"composer":"Вольфганг Амадей Моцарт",
-"country":"Австрия",
-"years":"1756–1791",
-"duration":150.7,
-"easy":279,
-"hard":674,
-"virt":1543,
-"level":{
-"easy":4,
-"hard":8,
-"virt":10
-},
-"pianista":true
-},
-{
-"id":"gymno",
-"title":"Гимнопедия № 1",
-"composer":"Эрик Сати",
-"country":"Франция",
-"years":"1866–1925",
-"duration":127.6,
-"easy":73,
-"hard":102,
-"virt":239,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"nocturne92",
-"title":"Ноктюрн ми-бемоль мажор, op. 9 № 2",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":207.3,
-"easy":249,
-"hard":559,
-"virt":1147,
-"level":{
-"easy":2,
-"hard":5,
-"virt":9
-},
-"pianista":true
-},
-{
-"id":"minutewaltz",
-"title":"Минутный вальс",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":94.8,
-"easy":212,
-"hard":506,
-"virt":1269,
-"level":{
-"easy":4,
-"hard":8,
-"virt":10
-},
-"pianista":true
-},
-{
-"id":"fantaisie",
-"title":"Фантазия-экспромт",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":258.5,
-"easy":485,
-"hard":1239,
-"virt":3002,
-"level":{
-"easy":4,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"woodensoldiers",
-"title":"Марш деревянных солдатиков",
-"composer":"Пётр Чайковский",
-"country":"Россия",
-"years":"1840–1893",
-"duration":45.5,
-"easy":54,
-"hard":146,
-"virt":291,
-"level":{
-"easy":1,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"oldfrench",
-"title":"Старинная французская песенка",
-"composer":"Пётр Чайковский",
-"country":"Россия",
-"years":"1840–1893",
-"duration":60.3,
-"easy":85,
-"hard":111,
-"virt":185,
-"level":{
-"easy":2,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"arabesque1",
-"title":"Арабеска № 1",
-"composer":"Клод Дебюсси",
-"country":"Франция",
-"years":"1862–1918",
-"duration":181.2,
-"easy":301,
-"hard":655,
-"virt":1366,
-"level":{
-"easy":3,
-"hard":6,
-"virt":10
-},
-"pianista":true
-},
-{
-"id":"clairdelune",
-"title":"Лунный свет",
-"composer":"Клод Дебюсси",
-"country":"Франция",
-"years":"1862–1918",
-"duration":327.5,
-"easy":320,
-"hard":908,
-"virt":1212,
-"level":{
-"easy":1,
-"hard":6,
-"virt":9
-},
-"pianista":true
-},
-{
-"id":"rumores",
-"title":"Шум прибоя (Rumores de la caleta)",
-"composer":"Исаак Альбенис",
-"country":"Испания",
-"years":"1860–1909",
-"duration":267.0,
-"easy":283,
-"hard":999,
-"virt":1405,
-"level":{
-"easy":2,
-"hard":7,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"consolation3",
-"title":"Утешение № 3",
-"composer":"Ференц Лист",
-"country":"Венгрия",
-"years":"1811–1886",
-"duration":248.0,
-"easy":220,
-"hard":753,
-"virt":1018,
-"level":{
-"easy":2,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"traumerei",
-"title":"Грёзы",
-"composer":"Роберт Шуман",
-"country":"Германия",
-"years":"1810–1856",
-"duration":115.7,
-"easy":136,
-"hard":196,
-"virt":298,
-"level":{
-"easy":2,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"wildrider",
-"title":"Смелый наездник",
-"composer":"Роберт Шуман",
-"country":"Германия",
-"years":"1810–1856",
-"duration":42.7,
-"easy":87,
-"hard":149,
-"virt":359,
-"level":{
-"easy":2,
-"hard":6,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"moment3",
-"title":"Музыкальный момент № 3",
-"composer":"Франц Шуберт",
-"country":"Австрия",
-"years":"1797–1828",
-"duration":122.0,
-"easy":175,
-"hard":433,
-"virt":918,
-"level":{
-"easy":2,
-"hard":6,
-"virt":10
-},
-"pianista":true
-},
-{
-"id":"brahms15",
-"title":"Вальс ля-бемоль мажор, op. 39 № 15",
-"composer":"Иоганнес Брамс",
-"country":"Германия",
-"years":"1833–1897",
-"duration":72.8,
-"easy":67,
-"hard":283,
-"virt":549,
-"level":{
-"easy":1,
-"hard":7,
-"virt":10
-},
-"pianista":true
-},
-{
-"id":"burgarabesque",
-"title":"Арабеска",
-"composer":"Фридрих Бургмюллер",
-"country":"Германия",
-"years":"1806–1874",
-"duration":31.1,
-"easy":54,
-"hard":107,
-"virt":249,
-"level":{
-"easy":2,
-"hard":5,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"fieldnocturne",
-"title":"Ноктюрн № 5",
-"composer":"Джон Филд",
-"country":"Ирландия",
-"years":"1782–1837",
-"duration":262.0,
-"easy":242,
-"hard":545,
-"virt":884,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"rachprelude",
-"title":"Прелюдия до-диез минор",
-"composer":"Сергей Рахманинов",
-"country":"Россия",
-"years":"1873–1943",
-"duration":168.8,
-"easy":230,
-"hard":580,
-"virt":1185,
-"level":{
-"easy":2,
-"hard":8,
-"virt":10
-},
-"pianista":true
-},
-{
-"id":"scriabin21",
-"title":"Этюд до-диез минор, op. 2 № 1",
-"composer":"Александр Скрябин",
-"country":"Россия",
-"years":"1872–1915",
-"duration":140.0,
-"easy":136,
-"hard":430,
-"virt":818,
-"level":{
-"easy":1,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"mountainking",
-"title":"В пещере горного короля",
-"composer":"Эдвард Григ",
-"country":"Норвегия",
-"years":"1843–1907",
-"duration":150.2,
-"easy":350,
-"hard":571,
-"virt":1283,
-"level":{
-"easy":3,
-"hard":7,
-"virt":10
-},
-"pianista":true
-},
-{
-"id":"gnossienne1",
-"title":"Гносьенна № 1",
-"composer":"Эрик Сати",
-"country":"Франция",
-"years":"1866–1925",
-"duration":201.7,
-"easy":263,
-"hard":420,
-"virt":798,
-"level":{
-"easy":2,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"entertainer",
-"title":"Артист эстрады (The Entertainer)",
-"composer":"Скотт Джоплин",
-"country":"США",
-"years":"1868–1917",
-"duration":257.9,
-"easy":445,
-"hard":1154,
-"virt":2142,
-"level":{
-"easy":2,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"maple",
-"title":"Регтайм кленового листа",
-"composer":"Скотт Джоплин",
-"country":"США",
-"years":"1868–1917",
-"duration":149.0,
-"easy":175,
-"hard":650,
-"virt":2121,
-"level":{
-"easy":1,
-"hard":7,
-"virt":11
-},
-"pianista":false
-},
-{
-"id":"k545",
-"title":"Соната до мажор K. 545, часть I",
-"composer":"Вольфганг Амадей Моцарт",
-"country":"Австрия",
-"years":"1756–1791",
-"duration":137.3,
-"easy":365,
-"hard":716,
-"virt":1271,
-"level":{
-"easy":4,
-"hard":8,
-"virt":10
-},
-"pianista":true
-},
-{
-"id":"bachc",
-"title":"Прелюдия до мажор, BWV 846",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":145.0,
-"easy":137,
-"hard":546,
-"virt":547,
-"level":{
-"easy":1,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"moonlight1",
-"title":"Лунная соната, часть I",
-"composer":"Людвиг ван Бетховен",
-"country":"Германия",
-"years":"1770–1827",
-"duration":281.0,
-"easy":367,
-"hard":878,
-"virt":1063,
-"level":{
-"easy":2,
-"hard":5,
-"virt":9
-},
-"pianista":true
-},
-{
-"id":"sakura",
-"title":"Сакура",
-"composer":"Народная песня",
-"country":"Япония",
-"years":"",
-"duration":64.8,
-"easy":87,
-"hard":143,
-"virt":143,
-"level":{
-"easy":2,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"bach_anh114",
-"title":"Менуэт соль мажор, BWV Анх. 114",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":46.1,
-"easy":95,
-"hard":133,
-"virt":202,
-"level":{
-"easy":3,
-"hard":5,
-"virt":9
-},
-"pianista":true
-},
-{
-"id":"bach_anh115",
-"title":"Менуэт соль минор, BWV Анх. 115",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":46.1,
-"easy":88,
-"hard":126,
-"virt":197,
-"level":{
-"easy":3,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"bach_anh116",
-"title":"Менуэт соль мажор, BWV Анх. 116",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":62.6,
-"easy":78,
-"hard":239,
-"virt":310,
-"level":{
-"easy":2,
-"hard":7,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"bach_anh113",
-"title":"Менуэт фа мажор, BWV Анх. 113",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":53.0,
-"easy":53,
-"hard":213,
-"virt":259,
-"level":{
-"easy":1,
-"hard":7,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"bach_anh118",
-"title":"Менуэт си-бемоль мажор, BWV Анх. 118",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":83.0,
-"easy":86,
-"hard":181,
-"virt":225,
-"level":{
-"easy":2,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"bach_anh120",
-"title":"Менуэт ля минор, BWV Анх. 120",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":68.8,
-"easy":78,
-"hard":131,
-"virt":165,
-"level":{
-"easy":2,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"bach_pol119",
-"title":"Полонез соль минор, BWV Анх. 119",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":53.0,
-"easy":59,
-"hard":116,
-"virt":148,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"bach_march127",
-"title":"Марш ми-бемоль мажор, BWV Анх. 127",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":75.6,
-"easy":103,
-"hard":232,
-"virt":349,
-"level":{
-"easy":2,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"bach_inv1",
-"title":"Инвенция № 1 до мажор",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":71.0,
-"easy":157,
-"hard":244,
-"virt":455,
-"level":{
-"easy":4,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"bach_inv2",
-"title":"Инвенция № 2 до минор",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":106.2,
-"easy":102,
-"hard":388,
-"virt":632,
-"level":{
-"easy":1,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"bach_inv3",
-"title":"Инвенция № 3 ре мажор",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":71.8,
-"easy":159,
-"hard":298,
-"virt":495,
-"level":{
-"easy":3,
-"hard":8,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"bach_inv4",
-"title":"Инвенция № 4 ре минор",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":57.0,
-"easy":170,
-"hard":241,
-"virt":443,
-"level":{
-"easy":4,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"bach_inv5",
-"title":"Инвенция № 5 ми-бемоль мажор",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":78.1,
-"easy":108,
-"hard":332,
-"virt":734,
-"level":{
-"easy":2,
-"hard":7,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"bach_inv6",
-"title":"Инвенция № 6 ми мажор",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":144.5,
-"easy":200,
-"hard":445,
-"virt":547,
-"level":{
-"easy":3,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"bach_inv7",
-"title":"Инвенция № 7 ми минор",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":66.3,
-"easy":154,
-"hard":278,
-"virt":473,
-"level":{
-"easy":4,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"bach_inv8",
-"title":"Инвенция № 8 фа мажор",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":71.7,
-"easy":145,
-"hard":284,
-"virt":595,
-"level":{
-"easy":4,
-"hard":7,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"bach_inv9",
-"title":"Инвенция № 9 фа минор",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":70.1,
-"easy":185,
-"hard":319,
-"virt":558,
-"level":{
-"easy":4,
-"hard":7,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"bach_inv10",
-"title":"Инвенция № 10 соль мажор",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":55.2,
-"easy":98,
-"hard":235,
-"virt":439,
-"level":{
-"easy":2,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"bach_inv11",
-"title":"Инвенция № 11 соль минор",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":69.9,
-"easy":194,
-"hard":276,
-"virt":568,
-"level":{
-"easy":4,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"bach_inv12",
-"title":"Инвенция № 12 ля мажор",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":75.0,
-"easy":152,
-"hard":331,
-"virt":685,
-"level":{
-"easy":4,
-"hard":7,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"bach_inv13",
-"title":"Инвенция № 13 ля минор",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":65.0,
-"easy":105,
-"hard":232,
-"virt":564,
-"level":{
-"easy":3,
-"hard":6,
-"virt":10
-},
-"pianista":true
-},
-{
-"id":"bach_inv14",
-"title":"Инвенция № 14 си-бемоль мажор",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":78.8,
-"easy":86,
-"hard":275,
-"virt":592,
-"level":{
-"easy":2,
-"hard":6,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"bach_inv15",
-"title":"Инвенция № 15 си минор",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":55.3,
-"easy":97,
-"hard":221,
-"virt":477,
-"level":{
-"easy":3,
-"hard":7,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"bach_sin1",
-"title":"Симфония (трёхголосная инвенция) № 1",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":77.0,
-"easy":176,
-"hard":318,
-"virt":556,
-"level":{
-"easy":3,
-"hard":7,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"bach_wtc2p",
-"title":"Прелюдия до минор, ХТК I, BWV 847",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":84.0,
-"easy":128,
-"hard":362,
-"virt":1086,
-"level":{
-"easy":3,
-"hard":8,
-"virt":11
-},
-"pianista":true
-},
-{
-"id":"bach_wtc2f",
-"title":"Фуга до минор, ХТК I, BWV 847",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":102.9,
-"easy":178,
-"hard":456,
-"virt":750,
-"level":{
-"easy":3,
-"hard":8,
-"virt":10
-},
-"pianista":true
-},
-{
-"id":"bach_wtc1f",
-"title":"Фуга до мажор, ХТК I, BWV 846",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":103.2,
-"easy":143,
-"hard":432,
-"virt":707,
-"level":{
-"easy":2,
-"hard":7,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"bach_wtc6p",
-"title":"Прелюдия ре минор, ХТК I, BWV 851",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":99.5,
-"easy":134,
-"hard":322,
-"virt":771,
-"level":{
-"easy":3,
-"hard":6,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"bach_lp926",
-"title":"Маленькая прелюдия ре минор, BWV 926",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":66.7,
-"easy":95,
-"hard":222,
-"virt":411,
-"level":{
-"easy":1,
-"hard":7,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"bach_italian1",
-"title":"Итальянский концерт, часть I",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":222.5,
-"easy":376,
-"hard":743,
-"virt":1083,
-"level":{
-"easy":3,
-"hard":7,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"bach_fr5gav",
-"title":"Французская сюита № 5: Гавот",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":101.0,
-"easy":130,
-"hard":216,
-"virt":323,
-"level":{
-"easy":2,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"bach_fr5bour",
-"title":"Французская сюита № 5: Бурре",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":125.0,
-"easy":157,
-"hard":333,
-"virt":375,
-"level":{
-"easy":2,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"bach_toccata",
-"title":"Токката и фуга ре минор, BWV 565",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":577.0,
-"easy":762,
-"hard":2624,
-"virt":3514,
-"level":{
-"easy":4,
-"hard":8,
-"virt":9
-},
-"pianista":true
-},
-{
-"id":"bach_air",
-"title":"Ария из Оркестровой сюиты № 3",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":157.0,
-"easy":208,
-"hard":332,
-"virt":474,
-"level":{
-"easy":2,
-"hard":5,
-"virt":9
-},
-"pianista":true
-},
-{
-"id":"bach_pol117",
-"title":"Полонез фа мажор, BWV Анх. 117а",
-"composer":"Иоганн Себастьян Бах",
-"country":"Германия",
-"years":"1685–1750",
-"duration":53.0,
-"easy":57,
-"hard":171,
-"virt":233,
-"level":{
-"easy":1,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"moonlight2",
-"title":"Лунная соната, часть II",
-"composer":"Людвиг ван Бетховен",
-"country":"Германия",
-"years":"1770–1827",
-"duration":184.0,
-"easy":115,
-"hard":239,
-"virt":336,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"pathetique1",
-"title":"Патетическая соната, часть I",
-"composer":"Людвиг ван Бетховен",
-"country":"Германия",
-"years":"1770–1827",
-"duration":380.3,
-"easy":597,
-"hard":1745,
-"virt":3978,
-"level":{
-"easy":3,
-"hard":8,
-"virt":10
-},
-"pianista":true
-},
-{
-"id":"pathetique2",
-"title":"Патетическая соната, часть II",
-"composer":"Людвиг ван Бетховен",
-"country":"Германия",
-"years":"1770–1827",
-"duration":248.3,
-"easy":356,
-"hard":885,
-"virt":1467,
-"level":{
-"easy":3,
-"hard":6,
-"virt":9
-},
-"pianista":true
-},
-{
-"id":"pathetique3",
-"title":"Патетическая соната, часть III (Рондо)",
-"composer":"Людвиг ван Бетховен",
-"country":"Германия",
-"years":"1770–1827",
-"duration":237.9,
-"easy":527,
-"hard":1119,
-"virt":2262,
-"level":{
-"easy":4,
-"hard":8,
-"virt":10
-},
-"pianista":true
-},
-{
-"id":"b_son19_1",
-"title":"Соната № 19, часть I",
-"composer":"Людвиг ван Бетховен",
-"country":"Германия",
-"years":"1770–1827",
-"duration":139.4,
-"easy":297,
-"hard":571,
-"virt":1238,
-"level":{
-"easy":4,
-"hard":6,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"b_son19_2",
-"title":"Соната № 19, часть II (Рондо)",
-"composer":"Людвиг ван Бетховен",
-"country":"Германия",
-"years":"1770–1827",
-"duration":243.1,
-"easy":248,
-"hard":1026,
-"virt":1939,
-"level":{
-"easy":1,
-"hard":7,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"b_son20_1",
-"title":"Соната № 20, часть I",
-"composer":"Людвиг ван Бетховен",
-"country":"Германия",
-"years":"1770–1827",
-"duration":209.9,
-"easy":476,
-"hard":953,
-"virt":1605,
-"level":{
-"easy":4,
-"hard":7,
-"virt":10
-},
-"pianista":true
-},
-{
-"id":"b_son20_2",
-"title":"Соната № 20, часть II (Менуэт)",
-"composer":"Людвиг ван Бетховен",
-"country":"Германия",
-"years":"1770–1827",
-"duration":165.7,
-"easy":280,
-"hard":702,
-"virt":1276,
-"level":{
-"easy":4,
-"hard":7,
-"virt":10
-},
-"pianista":true
-},
-{
-"id":"b_son25_1",
-"title":"Соната № 25 «Кукушка», часть I",
-"composer":"Людвиг ван Бетховен",
-"country":"Германия",
-"years":"1770–1827",
-"duration":154.0,
-"easy":347,
-"hard":747,
-"virt":1945,
-"level":{
-"easy":4,
-"hard":8,
-"virt":11
-},
-"pianista":false
-},
-{
-"id":"b_son25_2",
-"title":"Соната № 25, часть II",
-"composer":"Людвиг ван Бетховен",
-"country":"Германия",
-"years":"1770–1827",
-"duration":130.8,
-"easy":209,
-"hard":489,
-"virt":779,
-"level":{
-"easy":3,
-"hard":7,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"b_son25_3",
-"title":"Соната № 25, часть III",
-"composer":"Людвиг ван Бетховен",
-"country":"Германия",
-"years":"1770–1827",
-"duration":107.0,
-"easy":169,
-"hard":471,
-"virt":1192,
-"level":{
-"easy":2,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"b_son1_1",
-"title":"Соната № 1, часть I",
-"composer":"Людвиг ван Бетховен",
-"country":"Германия",
-"years":"1770–1827",
-"duration":196.4,
-"easy":331,
-"hard":716,
-"virt":1571,
-"level":{
-"easy":4,
-"hard":6,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"b_son1_2",
-"title":"Соната № 1, часть II (Адажио)",
-"composer":"Людвиг ван Бетховен",
-"country":"Германия",
-"years":"1770–1827",
-"duration":243.0,
-"easy":395,
-"hard":839,
-"virt":1201,
-"level":{
-"easy":3,
-"hard":7,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"b_son1_3",
-"title":"Соната № 1, часть III (Менуэт)",
-"composer":"Людвиг ван Бетховен",
-"country":"Германия",
-"years":"1770–1827",
-"duration":83.2,
-"easy":144,
-"hard":333,
-"virt":582,
-"level":{
-"easy":2,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"b_son1_4",
-"title":"Соната № 1, часть IV (Престиссимо)",
-"composer":"Людвиг ван Бетховен",
-"country":"Германия",
-"years":"1770–1827",
-"duration":268.0,
-"easy":446,
-"hard":1197,
-"virt":2815,
-"level":{
-"easy":4,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"b_son6_1",
-"title":"Соната № 6, часть I",
-"composer":"Людвиг ван Бетховен",
-"country":"Германия",
-"years":"1770–1827",
-"duration":259.7,
-"easy":477,
-"hard":1178,
-"virt":2371,
-"level":{
-"easy":4,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"b_son6_2",
-"title":"Соната № 6, часть II",
-"composer":"Людвиг ван Бетховен",
-"country":"Германия",
-"years":"1770–1827",
-"duration":175.6,
-"easy":222,
-"hard":648,
-"virt":1068,
-"level":{
-"easy":2,
-"hard":7,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"b_son6_3",
-"title":"Соната № 6, часть III (Престо)",
-"composer":"Людвиг ван Бетховен",
-"country":"Германия",
-"years":"1770–1827",
-"duration":125.6,
-"easy":247,
-"hard":583,
-"virt":1773,
-"level":{
-"easy":3,
-"hard":8,
-"virt":11
-},
-"pianista":false
-},
-{
-"id":"b_son5_1",
-"title":"Соната № 5, часть I",
-"composer":"Людвиг ван Бетховен",
-"country":"Германия",
-"years":"1770–1827",
-"duration":314.9,
-"easy":518,
-"hard":1210,
-"virt":1900,
-"level":{
-"easy":4,
-"hard":7,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"b_son5_3",
-"title":"Соната № 5, часть III (Престиссимо)",
-"composer":"Людвиг ван Бетховен",
-"country":"Германия",
-"years":"1770–1827",
-"duration":182.6,
-"easy":395,
-"hard":762,
-"virt":1721,
-"level":{
-"easy":4,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"b_son24_1",
-"title":"Соната № 24 «Тереза», часть I",
-"composer":"Людвиг ван Бетховен",
-"country":"Германия",
-"years":"1770–1827",
-"duration":203.7,
-"easy":411,
-"hard":887,
-"virt":1850,
-"level":{
-"easy":4,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"b_son24_2",
-"title":"Соната № 24, часть II",
-"composer":"Людвиг ван Бетховен",
-"country":"Германия",
-"years":"1770–1827",
-"duration":178.0,
-"easy":280,
-"hard":709,
-"virt":1710,
-"level":{
-"easy":3,
-"hard":7,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"tempest1",
-"title":"Соната № 17 «Буря», часть I",
-"composer":"Людвиг ван Бетховен",
-"country":"Германия",
-"years":"1770–1827",
-"duration":377.9,
-"easy":387,
-"hard":1237,
-"virt":2658,
-"level":{
-"easy":2,
-"hard":7,
-"virt":10
-},
-"pianista":true
-},
-{
-"id":"tempest2",
-"title":"Соната № 17 «Буря», часть II",
-"composer":"Людвиг ван Бетховен",
-"country":"Германия",
-"years":"1770–1827",
-"duration":474.9,
-"easy":435,
-"hard":1099,
-"virt":1485,
-"level":{
-"easy":2,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"appassionata2",
-"title":"Аппассионата, часть II",
-"composer":"Людвиг ван Бетховен",
-"country":"Германия",
-"years":"1770–1827",
-"duration":209.0,
-"easy":290,
-"hard":804,
-"virt":1314,
-"level":{
-"easy":4,
-"hard":8,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"b_menuett82",
-"title":"Менуэт ми-бемоль мажор, WoO 82",
-"composer":"Людвиг ван Бетховен",
-"country":"Германия",
-"years":"1770–1827",
-"duration":200.5,
-"easy":218,
-"hard":599,
-"virt":912,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"b_rondo129",
-"title":"Ярость по поводу утерянного гроша (Рондо-каприччио)",
-"composer":"Людвиг ван Бетховен",
-"country":"Германия",
-"years":"1770–1827",
-"duration":396.2,
-"easy":724,
-"hard":1850,
-"virt":4867,
-"level":{
-"easy":3,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"b_sym5",
-"title":"Симфония № 5 (переложение для фортепиано)",
-"composer":"Людвиг ван Бетховен",
-"country":"Германия",
-"years":"1770–1827",
-"duration":285.6,
-"easy":448,
-"hard":1076,
-"virt":3164,
-"level":{
-"easy":4,
-"hard":6,
-"virt":11
-},
-"pianista":true
-},
-{
-"id":"b_prelude55",
-"title":"Прелюдия фа минор, WoO 55",
-"composer":"Людвиг ван Бетховен",
-"country":"Германия",
-"years":"1770–1827",
-"duration":181.3,
-"easy":253,
-"hard":618,
-"virt":872,
-"level":{
-"easy":2,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"k545_2",
-"title":"Соната до мажор K. 545, часть II",
-"composer":"Вольфганг Амадей Моцарт",
-"country":"Австрия",
-"years":"1756–1791",
-"duration":225.5,
-"easy":188,
-"hard":801,
-"virt":1319,
-"level":{
-"easy":1,
-"hard":6,
-"virt":9
-},
-"pianista":true
-},
-{
-"id":"k545_3",
-"title":"Соната до мажор K. 545, часть III",
-"composer":"Вольфганг Амадей Моцарт",
-"country":"Австрия",
-"years":"1756–1791",
-"duration":89.2,
-"easy":223,
-"hard":350,
-"virt":848,
-"level":{
-"easy":4,
-"hard":6,
-"virt":10
-},
-"pianista":true
-},
-{
-"id":"k331_tema",
-"title":"Соната K. 331: Тема с вариациями",
-"composer":"Вольфганг Амадей Моцарт",
-"country":"Австрия",
-"years":"1756–1791",
-"duration":120.2,
-"easy":142,
-"hard":201,
-"virt":444,
-"level":{
-"easy":2,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"k331_v1",
-"title":"Соната K. 331: Вариация 1",
-"composer":"Вольфганг Амадей Моцарт",
-"country":"Австрия",
-"years":"1756–1791",
-"duration":75.1,
-"easy":160,
-"hard":318,
-"virt":624,
-"level":{
-"easy":4,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"k331_v2",
-"title":"Соната K. 331: Вариация 2",
-"composer":"Вольфганг Амадей Моцарт",
-"country":"Австрия",
-"years":"1756–1791",
-"duration":120.2,
-"easy":204,
-"hard":504,
-"virt":912,
-"level":{
-"easy":2,
-"hard":7,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"k331_v3",
-"title":"Соната K. 331: Вариация 3",
-"composer":"Вольфганг Амадей Моцарт",
-"country":"Австрия",
-"years":"1756–1791",
-"duration":84.0,
-"easy":234,
-"hard":346,
-"virt":940,
-"level":{
-"easy":4,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"k331_v4",
-"title":"Соната K. 331: Вариация 4",
-"composer":"Вольфганг Амадей Моцарт",
-"country":"Австрия",
-"years":"1756–1791",
-"duration":90.3,
-"easy":114,
-"hard":372,
-"virt":814,
-"level":{
-"easy":1,
-"hard":7,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"k331_v6",
-"title":"Соната K. 331: Вариация 6",
-"composer":"Вольфганг Амадей Моцарт",
-"country":"Австрия",
-"years":"1756–1791",
-"duration":94.0,
-"easy":220,
-"hard":460,
-"virt":858,
-"level":{
-"easy":4,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"m_fantasy397",
-"title":"Фантазия ре минор, K. 397",
-"composer":"Вольфганг Амадей Моцарт",
-"country":"Австрия",
-"years":"1756–1791",
-"duration":288.3,
-"easy":442,
-"hard":909,
-"virt":1452,
-"level":{
-"easy":4,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"k457_1",
-"title":"Соната до минор K. 457, часть I",
-"composer":"Вольфганг Амадей Моцарт",
-"country":"Австрия",
-"years":"1756–1791",
-"duration":268.6,
-"easy":497,
-"hard":1265,
-"virt":2103,
-"level":{
-"easy":4,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"k309_1",
-"title":"Соната до мажор K. 309, часть I",
-"composer":"Вольфганг Амадей Моцарт",
-"country":"Австрия",
-"years":"1756–1791",
-"duration":260.8,
-"easy":471,
-"hard":1161,
-"virt":2300,
-"level":{
-"easy":3,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"m_gigue",
-"title":"Жига соль мажор, K. 574",
-"composer":"Вольфганг Амадей Моцарт",
-"country":"Австрия",
-"years":"1756–1791",
-"duration":53.9,
-"easy":55,
-"hard":184,
-"virt":421,
-"level":{
-"easy":1,
-"hard":6,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"m_funebre",
-"title":"Траурный марш, K. 453a",
-"composer":"Вольфганг Амадей Моцарт",
-"country":"Австрия",
-"years":"1756–1791",
-"duration":68.0,
-"easy":69,
-"hard":141,
-"virt":221,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"nachtmusik1",
-"title":"Маленькая ночная серенада, часть I",
-"composer":"Вольфганг Амадей Моцарт",
-"country":"Австрия",
-"years":"1756–1791",
-"duration":253.6,
-"easy":306,
-"hard":986,
-"virt":2435,
-"level":{
-"easy":2,
-"hard":7,
-"virt":10
-},
-"pianista":true
-},
-{
-"id":"nachtmusik4",
-"title":"Маленькая ночная серенада, часть IV",
-"composer":"Вольфганг Амадей Моцарт",
-"country":"Австрия",
-"years":"1756–1791",
-"duration":303.2,
-"easy":353,
-"hard":1189,
-"virt":2814,
-"level":{
-"easy":2,
-"hard":7,
-"virt":10
-},
-"pianista":true
-},
-{
-"id":"m_sym25",
-"title":"Симфония № 25, часть I",
-"composer":"Вольфганг Амадей Моцарт",
-"country":"Австрия",
-"years":"1756–1791",
-"duration":657.5,
-"easy":1235,
-"hard":3024,
-"virt":5935,
-"level":{
-"easy":4,
-"hard":8,
-"virt":10
-},
-"pianista":true
-},
-{
-"id":"ch_noct1",
-"title":"Ноктюрн си-бемоль минор, op. 9 № 1",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":269.3,
-"easy":285,
-"hard":1128,
-"virt":1704,
-"level":{
-"easy":2,
-"hard":7,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"ch_noct3",
-"title":"Ноктюрн си мажор, op. 9 № 3",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":330.0,
-"easy":577,
-"hard":1479,
-"virt":2323,
-"level":{
-"easy":4,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"ch_noct8",
-"title":"Ноктюрн ре-бемоль мажор, op. 27 № 2",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":271.5,
-"easy":307,
-"hard":1001,
-"virt":1784,
-"level":{
-"easy":3,
-"hard":7,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"ch_noct19",
-"title":"Ноктюрн ми минор, op. 72 № 1",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":199.6,
-"easy":187,
-"hard":688,
-"virt":1075,
-"level":{
-"easy":1,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"ch_waltz692",
-"title":"Вальс си минор, op. 69 № 2",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":176.7,
-"easy":328,
-"hard":728,
-"virt":1391,
-"level":{
-"easy":3,
-"hard":7,
-"virt":10
-},
-"pianista":true
-},
-{
-"id":"ch_pr2",
-"title":"Прелюдия ля минор, op. 28 № 2",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":81.7,
-"easy":42,
-"hard":101,
-"virt":332,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"ch_pr3",
-"title":"Прелюдия соль мажор, op. 28 № 3",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":71.0,
-"easy":63,
-"hard":275,
-"virt":641,
-"level":{
-"easy":1,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"ch_pr4",
-"title":"Прелюдия ми минор, op. 28 № 4",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":113.2,
-"easy":72,
-"hard":208,
-"virt":531,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"ch_pr6",
-"title":"Прелюдия си минор, op. 28 № 6",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":106.3,
-"easy":149,
-"hard":255,
-"virt":367,
-"level":{
-"easy":2,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"ch_pr8",
-"title":"Прелюдия фа-диез минор, op. 28 № 8",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":107.0,
-"easy":239,
-"hard":348,
-"virt":1550,
-"level":{
-"easy":4,
-"hard":5,
-"virt":10
-},
-"pianista":true
-},
-{
-"id":"ch_pr9",
-"title":"Прелюдия ми мажор, op. 28 № 9",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":101.0,
-"easy":153,
-"hard":272,
-"virt":357,
-"level":{
-"easy":3,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"ch_pr12",
-"title":"Прелюдия соль-диез минор, op. 28 № 12",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":74.5,
-"easy":89,
-"hard":320,
-"virt":890,
-"level":{
-"easy":1,
-"hard":7,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"ch_pr13",
-"title":"Прелюдия фа-диез мажор, op. 28 № 13",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":155.0,
-"easy":151,
-"hard":479,
-"virt":812,
-"level":{
-"easy":2,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"ch_pr15",
-"title":"Прелюдия «Капли дождя», op. 28 № 15",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":272.0,
-"easy":316,
-"hard":818,
-"virt":1318,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":true
-},
-{
-"id":"ch_pr16",
-"title":"Прелюдия си-бемоль минор, op. 28 № 16",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":73.7,
-"easy":218,
-"hard":459,
-"virt":1120,
-"level":{
-"easy":4,
-"hard":8,
-"virt":11
-},
-"pianista":false
-},
-{
-"id":"ch_pr18",
-"title":"Прелюдия фа минор, op. 28 № 18",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":50.0,
-"easy":91,
-"hard":192,
-"virt":492,
-"level":{
-"easy":3,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"ch_pr19",
-"title":"Прелюдия ми-бемоль мажор, op. 28 № 19",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":81.4,
-"easy":126,
-"hard":311,
-"virt":1229,
-"level":{
-"easy":3,
-"hard":6,
-"virt":11
-},
-"pianista":false
-},
-{
-"id":"ch_pr20",
-"title":"Прелюдия до минор, op. 28 № 20",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":79.3,
-"easy":61,
-"hard":110,
-"virt":163,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"ch_pr22",
-"title":"Прелюдия соль минор, op. 28 № 22",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":54.8,
-"easy":69,
-"hard":209,
-"virt":550,
-"level":{
-"easy":2,
-"hard":7,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"ch_pr23",
-"title":"Прелюдия фа мажор, op. 28 № 23",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":56.9,
-"easy":177,
-"hard":263,
-"virt":544,
-"level":{
-"easy":4,
-"hard":6,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"ch_pr24",
-"title":"Прелюдия ре минор, op. 28 № 24",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":119.9,
-"easy":188,
-"hard":589,
-"virt":1444,
-"level":{
-"easy":3,
-"hard":8,
-"virt":11
-},
-"pianista":false
-},
-{
-"id":"ch_pr45",
-"title":"Прелюдия до-диез минор, op. 45",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":203.0,
-"easy":179,
-"hard":860,
-"virt":1173,
-"level":{
-"easy":1,
-"hard":7,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"ch_et101",
-"title":"Этюд до мажор, op. 10 № 1",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":112.7,
-"easy":159,
-"hard":427,
-"virt":1337,
-"level":{
-"easy":2,
-"hard":7,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"ch_et102",
-"title":"Этюд ля минор, op. 10 № 2",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":86.7,
-"easy":286,
-"hard":658,
-"virt":1146,
-"level":{
-"easy":4,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"ch_et105",
-"title":"Этюд «На чёрных клавишах», op. 10 № 5",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":95.2,
-"easy":159,
-"hard":364,
-"virt":1471,
-"level":{
-"easy":3,
-"hard":6,
-"virt":11
-},
-"pianista":false
-},
-{
-"id":"ch_et109",
-"title":"Этюд фа минор, op. 10 № 9",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":87.7,
-"easy":123,
-"hard":478,
-"virt":1227,
-"level":{
-"easy":2,
-"hard":8,
-"virt":11
-},
-"pianista":false
-},
-{
-"id":"ch_et1012",
-"title":"Революционный этюд, op. 10 № 12",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":130.2,
-"easy":128,
-"hard":924,
-"virt":1871,
-"level":{
-"easy":1,
-"hard":8,
-"virt":11
-},
-"pianista":true
-},
-{
-"id":"ch_et251",
-"title":"Этюд «Эолова арфа», op. 25 № 1",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":118.7,
-"easy":194,
-"hard":389,
-"virt":2209,
-"level":{
-"easy":3,
-"hard":5,
-"virt":11
-},
-"pianista":false
-},
-{
-"id":"ch_et252",
-"title":"Этюд фа минор, op. 25 № 2",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":84.1,
-"easy":202,
-"hard":465,
-"virt":1202,
-"level":{
-"easy":3,
-"hard":7,
-"virt":11
-},
-"pianista":false
-},
-{
-"id":"ch_maz331",
-"title":"Мазурка соль-диез минор, op. 33 № 1",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":150.0,
-"easy":153,
-"hard":259,
-"virt":403,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"ch_maz61",
-"title":"Мазурка фа-диез минор, op. 6 № 1",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":225.0,
-"easy":284,
-"hard":518,
-"virt":818,
-"level":{
-"easy":2,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"ch_son2fin",
-"title":"Соната № 2, финал",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":87.5,
-"easy":219,
-"hard":466,
-"virt":1805,
-"level":{
-"easy":3,
-"hard":6,
-"virt":11
-},
-"pianista":false
-},
-{
-"id":"ch_nouv1",
-"title":"Новый этюд фа минор",
-"composer":"Фредерик Шопен",
-"country":"Польша",
-"years":"1810–1849",
-"duration":165.8,
-"easy":176,
-"hard":475,
-"virt":822,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"sch_kind1",
-"title":"Детские сцены: О чужих странах и людях",
-"composer":"Роберт Шуман",
-"country":"Германия",
-"years":"1810–1856",
-"duration":41.7,
-"easy":45,
-"hard":134,
-"virt":222,
-"level":{
-"easy":1,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"sch_kind2",
-"title":"Детские сцены: Курьёзная история",
-"composer":"Роберт Шуман",
-"country":"Германия",
-"years":"1810–1856",
-"duration":69.3,
-"easy":92,
-"hard":240,
-"virt":495,
-"level":{
-"easy":2,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"sch_kind6",
-"title":"Детские сцены: Важное событие",
-"composer":"Роберт Шуман",
-"country":"Германия",
-"years":"1810–1856",
-"duration":41.0,
-"easy":63,
-"hard":124,
-"virt":279,
-"level":{
-"easy":3,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"sch_alb1",
-"title":"Альбом для юношества: Мелодия",
-"composer":"Роберт Шуман",
-"country":"Германия",
-"years":"1810–1856",
-"duration":101.0,
-"easy":108,
-"hard":186,
-"virt":303,
-"level":{
-"easy":2,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"sch_alb2",
-"title":"Альбом для юношества: Солдатский марш",
-"composer":"Роберт Шуман",
-"country":"Германия",
-"years":"1810–1856",
-"duration":52.2,
-"easy":48,
-"hard":143,
-"virt":288,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"sch_alb3",
-"title":"Альбом для юношества: Песенка",
-"composer":"Роберт Шуман",
-"country":"Германия",
-"years":"1810–1856",
-"duration":100.0,
-"easy":118,
-"hard":189,
-"virt":276,
-"level":{
-"easy":2,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"sch_alb4",
-"title":"Альбом для юношества: Хорал",
-"composer":"Роберт Шуман",
-"country":"Германия",
-"years":"1810–1856",
-"duration":98.7,
-"easy":64,
-"hard":119,
-"virt":185,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"sch_alb5",
-"title":"Альбом для юношества: Пьеска",
-"composer":"Роберт Шуман",
-"country":"Германия",
-"years":"1810–1856",
-"duration":90.6,
-"easy":90,
-"hard":220,
-"virt":279,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"sch_alb6",
-"title":"Альбом для юношества: Бедная сиротка",
-"composer":"Роберт Шуман",
-"country":"Германия",
-"years":"1810–1856",
-"duration":103.8,
-"easy":126,
-"hard":209,
-"virt":327,
-"level":{
-"easy":2,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"sch_alb7",
-"title":"Альбом для юношества: Охотничья песенка",
-"composer":"Роберт Шуман",
-"country":"Германия",
-"years":"1810–1856",
-"duration":76.8,
-"easy":108,
-"hard":297,
-"virt":562,
-"level":{
-"easy":2,
-"hard":7,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"sch_alb9",
-"title":"Альбом для юношества: Народная песенка",
-"composer":"Роберт Шуман",
-"country":"Германия",
-"years":"1810–1856",
-"duration":87.1,
-"easy":68,
-"hard":142,
-"virt":271,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"sch_alb10",
-"title":"Альбом для юношества: Весёлый крестьянин",
-"composer":"Роберт Шуман",
-"country":"Германия",
-"years":"1810–1856",
-"duration":53.0,
-"easy":71,
-"hard":178,
-"virt":328,
-"level":{
-"easy":2,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"sch_alb11",
-"title":"Альбом для юношества: Сицилийская песенка",
-"composer":"Роберт Шуман",
-"country":"Германия",
-"years":"1810–1856",
-"duration":127.6,
-"easy":146,
-"hard":367,
-"virt":754,
-"level":{
-"easy":2,
-"hard":6,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"sch_alb12",
-"title":"Альбом для юношества: Дед Мороз",
-"composer":"Роберт Шуман",
-"country":"Германия",
-"years":"1810–1856",
-"duration":111.7,
-"easy":171,
-"hard":476,
-"virt":1329,
-"level":{
-"easy":3,
-"hard":7,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"sch_alb13",
-"title":"Альбом для юношества: Май, милый май",
-"composer":"Роберт Шуман",
-"country":"Германия",
-"years":"1810–1856",
-"duration":129.9,
-"easy":128,
-"hard":462,
-"virt":742,
-"level":{
-"easy":2,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"sch_alb14",
-"title":"Альбом для юношества: Маленький этюд",
-"composer":"Роберт Шуман",
-"country":"Германия",
-"years":"1810–1856",
-"duration":112.1,
-"easy":112,
-"hard":384,
-"virt":570,
-"level":{
-"easy":1,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"sch_alb16",
-"title":"Альбом для юношества: Первая утрата",
-"composer":"Роберт Шуман",
-"country":"Германия",
-"years":"1810–1856",
-"duration":83.6,
-"easy":82,
-"hard":189,
-"virt":296,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"sch_alb18",
-"title":"Альбом для юношества: Песня жнецов",
-"composer":"Роберт Шуман",
-"country":"Германия",
-"years":"1810–1856",
-"duration":64.8,
-"easy":66,
-"hard":208,
-"virt":436,
-"level":{
-"easy":1,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"sch_alb36",
-"title":"Альбом для юношества: Песня итальянских моряков",
-"composer":"Роберт Шуман",
-"country":"Германия",
-"years":"1810–1856",
-"duration":87.7,
-"easy":238,
-"hard":376,
-"virt":831,
-"level":{
-"easy":4,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"sch_romance",
-"title":"Романс фа-диез мажор, op. 28 № 2",
-"composer":"Роберт Шуман",
-"country":"Германия",
-"years":"1810–1856",
-"duration":127.4,
-"easy":168,
-"hard":416,
-"virt":725,
-"level":{
-"easy":3,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"sb_impr2",
-"title":"Экспромт ми-бемоль мажор, op. 90 № 2",
-"composer":"Франц Шуберт",
-"country":"Австрия",
-"years":"1797–1828",
-"duration":324.2,
-"easy":960,
-"hard":1626,
-"virt":2950,
-"level":{
-"easy":4,
-"hard":8,
-"virt":10
-},
-"pianista":true
-},
-{
-"id":"sb_impr3",
-"title":"Экспромт соль-бемоль мажор, op. 90 № 3",
-"composer":"Франц Шуберт",
-"country":"Австрия",
-"years":"1797–1828",
-"duration":359.4,
-"easy":387,
-"hard":1402,
-"virt":2561,
-"level":{
-"easy":1,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"sb_impr1",
-"title":"Экспромт до минор, op. 90 № 1",
-"composer":"Франц Шуберт",
-"country":"Австрия",
-"years":"1797–1828",
-"duration":573.2,
-"easy":710,
-"hard":2421,
-"virt":4320,
-"level":{
-"easy":3,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"sb_impr4",
-"title":"Экспромт ля-бемоль мажор, op. 90 № 4",
-"composer":"Франц Шуберт",
-"country":"Австрия",
-"years":"1797–1828",
-"duration":460.4,
-"easy":707,
-"hard":1833,
-"virt":4536,
-"level":{
-"easy":3,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"sb_hung",
-"title":"Венгерская мелодия, D. 817",
-"composer":"Франц Шуберт",
-"country":"Австрия",
-"years":"1797–1828",
-"duration":167.6,
-"easy":290,
-"hard":558,
-"virt":1254,
-"level":{
-"easy":3,
-"hard":6,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"sb_march1",
-"title":"Военный марш № 1",
-"composer":"Франц Шуберт",
-"country":"Австрия",
-"years":"1797–1828",
-"duration":277.0,
-"easy":346,
-"hard":1135,
-"virt":3395,
-"level":{
-"easy":2,
-"hard":8,
-"virt":10
-},
-"pianista":true
-},
-{
-"id":"sb_erlkonig",
-"title":"Лесной царь",
-"composer":"Франц Шуберт",
-"country":"Австрия",
-"years":"1797–1828",
-"duration":244.0,
-"easy":375,
-"hard":867,
-"virt":4622,
-"level":{
-"easy":3,
-"hard":6,
-"virt":11
-},
-"pianista":true
-},
-{
-"id":"br_int1182",
-"title":"Интермеццо ля мажор, op. 118 № 2",
-"composer":"Иоганнес Брамс",
-"country":"Германия",
-"years":"1833–1897",
-"duration":284.0,
-"easy":456,
-"hard":934,
-"virt":1432,
-"level":{
-"easy":4,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"br_waltz10",
-"title":"Вальс № 10, op. 39",
-"composer":"Иоганнес Брамс",
-"country":"Германия",
-"years":"1833–1897",
-"duration":40.6,
-"easy":101,
-"hard":147,
-"virt":374,
-"level":{
-"easy":3,
-"hard":6,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"li_cons1",
-"title":"Утешение № 1",
-"composer":"Ференц Лист",
-"country":"Венгрия",
-"years":"1811–1886",
-"duration":104.0,
-"easy":92,
-"hard":147,
-"virt":208,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"li_cons4",
-"title":"Утешение № 4",
-"composer":"Ференц Лист",
-"country":"Венгрия",
-"years":"1811–1886",
-"duration":143.0,
-"easy":120,
-"hard":249,
-"virt":375,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"tch_jan",
-"title":"Времена года: Январь. У камелька",
-"composer":"Пётр Чайковский",
-"country":"Россия",
-"years":"1840–1893",
-"duration":262.5,
-"easy":429,
-"hard":895,
-"virt":1303,
-"level":{
-"easy":4,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"tch_feb",
-"title":"Времена года: Февраль. Масленица",
-"composer":"Пётр Чайковский",
-"country":"Россия",
-"years":"1840–1893",
-"duration":286.2,
-"easy":516,
-"hard":1018,
-"virt":1598,
-"level":{
-"easy":4,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"tch_aug",
-"title":"Времена года: Август. Жатва",
-"composer":"Пётр Чайковский",
-"country":"Россия",
-"years":"1840–1893",
-"duration":335.8,
-"easy":364,
-"hard":1205,
-"virt":2035,
-"level":{
-"easy":1,
-"hard":7,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"tch_prayer",
-"title":"Утренняя молитва",
-"composer":"Пётр Чайковский",
-"country":"Россия",
-"years":"1840–1893",
-"duration":74.7,
-"easy":68,
-"hard":140,
-"virt":202,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"tch_napol",
-"title":"Неаполитанский танец из «Лебединого озера»",
-"composer":"Пётр Чайковский",
-"country":"Россия",
-"years":"1840–1893",
-"duration":94.2,
-"easy":187,
-"hard":408,
-"virt":733,
-"level":{
-"easy":4,
-"hard":8,
-"virt":10
-},
-"pianista":true
-},
-{
-"id":"ra_23_1",
-"title":"Прелюдия фа-диез минор, op. 23 № 1",
-"composer":"Сергей Рахманинов",
-"country":"Россия",
-"years":"1873–1943",
-"duration":183.7,
-"easy":109,
-"hard":563,
-"virt":1080,
-"level":{
-"easy":1,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"ra_23_2",
-"title":"Прелюдия си-бемоль мажор, op. 23 № 2",
-"composer":"Сергей Рахманинов",
-"country":"Россия",
-"years":"1873–1943",
-"duration":189.7,
-"easy":317,
-"hard":911,
-"virt":2633,
-"level":{
-"easy":4,
-"hard":8,
-"virt":11
-},
-"pianista":false
-},
-{
-"id":"ra_23_4",
-"title":"Прелюдия ре мажор, op. 23 № 4",
-"composer":"Сергей Рахманинов",
-"country":"Россия",
-"years":"1873–1943",
-"duration":282.2,
-"easy":357,
-"hard":899,
-"virt":1184,
-"level":{
-"easy":3,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"ra_23_5",
-"title":"Прелюдия соль минор, op. 23 № 5",
-"composer":"Сергей Рахманинов",
-"country":"Россия",
-"years":"1873–1943",
-"duration":232.2,
-"easy":339,
-"hard":1048,
-"virt":2583,
-"level":{
-"easy":3,
-"hard":8,
-"virt":11
-},
-"pianista":true
-},
-{
-"id":"ra_23_6",
-"title":"Прелюдия ми-бемоль мажор, op. 23 № 6",
-"composer":"Сергей Рахманинов",
-"country":"Россия",
-"years":"1873–1943",
-"duration":153.4,
-"easy":250,
-"hard":650,
-"virt":1087,
-"level":{
-"easy":3,
-"hard":8,
-"virt":9
-},
-"pianista":true
-},
-{
-"id":"ra_23_10",
-"title":"Прелюдия соль-бемоль мажор, op. 23 № 10",
-"composer":"Сергей Рахманинов",
-"country":"Россия",
-"years":"1873–1943",
-"duration":228.2,
-"easy":278,
-"hard":574,
-"virt":819,
-"level":{
-"easy":3,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"scr_11",
-"title":"Прелюдия, op. 11",
-"composer":"Александр Скрябин",
-"country":"Россия",
-"years":"1872–1915",
-"duration":47.2,
-"easy":81,
-"hard":181,
-"virt":452,
-"level":{
-"easy":2,
-"hard":7,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"scr_59",
-"title":"Прелюдия, op. 59 № 2",
-"composer":"Александр Скрябин",
-"country":"Россия",
-"years":"1872–1915",
-"duration":92.9,
-"easy":189,
-"hard":389,
-"virt":683,
-"level":{
-"easy":4,
-"hard":7,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"scr_16_1",
-"title":"Прелюдия, op. 16 № 1",
-"composer":"Александр Скрябин",
-"country":"Россия",
-"years":"1872–1915",
-"duration":190.6,
-"easy":165,
-"hard":335,
-"virt":523,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"scr_16_2",
-"title":"Прелюдия, op. 16 № 2",
-"composer":"Александр Скрябин",
-"country":"Россия",
-"years":"1872–1915",
-"duration":62.0,
-"easy":51,
-"hard":169,
-"virt":373,
-"level":{
-"easy":1,
-"hard":5,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"scr_16_3",
-"title":"Прелюдия, op. 16 № 3",
-"composer":"Александр Скрябин",
-"country":"Россия",
-"years":"1872–1915",
-"duration":136.4,
-"easy":193,
-"hard":266,
-"virt":443,
-"level":{
-"easy":4,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"scr_16_4",
-"title":"Прелюдия, op. 16 № 4",
-"composer":"Александр Скрябин",
-"country":"Россия",
-"years":"1872–1915",
-"duration":54.1,
-"easy":52,
-"hard":84,
-"virt":109,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"gr_ase",
-"title":"Смерть Озе",
-"composer":"Эдвард Григ",
-"country":"Норвегия",
-"years":"1843–1907",
-"duration":221.0,
-"easy":157,
-"hard":283,
-"virt":562,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"gr_dwarfs",
-"title":"Шествие гномов",
-"composer":"Эдвард Григ",
-"country":"Норвегия",
-"years":"1843–1907",
-"duration":198.2,
-"easy":458,
-"hard":967,
-"virt":1897,
-"level":{
-"easy":4,
-"hard":8,
-"virt":10
-},
-"pianista":true
-},
-{
-"id":"gr_wedding",
-"title":"Свадебный день в Трольхаугене",
-"composer":"Эдвард Григ",
-"country":"Норвегия",
-"years":"1843–1907",
-"duration":370.8,
-"easy":464,
-"hard":1455,
-"virt":3397,
-"level":{
-"easy":3,
-"hard":7,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"gr_album",
-"title":"Листок из альбома ми минор",
-"composer":"Эдвард Григ",
-"country":"Норвегия",
-"years":"1843–1907",
-"duration":74.2,
-"easy":111,
-"hard":299,
-"virt":592,
-"level":{
-"easy":2,
-"hard":7,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"gr_lualat",
-"title":"Песня горца",
-"composer":"Эдвард Григ",
-"country":"Норвегия",
-"years":"1843–1907",
-"duration":155.0,
-"easy":137,
-"hard":351,
-"virt":519,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"deb_arab2",
-"title":"Арабеска № 2",
-"composer":"Клод Дебюсси",
-"country":"Франция",
-"years":"1862–1918",
-"duration":223.2,
-"easy":253,
-"hard":881,
-"virt":1548,
-"level":{
-"easy":2,
-"hard":7,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"deb_prel4",
-"title":"Звуки и запахи реют в вечернем воздухе",
-"composer":"Клод Дебюсси",
-"country":"Франция",
-"years":"1862–1918",
-"duration":135.0,
-"easy":163,
-"hard":444,
-"virt":826,
-"level":{
-"easy":1,
-"hard":7,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"gymno2",
-"title":"Гимнопедия № 2",
-"composer":"Эрик Сати",
-"country":"Франция",
-"years":"1866–1925",
-"duration":200.0,
-"easy":124,
-"hard":208,
-"virt":319,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"gymno3",
-"title":"Гимнопедия № 3",
-"composer":"Эрик Сати",
-"country":"Франция",
-"years":"1866–1925",
-"duration":185.0,
-"easy":105,
-"hard":170,
-"virt":298,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"gnossienne2",
-"title":"Гносьенна № 2",
-"composer":"Эрик Сати",
-"country":"Франция",
-"years":"1866–1925",
-"duration":204.3,
-"easy":192,
-"hard":252,
-"virt":354,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"gnossienne3",
-"title":"Гносьенна № 3",
-"composer":"Эрик Сати",
-"country":"Франция",
-"years":"1866–1925",
-"duration":328.8,
-"easy":276,
-"hard":378,
-"virt":553,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"sat_danse",
-"title":"Тощий танец",
-"composer":"Эрик Сати",
-"country":"Франция",
-"years":"1866–1925",
-"duration":81.5,
-"easy":121,
-"hard":298,
-"virt":620,
-"level":{
-"easy":3,
-"hard":7,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"sat_tyrol",
-"title":"Турецкая тирольская",
-"composer":"Эрик Сати",
-"country":"Франция",
-"years":"1866–1925",
-"duration":96.5,
-"easy":69,
-"hard":311,
-"virt":559,
-"level":{
-"easy":1,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"bu_candeur",
-"title":"Искренность",
-"composer":"Фридрих Бургмюллер",
-"country":"Германия",
-"years":"1806–1874",
-"duration":41.3,
-"easy":114,
-"hard":164,
-"virt":227,
-"level":{
-"easy":4,
-"hard":7,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"bu_pastorale",
-"title":"Пастораль",
-"composer":"Фридрих Бургмюллер",
-"country":"Германия",
-"years":"1806–1874",
-"duration":56.0,
-"easy":74,
-"hard":178,
-"virt":321,
-"level":{
-"easy":2,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"bu_reunion",
-"title":"Маленькое собрание",
-"composer":"Фридрих Бургмюллер",
-"country":"Германия",
-"years":"1806–1874",
-"duration":52.0,
-"easy":83,
-"hard":210,
-"virt":386,
-"level":{
-"easy":2,
-"hard":7,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"bu_chasse",
-"title":"Охота",
-"composer":"Фридрих Бургмюллер",
-"country":"Германия",
-"years":"1806–1874",
-"duration":55.5,
-"easy":84,
-"hard":203,
-"virt":515,
-"level":{
-"easy":3,
-"hard":6,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"bu_fleur",
-"title":"Нежный цветок",
-"composer":"Фридрих Бургмюллер",
-"country":"Германия",
-"years":"1806–1874",
-"duration":42.5,
-"easy":112,
-"hard":176,
-"virt":269,
-"level":{
-"easy":3,
-"hard":7,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"bu_adieu",
-"title":"Прощание",
-"composer":"Фридрих Бургмюллер",
-"country":"Германия",
-"years":"1806–1874",
-"duration":58.3,
-"easy":104,
-"hard":209,
-"virt":583,
-"level":{
-"easy":3,
-"hard":6,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"bu_consol",
-"title":"Утешение",
-"composer":"Фридрих Бургмюллер",
-"country":"Германия",
-"years":"1806–1874",
-"duration":46.4,
-"easy":71,
-"hard":173,
-"virt":276,
-"level":{
-"easy":3,
-"hard":7,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"bu_styrienne",
-"title":"Штирийский танец",
-"composer":"Фридрих Бургмюллер",
-"country":"Германия",
-"years":"1806–1874",
-"duration":42.0,
-"easy":78,
-"hard":153,
-"virt":314,
-"level":{
-"easy":3,
-"hard":6,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"bu_ballade",
-"title":"Баллада",
-"composer":"Фридрих Бургмюллер",
-"country":"Германия",
-"years":"1806–1874",
-"duration":87.8,
-"easy":91,
-"hard":306,
-"virt":664,
-"level":{
-"easy":1,
-"hard":6,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"jo_elite",
-"title":"Элитные синкопы",
-"composer":"Скотт Джоплин",
-"country":"США",
-"years":"1868–1917",
-"duration":300.5,
-"easy":346,
-"hard":1205,
-"virt":1982,
-"level":{
-"easy":2,
-"hard":7,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"jo_something",
-"title":"Что-то происходит",
-"composer":"Скотт Джоплин",
-"country":"США",
-"years":"1868–1917",
-"duration":179.0,
-"easy":184,
-"hard":635,
-"virt":1145,
-"level":{
-"easy":2,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"jo_wallst",
-"title":"Регтайм Уолл-стрит",
-"composer":"Скотт Джоплин",
-"country":"США",
-"years":"1868–1917",
-"duration":148.5,
-"easy":161,
-"hard":606,
-"virt":1093,
-"level":{
-"easy":1,
-"hard":7,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"jo_pineapple",
-"title":"Ананасовый регтайм",
-"composer":"Скотт Джоплин",
-"country":"США",
-"years":"1868–1917",
-"duration":182.3,
-"easy":387,
-"hard":661,
-"virt":2080,
-"level":{
-"easy":4,
-"hard":6,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"jo_search",
-"title":"Регтайм прожектора",
-"composer":"Скотт Джоплин",
-"country":"США",
-"years":"1868–1917",
-"duration":273.6,
-"easy":292,
-"hard":1209,
-"virt":2188,
-"level":{
-"easy":1,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"jo_peach",
-"title":"Регтайм Персик",
-"composer":"Скотт Джоплин",
-"country":"США",
-"years":"1868–1917",
-"duration":138.1,
-"easy":253,
-"hard":600,
-"virt":1152,
-"level":{
-"easy":4,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"jo_easy",
-"title":"Лёгкие победители",
-"composer":"Скотт Джоплин",
-"country":"США",
-"years":"1868–1917",
-"duration":308.5,
-"easy":324,
-"hard":1195,
-"virt":2234,
-"level":{
-"easy":1,
-"hard":7,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"jo_bethena",
-"title":"Бетина, вальс",
-"composer":"Скотт Джоплин",
-"country":"США",
-"years":"1868–1917",
-"duration":267.8,
-"easy":441,
-"hard":1140,
-"virt":2168,
-"level":{
-"easy":3,
-"hard":7,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"jo_sunflower",
-"title":"Подсолнух",
-"composer":"Скотт Джоплин",
-"country":"США",
-"years":"1868–1917",
-"duration":257.9,
-"easy":418,
-"hard":1129,
-"virt":2254,
-"level":{
-"easy":2,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"jo_sugar",
-"title":"Сахарный тростник",
-"composer":"Скотт Джоплин",
-"country":"США",
-"years":"1868–1917",
-"duration":177.8,
-"easy":285,
-"hard":648,
-"virt":2112,
-"level":{
-"easy":3,
-"hard":6,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"jo_solace",
-"title":"Утешение",
-"composer":"Скотт Джоплин",
-"country":"США",
-"years":"1868–1917",
-"duration":251.2,
-"easy":451,
-"hard":1057,
-"virt":1979,
-"level":{
-"easy":2,
-"hard":7,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"jo_eugenia",
-"title":"Евгения",
-"composer":"Скотт Джоплин",
-"country":"США",
-"years":"1868–1917",
-"duration":186.3,
-"easy":196,
-"hard":823,
-"virt":1516,
-"level":{
-"easy":1,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"sw_folk2",
-"title":"Шведский народный танец № 2",
-"composer":"Народная песня",
-"country":"Швеция",
-"years":"",
-"duration":62.6,
-"easy":94,
-"hard":191,
-"virt":334,
-"level":{
-"easy":3,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"sw_folk33",
-"title":"Шведский народный танец № 33",
-"composer":"Народная песня",
-"country":"Швеция",
-"years":"",
-"duration":86.0,
-"easy":173,
-"hard":282,
-"virt":545,
-"level":{
-"easy":4,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"sw_folk215",
-"title":"Шведский народный танец (часть II, № 15)",
-"composer":"Народная песня",
-"country":"Швеция",
-"years":"",
-"duration":77.0,
-"easy":112,
-"hard":188,
-"virt":368,
-"level":{
-"easy":3,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"sw_folk312",
-"title":"Шведский народный танец (часть III, № 12)",
-"composer":"Народная песня",
-"country":"Швеция",
-"years":"",
-"duration":69.8,
-"easy":101,
-"hard":184,
-"virt":326,
-"level":{
-"easy":3,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"ha_gavotte",
-"title":"Гавот",
-"composer":"Георг Фридрих Гендель",
-"country":"Германия",
-"years":"1685–1759",
-"duration":57.2,
-"easy":62,
-"hard":164,
-"virt":230,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"ha_menuet",
-"title":"Менуэт",
-"composer":"Георг Фридрих Гендель",
-"country":"Германия",
-"years":"1685–1759",
-"duration":65.0,
-"easy":88,
-"hard":168,
-"virt":246,
-"level":{
-"easy":2,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"ha_air",
-"title":"Ария",
-"composer":"Георг Фридрих Гендель",
-"country":"Германия",
-"years":"1685–1759",
-"duration":86.1,
-"easy":127,
-"hard":307,
-"virt":514,
-"level":{
-"easy":2,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"ha_allemande",
-"title":"Аллеманда",
-"composer":"Георг Фридрих Гендель",
-"country":"Германия",
-"years":"1685–1759",
-"duration":64.8,
-"easy":105,
-"hard":198,
-"virt":390,
-"level":{
-"easy":2,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"ha_toccata",
-"title":"Токката",
-"composer":"Георг Фридрих Гендель",
-"country":"Германия",
-"years":"1685–1759",
-"duration":59.8,
-"easy":124,
-"hard":215,
-"virt":363,
-"level":{
-"easy":4,
-"hard":7,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"ha_sonatina",
-"title":"Сонатина",
-"composer":"Георг Фридрих Гендель",
-"country":"Германия",
-"years":"1685–1759",
-"duration":159.6,
-"easy":264,
-"hard":633,
-"virt":1085,
-"level":{
-"easy":4,
-"hard":8,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"ha_fireworks",
-"title":"Музыка фейерверка: Ликование",
-"composer":"Георг Фридрих Гендель",
-"country":"Германия",
-"years":"1685–1759",
-"duration":52.7,
-"easy":59,
-"hard":215,
-"virt":467,
-"level":{
-"easy":1,
-"hard":8,
-"virt":10
-},
-"pianista":true
-},
-{
-"id":"sc_c",
-"title":"Соната до мажор",
-"composer":"Доменико Скарлатти",
-"country":"Италия",
-"years":"1685–1757",
-"duration":143.0,
-"easy":120,
-"hard":609,
-"virt":794,
-"level":{
-"easy":1,
-"hard":7,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"sc_k11",
-"title":"Соната до минор, K. 11",
-"composer":"Доменико Скарлатти",
-"country":"Италия",
-"years":"1685–1757",
-"duration":62.5,
-"easy":146,
-"hard":268,
-"virt":537,
-"level":{
-"easy":4,
-"hard":7,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"sc_k491",
-"title":"Соната ре мажор, K. 491",
-"composer":"Доменико Скарлатти",
-"country":"Италия",
-"years":"1685–1757",
-"duration":150.0,
-"easy":250,
-"hard":689,
-"virt":1251,
-"level":{
-"easy":3,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"sc_k455",
-"title":"Соната соль мажор, K. 455",
-"composer":"Доменико Скарлатти",
-"country":"Италия",
-"years":"1685–1757",
-"duration":113.0,
-"easy":218,
-"hard":449,
-"virt":1262,
-"level":{
-"easy":4,
-"hard":6,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"ra_sauvages",
-"title":"Дикари",
-"composer":"Жан-Филипп Рамо",
-"country":"Франция",
-"years":"1683–1764",
-"duration":165.0,
-"easy":182,
-"hard":529,
-"virt":786,
-"level":{
-"easy":1,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"ra_plaintes",
-"title":"Нежные жалобы",
-"composer":"Жан-Филипп Рамо",
-"country":"Франция",
-"years":"1683–1764",
-"duration":185.0,
-"easy":216,
-"hard":445,
-"virt":658,
-"level":{
-"easy":2,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"ra_tambourin",
-"title":"Тамбурин",
-"composer":"Жан-Филипп Рамо",
-"country":"Франция",
-"years":"1683–1764",
-"duration":191.0,
-"easy":313,
-"hard":405,
-"virt":494,
-"level":{
-"easy":4,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"hy_27_1",
-"title":"Соната соль мажор, Hob. XVI:27, часть I",
-"composer":"Йозеф Гайдн",
-"country":"Австрия",
-"years":"1732–1809",
-"duration":147.8,
-"easy":315,
-"hard":680,
-"virt":1472,
-"level":{
-"easy":4,
-"hard":7,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"hy_27_2",
-"title":"Соната соль мажор, Hob. XVI:27, Менуэт",
-"composer":"Йозеф Гайдн",
-"country":"Австрия",
-"years":"1732–1809",
-"duration":134.1,
-"easy":212,
-"hard":433,
-"virt":647,
-"level":{
-"easy":3,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"hy_27_3",
-"title":"Соната соль мажор, Hob. XVI:27, Престо",
-"composer":"Йозеф Гайдн",
-"country":"Австрия",
-"years":"1732–1809",
-"duration":156.8,
-"easy":278,
-"hard":697,
-"virt":1209,
-"level":{
-"easy":4,
-"hard":7,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"hy_28_1",
-"title":"Соната ми-бемоль мажор, Hob. XVI:28, часть I",
-"composer":"Йозеф Гайдн",
-"country":"Австрия",
-"years":"1732–1809",
-"duration":239.4,
-"easy":367,
-"hard":1021,
-"virt":1677,
-"level":{
-"easy":3,
-"hard":7,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"hy_28_3",
-"title":"Соната ми-бемоль мажор, Hob. XVI:28, Престо",
-"composer":"Йозеф Гайдн",
-"country":"Австрия",
-"years":"1732–1809",
-"duration":152.2,
-"easy":215,
-"hard":689,
-"virt":1116,
-"level":{
-"easy":2,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"cl_36_1_1",
-"title":"Сонатина до мажор, op. 36 № 1, часть I",
-"composer":"Муцио Клементи",
-"country":"Италия",
-"years":"1752–1832",
-"duration":63.1,
-"easy":141,
-"hard":235,
-"virt":333,
-"level":{
-"easy":3,
-"hard":7,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"cl_36_1_2",
-"title":"Сонатина до мажор, op. 36 № 1, часть II",
-"composer":"Муцио Клементи",
-"country":"Италия",
-"years":"1752–1832",
-"duration":55.9,
-"easy":74,
-"hard":211,
-"virt":332,
-"level":{
-"easy":1,
-"hard":7,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"cl_36_1_3",
-"title":"Сонатина до мажор, op. 36 № 1, часть III",
-"composer":"Муцио Клементи",
-"country":"Италия",
-"years":"1752–1832",
-"duration":83.4,
-"easy":167,
-"hard":267,
-"virt":471,
-"level":{
-"easy":4,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"cl_ahvous",
-"title":"«Ах, скажу я вам, мама»",
-"composer":"Муцио Клементи",
-"country":"Италия",
-"years":"1752–1832",
-"duration":57.4,
-"easy":76,
-"hard":153,
-"virt":210,
-"level":{
-"easy":2,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"cl_tamb",
-"title":"Тамбурин (по Рамо)",
-"composer":"Муцио Клементи",
-"country":"Италия",
-"years":"1752–1832",
-"duration":64.5,
-"easy":124,
-"hard":287,
-"virt":558,
-"level":{
-"easy":4,
-"hard":7,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"du_46_1",
-"title":"Лёгкая соната № 1",
-"composer":"Ян Ладислав Дусик",
-"country":"Чехия",
-"years":"1760–1812",
-"duration":130.5,
-"easy":215,
-"hard":576,
-"virt":1186,
-"level":{
-"easy":3,
-"hard":7,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"du_46_2",
-"title":"Лёгкая соната № 2",
-"composer":"Ян Ладислав Дусик",
-"country":"Чехия",
-"years":"1760–1812",
-"duration":98.0,
-"easy":161,
-"hard":359,
-"virt":676,
-"level":{
-"easy":3,
-"hard":7,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"du_46_4",
-"title":"Лёгкая соната № 4",
-"composer":"Ян Ладислав Дусик",
-"country":"Чехия",
-"years":"1760–1812",
-"duration":57.5,
-"easy":61,
-"hard":230,
-"virt":405,
-"level":{
-"easy":1,
-"hard":7,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"du_46_5",
-"title":"Лёгкая соната № 5",
-"composer":"Ян Ладислав Дусик",
-"country":"Чехия",
-"years":"1760–1812",
-"duration":79.3,
-"easy":140,
-"hard":276,
-"virt":531,
-"level":{
-"easy":3,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"ku_20_1",
-"title":"Сонатина op. 20 № 1, Аллегро",
-"composer":"Фридрих Кулау",
-"country":"Дания",
-"years":"1786–1832",
-"duration":163.5,
-"easy":336,
-"hard":742,
-"virt":1040,
-"level":{
-"easy":4,
-"hard":7,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"ku_20_2",
-"title":"Сонатина op. 20 № 1, Анданте",
-"composer":"Фридрих Кулау",
-"country":"Дания",
-"years":"1786–1832",
-"duration":45.0,
-"easy":71,
-"hard":122,
-"virt":235,
-"level":{
-"easy":4,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"ku_20_3",
-"title":"Сонатина op. 20 № 1, Рондо",
-"composer":"Фридрих Кулау",
-"country":"Дания",
-"years":"1786–1832",
-"duration":161.8,
-"easy":417,
-"hard":844,
-"virt":1641,
-"level":{
-"easy":4,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"cz_840_1",
-"title":"Мелодический этюд № 1, op. 840",
-"composer":"Карл Черни",
-"country":"Австрия",
-"years":"1791–1857",
-"duration":59.6,
-"easy":75,
-"hard":214,
-"virt":439,
-"level":{
-"easy":1,
-"hard":6,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"cz_840_3",
-"title":"Мелодический этюд № 3, op. 840",
-"composer":"Карл Черни",
-"country":"Австрия",
-"years":"1791–1857",
-"duration":60.4,
-"easy":110,
-"hard":195,
-"virt":384,
-"level":{
-"easy":4,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"cz_840_4",
-"title":"Мелодический этюд № 4, op. 840",
-"composer":"Карл Черни",
-"country":"Австрия",
-"years":"1791–1857",
-"duration":73.2,
-"easy":117,
-"hard":229,
-"virt":526,
-"level":{
-"easy":3,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"cz_840_10",
-"title":"Мелодический этюд № 10, op. 840",
-"composer":"Карл Черни",
-"country":"Австрия",
-"years":"1791–1857",
-"duration":68.0,
-"easy":136,
-"hard":313,
-"virt":577,
-"level":{
-"easy":4,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"me_gondola196",
-"title":"Песня без слов «Венецианская гондола», op. 19 № 6",
-"composer":"Феликс Мендельсон",
-"country":"Германия",
-"years":"1809–1847",
-"duration":143.0,
-"easy":166,
-"hard":284,
-"virt":578,
-"level":{
-"easy":2,
-"hard":5,
-"virt":9
-},
-"pianista":true
-},
-{
-"id":"me_gondola306",
-"title":"Песня без слов «Венецианская гондола», op. 30 № 6",
-"composer":"Феликс Мендельсон",
-"country":"Германия",
-"years":"1809–1847",
-"duration":170.5,
-"easy":129,
-"hard":312,
-"virt":575,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"me_851",
-"title":"Песня без слов, op. 85 № 1",
-"composer":"Феликс Мендельсон",
-"country":"Германия",
-"years":"1809–1847",
-"duration":105.0,
-"easy":127,
-"hard":409,
-"virt":733,
-"level":{
-"easy":1,
-"hard":7,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"me_1023",
-"title":"Песня без слов, op. 102 № 3",
-"composer":"Феликс Мендельсон",
-"country":"Германия",
-"years":"1809–1847",
-"duration":105.9,
-"easy":205,
-"hard":442,
-"virt":1063,
-"level":{
-"easy":3,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"me_535",
-"title":"Песня без слов «Народная песня», op. 53 № 5",
-"composer":"Феликс Мендельсон",
-"country":"Германия",
-"years":"1809–1847",
-"duration":160.9,
-"easy":265,
-"hard":718,
-"virt":1369,
-"level":{
-"easy":4,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"me_wedding",
-"title":"Свадебный марш",
-"composer":"Феликс Мендельсон",
-"country":"Германия",
-"years":"1809–1847",
-"duration":350.3,
-"easy":496,
-"hard":1364,
-"virt":2312,
-"level":{
-"easy":3,
-"hard":7,
-"virt":10
-},
-"pianista":true
-},
-{
-"id":"mu_prom",
-"title":"Картинки с выставки: Прогулка",
-"composer":"Модест Мусоргский",
-"country":"Россия",
-"years":"1839–1881",
-"duration":99.8,
-"easy":139,
-"hard":291,
-"virt":436,
-"level":{
-"easy":2,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"mu_gnomus",
-"title":"Картинки с выставки: Гном",
-"composer":"Модест Мусоргский",
-"country":"Россия",
-"years":"1839–1881",
-"duration":97.0,
-"easy":121,
-"hard":424,
-"virt":850,
-"level":{
-"easy":3,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"mu_castle",
-"title":"Картинки с выставки: Старый замок",
-"composer":"Модест Мусоргский",
-"country":"Россия",
-"years":"1839–1881",
-"duration":217.7,
-"easy":250,
-"hard":543,
-"virt":923,
-"level":{
-"easy":2,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"mu_tuileries",
-"title":"Картинки с выставки: Тюильрийский сад",
-"composer":"Модест Мусоргский",
-"country":"Россия",
-"years":"1839–1881",
-"duration":63.2,
-"easy":162,
-"hard":286,
-"virt":501,
-"level":{
-"easy":4,
-"hard":7,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"mu_bydlo",
-"title":"Картинки с выставки: Быдло",
-"composer":"Модест Мусоргский",
-"country":"Россия",
-"years":"1839–1881",
-"duration":158.6,
-"easy":141,
-"hard":316,
-"virt":719,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"mu_chicks",
-"title":"Картинки с выставки: Балет невылупившихся птенцов",
-"composer":"Модест Мусоргский",
-"country":"Россия",
-"years":"1839–1881",
-"duration":81.9,
-"easy":124,
-"hard":344,
-"virt":993,
-"level":{
-"easy":3,
-"hard":8,
-"virt":11
-},
-"pianista":false
-},
-{
-"id":"mu_limoges",
-"title":"Картинки с выставки: Лиможский рынок",
-"composer":"Модест Мусоргский",
-"country":"Россия",
-"years":"1839–1881",
-"duration":89.4,
-"easy":204,
-"hard":408,
-"virt":1602,
-"level":{
-"easy":4,
-"hard":6,
-"virt":11
-},
-"pianista":false
-},
-{
-"id":"mu_baba",
-"title":"Картинки с выставки: Избушка на курьих ножках",
-"composer":"Модест Мусоргский",
-"country":"Россия",
-"years":"1839–1881",
-"duration":242.5,
-"easy":434,
-"hard":945,
-"virt":2565,
-"level":{
-"easy":4,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"mu_gate",
-"title":"Картинки с выставки: Богатырские ворота",
-"composer":"Модест Мусоргский",
-"country":"Россия",
-"years":"1839–1881",
-"duration":321.4,
-"easy":414,
-"hard":1007,
-"virt":1720,
-"level":{
-"easy":4,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"ri_impromptu",
-"title":"Экспромт, op. 11 № 1",
-"composer":"Николай Римский-Корсаков",
-"country":"Россия",
-"years":"1844–1908",
-"duration":191.3,
-"easy":274,
-"hard":677,
-"virt":1143,
-"level":{
-"easy":2,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"ri_scherzino",
-"title":"Скерцино, op. 11 № 3",
-"composer":"Николай Римский-Корсаков",
-"country":"Россия",
-"years":"1844–1908",
-"duration":115.8,
-"easy":111,
-"hard":418,
-"virt":880,
-"level":{
-"easy":1,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"ri_etude",
-"title":"Этюд, op. 11 № 4",
-"composer":"Николай Римский-Корсаков",
-"country":"Россия",
-"years":"1844–1908",
-"duration":176.0,
-"easy":165,
-"hard":491,
-"virt":961,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"ri_fugue",
-"title":"Фуга на тему B-A-C-H",
-"composer":"Николай Римский-Корсаков",
-"country":"Россия",
-"years":"1844–1908",
-"duration":128.4,
-"easy":151,
-"hard":366,
-"virt":611,
-"level":{
-"easy":2,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"al_prel1",
-"title":"Прелюдия, op. 31 № 1",
-"composer":"Шарль-Валантен Алькан",
-"country":"Франция",
-"years":"1813–1888",
-"duration":45.0,
-"easy":60,
-"hard":110,
-"virt":210,
-"level":{
-"easy":2,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"al_toccatina",
-"title":"Токкатина, op. 75",
-"composer":"Шарль-Валантен Алькан",
-"country":"Франция",
-"years":"1813–1888",
-"duration":95.2,
-"easy":186,
-"hard":438,
-"virt":1558,
-"level":{
-"easy":2,
-"hard":7,
-"virt":11
-},
-"pianista":false
-},
-{
-"id":"st_danube",
-"title":"На прекрасном голубом Дунае (тема)",
-"composer":"Иоганн Штраус (сын)",
-"country":"Австрия",
-"years":"1825–1899",
-"duration":44.2,
-"easy":41,
-"hard":101,
-"virt":227,
-"level":{
-"easy":1,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"st_thunder",
-"title":"Гром и молния, полька",
-"composer":"Иоганн Штраус (сын)",
-"country":"Австрия",
-"years":"1825–1899",
-"duration":198.0,
-"easy":320,
-"hard":875,
-"virt":2093,
-"level":{
-"easy":4,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"bi_carmen",
-"title":"Кармен: Увертюра",
-"composer":"Жорж Бизе",
-"country":"Франция",
-"years":"1838–1875",
-"duration":169.8,
-"easy":235,
-"hard":688,
-"virt":1611,
-"level":{
-"easy":3,
-"hard":8,
-"virt":10
-},
-"pianista":true
-},
-{
-"id":"bi_entracte",
-"title":"Антракт",
-"composer":"Жорж Бизе",
-"country":"Франция",
-"years":"1838–1875",
-"duration":183.5,
-"easy":245,
-"hard":406,
-"virt":697,
-"level":{
-"easy":2,
-"hard":5,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"so_washington",
-"title":"Вашингтон пост",
-"composer":"Джон Филип Соуза",
-"country":"США",
-"years":"1854–1932",
-"duration":156.8,
-"easy":257,
-"hard":674,
-"virt":1594,
-"level":{
-"easy":3,
-"hard":8,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"so_stars",
-"title":"Звёзды и полосы навсегда",
-"composer":"Джон Филип Соуза",
-"country":"США",
-"years":"1854–1932",
-"duration":216.8,
-"easy":257,
-"hard":947,
-"virt":2207,
-"level":{
-"easy":2,
-"hard":7,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"so_liberty",
-"title":"Колокол свободы",
-"composer":"Джон Филип Соуза",
-"country":"США",
-"years":"1854–1932",
-"duration":195.7,
-"easy":319,
-"hard":690,
-"virt":2340,
-"level":{
-"easy":3,
-"hard":6,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"so_capitan",
-"title":"Эль Капитан",
-"composer":"Джон Филип Соуза",
-"country":"США",
-"years":"1854–1932",
-"duration":103.2,
-"easy":181,
-"hard":475,
-"virt":1332,
-"level":{
-"easy":4,
-"hard":8,
-"virt":11
-},
-"pianista":false
-},
-{
-"id":"tu_stlouis",
-"title":"Регтайм Сент-Луис",
-"composer":"Том Тёрпин",
-"country":"США",
-"years":"1873–1922",
-"duration":94.7,
-"easy":221,
-"hard":367,
-"virt":998,
-"level":{
-"easy":4,
-"hard":6,
-"virt":10
-},
-"pianista":false
-},
-{
-"id":"tu_harlem",
-"title":"Гарлемский регтайм",
-"composer":"Том Тёрпин",
-"country":"США",
-"years":"1873–1922",
-"duration":196.2,
-"easy":330,
-"hard":689,
-"virt":1266,
-"level":{
-"easy":3,
-"hard":6,
-"virt":9
-},
-"pianista":false
-},
-{
-"id":"vi_spring",
-"title":"Времена года: Весна, часть I",
-"composer":"Антонио Вивальди",
-"country":"Италия",
-"years":"1678–1741",
-"duration":176.4,
-"easy":265,
-"hard":680,
-"virt":2115,
-"level":{
-"easy":3,
-"hard":8,
-"virt":11
-},
-"pianista":true
-},
-{
-"id":"vi_summer",
-"title":"Времена года: Лето, часть III",
-"composer":"Антонио Вивальди",
-"country":"Италия",
-"years":"1678–1741",
-"duration":161.0,
-"easy":335,
-"hard":832,
-"virt":2969,
-"level":{
-"easy":3,
-"hard":8,
-"virt":11
-},
-"pianista":true
-},
-{
-"id":"vi_autumn",
-"title":"Времена года: Осень, часть I",
-"composer":"Антонио Вивальди",
-"country":"Италия",
-"years":"1678–1741",
-"duration":235.0,
-"easy":330,
-"hard":1083,
-"virt":2358,
-"level":{
-"easy":3,
-"hard":8,
-"virt":10
-},
-"pianista":true
-},
-{
-"id":"vi_winter",
-"title":"Времена года: Зима, часть I",
-"composer":"Антонио Вивальди",
-"country":"Италия",
-"years":"1678–1741",
-"duration":113.0,
-"easy":210,
-"hard":477,
-"virt":2332,
-"level":{
-"easy":3,
-"hard":7,
-"virt":11
-},
-"pianista":true
-},
-{
-"id":"ve_brindisi",
-"title":"Застольная из «Травиаты»",
-"composer":"Джузеппе Верди",
-"country":"Италия",
-"years":"1813–1901",
-"duration":293.5,
-"easy":352,
-"hard":719,
-"virt":1711,
-"level":{
-"easy":2,
-"hard":5,
-"virt":9
-},
-"pianista":true
-},
-{
-"id":"pa_caprice24",
-"title":"Каприс № 24",
-"composer":"Никколо Паганини",
-"country":"Италия",
-"years":"1782–1840",
-"duration":137.1,
-"easy":300,
-"hard":707,
-"virt":1573,
-"level":{
-"easy":4,
-"hard":8,
-"virt":10
-},
-"pianista":true
-}
+ {
+  "id": "elise",
+  "title": "К Элизе",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 135.4,
+  "easy": 198,
+  "hard": 490,
+  "virt": 863,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "turca",
+  "title": "Турецкий марш",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 150.7,
+  "easy": 279,
+  "hard": 674,
+  "virt": 1543,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "gymno",
+  "title": "Гимнопедия № 1",
+  "composer": "Эрик Сати",
+  "country": "Франция",
+  "years": "1866–1925",
+  "duration": 127.6,
+  "easy": 73,
+  "hard": 102,
+  "virt": 239,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "nocturne92",
+  "title": "Ноктюрн ми-бемоль мажор, op. 9 № 2",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 207.3,
+  "easy": 249,
+  "hard": 559,
+  "virt": 1147,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": true
+ },
+ {
+  "id": "minutewaltz",
+  "title": "Минутный вальс",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 94.8,
+  "easy": 212,
+  "hard": 506,
+  "virt": 1269,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "fantaisie",
+  "title": "Фантазия-экспромт",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 258.5,
+  "easy": 485,
+  "hard": 1239,
+  "virt": 3002,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "woodensoldiers",
+  "title": "Марш деревянных солдатиков",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "duration": 45.5,
+  "easy": 54,
+  "hard": 146,
+  "virt": 291,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "oldfrench",
+  "title": "Старинная французская песенка",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "duration": 60.3,
+  "easy": 85,
+  "hard": 111,
+  "virt": 185,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "arabesque1",
+  "title": "Арабеска № 1",
+  "composer": "Клод Дебюсси",
+  "country": "Франция",
+  "years": "1862–1918",
+  "duration": 181.2,
+  "easy": 301,
+  "hard": 655,
+  "virt": 1366,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "clairdelune",
+  "title": "Лунный свет",
+  "composer": "Клод Дебюсси",
+  "country": "Франция",
+  "years": "1862–1918",
+  "duration": 327.5,
+  "easy": 320,
+  "hard": 908,
+  "virt": 1212,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": true
+ },
+ {
+  "id": "rumores",
+  "title": "Шум прибоя (Rumores de la caleta)",
+  "composer": "Исаак Альбенис",
+  "country": "Испания",
+  "years": "1860–1909",
+  "duration": 267.0,
+  "easy": 283,
+  "hard": 999,
+  "virt": 1405,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "consolation3",
+  "title": "Утешение № 3",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "duration": 248.0,
+  "easy": 220,
+  "hard": 753,
+  "virt": 1018,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "traumerei",
+  "title": "Грёзы",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 115.7,
+  "easy": 136,
+  "hard": 196,
+  "virt": 298,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "wildrider",
+  "title": "Смелый наездник",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 42.7,
+  "easy": 87,
+  "hard": 149,
+  "virt": 359,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "moment3",
+  "title": "Музыкальный момент № 3",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "duration": 122.0,
+  "easy": 175,
+  "hard": 433,
+  "virt": 918,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": true
+ },
+ {
+  "id": "brahms15",
+  "title": "Вальс ля-бемоль мажор, op. 39 № 15",
+  "composer": "Иоганнес Брамс",
+  "country": "Германия",
+  "years": "1833–1897",
+  "duration": 72.8,
+  "easy": 67,
+  "hard": 283,
+  "virt": 549,
+  "level": {
+   "easy": 1,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "burgarabesque",
+  "title": "Арабеска",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "duration": 31.1,
+  "easy": 54,
+  "hard": 107,
+  "virt": 249,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "fieldnocturne",
+  "title": "Ноктюрн № 5",
+  "composer": "Джон Филд",
+  "country": "Ирландия",
+  "years": "1782–1837",
+  "duration": 262.0,
+  "easy": 242,
+  "hard": 545,
+  "virt": 884,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "rachprelude",
+  "title": "Прелюдия до-диез минор",
+  "composer": "Сергей Рахманинов",
+  "country": "Россия",
+  "years": "1873–1943",
+  "duration": 168.8,
+  "easy": 230,
+  "hard": 580,
+  "virt": 1185,
+  "level": {
+   "easy": 2,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "scriabin21",
+  "title": "Этюд до-диез минор, op. 2 № 1",
+  "composer": "Александр Скрябин",
+  "country": "Россия",
+  "years": "1872–1915",
+  "duration": 140.0,
+  "easy": 136,
+  "hard": 430,
+  "virt": 818,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "mountainking",
+  "title": "В пещере горного короля",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "duration": 150.2,
+  "easy": 350,
+  "hard": 571,
+  "virt": 1283,
+  "level": {
+   "easy": 3,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "gnossienne1",
+  "title": "Гносьенна № 1",
+  "composer": "Эрик Сати",
+  "country": "Франция",
+  "years": "1866–1925",
+  "duration": 201.7,
+  "easy": 263,
+  "hard": 420,
+  "virt": 798,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "entertainer",
+  "title": "Артист эстрады (The Entertainer)",
+  "composer": "Скотт Джоплин",
+  "country": "США",
+  "years": "1868–1917",
+  "duration": 257.9,
+  "easy": 445,
+  "hard": 1154,
+  "virt": 2142,
+  "level": {
+   "easy": 2,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "maple",
+  "title": "Регтайм кленового листа",
+  "composer": "Скотт Джоплин",
+  "country": "США",
+  "years": "1868–1917",
+  "duration": 149.0,
+  "easy": 175,
+  "hard": 650,
+  "virt": 2121,
+  "level": {
+   "easy": 1,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "k545",
+  "title": "Соната до мажор K. 545, часть I",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 137.3,
+  "easy": 365,
+  "hard": 716,
+  "virt": 1271,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": true,
+  "full": {
+   "id": "full_k545",
+   "title": "Соната K. 545 целиком",
+   "n": 3,
+   "duration": 451.0,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 776,
+   "hard": 1867,
+   "virt": 3438
+  }
+ },
+ {
+  "id": "bachc",
+  "title": "Прелюдия до мажор, BWV 846",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 145.0,
+  "easy": 137,
+  "hard": 546,
+  "virt": 547,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "moonlight1",
+  "title": "Лунная соната, часть I",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 281.0,
+  "easy": 367,
+  "hard": 878,
+  "virt": 1063,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": true,
+  "full": {
+   "id": "full_moonlight",
+   "title": "Лунная соната целиком",
+   "n": 3,
+   "duration": 879.4,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 11
+   },
+   "easy": 1297,
+   "hard": 3614,
+   "virt": 7309
+  }
+ },
+ {
+  "id": "sakura",
+  "title": "Сакура",
+  "composer": "Народная песня",
+  "country": "Япония",
+  "years": "",
+  "duration": 64.8,
+  "easy": 87,
+  "hard": 143,
+  "virt": 143,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "bach_anh114",
+  "title": "Менуэт соль мажор, BWV Анх. 114",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 46.1,
+  "easy": 95,
+  "hard": 133,
+  "virt": 202,
+  "level": {
+   "easy": 3,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": true
+ },
+ {
+  "id": "bach_anh115",
+  "title": "Менуэт соль минор, BWV Анх. 115",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 46.1,
+  "easy": 88,
+  "hard": 126,
+  "virt": 197,
+  "level": {
+   "easy": 3,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "bach_anh116",
+  "title": "Менуэт соль мажор, BWV Анх. 116",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 62.6,
+  "easy": 78,
+  "hard": 239,
+  "virt": 310,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "bach_anh113",
+  "title": "Менуэт фа мажор, BWV Анх. 113",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 53.0,
+  "easy": 53,
+  "hard": 213,
+  "virt": 259,
+  "level": {
+   "easy": 1,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "bach_anh118",
+  "title": "Менуэт си-бемоль мажор, BWV Анх. 118",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 83.0,
+  "easy": 86,
+  "hard": 181,
+  "virt": 225,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "bach_anh120",
+  "title": "Менуэт ля минор, BWV Анх. 120",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 68.8,
+  "easy": 78,
+  "hard": 131,
+  "virt": 165,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "bach_pol119",
+  "title": "Полонез соль минор, BWV Анх. 119",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 53.0,
+  "easy": 59,
+  "hard": 116,
+  "virt": 148,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "bach_march127",
+  "title": "Марш ми-бемоль мажор, BWV Анх. 127",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 75.6,
+  "easy": 103,
+  "hard": 232,
+  "virt": 349,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "bach_inv1",
+  "title": "Инвенция № 1 до мажор",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 71.0,
+  "easy": 157,
+  "hard": 244,
+  "virt": 455,
+  "level": {
+   "easy": 4,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "bach_inv2",
+  "title": "Инвенция № 2 до минор",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 106.2,
+  "easy": 102,
+  "hard": 388,
+  "virt": 632,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "bach_inv3",
+  "title": "Инвенция № 3 ре мажор",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 71.8,
+  "easy": 159,
+  "hard": 298,
+  "virt": 495,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "bach_inv4",
+  "title": "Инвенция № 4 ре минор",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 57.0,
+  "easy": 170,
+  "hard": 241,
+  "virt": 443,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "bach_inv5",
+  "title": "Инвенция № 5 ми-бемоль мажор",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 78.1,
+  "easy": 108,
+  "hard": 332,
+  "virt": 734,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "bach_inv6",
+  "title": "Инвенция № 6 ми мажор",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 144.5,
+  "easy": 200,
+  "hard": 445,
+  "virt": 547,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "bach_inv7",
+  "title": "Инвенция № 7 ми минор",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 66.3,
+  "easy": 154,
+  "hard": 278,
+  "virt": 473,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "bach_inv8",
+  "title": "Инвенция № 8 фа мажор",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 71.7,
+  "easy": 145,
+  "hard": 284,
+  "virt": 595,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "bach_inv9",
+  "title": "Инвенция № 9 фа минор",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 70.1,
+  "easy": 185,
+  "hard": 319,
+  "virt": 558,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "bach_inv10",
+  "title": "Инвенция № 10 соль мажор",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 55.2,
+  "easy": 98,
+  "hard": 235,
+  "virt": 439,
+  "level": {
+   "easy": 2,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "bach_inv11",
+  "title": "Инвенция № 11 соль минор",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 69.9,
+  "easy": 194,
+  "hard": 276,
+  "virt": 568,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "bach_inv12",
+  "title": "Инвенция № 12 ля мажор",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 75.0,
+  "easy": 152,
+  "hard": 331,
+  "virt": 685,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "bach_inv13",
+  "title": "Инвенция № 13 ля минор",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 65.0,
+  "easy": 105,
+  "hard": 232,
+  "virt": 564,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "bach_inv14",
+  "title": "Инвенция № 14 си-бемоль мажор",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 78.8,
+  "easy": 86,
+  "hard": 275,
+  "virt": 592,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "bach_inv15",
+  "title": "Инвенция № 15 си минор",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 55.3,
+  "easy": 97,
+  "hard": 221,
+  "virt": 477,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "bach_sin1",
+  "title": "Симфония (трёхголосная инвенция) № 1",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 77.0,
+  "easy": 176,
+  "hard": 318,
+  "virt": 556,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "bach_wtc2p",
+  "title": "Прелюдия до минор, ХТК I, BWV 847",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 84.0,
+  "easy": 128,
+  "hard": 362,
+  "virt": 1086,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": true
+ },
+ {
+  "id": "bach_wtc2f",
+  "title": "Фуга до минор, ХТК I, BWV 847",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 102.9,
+  "easy": 178,
+  "hard": 456,
+  "virt": 750,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 9
+  },
+  "pianista": true
+ },
+ {
+  "id": "bach_wtc1f",
+  "title": "Фуга до мажор, ХТК I, BWV 846",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 103.2,
+  "easy": 143,
+  "hard": 432,
+  "virt": 707,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "bach_wtc6p",
+  "title": "Прелюдия ре минор, ХТК I, BWV 851",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 99.5,
+  "easy": 134,
+  "hard": 322,
+  "virt": 771,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "bach_lp926",
+  "title": "Маленькая прелюдия ре минор, BWV 926",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 66.7,
+  "easy": 95,
+  "hard": 222,
+  "virt": 411,
+  "level": {
+   "easy": 1,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "bach_italian1",
+  "title": "Итальянский концерт, часть I",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 222.5,
+  "easy": 376,
+  "hard": 743,
+  "virt": 1083,
+  "level": {
+   "easy": 3,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "bach_fr5gav",
+  "title": "Французская сюита № 5: Гавот",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 101.0,
+  "easy": 130,
+  "hard": 216,
+  "virt": 323,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "bach_fr5bour",
+  "title": "Французская сюита № 5: Бурре",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 125.0,
+  "easy": 157,
+  "hard": 333,
+  "virt": 375,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "bach_toccata",
+  "title": "Токката и фуга ре минор, BWV 565",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 577.0,
+  "easy": 762,
+  "hard": 2624,
+  "virt": 3514,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 9
+  },
+  "pianista": true
+ },
+ {
+  "id": "bach_air",
+  "title": "Ария из Оркестровой сюиты № 3",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 157.0,
+  "easy": 208,
+  "hard": 332,
+  "virt": 474,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": true
+ },
+ {
+  "id": "bach_pol117",
+  "title": "Полонез фа мажор, BWV Анх. 117а",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 53.0,
+  "easy": 57,
+  "hard": 171,
+  "virt": 233,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "moonlight2",
+  "title": "Лунная соната, часть II",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 184.0,
+  "easy": 115,
+  "hard": 239,
+  "virt": 336,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "full": {
+   "id": "full_moonlight",
+   "title": "Лунная соната целиком",
+   "n": 3,
+   "duration": 879.4,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 11
+   },
+   "easy": 1297,
+   "hard": 3614,
+   "virt": 7309
+  }
+ },
+ {
+  "id": "pathetique1",
+  "title": "Патетическая соната, часть I",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 380.3,
+  "easy": 597,
+  "hard": 1745,
+  "virt": 3978,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": true,
+  "full": {
+   "id": "full_pathetique",
+   "title": "Патетическая соната целиком",
+   "n": 3,
+   "duration": 865.5,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 1480,
+   "hard": 3749,
+   "virt": 7707
+  }
+ },
+ {
+  "id": "pathetique2",
+  "title": "Патетическая соната, часть II",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 248.3,
+  "easy": 356,
+  "hard": 885,
+  "virt": 1467,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": true,
+  "full": {
+   "id": "full_pathetique",
+   "title": "Патетическая соната целиком",
+   "n": 3,
+   "duration": 865.5,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 1480,
+   "hard": 3749,
+   "virt": 7707
+  }
+ },
+ {
+  "id": "pathetique3",
+  "title": "Патетическая соната, часть III (Рондо)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 237.9,
+  "easy": 527,
+  "hard": 1119,
+  "virt": 2262,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": true,
+  "full": {
+   "id": "full_pathetique",
+   "title": "Патетическая соната целиком",
+   "n": 3,
+   "duration": 865.5,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 1480,
+   "hard": 3749,
+   "virt": 7707
+  }
+ },
+ {
+  "id": "b_son19_1",
+  "title": "Соната № 19, часть I",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 139.4,
+  "easy": 297,
+  "hard": 571,
+  "virt": 1238,
+  "level": {
+   "easy": 4,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false,
+  "full": {
+   "id": "full_b_son19",
+   "title": "Соната № 19 целиком",
+   "n": 2,
+   "duration": 382.0,
+   "level": {
+    "easy": 4,
+    "hard": 7,
+    "virt": 10
+   },
+   "easy": 545,
+   "hard": 1597,
+   "virt": 3177
+  }
+ },
+ {
+  "id": "b_son19_2",
+  "title": "Соната № 19, часть II (Рондо)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 243.1,
+  "easy": 248,
+  "hard": 1026,
+  "virt": 1939,
+  "level": {
+   "easy": 1,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "full": {
+   "id": "full_b_son19",
+   "title": "Соната № 19 целиком",
+   "n": 2,
+   "duration": 382.0,
+   "level": {
+    "easy": 4,
+    "hard": 7,
+    "virt": 10
+   },
+   "easy": 545,
+   "hard": 1597,
+   "virt": 3177
+  }
+ },
+ {
+  "id": "b_son20_1",
+  "title": "Соната № 20, часть I",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 209.9,
+  "easy": 476,
+  "hard": 953,
+  "virt": 1605,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": true,
+  "full": {
+   "id": "full_b_son20",
+   "title": "Соната № 20 целиком",
+   "n": 2,
+   "duration": 375.1,
+   "level": {
+    "easy": 4,
+    "hard": 7,
+    "virt": 10
+   },
+   "easy": 756,
+   "hard": 1655,
+   "virt": 2881
+  }
+ },
+ {
+  "id": "b_son20_2",
+  "title": "Соната № 20, часть II (Менуэт)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 165.7,
+  "easy": 280,
+  "hard": 702,
+  "virt": 1276,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": true,
+  "full": {
+   "id": "full_b_son20",
+   "title": "Соната № 20 целиком",
+   "n": 2,
+   "duration": 375.1,
+   "level": {
+    "easy": 4,
+    "hard": 7,
+    "virt": 10
+   },
+   "easy": 756,
+   "hard": 1655,
+   "virt": 2881
+  }
+ },
+ {
+  "id": "b_son25_1",
+  "title": "Соната № 25 «Кукушка», часть I",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 154.0,
+  "easy": 347,
+  "hard": 747,
+  "virt": 1945,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "full": {
+   "id": "full_b_son25",
+   "title": "Соната № 25 «Кукушка» целиком",
+   "n": 3,
+   "duration": 390.8,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 725,
+   "hard": 1707,
+   "virt": 3916
+  }
+ },
+ {
+  "id": "b_son25_2",
+  "title": "Соната № 25, часть II",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 130.8,
+  "easy": 209,
+  "hard": 489,
+  "virt": 779,
+  "level": {
+   "easy": 3,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false,
+  "full": {
+   "id": "full_b_son25",
+   "title": "Соната № 25 «Кукушка» целиком",
+   "n": 3,
+   "duration": 390.8,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 725,
+   "hard": 1707,
+   "virt": 3916
+  }
+ },
+ {
+  "id": "b_son25_3",
+  "title": "Соната № 25, часть III",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 107.0,
+  "easy": 169,
+  "hard": 471,
+  "virt": 1192,
+  "level": {
+   "easy": 2,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "full": {
+   "id": "full_b_son25",
+   "title": "Соната № 25 «Кукушка» целиком",
+   "n": 3,
+   "duration": 390.8,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 725,
+   "hard": 1707,
+   "virt": 3916
+  }
+ },
+ {
+  "id": "b_son1_1",
+  "title": "Соната № 1, часть I",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 196.4,
+  "easy": 331,
+  "hard": 716,
+  "virt": 1571,
+  "level": {
+   "easy": 4,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false,
+  "full": {
+   "id": "full_b_son1",
+   "title": "Соната № 1 целиком",
+   "n": 4,
+   "duration": 789.1,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 1316,
+   "hard": 3085,
+   "virt": 6169
+  }
+ },
+ {
+  "id": "b_son1_2",
+  "title": "Соната № 1, часть II (Адажио)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 243.0,
+  "easy": 395,
+  "hard": 839,
+  "virt": 1201,
+  "level": {
+   "easy": 3,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false,
+  "full": {
+   "id": "full_b_son1",
+   "title": "Соната № 1 целиком",
+   "n": 4,
+   "duration": 789.1,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 1316,
+   "hard": 3085,
+   "virt": 6169
+  }
+ },
+ {
+  "id": "b_son1_3",
+  "title": "Соната № 1, часть III (Менуэт)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 83.2,
+  "easy": 144,
+  "hard": 333,
+  "virt": 582,
+  "level": {
+   "easy": 2,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "full": {
+   "id": "full_b_son1",
+   "title": "Соната № 1 целиком",
+   "n": 4,
+   "duration": 789.1,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 1316,
+   "hard": 3085,
+   "virt": 6169
+  }
+ },
+ {
+  "id": "b_son1_4",
+  "title": "Соната № 1, часть IV (Престиссимо)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 268.0,
+  "easy": 446,
+  "hard": 1197,
+  "virt": 2815,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "full": {
+   "id": "full_b_son1",
+   "title": "Соната № 1 целиком",
+   "n": 4,
+   "duration": 789.1,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 1316,
+   "hard": 3085,
+   "virt": 6169
+  }
+ },
+ {
+  "id": "b_son6_1",
+  "title": "Соната № 6, часть I",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 259.7,
+  "easy": 477,
+  "hard": 1178,
+  "virt": 2371,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "full": {
+   "id": "full_b_son6",
+   "title": "Соната № 6 целиком",
+   "n": 3,
+   "duration": 559.9,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 11
+   },
+   "easy": 946,
+   "hard": 2409,
+   "virt": 5212
+  }
+ },
+ {
+  "id": "b_son6_2",
+  "title": "Соната № 6, часть II",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 175.6,
+  "easy": 222,
+  "hard": 648,
+  "virt": 1068,
+  "level": {
+   "easy": 1,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false,
+  "full": {
+   "id": "full_b_son6",
+   "title": "Соната № 6 целиком",
+   "n": 3,
+   "duration": 559.9,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 11
+   },
+   "easy": 946,
+   "hard": 2409,
+   "virt": 5212
+  }
+ },
+ {
+  "id": "b_son6_3",
+  "title": "Соната № 6, часть III (Престо)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 125.6,
+  "easy": 247,
+  "hard": 583,
+  "virt": 1773,
+  "level": {
+   "easy": 3,
+   "hard": 7,
+   "virt": 11
+  },
+  "pianista": false,
+  "full": {
+   "id": "full_b_son6",
+   "title": "Соната № 6 целиком",
+   "n": 3,
+   "duration": 559.9,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 11
+   },
+   "easy": 946,
+   "hard": 2409,
+   "virt": 5212
+  }
+ },
+ {
+  "id": "b_son5_1",
+  "title": "Соната № 5, часть I",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 314.9,
+  "easy": 518,
+  "hard": 1210,
+  "virt": 1900,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false,
+  "full": {
+   "id": "full_b_son5",
+   "title": "Соната № 5, части I и III",
+   "n": 2,
+   "duration": 497.0,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 913,
+   "hard": 1972,
+   "virt": 3621
+  }
+ },
+ {
+  "id": "b_son5_3",
+  "title": "Соната № 5, часть III (Престиссимо)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 182.6,
+  "easy": 395,
+  "hard": 762,
+  "virt": 1721,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "full": {
+   "id": "full_b_son5",
+   "title": "Соната № 5, части I и III",
+   "n": 2,
+   "duration": 497.0,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 913,
+   "hard": 1972,
+   "virt": 3621
+  }
+ },
+ {
+  "id": "b_son24_1",
+  "title": "Соната № 24 «Тереза», часть I",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 203.7,
+  "easy": 411,
+  "hard": 887,
+  "virt": 1850,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "full": {
+   "id": "full_b_son24",
+   "title": "Соната № 24 «Тереза» целиком",
+   "n": 2,
+   "duration": 381.2,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 691,
+   "hard": 1596,
+   "virt": 3560
+  }
+ },
+ {
+  "id": "b_son24_2",
+  "title": "Соната № 24, часть II",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 178.0,
+  "easy": 280,
+  "hard": 709,
+  "virt": 1710,
+  "level": {
+   "easy": 3,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "full": {
+   "id": "full_b_son24",
+   "title": "Соната № 24 «Тереза» целиком",
+   "n": 2,
+   "duration": 381.2,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 691,
+   "hard": 1596,
+   "virt": 3560
+  }
+ },
+ {
+  "id": "tempest1",
+  "title": "Соната № 17 «Буря», часть I",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 377.9,
+  "easy": 387,
+  "hard": 1237,
+  "virt": 2658,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": true,
+  "full": {
+   "id": "full_tempest",
+   "title": "Соната № 17 «Буря», части I–II",
+   "n": 2,
+   "duration": 852.3,
+   "level": {
+    "easy": 2,
+    "hard": 7,
+    "virt": 10
+   },
+   "easy": 822,
+   "hard": 2336,
+   "virt": 4143
+  }
+ },
+ {
+  "id": "tempest2",
+  "title": "Соната № 17 «Буря», часть II",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 474.9,
+  "easy": 435,
+  "hard": 1099,
+  "virt": 1485,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "full": {
+   "id": "full_tempest",
+   "title": "Соната № 17 «Буря», части I–II",
+   "n": 2,
+   "duration": 852.3,
+   "level": {
+    "easy": 2,
+    "hard": 7,
+    "virt": 10
+   },
+   "easy": 822,
+   "hard": 2336,
+   "virt": 4143
+  }
+ },
+ {
+  "id": "appassionata2",
+  "title": "Аппассионата, часть II",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 209.0,
+  "easy": 290,
+  "hard": 804,
+  "virt": 1314,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 9
+  },
+  "pianista": false,
+  "full": {
+   "id": "full_appass",
+   "title": "Аппассионата, части II–III",
+   "n": 2,
+   "duration": 678.1,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 11
+   },
+   "easy": 1265,
+   "hard": 2867,
+   "virt": 7956
+  }
+ },
+ {
+  "id": "b_menuett82",
+  "title": "Менуэт ми-бемоль мажор, WoO 82",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 200.5,
+  "easy": 218,
+  "hard": 599,
+  "virt": 912,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "b_rondo129",
+  "title": "Ярость по поводу утерянного гроша (Рондо-каприччио)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 396.2,
+  "easy": 724,
+  "hard": 1850,
+  "virt": 4867,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "b_sym5",
+  "title": "Симфония № 5 (переложение для фортепиано)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 285.6,
+  "easy": 448,
+  "hard": 1076,
+  "virt": 3164,
+  "level": {
+   "easy": 4,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "b_prelude55",
+  "title": "Прелюдия фа минор, WoO 55",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 181.3,
+  "easy": 253,
+  "hard": 618,
+  "virt": 872,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "k545_2",
+  "title": "Соната до мажор K. 545, часть II",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 225.5,
+  "easy": 188,
+  "hard": 801,
+  "virt": 1319,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": true,
+  "full": {
+   "id": "full_k545",
+   "title": "Соната K. 545 целиком",
+   "n": 3,
+   "duration": 451.0,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 776,
+   "hard": 1867,
+   "virt": 3438
+  }
+ },
+ {
+  "id": "k545_3",
+  "title": "Соната до мажор K. 545, часть III",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 89.2,
+  "easy": 223,
+  "hard": 350,
+  "virt": 848,
+  "level": {
+   "easy": 4,
+   "hard": 5,
+   "virt": 10
+  },
+  "pianista": true,
+  "full": {
+   "id": "full_k545",
+   "title": "Соната K. 545 целиком",
+   "n": 3,
+   "duration": 451.0,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 776,
+   "hard": 1867,
+   "virt": 3438
+  }
+ },
+ {
+  "id": "k331_tema",
+  "title": "Соната K. 331: Тема с вариациями",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 120.2,
+  "easy": 142,
+  "hard": 201,
+  "virt": 444,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "k331_v1",
+  "title": "Соната K. 331: Вариация 1",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 75.1,
+  "easy": 160,
+  "hard": 318,
+  "virt": 624,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "k331_v2",
+  "title": "Соната K. 331: Вариация 2",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 120.2,
+  "easy": 204,
+  "hard": 504,
+  "virt": 912,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "k331_v3",
+  "title": "Соната K. 331: Вариация 3",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 84.0,
+  "easy": 234,
+  "hard": 346,
+  "virt": 940,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "k331_v4",
+  "title": "Соната K. 331: Вариация 4",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 90.3,
+  "easy": 114,
+  "hard": 372,
+  "virt": 814,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "k331_v6",
+  "title": "Соната K. 331: Вариация 6",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 94.0,
+  "easy": 220,
+  "hard": 460,
+  "virt": 858,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "m_fantasy397",
+  "title": "Фантазия ре минор, K. 397",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 288.3,
+  "easy": 442,
+  "hard": 909,
+  "virt": 1452,
+  "level": {
+   "easy": 4,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "k457_1",
+  "title": "Соната до минор K. 457, часть I",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 268.6,
+  "easy": 497,
+  "hard": 1265,
+  "virt": 2103,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "k309_1",
+  "title": "Соната до мажор K. 309, часть I",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 260.8,
+  "easy": 471,
+  "hard": 1161,
+  "virt": 2300,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "m_gigue",
+  "title": "Жига соль мажор, K. 574",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 53.9,
+  "easy": 55,
+  "hard": 184,
+  "virt": 421,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "m_funebre",
+  "title": "Траурный марш, K. 453a",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 68.0,
+  "easy": 69,
+  "hard": 141,
+  "virt": 221,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "nachtmusik1",
+  "title": "Маленькая ночная серенада, часть I",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 253.6,
+  "easy": 306,
+  "hard": 986,
+  "virt": 2435,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": true,
+  "full": {
+   "id": "full_nachtmusik",
+   "title": "Маленькая ночная серенада, части I и IV",
+   "n": 2,
+   "duration": 556.3,
+   "level": {
+    "easy": 2,
+    "hard": 7,
+    "virt": 10
+   },
+   "easy": 659,
+   "hard": 2175,
+   "virt": 5249
+  }
+ },
+ {
+  "id": "nachtmusik4",
+  "title": "Маленькая ночная серенада, часть IV",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 303.2,
+  "easy": 353,
+  "hard": 1189,
+  "virt": 2814,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": true,
+  "full": {
+   "id": "full_nachtmusik",
+   "title": "Маленькая ночная серенада, части I и IV",
+   "n": 2,
+   "duration": 556.3,
+   "level": {
+    "easy": 2,
+    "hard": 7,
+    "virt": 10
+   },
+   "easy": 659,
+   "hard": 2175,
+   "virt": 5249
+  }
+ },
+ {
+  "id": "m_sym25",
+  "title": "Симфония № 25, часть I",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 657.5,
+  "easy": 1235,
+  "hard": 3024,
+  "virt": 5935,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "ch_noct1",
+  "title": "Ноктюрн си-бемоль минор, op. 9 № 1",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 269.3,
+  "easy": 285,
+  "hard": 1128,
+  "virt": 1704,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "ch_noct3",
+  "title": "Ноктюрн си мажор, op. 9 № 3",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 330.0,
+  "easy": 577,
+  "hard": 1479,
+  "virt": 2323,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "ch_noct8",
+  "title": "Ноктюрн ре-бемоль мажор, op. 27 № 2",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 271.5,
+  "easy": 307,
+  "hard": 1001,
+  "virt": 1784,
+  "level": {
+   "easy": 3,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "ch_noct19",
+  "title": "Ноктюрн ми минор, op. 72 № 1",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 199.6,
+  "easy": 187,
+  "hard": 688,
+  "virt": 1075,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "ch_waltz692",
+  "title": "Вальс си минор, op. 69 № 2",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 176.7,
+  "easy": 328,
+  "hard": 728,
+  "virt": 1391,
+  "level": {
+   "easy": 3,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "ch_pr2",
+  "title": "Прелюдия ля минор, op. 28 № 2",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 81.7,
+  "easy": 42,
+  "hard": 101,
+  "virt": 332,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "ch_pr3",
+  "title": "Прелюдия соль мажор, op. 28 № 3",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 71.0,
+  "easy": 63,
+  "hard": 275,
+  "virt": 641,
+  "level": {
+   "easy": 1,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "ch_pr4",
+  "title": "Прелюдия ми минор, op. 28 № 4",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 113.2,
+  "easy": 72,
+  "hard": 208,
+  "virt": 531,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "ch_pr6",
+  "title": "Прелюдия си минор, op. 28 № 6",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 106.3,
+  "easy": 149,
+  "hard": 255,
+  "virt": 367,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "ch_pr8",
+  "title": "Прелюдия фа-диез минор, op. 28 № 8",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 107.0,
+  "easy": 239,
+  "hard": 348,
+  "virt": 1550,
+  "level": {
+   "easy": 3,
+   "hard": 5,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "ch_pr9",
+  "title": "Прелюдия ми мажор, op. 28 № 9",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 101.0,
+  "easy": 153,
+  "hard": 272,
+  "virt": 357,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "ch_pr12",
+  "title": "Прелюдия соль-диез минор, op. 28 № 12",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 74.5,
+  "easy": 89,
+  "hard": 320,
+  "virt": 890,
+  "level": {
+   "easy": 1,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "ch_pr13",
+  "title": "Прелюдия фа-диез мажор, op. 28 № 13",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 155.0,
+  "easy": 151,
+  "hard": 479,
+  "virt": 812,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "ch_pr15",
+  "title": "Прелюдия «Капли дождя», op. 28 № 15",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 272.0,
+  "easy": 316,
+  "hard": 818,
+  "virt": 1318,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": true
+ },
+ {
+  "id": "ch_pr16",
+  "title": "Прелюдия си-бемоль минор, op. 28 № 16",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 73.7,
+  "easy": 218,
+  "hard": 459,
+  "virt": 1120,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": false
+ },
+ {
+  "id": "ch_pr18",
+  "title": "Прелюдия фа минор, op. 28 № 18",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 50.0,
+  "easy": 91,
+  "hard": 192,
+  "virt": 492,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "ch_pr19",
+  "title": "Прелюдия ми-бемоль мажор, op. 28 № 19",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 81.4,
+  "easy": 126,
+  "hard": 311,
+  "virt": 1229,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 11
+  },
+  "pianista": false
+ },
+ {
+  "id": "ch_pr20",
+  "title": "Прелюдия до минор, op. 28 № 20",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 79.3,
+  "easy": 61,
+  "hard": 110,
+  "virt": 163,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "ch_pr22",
+  "title": "Прелюдия соль минор, op. 28 № 22",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 54.8,
+  "easy": 69,
+  "hard": 209,
+  "virt": 550,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "ch_pr23",
+  "title": "Прелюдия фа мажор, op. 28 № 23",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 56.9,
+  "easy": 177,
+  "hard": 263,
+  "virt": 544,
+  "level": {
+   "easy": 4,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "ch_pr24",
+  "title": "Прелюдия ре минор, op. 28 № 24",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 119.9,
+  "easy": 188,
+  "hard": 589,
+  "virt": 1444,
+  "level": {
+   "easy": 2,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": false
+ },
+ {
+  "id": "ch_pr45",
+  "title": "Прелюдия до-диез минор, op. 45",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 203.0,
+  "easy": 179,
+  "hard": 860,
+  "virt": 1173,
+  "level": {
+   "easy": 1,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "ch_et101",
+  "title": "Этюд до мажор, op. 10 № 1",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 112.7,
+  "easy": 159,
+  "hard": 427,
+  "virt": 1337,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "ch_et102",
+  "title": "Этюд ля минор, op. 10 № 2",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 86.7,
+  "easy": 286,
+  "hard": 658,
+  "virt": 1146,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "ch_et105",
+  "title": "Этюд «На чёрных клавишах», op. 10 № 5",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 95.2,
+  "easy": 159,
+  "hard": 364,
+  "virt": 1471,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 11
+  },
+  "pianista": false
+ },
+ {
+  "id": "ch_et109",
+  "title": "Этюд фа минор, op. 10 № 9",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 87.7,
+  "easy": 123,
+  "hard": 478,
+  "virt": 1227,
+  "level": {
+   "easy": 1,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": false
+ },
+ {
+  "id": "ch_et1012",
+  "title": "Революционный этюд, op. 10 № 12",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 130.2,
+  "easy": 128,
+  "hard": 924,
+  "virt": 1871,
+  "level": {
+   "easy": 1,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "ch_et251",
+  "title": "Этюд «Эолова арфа», op. 25 № 1",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 118.7,
+  "easy": 194,
+  "hard": 389,
+  "virt": 2209,
+  "level": {
+   "easy": 3,
+   "hard": 5,
+   "virt": 11
+  },
+  "pianista": false
+ },
+ {
+  "id": "ch_et252",
+  "title": "Этюд фа минор, op. 25 № 2",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 84.1,
+  "easy": 202,
+  "hard": 465,
+  "virt": 1202,
+  "level": {
+   "easy": 3,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "ch_maz331",
+  "title": "Мазурка соль-диез минор, op. 33 № 1",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 150.0,
+  "easy": 153,
+  "hard": 259,
+  "virt": 403,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "ch_maz61",
+  "title": "Мазурка фа-диез минор, op. 6 № 1",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 225.0,
+  "easy": 284,
+  "hard": 518,
+  "virt": 818,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "ch_son2fin",
+  "title": "Соната № 2, финал",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 87.5,
+  "easy": 219,
+  "hard": 466,
+  "virt": 1805,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 11
+  },
+  "pianista": false
+ },
+ {
+  "id": "ch_nouv1",
+  "title": "Новый этюд фа минор",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 165.8,
+  "easy": 176,
+  "hard": 475,
+  "virt": 822,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "sch_kind1",
+  "title": "Детские сцены: О чужих странах и людях",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 41.7,
+  "easy": 45,
+  "hard": 134,
+  "virt": 222,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "sch_kind2",
+  "title": "Детские сцены: Курьёзная история",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 69.3,
+  "easy": 92,
+  "hard": 240,
+  "virt": 495,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "sch_kind6",
+  "title": "Детские сцены: Важное событие",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 41.0,
+  "easy": 63,
+  "hard": 124,
+  "virt": 279,
+  "level": {
+   "easy": 3,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "sch_alb1",
+  "title": "Альбом для юношества: Мелодия",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 101.0,
+  "easy": 108,
+  "hard": 186,
+  "virt": 303,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "sch_alb2",
+  "title": "Альбом для юношества: Солдатский марш",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 52.2,
+  "easy": 48,
+  "hard": 143,
+  "virt": 288,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "sch_alb3",
+  "title": "Альбом для юношества: Песенка",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 100.0,
+  "easy": 118,
+  "hard": 189,
+  "virt": 276,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "sch_alb4",
+  "title": "Альбом для юношества: Хорал",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 98.7,
+  "easy": 64,
+  "hard": 119,
+  "virt": 185,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "sch_alb5",
+  "title": "Альбом для юношества: Пьеска",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 90.6,
+  "easy": 90,
+  "hard": 220,
+  "virt": 279,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "sch_alb6",
+  "title": "Альбом для юношества: Бедная сиротка",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 103.8,
+  "easy": 126,
+  "hard": 209,
+  "virt": 327,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "sch_alb7",
+  "title": "Альбом для юношества: Охотничья песенка",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 76.8,
+  "easy": 108,
+  "hard": 297,
+  "virt": 562,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "sch_alb9",
+  "title": "Альбом для юношества: Народная песенка",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 87.1,
+  "easy": 68,
+  "hard": 142,
+  "virt": 271,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "sch_alb10",
+  "title": "Альбом для юношества: Весёлый крестьянин",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 53.0,
+  "easy": 71,
+  "hard": 178,
+  "virt": 328,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "sch_alb11",
+  "title": "Альбом для юношества: Сицилийская песенка",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 127.6,
+  "easy": 146,
+  "hard": 367,
+  "virt": 754,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "sch_alb12",
+  "title": "Альбом для юношества: Дед Мороз",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 111.7,
+  "easy": 171,
+  "hard": 476,
+  "virt": 1329,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "sch_alb13",
+  "title": "Альбом для юношества: Май, милый май",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 129.9,
+  "easy": 128,
+  "hard": 462,
+  "virt": 742,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "sch_alb14",
+  "title": "Альбом для юношества: Маленький этюд",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 112.1,
+  "easy": 112,
+  "hard": 384,
+  "virt": 570,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "sch_alb16",
+  "title": "Альбом для юношества: Первая утрата",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 83.6,
+  "easy": 82,
+  "hard": 189,
+  "virt": 296,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "sch_alb18",
+  "title": "Альбом для юношества: Песня жнецов",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 64.8,
+  "easy": 66,
+  "hard": 208,
+  "virt": 436,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "sch_alb36",
+  "title": "Альбом для юношества: Песня итальянских моряков",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 87.7,
+  "easy": 238,
+  "hard": 376,
+  "virt": 831,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "sch_romance",
+  "title": "Романс фа-диез мажор, op. 28 № 2",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 127.4,
+  "easy": 168,
+  "hard": 416,
+  "virt": 725,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "sb_impr2",
+  "title": "Экспромт ми-бемоль мажор, op. 90 № 2",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "duration": 324.2,
+  "easy": 960,
+  "hard": 1626,
+  "virt": 2950,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "sb_impr3",
+  "title": "Экспромт соль-бемоль мажор, op. 90 № 3",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "duration": 359.4,
+  "easy": 387,
+  "hard": 1402,
+  "virt": 2561,
+  "level": {
+   "easy": 1,
+   "hard": 8,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "sb_impr1",
+  "title": "Экспромт до минор, op. 90 № 1",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "duration": 573.2,
+  "easy": 710,
+  "hard": 2421,
+  "virt": 4320,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "sb_impr4",
+  "title": "Экспромт ля-бемоль мажор, op. 90 № 4",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "duration": 460.4,
+  "easy": 707,
+  "hard": 1833,
+  "virt": 4536,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "sb_hung",
+  "title": "Венгерская мелодия, D. 817",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "duration": 167.6,
+  "easy": 290,
+  "hard": 558,
+  "virt": 1254,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "sb_march1",
+  "title": "Военный марш № 1",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "duration": 277.0,
+  "easy": 346,
+  "hard": 1135,
+  "virt": 3395,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "sb_erlkonig",
+  "title": "Лесной царь",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "duration": 244.0,
+  "easy": 375,
+  "hard": 867,
+  "virt": 4622,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 11
+  },
+  "pianista": true
+ },
+ {
+  "id": "br_int1182",
+  "title": "Интермеццо ля мажор, op. 118 № 2",
+  "composer": "Иоганнес Брамс",
+  "country": "Германия",
+  "years": "1833–1897",
+  "duration": 284.0,
+  "easy": 456,
+  "hard": 934,
+  "virt": 1432,
+  "level": {
+   "easy": 4,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "br_waltz10",
+  "title": "Вальс № 10, op. 39",
+  "composer": "Иоганнес Брамс",
+  "country": "Германия",
+  "years": "1833–1897",
+  "duration": 40.6,
+  "easy": 101,
+  "hard": 147,
+  "virt": 374,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "li_cons1",
+  "title": "Утешение № 1",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "duration": 104.0,
+  "easy": 92,
+  "hard": 147,
+  "virt": 208,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "li_cons4",
+  "title": "Утешение № 4",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "duration": 143.0,
+  "easy": 120,
+  "hard": 249,
+  "virt": 375,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "tch_jan",
+  "title": "Времена года: Январь. У камелька",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "duration": 262.5,
+  "easy": 429,
+  "hard": 895,
+  "virt": 1303,
+  "level": {
+   "easy": 4,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "tch_feb",
+  "title": "Времена года: Февраль. Масленица",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "duration": 286.2,
+  "easy": 516,
+  "hard": 1018,
+  "virt": 1598,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "tch_aug",
+  "title": "Времена года: Август. Жатва",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "duration": 335.8,
+  "easy": 364,
+  "hard": 1205,
+  "virt": 2035,
+  "level": {
+   "easy": 1,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "tch_prayer",
+  "title": "Утренняя молитва",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "duration": 74.7,
+  "easy": 68,
+  "hard": 140,
+  "virt": 202,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "tch_napol",
+  "title": "Неаполитанский танец из «Лебединого озера»",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "duration": 94.2,
+  "easy": 187,
+  "hard": 408,
+  "virt": 733,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "ra_23_1",
+  "title": "Прелюдия фа-диез минор, op. 23 № 1",
+  "composer": "Сергей Рахманинов",
+  "country": "Россия",
+  "years": "1873–1943",
+  "duration": 183.7,
+  "easy": 109,
+  "hard": 563,
+  "virt": 1080,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "ra_23_2",
+  "title": "Прелюдия си-бемоль мажор, op. 23 № 2",
+  "composer": "Сергей Рахманинов",
+  "country": "Россия",
+  "years": "1873–1943",
+  "duration": 189.7,
+  "easy": 317,
+  "hard": 911,
+  "virt": 2633,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": false
+ },
+ {
+  "id": "ra_23_4",
+  "title": "Прелюдия ре мажор, op. 23 № 4",
+  "composer": "Сергей Рахманинов",
+  "country": "Россия",
+  "years": "1873–1943",
+  "duration": 282.2,
+  "easy": 357,
+  "hard": 899,
+  "virt": 1184,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "ra_23_5",
+  "title": "Прелюдия соль минор, op. 23 № 5",
+  "composer": "Сергей Рахманинов",
+  "country": "Россия",
+  "years": "1873–1943",
+  "duration": 232.2,
+  "easy": 339,
+  "hard": 1048,
+  "virt": 2583,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "ra_23_6",
+  "title": "Прелюдия ми-бемоль мажор, op. 23 № 6",
+  "composer": "Сергей Рахманинов",
+  "country": "Россия",
+  "years": "1873–1943",
+  "duration": 153.4,
+  "easy": 250,
+  "hard": 650,
+  "virt": 1087,
+  "level": {
+   "easy": 3,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": true
+ },
+ {
+  "id": "ra_23_10",
+  "title": "Прелюдия соль-бемоль мажор, op. 23 № 10",
+  "composer": "Сергей Рахманинов",
+  "country": "Россия",
+  "years": "1873–1943",
+  "duration": 228.2,
+  "easy": 278,
+  "hard": 574,
+  "virt": 819,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "scr_11",
+  "title": "Прелюдия, op. 11",
+  "composer": "Александр Скрябин",
+  "country": "Россия",
+  "years": "1872–1915",
+  "duration": 47.2,
+  "easy": 81,
+  "hard": 181,
+  "virt": 452,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "scr_59",
+  "title": "Прелюдия, op. 59 № 2",
+  "composer": "Александр Скрябин",
+  "country": "Россия",
+  "years": "1872–1915",
+  "duration": 92.9,
+  "easy": 189,
+  "hard": 389,
+  "virt": 683,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "scr_16_1",
+  "title": "Прелюдия, op. 16 № 1",
+  "composer": "Александр Скрябин",
+  "country": "Россия",
+  "years": "1872–1915",
+  "duration": 190.6,
+  "easy": 165,
+  "hard": 335,
+  "virt": 523,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "scr_16_2",
+  "title": "Прелюдия, op. 16 № 2",
+  "composer": "Александр Скрябин",
+  "country": "Россия",
+  "years": "1872–1915",
+  "duration": 62.0,
+  "easy": 51,
+  "hard": 169,
+  "virt": 373,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "scr_16_3",
+  "title": "Прелюдия, op. 16 № 3",
+  "composer": "Александр Скрябин",
+  "country": "Россия",
+  "years": "1872–1915",
+  "duration": 136.4,
+  "easy": 193,
+  "hard": 266,
+  "virt": 443,
+  "level": {
+   "easy": 4,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "scr_16_4",
+  "title": "Прелюдия, op. 16 № 4",
+  "composer": "Александр Скрябин",
+  "country": "Россия",
+  "years": "1872–1915",
+  "duration": 54.1,
+  "easy": 52,
+  "hard": 84,
+  "virt": 109,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "gr_ase",
+  "title": "Смерть Озе",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "duration": 221.0,
+  "easy": 157,
+  "hard": 283,
+  "virt": 562,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "gr_dwarfs",
+  "title": "Шествие гномов",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "duration": 198.2,
+  "easy": 458,
+  "hard": 967,
+  "virt": 1897,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "gr_wedding",
+  "title": "Свадебный день в Трольхаугене",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "duration": 370.8,
+  "easy": 464,
+  "hard": 1455,
+  "virt": 3397,
+  "level": {
+   "easy": 3,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "gr_album",
+  "title": "Листок из альбома ми минор",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "duration": 74.2,
+  "easy": 111,
+  "hard": 299,
+  "virt": 592,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "gr_lualat",
+  "title": "Песня горца",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "duration": 155.0,
+  "easy": 137,
+  "hard": 351,
+  "virt": 519,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "deb_arab2",
+  "title": "Арабеска № 2",
+  "composer": "Клод Дебюсси",
+  "country": "Франция",
+  "years": "1862–1918",
+  "duration": 223.2,
+  "easy": 253,
+  "hard": 881,
+  "virt": 1548,
+  "level": {
+   "easy": 1,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "deb_prel4",
+  "title": "Звуки и запахи реют в вечернем воздухе",
+  "composer": "Клод Дебюсси",
+  "country": "Франция",
+  "years": "1862–1918",
+  "duration": 135.0,
+  "easy": 163,
+  "hard": 444,
+  "virt": 826,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "gymno2",
+  "title": "Гимнопедия № 2",
+  "composer": "Эрик Сати",
+  "country": "Франция",
+  "years": "1866–1925",
+  "duration": 200.0,
+  "easy": 124,
+  "hard": 208,
+  "virt": 319,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "gymno3",
+  "title": "Гимнопедия № 3",
+  "composer": "Эрик Сати",
+  "country": "Франция",
+  "years": "1866–1925",
+  "duration": 185.0,
+  "easy": 105,
+  "hard": 170,
+  "virt": 298,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "gnossienne2",
+  "title": "Гносьенна № 2",
+  "composer": "Эрик Сати",
+  "country": "Франция",
+  "years": "1866–1925",
+  "duration": 204.3,
+  "easy": 192,
+  "hard": 252,
+  "virt": 354,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "gnossienne3",
+  "title": "Гносьенна № 3",
+  "composer": "Эрик Сати",
+  "country": "Франция",
+  "years": "1866–1925",
+  "duration": 328.8,
+  "easy": 276,
+  "hard": 378,
+  "virt": 553,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "sat_danse",
+  "title": "Тощий танец",
+  "composer": "Эрик Сати",
+  "country": "Франция",
+  "years": "1866–1925",
+  "duration": 81.5,
+  "easy": 121,
+  "hard": 298,
+  "virt": 620,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "sat_tyrol",
+  "title": "Турецкая тирольская",
+  "composer": "Эрик Сати",
+  "country": "Франция",
+  "years": "1866–1925",
+  "duration": 96.5,
+  "easy": 69,
+  "hard": 311,
+  "virt": 559,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "bu_candeur",
+  "title": "Искренность",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "duration": 41.3,
+  "easy": 114,
+  "hard": 164,
+  "virt": 227,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "bu_pastorale",
+  "title": "Пастораль",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "duration": 56.0,
+  "easy": 74,
+  "hard": 178,
+  "virt": 321,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "bu_reunion",
+  "title": "Маленькое собрание",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "duration": 52.0,
+  "easy": 83,
+  "hard": 210,
+  "virt": 386,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "bu_chasse",
+  "title": "Охота",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "duration": 55.5,
+  "easy": 84,
+  "hard": 203,
+  "virt": 515,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "bu_fleur",
+  "title": "Нежный цветок",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "duration": 42.5,
+  "easy": 112,
+  "hard": 176,
+  "virt": 269,
+  "level": {
+   "easy": 3,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "bu_adieu",
+  "title": "Прощание",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "duration": 58.3,
+  "easy": 104,
+  "hard": 209,
+  "virt": 583,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "bu_consol",
+  "title": "Утешение",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "duration": 46.4,
+  "easy": 71,
+  "hard": 173,
+  "virt": 276,
+  "level": {
+   "easy": 3,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "bu_styrienne",
+  "title": "Штирийский танец",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "duration": 42.0,
+  "easy": 78,
+  "hard": 153,
+  "virt": 314,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "bu_ballade",
+  "title": "Баллада",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "duration": 87.8,
+  "easy": 91,
+  "hard": 306,
+  "virt": 664,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "jo_elite",
+  "title": "Элитные синкопы",
+  "composer": "Скотт Джоплин",
+  "country": "США",
+  "years": "1868–1917",
+  "duration": 300.5,
+  "easy": 346,
+  "hard": 1205,
+  "virt": 1982,
+  "level": {
+   "easy": 1,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "jo_something",
+  "title": "Что-то происходит",
+  "composer": "Скотт Джоплин",
+  "country": "США",
+  "years": "1868–1917",
+  "duration": 179.0,
+  "easy": 184,
+  "hard": 635,
+  "virt": 1145,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "jo_wallst",
+  "title": "Регтайм Уолл-стрит",
+  "composer": "Скотт Джоплин",
+  "country": "США",
+  "years": "1868–1917",
+  "duration": 148.5,
+  "easy": 161,
+  "hard": 606,
+  "virt": 1093,
+  "level": {
+   "easy": 1,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "jo_pineapple",
+  "title": "Ананасовый регтайм",
+  "composer": "Скотт Джоплин",
+  "country": "США",
+  "years": "1868–1917",
+  "duration": 182.3,
+  "easy": 387,
+  "hard": 661,
+  "virt": 2080,
+  "level": {
+   "easy": 4,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "jo_search",
+  "title": "Регтайм прожектора",
+  "composer": "Скотт Джоплин",
+  "country": "США",
+  "years": "1868–1917",
+  "duration": 273.6,
+  "easy": 292,
+  "hard": 1209,
+  "virt": 2188,
+  "level": {
+   "easy": 1,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "jo_peach",
+  "title": "Регтайм Персик",
+  "composer": "Скотт Джоплин",
+  "country": "США",
+  "years": "1868–1917",
+  "duration": 138.1,
+  "easy": 253,
+  "hard": 600,
+  "virt": 1152,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "jo_easy",
+  "title": "Лёгкие победители",
+  "composer": "Скотт Джоплин",
+  "country": "США",
+  "years": "1868–1917",
+  "duration": 308.5,
+  "easy": 324,
+  "hard": 1195,
+  "virt": 2234,
+  "level": {
+   "easy": 1,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "jo_bethena",
+  "title": "Бетина, вальс",
+  "composer": "Скотт Джоплин",
+  "country": "США",
+  "years": "1868–1917",
+  "duration": 267.8,
+  "easy": 441,
+  "hard": 1140,
+  "virt": 2168,
+  "level": {
+   "easy": 3,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "jo_sunflower",
+  "title": "Подсолнух",
+  "composer": "Скотт Джоплин",
+  "country": "США",
+  "years": "1868–1917",
+  "duration": 257.9,
+  "easy": 418,
+  "hard": 1129,
+  "virt": 2254,
+  "level": {
+   "easy": 2,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "jo_sugar",
+  "title": "Сахарный тростник",
+  "composer": "Скотт Джоплин",
+  "country": "США",
+  "years": "1868–1917",
+  "duration": 177.8,
+  "easy": 285,
+  "hard": 648,
+  "virt": 2112,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "jo_solace",
+  "title": "Утешение",
+  "composer": "Скотт Джоплин",
+  "country": "США",
+  "years": "1868–1917",
+  "duration": 251.2,
+  "easy": 451,
+  "hard": 1057,
+  "virt": 1979,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "jo_eugenia",
+  "title": "Евгения",
+  "composer": "Скотт Джоплин",
+  "country": "США",
+  "years": "1868–1917",
+  "duration": 186.3,
+  "easy": 196,
+  "hard": 823,
+  "virt": 1516,
+  "level": {
+   "easy": 1,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "sw_folk2",
+  "title": "Шведский народный танец № 2",
+  "composer": "Народная песня",
+  "country": "Швеция",
+  "years": "",
+  "duration": 62.6,
+  "easy": 94,
+  "hard": 191,
+  "virt": 334,
+  "level": {
+   "easy": 3,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "sw_folk33",
+  "title": "Шведский народный танец № 33",
+  "composer": "Народная песня",
+  "country": "Швеция",
+  "years": "",
+  "duration": 86.0,
+  "easy": 173,
+  "hard": 282,
+  "virt": 545,
+  "level": {
+   "easy": 4,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "sw_folk215",
+  "title": "Шведский народный танец (часть II, № 15)",
+  "composer": "Народная песня",
+  "country": "Швеция",
+  "years": "",
+  "duration": 77.0,
+  "easy": 112,
+  "hard": 188,
+  "virt": 368,
+  "level": {
+   "easy": 3,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "sw_folk312",
+  "title": "Шведский народный танец (часть III, № 12)",
+  "composer": "Народная песня",
+  "country": "Швеция",
+  "years": "",
+  "duration": 69.8,
+  "easy": 101,
+  "hard": 184,
+  "virt": 326,
+  "level": {
+   "easy": 3,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "ha_gavotte",
+  "title": "Гавот",
+  "composer": "Георг Фридрих Гендель",
+  "country": "Германия",
+  "years": "1685–1759",
+  "duration": 57.2,
+  "easy": 62,
+  "hard": 164,
+  "virt": 230,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "ha_menuet",
+  "title": "Менуэт",
+  "composer": "Георг Фридрих Гендель",
+  "country": "Германия",
+  "years": "1685–1759",
+  "duration": 65.0,
+  "easy": 88,
+  "hard": 168,
+  "virt": 246,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "ha_air",
+  "title": "Ария",
+  "composer": "Георг Фридрих Гендель",
+  "country": "Германия",
+  "years": "1685–1759",
+  "duration": 86.1,
+  "easy": 127,
+  "hard": 307,
+  "virt": 514,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "ha_allemande",
+  "title": "Аллеманда",
+  "composer": "Георг Фридрих Гендель",
+  "country": "Германия",
+  "years": "1685–1759",
+  "duration": 64.8,
+  "easy": 105,
+  "hard": 198,
+  "virt": 390,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "ha_toccata",
+  "title": "Токката",
+  "composer": "Георг Фридрих Гендель",
+  "country": "Германия",
+  "years": "1685–1759",
+  "duration": 59.8,
+  "easy": 124,
+  "hard": 215,
+  "virt": 363,
+  "level": {
+   "easy": 4,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "ha_sonatina",
+  "title": "Сонатина",
+  "composer": "Георг Фридрих Гендель",
+  "country": "Германия",
+  "years": "1685–1759",
+  "duration": 159.6,
+  "easy": 264,
+  "hard": 633,
+  "virt": 1085,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "ha_fireworks",
+  "title": "Музыка фейерверка: Ликование",
+  "composer": "Георг Фридрих Гендель",
+  "country": "Германия",
+  "years": "1685–1759",
+  "duration": 52.7,
+  "easy": 59,
+  "hard": 215,
+  "virt": 467,
+  "level": {
+   "easy": 1,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "sc_c",
+  "title": "Соната до мажор",
+  "composer": "Доменико Скарлатти",
+  "country": "Италия",
+  "years": "1685–1757",
+  "duration": 143.0,
+  "easy": 120,
+  "hard": 609,
+  "virt": 794,
+  "level": {
+   "easy": 1,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "sc_k11",
+  "title": "Соната до минор, K. 11",
+  "composer": "Доменико Скарлатти",
+  "country": "Италия",
+  "years": "1685–1757",
+  "duration": 62.5,
+  "easy": 146,
+  "hard": 268,
+  "virt": 537,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "sc_k491",
+  "title": "Соната ре мажор, K. 491",
+  "composer": "Доменико Скарлатти",
+  "country": "Италия",
+  "years": "1685–1757",
+  "duration": 150.0,
+  "easy": 250,
+  "hard": 689,
+  "virt": 1251,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "sc_k455",
+  "title": "Соната соль мажор, K. 455",
+  "composer": "Доменико Скарлатти",
+  "country": "Италия",
+  "years": "1685–1757",
+  "duration": 113.0,
+  "easy": 218,
+  "hard": 449,
+  "virt": 1262,
+  "level": {
+   "easy": 4,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "ra_sauvages",
+  "title": "Дикари",
+  "composer": "Жан-Филипп Рамо",
+  "country": "Франция",
+  "years": "1683–1764",
+  "duration": 165.0,
+  "easy": 182,
+  "hard": 529,
+  "virt": 786,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "ra_plaintes",
+  "title": "Нежные жалобы",
+  "composer": "Жан-Филипп Рамо",
+  "country": "Франция",
+  "years": "1683–1764",
+  "duration": 185.0,
+  "easy": 216,
+  "hard": 445,
+  "virt": 658,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "ra_tambourin",
+  "title": "Тамбурин",
+  "composer": "Жан-Филипп Рамо",
+  "country": "Франция",
+  "years": "1683–1764",
+  "duration": 191.0,
+  "easy": 313,
+  "hard": 405,
+  "virt": 494,
+  "level": {
+   "easy": 4,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "hy_27_1",
+  "title": "Соната соль мажор, Hob. XVI:27, часть I",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "duration": 147.8,
+  "easy": 315,
+  "hard": 680,
+  "virt": 1472,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "hy_27_2",
+  "title": "Соната соль мажор, Hob. XVI:27, Менуэт",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "duration": 134.1,
+  "easy": 212,
+  "hard": 433,
+  "virt": 647,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "hy_27_3",
+  "title": "Соната соль мажор, Hob. XVI:27, Престо",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "duration": 156.8,
+  "easy": 278,
+  "hard": 697,
+  "virt": 1209,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "hy_28_1",
+  "title": "Соната ми-бемоль мажор, Hob. XVI:28, часть I",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "duration": 239.4,
+  "easy": 367,
+  "hard": 1021,
+  "virt": 1677,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "hy_28_3",
+  "title": "Соната ми-бемоль мажор, Hob. XVI:28, Престо",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "duration": 152.2,
+  "easy": 215,
+  "hard": 689,
+  "virt": 1116,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "cl_36_1_1",
+  "title": "Сонатина до мажор, op. 36 № 1, часть I",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "duration": 63.1,
+  "easy": 141,
+  "hard": 235,
+  "virt": 333,
+  "level": {
+   "easy": 3,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false,
+  "full": {
+   "id": "full_cl_36_1",
+   "title": "Сонатина op. 36 № 1 целиком",
+   "n": 3,
+   "duration": 201.4,
+   "level": {
+    "easy": 4,
+    "hard": 7,
+    "virt": 9
+   },
+   "easy": 382,
+   "hard": 713,
+   "virt": 1136
+  }
+ },
+ {
+  "id": "cl_36_1_2",
+  "title": "Сонатина до мажор, op. 36 № 1, часть II",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "duration": 55.9,
+  "easy": 74,
+  "hard": 211,
+  "virt": 332,
+  "level": {
+   "easy": 1,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false,
+  "full": {
+   "id": "full_cl_36_1",
+   "title": "Сонатина op. 36 № 1 целиком",
+   "n": 3,
+   "duration": 201.4,
+   "level": {
+    "easy": 4,
+    "hard": 7,
+    "virt": 9
+   },
+   "easy": 382,
+   "hard": 713,
+   "virt": 1136
+  }
+ },
+ {
+  "id": "cl_36_1_3",
+  "title": "Сонатина до мажор, op. 36 № 1, часть III",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "duration": 83.4,
+  "easy": 167,
+  "hard": 267,
+  "virt": 471,
+  "level": {
+   "easy": 4,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "full": {
+   "id": "full_cl_36_1",
+   "title": "Сонатина op. 36 № 1 целиком",
+   "n": 3,
+   "duration": 201.4,
+   "level": {
+    "easy": 4,
+    "hard": 7,
+    "virt": 9
+   },
+   "easy": 382,
+   "hard": 713,
+   "virt": 1136
+  }
+ },
+ {
+  "id": "cl_ahvous",
+  "title": "«Ах, скажу я вам, мама»",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "duration": 57.4,
+  "easy": 76,
+  "hard": 153,
+  "virt": 210,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "cl_tamb",
+  "title": "Тамбурин (по Рамо)",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "duration": 64.5,
+  "easy": 124,
+  "hard": 287,
+  "virt": 558,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "du_46_1",
+  "title": "Лёгкая соната № 1",
+  "composer": "Ян Ладислав Дусик",
+  "country": "Чехия",
+  "years": "1760–1812",
+  "duration": 130.5,
+  "easy": 215,
+  "hard": 576,
+  "virt": 1186,
+  "level": {
+   "easy": 3,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "du_46_2",
+  "title": "Лёгкая соната № 2",
+  "composer": "Ян Ладислав Дусик",
+  "country": "Чехия",
+  "years": "1760–1812",
+  "duration": 98.0,
+  "easy": 161,
+  "hard": 359,
+  "virt": 676,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "du_46_4",
+  "title": "Лёгкая соната № 4",
+  "composer": "Ян Ладислав Дусик",
+  "country": "Чехия",
+  "years": "1760–1812",
+  "duration": 57.5,
+  "easy": 61,
+  "hard": 230,
+  "virt": 405,
+  "level": {
+   "easy": 1,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "du_46_5",
+  "title": "Лёгкая соната № 5",
+  "composer": "Ян Ладислав Дусик",
+  "country": "Чехия",
+  "years": "1760–1812",
+  "duration": 79.3,
+  "easy": 140,
+  "hard": 276,
+  "virt": 531,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "ku_20_1",
+  "title": "Сонатина op. 20 № 1, Аллегро",
+  "composer": "Фридрих Кулау",
+  "country": "Дания",
+  "years": "1786–1832",
+  "duration": 163.5,
+  "easy": 336,
+  "hard": 742,
+  "virt": 1040,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "ku_20_2",
+  "title": "Сонатина op. 20 № 1, Анданте",
+  "composer": "Фридрих Кулау",
+  "country": "Дания",
+  "years": "1786–1832",
+  "duration": 45.0,
+  "easy": 71,
+  "hard": 122,
+  "virt": 235,
+  "level": {
+   "easy": 3,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "ku_20_3",
+  "title": "Сонатина op. 20 № 1, Рондо",
+  "composer": "Фридрих Кулау",
+  "country": "Дания",
+  "years": "1786–1832",
+  "duration": 161.8,
+  "easy": 417,
+  "hard": 844,
+  "virt": 1641,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "cz_840_1",
+  "title": "Мелодический этюд № 1, op. 840",
+  "composer": "Карл Черни",
+  "country": "Австрия",
+  "years": "1791–1857",
+  "duration": 59.6,
+  "easy": 75,
+  "hard": 214,
+  "virt": 439,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "cz_840_3",
+  "title": "Мелодический этюд № 3, op. 840",
+  "composer": "Карл Черни",
+  "country": "Австрия",
+  "years": "1791–1857",
+  "duration": 60.4,
+  "easy": 110,
+  "hard": 195,
+  "virt": 384,
+  "level": {
+   "easy": 4,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "cz_840_4",
+  "title": "Мелодический этюд № 4, op. 840",
+  "composer": "Карл Черни",
+  "country": "Австрия",
+  "years": "1791–1857",
+  "duration": 73.2,
+  "easy": 117,
+  "hard": 229,
+  "virt": 526,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "cz_840_10",
+  "title": "Мелодический этюд № 10, op. 840",
+  "composer": "Карл Черни",
+  "country": "Австрия",
+  "years": "1791–1857",
+  "duration": 68.0,
+  "easy": 136,
+  "hard": 313,
+  "virt": 577,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "me_gondola196",
+  "title": "Песня без слов «Венецианская гондола», op. 19 № 6",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "duration": 143.0,
+  "easy": 166,
+  "hard": 284,
+  "virt": 578,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": true
+ },
+ {
+  "id": "me_gondola306",
+  "title": "Песня без слов «Венецианская гондола», op. 30 № 6",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "duration": 170.5,
+  "easy": 129,
+  "hard": 312,
+  "virt": 575,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "me_851",
+  "title": "Песня без слов, op. 85 № 1",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "duration": 105.0,
+  "easy": 127,
+  "hard": 409,
+  "virt": 733,
+  "level": {
+   "easy": 1,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "me_1023",
+  "title": "Песня без слов, op. 102 № 3",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "duration": 105.9,
+  "easy": 205,
+  "hard": 442,
+  "virt": 1063,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "me_535",
+  "title": "Песня без слов «Народная песня», op. 53 № 5",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "duration": 160.9,
+  "easy": 265,
+  "hard": 718,
+  "virt": 1369,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "me_wedding",
+  "title": "Свадебный марш",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "duration": 350.3,
+  "easy": 496,
+  "hard": 1364,
+  "virt": 2312,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": true
+ },
+ {
+  "id": "mu_prom",
+  "title": "Картинки с выставки: Прогулка",
+  "composer": "Модест Мусоргский",
+  "country": "Россия",
+  "years": "1839–1881",
+  "duration": 99.8,
+  "easy": 139,
+  "hard": 291,
+  "virt": 436,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "mu_gnomus",
+  "title": "Картинки с выставки: Гном",
+  "composer": "Модест Мусоргский",
+  "country": "Россия",
+  "years": "1839–1881",
+  "duration": 97.0,
+  "easy": 121,
+  "hard": 424,
+  "virt": 850,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "mu_castle",
+  "title": "Картинки с выставки: Старый замок",
+  "composer": "Модест Мусоргский",
+  "country": "Россия",
+  "years": "1839–1881",
+  "duration": 217.7,
+  "easy": 250,
+  "hard": 543,
+  "virt": 923,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "mu_tuileries",
+  "title": "Картинки с выставки: Тюильрийский сад",
+  "composer": "Модест Мусоргский",
+  "country": "Россия",
+  "years": "1839–1881",
+  "duration": 63.2,
+  "easy": 162,
+  "hard": 286,
+  "virt": 501,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "mu_bydlo",
+  "title": "Картинки с выставки: Быдло",
+  "composer": "Модест Мусоргский",
+  "country": "Россия",
+  "years": "1839–1881",
+  "duration": 158.6,
+  "easy": 141,
+  "hard": 316,
+  "virt": 719,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "mu_chicks",
+  "title": "Картинки с выставки: Балет невылупившихся птенцов",
+  "composer": "Модест Мусоргский",
+  "country": "Россия",
+  "years": "1839–1881",
+  "duration": 81.9,
+  "easy": 124,
+  "hard": 344,
+  "virt": 993,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": false
+ },
+ {
+  "id": "mu_limoges",
+  "title": "Картинки с выставки: Лиможский рынок",
+  "composer": "Модест Мусоргский",
+  "country": "Россия",
+  "years": "1839–1881",
+  "duration": 89.4,
+  "easy": 204,
+  "hard": 408,
+  "virt": 1602,
+  "level": {
+   "easy": 4,
+   "hard": 6,
+   "virt": 11
+  },
+  "pianista": false
+ },
+ {
+  "id": "mu_baba",
+  "title": "Картинки с выставки: Избушка на курьих ножках",
+  "composer": "Модест Мусоргский",
+  "country": "Россия",
+  "years": "1839–1881",
+  "duration": 242.5,
+  "easy": 434,
+  "hard": 945,
+  "virt": 2565,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "mu_gate",
+  "title": "Картинки с выставки: Богатырские ворота",
+  "composer": "Модест Мусоргский",
+  "country": "Россия",
+  "years": "1839–1881",
+  "duration": 321.4,
+  "easy": 414,
+  "hard": 1007,
+  "virt": 1720,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "ri_impromptu",
+  "title": "Экспромт, op. 11 № 1",
+  "composer": "Николай Римский-Корсаков",
+  "country": "Россия",
+  "years": "1844–1908",
+  "duration": 191.3,
+  "easy": 274,
+  "hard": 677,
+  "virt": 1143,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "ri_scherzino",
+  "title": "Скерцино, op. 11 № 3",
+  "composer": "Николай Римский-Корсаков",
+  "country": "Россия",
+  "years": "1844–1908",
+  "duration": 115.8,
+  "easy": 111,
+  "hard": 418,
+  "virt": 880,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "ri_etude",
+  "title": "Этюд, op. 11 № 4",
+  "composer": "Николай Римский-Корсаков",
+  "country": "Россия",
+  "years": "1844–1908",
+  "duration": 176.0,
+  "easy": 165,
+  "hard": 491,
+  "virt": 961,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "ri_fugue",
+  "title": "Фуга на тему B-A-C-H",
+  "composer": "Николай Римский-Корсаков",
+  "country": "Россия",
+  "years": "1844–1908",
+  "duration": 128.4,
+  "easy": 151,
+  "hard": 366,
+  "virt": 611,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "al_prel1",
+  "title": "Прелюдия, op. 31 № 1",
+  "composer": "Шарль-Валантен Алькан",
+  "country": "Франция",
+  "years": "1813–1888",
+  "duration": 45.0,
+  "easy": 60,
+  "hard": 110,
+  "virt": 210,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "al_toccatina",
+  "title": "Токкатина, op. 75",
+  "composer": "Шарль-Валантен Алькан",
+  "country": "Франция",
+  "years": "1813–1888",
+  "duration": 95.2,
+  "easy": 186,
+  "hard": 438,
+  "virt": 1558,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 11
+  },
+  "pianista": false
+ },
+ {
+  "id": "st_danube",
+  "title": "На прекрасном голубом Дунае (тема)",
+  "composer": "Иоганн Штраус (сын)",
+  "country": "Австрия",
+  "years": "1825–1899",
+  "duration": 44.2,
+  "easy": 41,
+  "hard": 101,
+  "virt": 227,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "st_thunder",
+  "title": "Гром и молния, полька",
+  "composer": "Иоганн Штраус (сын)",
+  "country": "Австрия",
+  "years": "1825–1899",
+  "duration": 198.0,
+  "easy": 320,
+  "hard": 875,
+  "virt": 2093,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "bi_carmen",
+  "title": "Кармен: Увертюра",
+  "composer": "Жорж Бизе",
+  "country": "Франция",
+  "years": "1838–1875",
+  "duration": 169.8,
+  "easy": 235,
+  "hard": 688,
+  "virt": 1611,
+  "level": {
+   "easy": 3,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "bi_entracte",
+  "title": "Антракт",
+  "composer": "Жорж Бизе",
+  "country": "Франция",
+  "years": "1838–1875",
+  "duration": 183.5,
+  "easy": 245,
+  "hard": 406,
+  "virt": 697,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "so_washington",
+  "title": "Вашингтон пост",
+  "composer": "Джон Филип Соуза",
+  "country": "США",
+  "years": "1854–1932",
+  "duration": 156.8,
+  "easy": 257,
+  "hard": 674,
+  "virt": 1594,
+  "level": {
+   "easy": 3,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "so_stars",
+  "title": "Звёзды и полосы навсегда",
+  "composer": "Джон Филип Соуза",
+  "country": "США",
+  "years": "1854–1932",
+  "duration": 216.8,
+  "easy": 257,
+  "hard": 947,
+  "virt": 2207,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "so_liberty",
+  "title": "Колокол свободы",
+  "composer": "Джон Филип Соуза",
+  "country": "США",
+  "years": "1854–1932",
+  "duration": 195.7,
+  "easy": 319,
+  "hard": 690,
+  "virt": 2340,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "so_capitan",
+  "title": "Эль Капитан",
+  "composer": "Джон Филип Соуза",
+  "country": "США",
+  "years": "1854–1932",
+  "duration": 103.2,
+  "easy": 181,
+  "hard": 475,
+  "virt": 1332,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": false
+ },
+ {
+  "id": "tu_stlouis",
+  "title": "Регтайм Сент-Луис",
+  "composer": "Том Тёрпин",
+  "country": "США",
+  "years": "1873–1922",
+  "duration": 94.7,
+  "easy": 221,
+  "hard": 367,
+  "virt": 998,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "tu_harlem",
+  "title": "Гарлемский регтайм",
+  "composer": "Том Тёрпин",
+  "country": "США",
+  "years": "1873–1922",
+  "duration": 196.2,
+  "easy": 330,
+  "hard": 689,
+  "virt": 1266,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "vi_spring",
+  "title": "Времена года: Весна, часть I",
+  "composer": "Антонио Вивальди",
+  "country": "Италия",
+  "years": "1678–1741",
+  "duration": 176.4,
+  "easy": 265,
+  "hard": 680,
+  "virt": 2115,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": true
+ },
+ {
+  "id": "vi_summer",
+  "title": "Времена года: Лето, часть III",
+  "composer": "Антонио Вивальди",
+  "country": "Италия",
+  "years": "1678–1741",
+  "duration": 161.0,
+  "easy": 335,
+  "hard": 832,
+  "virt": 2969,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": true
+ },
+ {
+  "id": "vi_autumn",
+  "title": "Времена года: Осень, часть I",
+  "composer": "Антонио Вивальди",
+  "country": "Италия",
+  "years": "1678–1741",
+  "duration": 235.0,
+  "easy": 330,
+  "hard": 1083,
+  "virt": 2358,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "vi_winter",
+  "title": "Времена года: Зима, часть I",
+  "composer": "Антонио Вивальди",
+  "country": "Италия",
+  "years": "1678–1741",
+  "duration": 113.0,
+  "easy": 210,
+  "hard": 477,
+  "virt": 2332,
+  "level": {
+   "easy": 3,
+   "hard": 7,
+   "virt": 11
+  },
+  "pianista": true
+ },
+ {
+  "id": "ve_brindisi",
+  "title": "Застольная из «Травиаты»",
+  "composer": "Джузеппе Верди",
+  "country": "Италия",
+  "years": "1813–1901",
+  "duration": 293.5,
+  "easy": 352,
+  "hard": 719,
+  "virt": 1711,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": true
+ },
+ {
+  "id": "pa_caprice24",
+  "title": "Каприс № 24",
+  "composer": "Никколо Паганини",
+  "country": "Италия",
+  "years": "1782–1840",
+  "duration": 137.1,
+  "easy": 300,
+  "hard": 707,
+  "virt": 1573,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "pm_moon3",
+  "title": "Лунная соната, часть III",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 415.4,
+  "easy": 815,
+  "hard": 2497,
+  "virt": 5910,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": true,
+  "full": {
+   "id": "full_moonlight",
+   "title": "Лунная соната целиком",
+   "n": 3,
+   "duration": 879.4,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 11
+   },
+   "easy": 1297,
+   "hard": 3614,
+   "virt": 7309
+  }
+ },
+ {
+  "id": "pm_appass3",
+  "title": "Аппассионата, часть III",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 469.6,
+  "easy": 975,
+  "hard": 2063,
+  "virt": 6642,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": true,
+  "full": {
+   "id": "full_appass",
+   "title": "Аппассионата, части II–III",
+   "n": 2,
+   "duration": 678.1,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 11
+   },
+   "easy": 1265,
+   "hard": 2867,
+   "virt": 7956
+  }
+ },
+ {
+  "id": "pm_ch_op25_11",
+  "title": "Этюд op. 25 № 11 («Зимний ветер»)",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 192.0,
+  "easy": 326,
+  "hard": 766,
+  "virt": 3034,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": true
+ },
+ {
+  "id": "pm_ch_op53",
+  "title": "Героический полонез op. 53",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 357.0,
+  "easy": 795,
+  "hard": 1671,
+  "virt": 4776,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": true
+ },
+ {
+  "id": "pm_ch_op31",
+  "title": "Скерцо № 2, op. 31",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 520.7,
+  "easy": 864,
+  "hard": 2273,
+  "virt": 5219,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "pm_ch_op18",
+  "title": "Большой блестящий вальс op. 18",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 314.1,
+  "easy": 534,
+  "hard": 1395,
+  "virt": 3613,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "pm_li_love3",
+  "title": "Грёзы любви № 3",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "duration": 250.3,
+  "easy": 293,
+  "hard": 1089,
+  "virt": 1783,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "pm_li_mazeppa",
+  "title": "Мазепа",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "duration": 380.5,
+  "easy": 763,
+  "hard": 1870,
+  "virt": 5508,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": true
+ },
+ {
+  "id": "pm_li_campanella",
+  "title": "Кампанелла",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "duration": 252.7,
+  "easy": 523,
+  "hard": 1158,
+  "virt": 3676,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": true
+ },
+ {
+  "id": "pm_li_rhap2",
+  "title": "Венгерская рапсодия № 2",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "duration": 530.8,
+  "easy": 906,
+  "hard": 2324,
+  "virt": 5730,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": true
+ },
+ {
+  "id": "pm_de_passepied",
+  "title": "Паспье",
+  "composer": "Клод Дебюсси",
+  "country": "Франция",
+  "years": "1862–1918",
+  "duration": 221.5,
+  "easy": 382,
+  "hard": 1107,
+  "virt": 2001,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "pm_de_menuet",
+  "title": "Менуэт (Бергамасская сюита)",
+  "composer": "Клод Дебюсси",
+  "country": "Франция",
+  "years": "1862–1918",
+  "duration": 253.9,
+  "easy": 447,
+  "hard": 1165,
+  "virt": 1955,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "pm_de_prelude",
+  "title": "Прелюдия (Бергамасская сюита)",
+  "composer": "Клод Дебюсси",
+  "country": "Франция",
+  "years": "1862–1918",
+  "duration": 242.5,
+  "easy": 460,
+  "hard": 906,
+  "virt": 1469,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "pm_br_son1_1",
+  "title": "Соната № 1, часть I",
+  "composer": "Иоганнес Брамс",
+  "country": "Германия",
+  "years": "1833–1897",
+  "duration": 692.5,
+  "easy": 986,
+  "hard": 3044,
+  "virt": 5110,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "pm_br_hd5",
+  "title": "Венгерский танец № 5",
+  "composer": "Иоганнес Брамс",
+  "country": "Германия",
+  "years": "1833–1897",
+  "duration": 177.0,
+  "easy": 283,
+  "hard": 440,
+  "virt": 676,
+  "level": {
+   "easy": 3,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": true
+ },
+ {
+  "id": "pm_ty_dec",
+  "title": "Времена года: Декабрь",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "duration": 243.1,
+  "easy": 413,
+  "hard": 1015,
+  "virt": 2097,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "pm_sh_d960_3",
+  "title": "Соната D. 960, часть III",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "duration": 236.7,
+  "easy": 496,
+  "hard": 1062,
+  "virt": 3065,
+  "level": {
+   "easy": 3,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "pm_wand1",
+  "title": "Фантазия «Скиталец», часть I",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "duration": 356.4,
+  "easy": 532,
+  "hard": 1685,
+  "virt": 3883,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": true,
+  "full": {
+   "id": "full_wanderer",
+   "title": "Фантазия «Скиталец» целиком",
+   "n": 4,
+   "duration": 1251.3,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 11
+   },
+   "easy": 1886,
+   "hard": 5602,
+   "virt": 13037
+  }
+ },
+ {
+  "id": "pm_wand2",
+  "title": "Фантазия «Скиталец», часть II",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "duration": 422.9,
+  "easy": 590,
+  "hard": 1816,
+  "virt": 3303,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": true,
+  "full": {
+   "id": "full_wanderer",
+   "title": "Фантазия «Скиталец» целиком",
+   "n": 4,
+   "duration": 1251.3,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 11
+   },
+   "easy": 1886,
+   "hard": 5602,
+   "virt": 13037
+  }
+ },
+ {
+  "id": "pm_wand3",
+  "title": "Фантазия «Скиталец», часть III",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "duration": 263.5,
+  "easy": 416,
+  "hard": 1246,
+  "virt": 2895,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": true,
+  "full": {
+   "id": "full_wanderer",
+   "title": "Фантазия «Скиталец» целиком",
+   "n": 4,
+   "duration": 1251.3,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 11
+   },
+   "easy": 1886,
+   "hard": 5602,
+   "virt": 13037
+  }
+ },
+ {
+  "id": "pm_wand4",
+  "title": "Фантазия «Скиталец», часть IV",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "duration": 210.0,
+  "easy": 348,
+  "hard": 855,
+  "virt": 2956,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": true,
+  "full": {
+   "id": "full_wanderer",
+   "title": "Фантазия «Скиталец» целиком",
+   "n": 4,
+   "duration": 1251.3,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 11
+   },
+   "easy": 1886,
+   "hard": 5602,
+   "virt": 13037
+  }
+ }
 ]

@@ -83,6 +83,13 @@
       <p id="su-sub"></p>
       <button class="btn ghost small" id="b-preview" type="button">▶ Прослушать отрывок</button>
     </div>
+    <div class="group" id="vol-g" hidden>
+      <p class="label">Объём</p>
+      <div class="seg two" id="vol">
+        <button data-v="part">Только эта часть<span id="vol-part"></span></button>
+        <button data-v="full">Всё произведение<span id="vol-full"></span></button>
+      </div>
+    </div>
     <div class="group">
       <p class="label">Сложность</p>
       <div class="seg three" id="diff">
@@ -182,10 +189,10 @@
       </div>
     </div>
     <div class="group">
-      <p class="label">Пальцы в «Сложном» и «Виртуозе»</p>
+      <p class="label">Пальцы</p>
       <div class="seg two" id="fingers">
-        <button data-v="2">Два пальца<span>не больше 2 клавиш сразу</span></button>
-        <button data-v="3">Три пальца<span>до 3 клавиш сразу</span></button>
+        <button data-v="2">Два пальца<span>на всех уровнях, удобно</span></button>
+        <button data-v="3">Три пальца<span>до 3 клавиш в Сложном и Виртуозе</span></button>
       </div>
     </div>
     <div class="group phone-only">

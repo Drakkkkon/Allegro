@@ -17,6 +17,7 @@
   if (!S.keys || S.keys.length !== 7) S.keys = DEF_KEYS.slice();
   if (!S.stars) S.stars = {};
   if (S.fingers !== 2) S.fingers = 3;
+  if (!S.fv) { S.fv = 1; S.fingers = 2; }  // 1.8.2: по умолчанию два пальца
   function save() { try { localStorage.setItem('allegro.settings', JSON.stringify(S)); } catch (e) {} if (window.MMAccount) MMAccount.changed(); }
 
   /* ---------- аккаунт: рекорды и звёзды в облаке (общий аккаунт моих сайтов, js/mm-account.js) ----------
@@ -241,6 +242,11 @@
   function loadCustoms() { return IM.store.list().then(function (l) { customs = l; }).catch(function () { customs = []; }); }
   function findSong(id) { return songs.filter(function (s) { return s.id === id; })[0] || customs.filter(function (s) { return s.id === id; })[0]; }
 
+  /* «Всё произведение»: если у части есть склейка (cur.full) и выбран объём full — играем её */
+  function effId() { var c = findSong(S.song); return (S.vol === 'full' && c && c.full) ? c.full.id : S.song; }
+  function effSong() { var c = findSong(S.song); return (S.vol === 'full' && c && c.full) ? c.full : c; }
+  $$('#vol button').forEach(function (b) { b.onclick = function () { S.vol = b.dataset.v; save(); renderSelect(); }; });
+
   function renderSelect() {
     var cur = findSong(S.song);
     if (prev.id && prev.id !== S.song) stopPreview();
@@ -250,10 +256,18 @@
     if (cur) {
       $('#su-title').textContent = cur.title;
       $('#su-sub').textContent = [cur.composer, cur.country, cur.years].filter(Boolean).join(' · ') + ' · ' + mmss(cur.duration - 3);
-      var lv = cur.level || {};
+      var vg = $('#vol-g'); vg.hidden = !cur.full;
+      if (cur.full) {
+        $('#vol-part').textContent = mmss(cur.duration - 3);
+        $('#vol-full').textContent = cur.full.n + ' ч. · ' + mmss(cur.full.duration - 3);
+        $$('#vol button').forEach(function (b) { b.classList.toggle('sel', b.dataset.v === (S.vol === 'full' ? 'full' : 'part')); });
+      }
+      var ef = effSong();
+      if (cur.full && S.vol === 'full') $('#su-title').textContent = cur.full.title;
+      var lv = ef.level || {};
       var st = S.stars || {};
       ['easy', 'hard', 'virt'].forEach(function (m) {
-        var n = st[cur.id + '.' + m] || 0;
+        var n = st[ef.id + '.' + m] || 0;
         $('#lv-' + m).innerHTML = (lv[m] >= 11 ? '<b class="sup">СУПЕР</b>' : 'уровень ' + lvText(lv[m])) + '<br>' + stars(n);
       });
     }
@@ -266,7 +280,7 @@
       b.onclick = function () { S.speed = v; save(); renderSelect(); };
       sp.appendChild(b);
     });
-    var best = S.best[S.song + '.' + S.mode];
+    var best = S.best[effId() + '.' + S.mode];
     $('#best').textContent = best ? 'Рекорд ' + best.toLocaleString('ru-RU') : '';
     $('#best').hidden = !best;
   }
@@ -345,7 +359,7 @@
     stopPreview();
     var ctx = audio();
     var wait = setTimeout(function () { toast('Загружаю звук рояля…'); }, 400);
-    Promise.all([loadSong(S.song), piano.ready()]).then(function (r) {
+    Promise.all([loadSong(effId()), piano.ready()]).then(function (r) {
       clearTimeout(wait);
       var song = r[0];
       if (!r[1]) { piano.mode = 'synth'; toast('Не удалось загрузить рояль — играет синтезатор'); }
@@ -385,7 +399,7 @@
   }
 
   function showResult(st) {
-    var key = S.song + '.' + S.mode, prev = S.best[key] || 0, isNew = st.score > prev;
+    var key = effId() + '.' + S.mode, prev = S.best[key] || 0, isNew = st.score > prev;
     if (isNew) { S.best[key] = st.score; }
     var nst = window.Game.stars(st.score, st.max), newStar = nst > (S.stars[key] || 0);
     if (newStar) S.stars[key] = nst;

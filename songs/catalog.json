@@ -4491,5 +4491,341 @@
   "pianista": true,
   "license": "CC BY-SA",
   "source": "Mutopia Project, https://www.mutopiaproject.org/ftp/PaganiniN/O1/Caprice_24/, CC BY-SA"
+ },
+ {
+  "id": "pm_moon3",
+  "file": "pm_moon3.mid",
+  "title": "Лунная соната, часть III",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_appass3",
+  "file": "pm_appass3.mid",
+  "title": "Аппассионата, часть III",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_ch_op25_11",
+  "file": "pm_ch_op25_11.mid",
+  "title": "Этюд op. 25 № 11 («Зимний ветер»)",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_ch_op53",
+  "file": "pm_ch_op53.mid",
+  "title": "Героический полонез op. 53",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_ch_op31",
+  "file": "pm_ch_op31.mid",
+  "title": "Скерцо № 2, op. 31",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_ch_op18",
+  "file": "pm_ch_op18.mid",
+  "title": "Большой блестящий вальс op. 18",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_li_love3",
+  "file": "pm_li_love3.mid",
+  "title": "Грёзы любви № 3",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_li_mazeppa",
+  "file": "pm_li_mazeppa.mid",
+  "title": "Мазепа",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_li_campanella",
+  "file": "pm_li_campanella.mid",
+  "title": "Кампанелла",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_li_rhap2",
+  "file": "pm_li_rhap2.mid",
+  "title": "Венгерская рапсодия № 2",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_de_passepied",
+  "file": "pm_de_passepied.mid",
+  "title": "Паспье",
+  "composer": "Клод Дебюсси",
+  "country": "Франция",
+  "years": "1862–1918",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_de_menuet",
+  "file": "pm_de_menuet.mid",
+  "title": "Менуэт (Бергамасская сюита)",
+  "composer": "Клод Дебюсси",
+  "country": "Франция",
+  "years": "1862–1918",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_de_prelude",
+  "file": "pm_de_prelude.mid",
+  "title": "Прелюдия (Бергамасская сюита)",
+  "composer": "Клод Дебюсси",
+  "country": "Франция",
+  "years": "1862–1918",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_br_son1_1",
+  "file": "pm_br_son1_1.mid",
+  "title": "Соната № 1, часть I",
+  "composer": "Иоганнес Брамс",
+  "country": "Германия",
+  "years": "1833–1897",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_br_hd5",
+  "file": "pm_br_hd5.mid",
+  "title": "Венгерский танец № 5",
+  "composer": "Иоганнес Брамс",
+  "country": "Германия",
+  "years": "1833–1897",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_ty_dec",
+  "file": "pm_ty_dec.mid",
+  "title": "Времена года: Декабрь",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_sh_d960_3",
+  "file": "pm_sh_d960_3.mid",
+  "title": "Соната D. 960, часть III",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_wand1",
+  "file": "pm_wand1.mid",
+  "title": "Фантазия «Скиталец», часть I",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_wand2",
+  "file": "pm_wand2.mid",
+  "title": "Фантазия «Скиталец», часть II",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_wand3",
+  "file": "pm_wand3.mid",
+  "title": "Фантазия «Скиталец», часть III",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_wand4",
+  "file": "pm_wand4.mid",
+  "title": "Фантазия «Скиталец», часть IV",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": true,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
  }
 ]
