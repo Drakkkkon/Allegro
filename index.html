@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<title>Аллегро</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app" data-bg="black">
+
+  <!-- Главное меню -->
+  <section id="scr-menu" class="screen active" aria-label="Главное меню">
+    <div class="deco" aria-hidden="true">
+      <i style="left:calc(14.2857% * 1 + 4px);top:17%"></i>
+      <i style="left:calc(14.2857% * 4 + 4px);top:27%;opacity:.1"></i>
+      <i class="sw" style="left:calc(14.2857% * 5 + 4px);top:11%"></i>
+    </div>
+    <div class="menu-center">
+      <div class="logo">
+        <h1>Аллегро</h1>
+        <p class="tag">классика в ритме</p>
+      </div>
+      <div class="menu-buttons">
+        <button class="btn primary" id="b-play">Играть</button>
+        <button class="btn ghost" id="b-settings">Настройки</button>
+      </div>
+    </div>
+    <p class="hint pc-only">Enter — играть · Esc — назад</p>
+    <div class="bar" aria-hidden="true"></div>
+  </section>
+
+  <!-- Выбор произведения -->
+  <section id="scr-select" class="screen pad" aria-label="Выбор произведения">
+    <header class="top"><button class="round back" aria-label="Назад" data-back><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><h2>Произведение</h2></header>
+    <div id="song-list" class="song-list"></div>
+    <div class="group">
+      <p class="label">Сложность</p>
+      <div class="seg two" id="diff">
+        <button data-v="easy">Простой<span>минимум клавиш</span></button>
+        <button data-v="hard">Сложный<span>все клавиши</span></button>
+      </div>
+    </div>
+    <div class="group">
+      <p class="label">Скорость клавиш</p>
+      <div class="seg pills" id="speed"></div>
+      <p class="note">Музыка звучит как обычно — быстрее летят только клавиши</p>
+    </div>
+    <p class="best" id="best"></p>
+    <button class="btn primary wide" id="b-start">Начать</button>
+  </section>
+
+  <!-- Игра -->
+  <section id="scr-game" class="screen" aria-label="Игровой экран">
+    <canvas id="cv"></canvas>
+    <div class="hud">
+      <button class="round" id="b-pause" aria-label="Пауза"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></button>
+      <div class="hud-mid"><div id="h-score">0</div><div id="h-title"></div></div>
+      <div id="h-combo"></div>
+    </div>
+    <div class="progress"><div id="h-prog"></div></div>
+    <div id="pause" class="overlay" hidden>
+      <div class="ov-box">
+        <h2>Пауза</h2>
+        <button class="btn primary" id="b-resume">Продолжить</button>
+        <button class="btn ghost" id="b-restart">Заново</button>
+        <button class="btn ghost" id="b-quit">В меню</button>
+      </div>
+    </div>
+    <div id="countdown" class="countdown" hidden></div>
+  </section>
+
+  <!-- Итоги -->
+  <section id="scr-result" class="screen pad" aria-label="Итоги">
+    <header class="top"><h2 id="r-title"></h2></header>
+    <p class="r-sub" id="r-sub"></p>
+    <div class="r-score" id="r-score">0</div>
+    <p class="r-new" id="r-new" hidden>Новый рекорд</p>
+    <div class="r-grid">
+      <div><b id="r-perfect">0</b><span>Идеально</span></div>
+      <div><b id="r-good">0</b><span>Хорошо</span></div>
+      <div><b id="r-miss">0</b><span>Промахи</span></div>
+      <div><b id="r-combo">0</b><span>Лучшее комбо</span></div>
+    </div>
+    <p class="r-acc" id="r-acc"></p>
+    <p class="note center">Промахи не отнимают очков — они только считаются в итогах</p>
+    <div class="r-buttons">
+      <button class="btn primary" id="b-again">Ещё раз</button>
+      <button class="btn ghost" id="b-tomenu">К выбору</button>
+    </div>
+  </section>
+
+  <!-- Настройки -->
+  <section id="scr-settings" class="screen pad scroll" aria-label="Настройки">
+    <header class="top"><button class="round back" aria-label="Назад" data-back><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><h2>Настройки</h2></header>
+    <div class="group">
+      <label class="label" for="lat">Задержка</label>
+      <p class="sub">Если клавиши не совпадают с музыкой — сдвиньте ползунок. Плюс — клавиши приходят позже.</p>
+      <div class="lat-row">
+        <button class="round" id="lat-minus" aria-label="Уменьшить">−</button>
+        <input id="lat" type="range" min="-250" max="250" step="5" value="0">
+        <button class="round" id="lat-plus" aria-label="Увеличить">+</button>
+      </div>
+      <p class="lat-val" id="lat-val">0 мс</p>
+    </div>
+    <div class="group pc-only">
+      <p class="label">Оформление</p>
+      <div class="seg two" id="themes">
+        <button data-v="silence">Тишина<span>минимализм</span></button>
+        <button data-v="win11">Windows 11<span>стиль Fluent</span></button>
+      </div>
+    </div>
+    <div class="group">
+      <p class="label">Фон</p>
+      <div class="swatches" id="bgs">
+        <button data-v="black"><span style="background:#000"></span>Чёрный</button>
+        <button data-v="night"><span style="background:#1B2233"></span>Ночь</button>
+        <button data-v="lilac"><span style="background:#2A2236"></span>Сирень</button>
+        <button data-v="moss"><span style="background:#1E2B27"></span>Мох</button>
+      </div>
+    </div>
+    <div class="group pc-only">
+      <p class="label">Клавиши дорожек</p>
+      <p class="sub">Нажмите на дорожку и затем нужную клавишу. Цветные клавиши на ПК тоже нажимаются, без свайпа.</p>
+      <div class="keymap" id="keymap"></div>
+      <button class="btn ghost small" id="keys-reset">Вернуть S D F Пробел J K L</button>
+    </div>
+    <div class="group" id="upd-group" hidden>
+      <p class="label">Обновления</p>
+      <p class="sub" id="upd-status">Новые версии и произведения скачиваются из облака сами.</p>
+      <button class="btn ghost small" id="b-update">Проверить сейчас</button>
+    </div>
+    <div class="about"><p class="name">Аллегро</p><p class="ver" id="ver"></p></div>
+  </section>
+
+  <div id="toast" class="toast" hidden><span></span><button></button><button id="toast-close" aria-label="Закрыть">×</button></div>
+</div>
+<script src="js/version.js"></script>
+<script src="js/piano.js"></script>
+<script src="js/game.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

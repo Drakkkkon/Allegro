@@ -1,0 +1,26 @@
+[
+ {
+  "id": "elise",
+  "title": "К Элизе",
+  "composer": "Людвиг ван Бетховен",
+  "duration": 135.4,
+  "easy": 225,
+  "hard": 497
+ },
+ {
+  "id": "turca",
+  "title": "Турецкий марш",
+  "composer": "Вольфганг Амадей Моцарт",
+  "duration": 150.7,
+  "easy": 262,
+  "hard": 660
+ },
+ {
+  "id": "gymno",
+  "title": "Гимнопедия № 1",
+  "composer": "Эрик Сати",
+  "duration": 127.6,
+  "easy": 105,
+  "hard": 138
+ }
+]

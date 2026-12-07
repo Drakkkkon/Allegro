@@ -1,0 +1,27 @@
+{
+ "version": "1.0.0",
+ "code": 10000,
+ "minShell": 10000,
+ "files": {
+  "css/style.css": "dd547236e1e53017917843ac86c130ef1127205b282cdf0faa644545d667f81a",
+  "fonts/OFL.txt": "638bcd49dc65d44e9b7c427147ace7929dce7f1b51ea36c841c00c1fd500df21",
+  "fonts/manrope-cyrillic-400-normal.woff2": "8cb6c1a2b4e7377cf7ae3c4f69d4ba4b6a67045eb502776fbf3f15a048daa794",
+  "fonts/manrope-cyrillic-500-normal.woff2": "e6c2487e01be3e979c0978cebe0a1c8f0d3f8be96451cd8b00fa45a8afc20cb8",
+  "fonts/manrope-cyrillic-700-normal.woff2": "f5a8425525f9ddef4d47d98379517c79c1056ccc0ac2fa0cdfeef1bbaeec8a4c",
+  "fonts/manrope-cyrillic-800-normal.woff2": "53a37cae29f9e6b5a50c6988227beeaaa4e9896719438d6a06f4fa6b783ba424",
+  "fonts/manrope-latin-400-normal.woff2": "463fd434ad53bc5796edc5b39081c50c50af11e317ba4fe361bdb5313efbcf4d",
+  "fonts/manrope-latin-500-normal.woff2": "cd98ce1a554099df550ee3dc19f2919b405c3257c378b9787fd8fd99829f2ab5",
+  "fonts/manrope-latin-700-normal.woff2": "37385e2895792faf23d0554ef420b2cd06dd043cb455bf63462e292bcd2eac54",
+  "fonts/manrope-latin-800-normal.woff2": "b5ec27ebf81113e73b9909e7c7f6740c70419c73cc0294dfd8c95c713d684ef6",
+  "icon.png": "26aef3378312e43966f83665e7f897ec6740a8f1bf72f1df0ebba68720bcb19b",
+  "index.html": "0480ed2323c9373c961a19f7f000018f246491cc3b534f5c2ee3a96e51608ef7",
+  "js/app.js": "2f1f41a0711f35f8f12e0440c9d9934c453cc422e7c7db6b5885d87e307c0c84",
+  "js/game.js": "15ab37494805fcee879eb1735c6340454f668c296c13409a0c9eb7482eecb495",
+  "js/piano.js": "532563f7dea1c332ca34a30d40b66b5085a92870a7f58d915b86f0fbcdfa6710",
+  "js/version.js": "61188f4178eb74456e7b48f14f9ab716c4a69318981c6ddb92317a3e471eeee1",
+  "songs/elise.json": "4934450422779d10fe5ccfb8a6d45ad2a24133e0080d845b717c01f4738b9127",
+  "songs/gymno.json": "668cec216e0a75c9f99c5e96bcc0a5fc5e797cdd3698120e422789c35fabfbb4",
+  "songs/index.json": "4c4448c6cbd3dfa8481c017147af7023b1045e256e2fac2eea5b73b0c77767b2",
+  "songs/turca.json": "46bfeca59b3d676f01c55c2aae359ed66003f6f74538e00293402df0a1da22e7"
+ }
+}

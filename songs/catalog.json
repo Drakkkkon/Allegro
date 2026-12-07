@@ -1,0 +1,33 @@
+[
+ {
+  "id": "elise",
+  "file": "fur_Elise_WoO59.mid",
+  "title": "К Элизе",
+  "composer": "Людвиг ван Бетховен",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": 2,
+  "source": "Mutopia Project, Beethoven WoO 59, Public Domain"
+ },
+ {
+  "id": "turca",
+  "file": "KV331_3_RondoAllaTurca.mid",
+  "title": "Турецкий марш",
+  "composer": "Вольфганг Амадей Моцарт",
+  "factor": 1.75,
+  "melody": 1,
+  "bass": 2,
+  "source": "Mutopia Project, Mozart KV 331, Public Domain"
+ },
+ {
+  "id": "gymno",
+  "file": "gymnopedie_1.mid",
+  "title": "Гимнопедия № 1",
+  "composer": "Эрик Сати",
+  "factor": 1.15,
+  "melody": 1,
+  "bass": 2,
+  "source": "Mutopia Project, Satie Gymnopédie 1, Public Domain",
+  "split": 67
+ }
+]
