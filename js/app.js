@@ -17,7 +17,37 @@
   if (!S.keys || S.keys.length !== 7) S.keys = DEF_KEYS.slice();
   if (!S.stars) S.stars = {};
   if (S.fingers !== 2) S.fingers = 3;
-  function save() { try { localStorage.setItem('allegro.settings', JSON.stringify(S)); } catch (e) {} }
+  function save() { try { localStorage.setItem('allegro.settings', JSON.stringify(S)); } catch (e) {} if (window.MMAccount) MMAccount.changed(); }
+
+  /* ---------- аккаунт: рекорды и звёзды в облаке (общий аккаунт моих сайтов, js/mm-account.js) ----------
+     Сливаем по наибольшему: рекорд или звезда, заработанные на любом устройстве, не теряются.
+     Настройки устройства (задержка, клавиши, экран, кадры) остаются на устройстве. */
+  function maxMerge(a, b) {
+    var o = {}, k;
+    for (k in (a || {})) o[k] = a[k];
+    for (k in (b || {})) o[k] = Math.max(o[k] || 0, b[k] || 0);
+    return o;
+  }
+  function sortObj(o) { var r = {}; Object.keys(o || {}).sort().forEach(function (k) { r[k] = o[k]; }); return r; }
+  if (window.MMAccount) MMAccount.setup({
+    app: 'allegro',
+    title: 'Аллегро',
+    mount: '#account',
+    toast: function (t) { showToast(t); },
+    note: 'В облаке — рекорды и звёзды. Свои импортированные уровни и настройки устройства остаются на нём.',
+    snapshot: {
+      get: function () { return { best: sortObj(S.best), stars: sortObj(S.stars) }; },
+      key: function (x) { return JSON.stringify({ best: sortObj(x.best), stars: sortObj(x.stars) }); },
+      merge: function (l, r) { return { best: sortObj(maxMerge(l.best, r.best)), stars: sortObj(maxMerge(l.stars, r.stars)) }; },
+      apply: function (m) {
+        S.best = maxMerge(S.best, m.best); S.stars = maxMerge(S.stars, m.stars);
+        try { localStorage.setItem('allegro.settings', JSON.stringify(S)); } catch (e) {}
+        var cur = stack[stack.length - 1];
+        if (cur !== 'game' && typeof rerender === 'function') { try { rerender(cur); } catch (e) {} }
+        return Promise.resolve();
+      }
+    }
+  });
 
   var SPEEDS = isPC ? [1, 2, 3, 5, 10] : [1, 2, 3, 5];
   if (SPEEDS.indexOf(S.speed) < 0) S.speed = 2;
