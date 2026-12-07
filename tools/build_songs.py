@@ -338,6 +338,51 @@ def build_chart(mel, mel_chords, acc, beat, mode, gap=None):
     return ch.notes
 
 
+def build_virtuoso(all_notes, beat):
+    """«Виртуоз»: почти все ноты произведения (цель — не меньше 90%).
+    Каждый момент звучания — клавиша (аккорд — двойная), дорожка по высоте ноты,
+    быстрые пассажи — глиссандо, длинные ноты — долгие клавиши."""
+    ch = Chart()
+    groups = groups_of(sorted(all_notes), eps=0.045)
+    tops = [max(g, key=lambda n: n[2]) for g in groups]
+    seq = sorted((n[0], n[1], n[2]) for n in tops)
+    covered = 0
+    prev_t, prev_p, prev_dir = -1e9, None, 0
+    for gi, g in enumerate(groups):
+        top = max(g, key=lambda n: n[2])
+        t, dur, p = top[0], top[1], top[2]
+        lane = local_lane(seq, gi, 0, L - 1, win=1.6)
+        d = 0 if prev_p is None else (p > prev_p) - (p < prev_p)
+        fast = t - prev_t < 0.115
+        nxt = groups[gi + 1][0][0] if gi + 1 < len(groups) else 1e9
+        if fast and d != 0 and d == prev_dir and len(g) == 1:
+            typ, hd = 2, 0.0                                   # пассаж — глиссандо
+        elif dur >= max(0.6, 1.0 * beat) and nxt - t >= 0.45:
+            typ, hd = 1, min(dur, nxt - t - 0.08)
+        else:
+            typ, hd = 0, 0.0
+        got = ch.place(t, lane, typ, hd, gap=0.06 if typ == 2 else 0.085)
+        if got is None and typ == 1:
+            got = ch.place(t, lane, 0, 0, gap=0.085)
+        if got is not None:
+            covered += len(g)
+            pitches = sorted({n[2] for n in g}, reverse=True)
+            want = min(3, max(1, round(0.9 * len(g))), len(pitches))   # аккорд: до трёх клавиш сразу
+            if typ != 2 and want > 1:
+                used = {got}
+                for q in pitches[1:want]:
+                    off = max(1, min(5, round((p - q) / 3.5)))
+                    for l2 in (got - off, got + off, got - off - 1, got + off + 1, got - 1, got + 1, got - 2, got + 2):
+                        if 0 <= l2 < L and l2 not in used and ch.free(l2, t, 0.085):
+                            ch.place(t, l2, 0, 0, gap=0.085)
+                            used.add(l2)
+                            break
+        prev_t, prev_p, prev_dir = t, p, d
+    ch.notes.sort(key=lambda c: (c[0], c[1]))
+    total = sum(len(g) for g in groups)
+    return ch.notes, covered / max(1, total)
+
+
 def level(chart, dur):
     if not chart:
         return 1
@@ -350,7 +395,7 @@ def level(chart, dur):
             j += 1
         peak = max(peak, i - j + 1)
     v = nps * 1.0 + peak / 4 * 0.45
-    return max(1, min(9, int(round(v))))
+    return max(1, min(12, int(round(v))))
 
 
 def express(music, mel_keys, beat):
@@ -419,10 +464,13 @@ def build_one(s):
                 break
             g *= 1.18
         item[mode] = ch
-    item['level'] = {m: level(item[m], end) for m in ('easy', 'hard')}
+    all_notes = [(n[0], n[1], n[2], n[3]) for tr in tracks for n in tr]
+    item['virt'], cov = build_virtuoso(all_notes, beat)
+    item['level'] = {m: level(item[m], end) for m in ('easy', 'hard', 'virt')}
     h = item['hard']
-    print('%-15s %4.0f c  простой %4d (ур.%d)  сложный %4d (ур.%d)  долгих %3d  глиссандо %3d  двойных %3d' % (
+    print('%-15s %4.0f c  простой %4d (ур.%d)  сложный %4d (ур.%d)  виртуоз %4d (ур.%d, нот %d%%)  долгих %3d  глиссандо %3d  двойных %3d' % (
         s['id'], end, len(item['easy']), item['level']['easy'], len(h), item['level']['hard'],
+        len(item['virt']), item['level']['virt'], round(cov * 100),
         sum(1 for c in h if c[2] == 1), sum(1 for c in h if c[2] == 2),
         sum(1 for a, b in zip(h, h[1:]) if a[0] == b[0])), file=sys.stderr)
     return item
@@ -443,7 +491,7 @@ def main():
             item = json.load(open(path, encoding='utf-8'))
         index.append(dict(id=item['id'], title=item['title'], composer=item['composer'],
                           country=s.get('country', ''), years=s.get('years', ''), duration=item['duration'],
-                          easy=len(item['easy']), hard=len(item['hard']), level=item['level']))
+                          easy=len(item['easy']), hard=len(item['hard']), virt=len(item.get('virt', [])), level=item['level']))
     with open(os.path.join(ROOT, 'songs', 'index.json'), 'w', encoding='utf-8') as f:
         json.dump(index, f, ensure_ascii=False, indent=1)
 

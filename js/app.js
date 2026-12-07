@@ -99,8 +99,8 @@
         b.className = 'song' + (s.id === S.song ? ' sel' : '');
         b.innerHTML = '<div><b></b><small></small></div><span class="dur"></span>';
         b.querySelector('b').textContent = s.title;
-        var lv = s.level || {}, best = S.best[s.id + '.hard'] || S.best[s.id + '.easy'];
-        b.querySelector('small').textContent = 'ур. ' + (lv.easy || '?') + ' / ' + (lv.hard || '?') + (best ? ' · рекорд ' + best.toLocaleString('ru-RU') : '');
+        var lv = s.level || {}, best = S.best[s.id + '.virt'] || S.best[s.id + '.hard'] || S.best[s.id + '.easy'];
+        b.querySelector('small').textContent = 'ур. ' + (lv.easy || '?') + ' / ' + (lv.hard || '?') + ' / ' + (lv.virt || '?') + (best ? ' · рекорд ' + best.toLocaleString('ru-RU') : '');
         b.querySelector('.dur').textContent = mmss(s.duration - 3);
         b.onclick = function () { S.song = s.id; save(); renderSelect(); show('setup', true); };
         list.appendChild(b);
@@ -118,6 +118,7 @@
       var lv = cur.level || {};
       $('#lv-easy').textContent = 'уровень ' + (lv.easy || '?') + ' · ' + cur.easy + ' клавиш';
       $('#lv-hard').textContent = 'уровень ' + (lv.hard || '?') + ' · ' + cur.hard + ' клавиш';
+      $('#lv-virt').textContent = 'уровень ' + (lv.virt || '?') + ' · ' + (cur.virt || 0) + ' клавиш';
     }
     $$('#diff button').forEach(function (b) { b.classList.toggle('sel', b.dataset.v === S.mode); });
     var sp = $('#speed'); sp.innerHTML = '';
@@ -204,7 +205,7 @@
     var key = S.song + '.' + S.mode, prev = S.best[key] || 0, isNew = st.score > prev;
     if (isNew) { S.best[key] = st.score; save(); }
     $('#r-title').textContent = current.title;
-    $('#r-sub').textContent = (S.mode === 'easy' ? 'Простой' : 'Сложный') + ' · скорость ×' + S.speed;
+    $('#r-sub').textContent = ({ easy: 'Простой', hard: 'Сложный', virt: 'Виртуоз' }[S.mode] || 'Сложный') + ' · скорость ×' + S.speed;
     $('#r-score').textContent = st.score.toLocaleString('ru-RU');
     $('#r-new').hidden = !(isNew && st.score > 0);
     $('#r-perfect').textContent = st.p; $('#r-good').textContent = st.g; $('#r-miss').textContent = st.m;

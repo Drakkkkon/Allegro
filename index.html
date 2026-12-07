@@ -42,7 +42,7 @@
   </section>
 
   <!-- Подготовка к игре -->
-  <section id="scr-setup" class="screen pad" aria-label="Выбор сложности">
+  <section id="scr-setup" class="screen pad scroll" aria-label="Выбор сложности">
     <header class="top"><button class="round back" aria-label="Назад" data-back><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><h2>Произведение</h2></header>
     <div class="piece">
       <h3 id="su-title"></h3>
@@ -50,9 +50,10 @@
     </div>
     <div class="group">
       <p class="label">Сложность</p>
-      <div class="seg two" id="diff">
+      <div class="seg three" id="diff">
         <button data-v="easy">Простой<span id="lv-easy">одна рука</span></button>
         <button data-v="hard">Сложный<span id="lv-hard">обе руки</span></button>
+        <button data-v="virt">Виртуоз<span id="lv-virt">почти все ноты</span></button>
       </div>
     </div>
     <div class="group">
@@ -85,7 +86,7 @@
   </section>
 
   <!-- Итоги -->
-  <section id="scr-result" class="screen pad" aria-label="Итоги">
+  <section id="scr-result" class="screen pad scroll" aria-label="Итоги">
     <header class="top"><h2 id="r-title"></h2></header>
     <p class="r-sub" id="r-sub"></p>
     <div class="r-score" id="r-score">0</div>

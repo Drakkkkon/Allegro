@@ -8,7 +8,7 @@ const crypto = require('crypto');
 
 const ORIGIN = 'https://drakkkkon.github.io/Allegro/';
 const HUB = 'https://drakkkkon.github.io/maymani/allegro.html';
-const SHELL = 10100;            // версия встроенной игры; поднимать вместе с package.json
+const SHELL = 10200;            // версия встроенной игры; поднимать вместе с package.json
 const BUNDLED = path.join(__dirname, 'web');
 const DATA = app.getPath('userData');
 const PREFS = path.join(DATA, 'prefs.json');

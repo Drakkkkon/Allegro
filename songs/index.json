@@ -8,9 +8,11 @@
   "duration": 135.4,
   "easy": 198,
   "hard": 490,
+  "virt": 863,
   "level": {
    "easy": 3,
-   "hard": 6
+   "hard": 6,
+   "virt": 12
   }
  },
  {
@@ -22,9 +24,11 @@
   "duration": 150.7,
   "easy": 279,
   "hard": 674,
+  "virt": 1543,
   "level": {
    "easy": 3,
-   "hard": 7
+   "hard": 7,
+   "virt": 12
   }
  },
  {
@@ -36,9 +40,11 @@
   "duration": 127.6,
   "easy": 73,
   "hard": 102,
+  "virt": 239,
   "level": {
    "easy": 1,
-   "hard": 2
+   "hard": 2,
+   "virt": 3
   }
  },
  {
@@ -50,9 +56,11 @@
   "duration": 207.3,
   "easy": 249,
   "hard": 559,
+  "virt": 1147,
   "level": {
    "easy": 2,
-   "hard": 5
+   "hard": 5,
+   "virt": 9
   }
  },
  {
@@ -64,9 +72,11 @@
   "duration": 94.8,
   "easy": 212,
   "hard": 506,
+  "virt": 1269,
   "level": {
    "easy": 3,
-   "hard": 7
+   "hard": 7,
+   "virt": 12
   }
  },
  {
@@ -78,9 +88,11 @@
   "duration": 258.5,
   "easy": 485,
   "hard": 1239,
+  "virt": 3002,
   "level": {
    "easy": 3,
-   "hard": 8
+   "hard": 8,
+   "virt": 12
   }
  },
  {
@@ -92,9 +104,11 @@
   "duration": 45.5,
   "easy": 54,
   "hard": 146,
+  "virt": 291,
   "level": {
    "easy": 2,
-   "hard": 5
+   "hard": 5,
+   "virt": 10
   }
  },
  {
@@ -106,9 +120,11 @@
   "duration": 60.3,
   "easy": 85,
   "hard": 111,
+  "virt": 185,
   "level": {
    "easy": 2,
-   "hard": 3
+   "hard": 3,
+   "virt": 5
   }
  },
  {
@@ -120,9 +136,11 @@
   "duration": 181.2,
   "easy": 301,
   "hard": 655,
+  "virt": 1366,
   "level": {
    "easy": 2,
-   "hard": 6
+   "hard": 6,
+   "virt": 12
   }
  },
  {
@@ -134,9 +152,11 @@
   "duration": 327.5,
   "easy": 320,
   "hard": 908,
+  "virt": 1212,
   "level": {
    "easy": 2,
-   "hard": 5
+   "hard": 5,
+   "virt": 8
   }
  },
  {
@@ -148,9 +168,11 @@
   "duration": 267.0,
   "easy": 283,
   "hard": 999,
+  "virt": 1405,
   "level": {
    "easy": 2,
-   "hard": 7
+   "hard": 7,
+   "virt": 9
   }
  },
  {
@@ -162,9 +184,11 @@
   "duration": 248.0,
   "easy": 220,
   "hard": 753,
+  "virt": 1018,
   "level": {
    "easy": 2,
-   "hard": 6
+   "hard": 6,
+   "virt": 9
   }
  },
  {
@@ -176,9 +200,11 @@
   "duration": 115.7,
   "easy": 136,
   "hard": 196,
+  "virt": 298,
   "level": {
    "easy": 2,
-   "hard": 3
+   "hard": 3,
+   "virt": 5
   }
  },
  {
@@ -190,9 +216,11 @@
   "duration": 42.7,
   "easy": 87,
   "hard": 149,
+  "virt": 359,
   "level": {
    "easy": 2,
-   "hard": 6
+   "hard": 6,
+   "virt": 12
   }
  },
  {
@@ -204,9 +232,11 @@
   "duration": 122.0,
   "easy": 175,
   "hard": 433,
+  "virt": 918,
   "level": {
    "easy": 2,
-   "hard": 6
+   "hard": 6,
+   "virt": 12
   }
  },
  {
@@ -218,9 +248,11 @@
   "duration": 72.8,
   "easy": 67,
   "hard": 283,
+  "virt": 549,
   "level": {
    "easy": 2,
-   "hard": 7
+   "hard": 7,
+   "virt": 12
   }
  },
  {
@@ -232,9 +264,11 @@
   "duration": 31.1,
   "easy": 54,
   "hard": 107,
+  "virt": 249,
   "level": {
    "easy": 2,
-   "hard": 5
+   "hard": 5,
+   "virt": 12
   }
  },
  {
@@ -246,9 +280,11 @@
   "duration": 262.0,
   "easy": 242,
   "hard": 545,
+  "virt": 884,
   "level": {
    "easy": 2,
-   "hard": 4
+   "hard": 4,
+   "virt": 6
   }
  },
  {
@@ -260,9 +296,11 @@
   "duration": 168.8,
   "easy": 230,
   "hard": 580,
+  "virt": 1185,
   "level": {
    "easy": 2,
-   "hard": 8
+   "hard": 8,
+   "virt": 12
   }
  },
  {
@@ -274,9 +312,11 @@
   "duration": 140.0,
   "easy": 136,
   "hard": 430,
+  "virt": 818,
   "level": {
    "easy": 2,
-   "hard": 6
+   "hard": 6,
+   "virt": 10
   }
  },
  {
@@ -288,9 +328,11 @@
   "duration": 150.2,
   "easy": 350,
   "hard": 571,
+  "virt": 1283,
   "level": {
    "easy": 3,
-   "hard": 7
+   "hard": 7,
+   "virt": 12
   }
  },
  {
@@ -302,9 +344,11 @@
   "duration": 201.7,
   "easy": 263,
   "hard": 420,
+  "virt": 798,
   "level": {
    "easy": 2,
-   "hard": 4
+   "hard": 4,
+   "virt": 6
   }
  },
  {
@@ -316,9 +360,11 @@
   "duration": 257.9,
   "easy": 445,
   "hard": 1154,
+  "virt": 2142,
   "level": {
    "easy": 2,
-   "hard": 8
+   "hard": 8,
+   "virt": 12
   }
  },
  {
@@ -330,9 +376,11 @@
   "duration": 149.0,
   "easy": 175,
   "hard": 650,
+  "virt": 2121,
   "level": {
    "easy": 2,
-   "hard": 7
+   "hard": 7,
+   "virt": 12
   }
  },
  {
@@ -344,9 +392,11 @@
   "duration": 137.3,
   "easy": 365,
   "hard": 716,
+  "virt": 1271,
   "level": {
    "easy": 3,
-   "hard": 8
+   "hard": 8,
+   "virt": 12
   }
  },
  {
@@ -358,9 +408,11 @@
   "duration": 145.0,
   "easy": 137,
   "hard": 546,
+  "virt": 547,
   "level": {
    "easy": 2,
-   "hard": 6
+   "hard": 6,
+   "virt": 6
   }
  },
  {
@@ -372,9 +424,11 @@
   "duration": 281.0,
   "easy": 367,
   "hard": 878,
+  "virt": 1063,
   "level": {
    "easy": 2,
-   "hard": 5
+   "hard": 5,
+   "virt": 6
   }
  },
  {
@@ -386,9 +440,11 @@
   "duration": 64.8,
   "easy": 87,
   "hard": 143,
+  "virt": 143,
   "level": {
    "easy": 2,
-   "hard": 4
+   "hard": 4,
+   "virt": 4
   }
  }
 ]
