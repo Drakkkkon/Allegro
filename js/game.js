@@ -234,6 +234,8 @@
       this.flash[l] *= k; this.pop[l] *= Math.pow(0.8, this.dt * 60);
     }
 
+    if (this.o.persp) this.drawPersp(t, kh, pad);
+    else {
     // клавиши
     var tMax = t + this.fall + 0.2;
     for (var i = this.first; i < this.notes.length; i++) {
@@ -283,6 +285,7 @@
       c.globalAlpha = 1;
     }
 
+    }
     // белая полоска
     var bh = (this.o.win11 ? 3 : 2) + this.pulse * 2;
     c.fillStyle = this.o.win11 ? '#60CDFF' : '#fff'; c.fillRect(0, by - (bh - 2) / 2, W, bh);
@@ -330,6 +333,77 @@
     }
     c.globalAlpha = 1;
     if (this.o.onHud) this.o.onHud(this.stats, Math.max(0, Math.min(1, t / this.end)));
+  };
+
+  /* ===== Вид «Перспектива» (как в Pianista): дорожки — лучи из точки вверху ===== */
+  var PA = 2.4;                                   // сила перспективы: вдали клавиша ~0.3 размера
+  Game.prototype.proj = function (dt) {
+    var by = this.barY, z = dt / this.fall;
+    if (z <= 0) return { s: 1, y: by - dt * (by / this.fall) };
+    var s1 = 1 / (1 + PA), top = this.H * 0.1;
+    var hy = (top - by * s1) / (1 - s1);           // точка схода
+    var s = 1 / (1 + PA * z);
+    return { s: s, y: hy + (by - hy) * s, z: z };
+  };
+  Game.prototype.drawPersp = function (t, kh, pad) {
+    var c = this.c2, lw = this.lw, by = this.barY, cx = this.W / 2, self = this;
+    var X = function (lane, s) { return cx + (lane * lw + lw / 2 - cx) * s; };
+    var far = function (z) { return z === undefined ? 1 : Math.max(0, Math.min(1, (1.12 - z) / 0.3)); };
+    // лучи-дорожки
+    var p1 = this.proj(this.fall * 1.05);
+    c.strokeStyle = 'rgba(255,255,255,0.07)'; c.lineWidth = 1;
+    c.beginPath();
+    for (var l = 0; l <= LANES; l++) {
+      var bx = l * lw; c.moveTo(cx + (bx - cx) * p1.s, p1.y); c.lineTo(bx, by);
+    }
+    c.stroke();
+    var w0 = lw - pad * 2, tMax = t + this.fall * 1.12;
+    for (var i = this.first; i < this.notes.length; i++) {
+      var n = this.notes[i];
+      if (n.t > tMax) break;
+      if (n.done && n.type !== 1) continue;
+      var P = this.proj(n.t - t), s = P.s, xc = X(n.lane, s), w = w0 * s, h = kh * s, y = P.y;
+      var fade = far(P.z);
+      if (n.type === 1) {
+        var holding = n.holding !== null;
+        if (n.done && !holding && n.judged !== 'm') continue;
+        var head = holding ? { s: 1, y: by } : P, xh = X(n.lane, head.s);
+        var T = this.proj(n.t + n.dur - t), xt = X(n.lane, T.s);
+        c.globalAlpha = (n.judged === 'm' || (n.done && !holding) ? 0.25 : 1) * Math.max(fade, far(T.z) * 0.6, holding ? 1 : 0);
+        c.fillStyle = holding ? 'rgba(255,255,255,0.55)' : 'rgba(255,255,255,0.32)';
+        var hw1 = w0 * 0.32 * head.s, hw2 = w0 * 0.32 * T.s;
+        c.beginPath(); c.moveTo(xh - hw1, head.y); c.lineTo(xh + hw1, head.y); c.lineTo(xt + hw2, T.y); c.lineTo(xt - hw2, T.y); c.closePath(); c.fill();
+        c.fillStyle = '#fff';
+        rr(c, xt - w0 * T.s / 2, T.y - 4 * T.s, w0 * T.s, 8 * T.s, 4 * T.s); c.fill();
+        if (!holding) { rr(c, xc - w / 2, y - h, w, h, this.rad * s); c.fill(); }
+        else { c.fillStyle = 'rgba(255,255,255,0.9)'; rr(c, xh - w0 / 2 - 2, by - 10, w0 + 4, 10, 5); c.fill(); }
+        c.globalAlpha = 1;
+        continue;
+      }
+      if (y < -h) continue;
+      c.globalAlpha = (n.judged === 'm' ? 0.25 : 1) * fade;
+      if (n.type === 2) {
+        var gc = this.o.win11 ? '#60CDFF' : ACCENT;
+        if (n.next && !n.next.done) {
+          var Q = this.proj(n.next.t - t);
+          c.strokeStyle = gc; c.globalAlpha *= 0.45; c.lineWidth = 3 * s; c.lineCap = 'round';
+          c.beginPath(); c.moveTo(xc, y - h * 0.35); c.lineTo(X(n.next.lane, Q.s), Q.y - kh * Q.s * 0.35); c.stroke();
+          c.globalAlpha = (n.judged === 'm' ? 0.25 : 1) * fade;
+        }
+        var gh = h * 0.7;
+        c.fillStyle = gc; rr(c, xc - w * 0.42, y - gh, w * 0.84, gh, this.rad * s); c.fill();
+        c.fillStyle = 'rgba(255,255,255,0.55)';
+        rr(c, xc - w * 0.34, y - gh + 3 * s, w * 0.68, Math.max(1.5, gh * 0.22), 3 * s); c.fill();
+      } else {
+        c.fillStyle = '#fff'; rr(c, xc - w / 2, y - h, w, h, this.rad * s); c.fill();
+      }
+      if (n.pair && n.pair.i > n.i && !n.pair.done) {
+        var x2 = X(n.pair.lane, s);
+        c.fillStyle = 'rgba(255,255,255,0.35)';
+        c.fillRect(Math.min(xc, x2), y - h / 2 - 1, Math.abs(x2 - xc), Math.max(1, 2 * s));
+      }
+      c.globalAlpha = 1;
+    }
   };
 
   Game.prototype.pause = function () {

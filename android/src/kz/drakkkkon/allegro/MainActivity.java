@@ -39,7 +39,7 @@ public class MainActivity extends Activity {
     private static final String ORIGIN = "https://drakkkkon.github.io/Allegro/";
     private static final String APK_URL = "https://drakkkkon.github.io/maymani/allegro.html";
     /** версия оболочки и встроенной игры; поднимать вместе с versionCode */
-    private static final int SHELL = 10300;
+    private static final int SHELL = 10400;
 
     private WebView web;
     private SharedPreferences prefs;

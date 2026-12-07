@@ -12,7 +12,7 @@
   if (isPC) document.body.classList.add('pc');
 
   var DEF_KEYS = ['KeyS', 'KeyD', 'KeyF', 'Space', 'KeyJ', 'KeyK', 'KeyL'];
-  var S = { latency: 0, bg: 'black', keys: DEF_KEYS.slice(), theme: 'silence', sound: 'grand', fps: 60, vib: 'on', orient: 'portrait', song: null, mode: 'easy', speed: 2, best: {} };
+  var S = { latency: 0, bg: 'black', keys: DEF_KEYS.slice(), theme: 'silence', sound: 'grand', fps: 60, vib: 'on', orient: 'portrait', view: 'flat', song: null, mode: 'easy', speed: 2, best: {} };
   try { var saved = JSON.parse(localStorage.getItem('allegro.settings') || '{}'); for (var k in saved) S[k] = saved[k]; } catch (e) {}
   if (!S.keys || S.keys.length !== 7) S.keys = DEF_KEYS.slice();
   function save() { try { localStorage.setItem('allegro.settings', JSON.stringify(S)); } catch (e) {} }
@@ -52,6 +52,7 @@
     app.dataset.bg = S.bg;
     document.body.classList.toggle('land', canOrient && S.orient === 'landscape');
     $$('#orient button').forEach(function (b) { b.classList.toggle('sel', b.dataset.v === S.orient); });
+    $$('#view button').forEach(function (b) { b.classList.toggle('sel', b.dataset.v === S.view); });
     document.body.classList.toggle('win11', isPC && S.theme === 'win11');
     $$('#bgs button').forEach(function (b) { b.classList.toggle('sel', b.dataset.v === S.bg); });
     $$('#themes button').forEach(function (b) { b.classList.toggle('sel', b.dataset.v === S.theme); });
@@ -184,7 +185,7 @@
       $('#h-score').textContent = '0'; $('#h-combo').textContent = ''; $('#h-prog').style.width = '0';
       game = new window.Game({
         canvas: $('#cv'), ctx: ctx, piano: piano, song: song, mode: S.mode, speed: S.speed,
-        latency: S.latency, isPC: isPC, fps: S.fps, vibrate: !isPC && S.vib === 'on', win11: isPC && S.theme === 'win11', keyNames: S.keys.map(keyName),
+        latency: S.latency, isPC: isPC, fps: S.fps, persp: !isPC && S.view === 'persp', vibrate: !isPC && S.vib === 'on', win11: isPC && S.theme === 'win11', keyNames: S.keys.map(keyName),
         onHud: function (st, prog) {
           $('#h-score').textContent = st.score.toLocaleString('ru-RU');
           $('#h-combo').textContent = st.combo >= 5 ? '×' + st.combo : '';
@@ -281,6 +282,7 @@
   $('#lat-plus').onclick = function () { S.latency = Math.min(250, S.latency + 5); showLat(); save(); };
   $$('#bgs button').forEach(function (b) { b.onclick = function () { S.bg = b.dataset.v; save(); applyLook(); }; });
   $$('#themes button').forEach(function (b) { b.onclick = function () { S.theme = b.dataset.v; save(); applyLook(); }; });
+  $$('#view button').forEach(function (b) { b.onclick = function () { S.view = b.dataset.v; save(); applyLook(); }; });
   $$('#orient button').forEach(function (b) { b.onclick = function () {
     S.orient = b.dataset.v; save(); applyLook();
     try { window.AllegroNative.setOrientation(S.orient); } catch (e) {}
