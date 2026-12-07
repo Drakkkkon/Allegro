@@ -278,3 +278,22 @@ body.win11 .lv i:nth-child(3){background:#60CDFF;border-color:#60CDFF}
 body.win11 .field{border-radius:4px;height:36px;font-size:14px}
 .menu-center{gap:44px}
 .song-list.grid>.cover{height:auto;aspect-ratio:auto;padding:0 0 100%;flex:none}
+
+/* Аккаунт (js/mm-account.js) в стиле игры */
+#account.mma-card{gap:10px;font-size:15px;color:var(--fg)}
+#account .mma-head{display:none}
+#account .mma-hint,#account .mma-status,#account .mma-msg.is-ok{font-size:12px;color:var(--muted);opacity:1;line-height:1.5}
+#account .mma-who{font-size:14px;color:#bdbdbd;line-height:1.5}
+#account .mma-who b{color:var(--fg)}
+#account input{height:48px;border-radius:24px;border:1px solid var(--line2);background:var(--card);color:var(--fg);padding:0 18px;font-size:15px;user-select:text;-webkit-user-select:text}
+#account input::placeholder{color:var(--muted)}
+#account button{height:44px;border-radius:22px;border:1px solid #555;background:transparent;color:#fff;font-size:15px;font-weight:500;padding:0 20px}
+#account button.mma-main{background:#fff;border-color:#fff;color:#000;font-weight:700}
+#account .mma-links a{color:var(--accent);text-decoration:none;font-size:13px}
+#account .mma-msg{color:#ff8a80;font-size:13px}
+#account .mma-st-error{color:#ff8a80}
+.mma-pop>.mma-card,.mma-toast{font-family:Manrope,system-ui,sans-serif}
+.mma-card input{user-select:text;-webkit-user-select:text}
+body.win11 #account input{border-radius:4px;height:36px;background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.08)}
+body.win11 #account button{border-radius:4px;height:32px;font-size:14px}
+body.win11 #account button.mma-main{background:var(--accent);border-color:var(--accent);color:#000}
