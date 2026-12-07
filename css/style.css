@@ -297,3 +297,4 @@ body.win11 .field{border-radius:4px;height:36px;font-size:14px}
 body.win11 #account input{border-radius:4px;height:36px;background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.08)}
 body.win11 #account button{border-radius:4px;height:32px;font-size:14px}
 body.win11 #account button.mma-main{background:var(--accent);border-color:var(--accent);color:#000}
+.seg.wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.seg.wrap button{height:56px;font-size:14px;padding:0 4px}.seg.wrap button span{font-size:10px}

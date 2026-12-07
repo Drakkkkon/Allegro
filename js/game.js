@@ -137,6 +137,15 @@
     }
   };
 
+  /* Фейд как в Pianista: 'mid' — клавиши видны только на середине пути, 'start' — только вверху, до середины. f = доля пути (1 — верх, 0 — полоска). */
+  Game.prototype.fadeA = function (dt) {
+    var m = this.o.fade; if (!m || m === 'off') return 1;
+    var f = dt / this.fall;
+    var cl = function (x) { return Math.max(0, Math.min(1, x)); };
+    if (m === 'mid') return cl((0.72 - f) / 0.1) * cl((f - 0.18) / 0.1);
+    return Math.max(0, Math.min(1, (f - 0.38) / 0.14));
+  };
+
   Game.prototype.mult = function () { return 1 + Math.min(10, Math.floor(this.stats.combo / 20)) * 0.1; };
 
   Game.prototype.judge = function (n, kind) {
@@ -276,13 +285,14 @@
       if (n.t > tMax) break;
       if (n.done && n.type !== 1) continue;
       var x = n.lane * lw + pad, w = lw - pad * 2;
+      var fa = this.fadeA(n.t - t);
       var yHead = by - (n.t - t) * pxs;
       if (n.type === 1) {
         var yTail = by - (n.t + n.dur - t) * pxs;
         var holding = n.holding !== null;
         if (n.done && !holding && n.judged !== 'm') continue;
         var bottom = holding ? by : yHead;
-        var alpha = n.judged === 'm' || (n.done && !holding) ? 0.25 : 1;
+        var alpha = (n.judged === 'm' || (n.done && !holding) ? 0.25 : 1) * (holding ? 1 : fa);
         c.globalAlpha = alpha;
         c.fillStyle = holding ? 'rgba(255,255,255,0.55)' : 'rgba(255,255,255,0.32)';
         rr(c, x + w * 0.18, yTail, w * 0.64, Math.max(0, bottom - yTail), 6); c.fill();
@@ -293,15 +303,15 @@
         c.globalAlpha = 1;
         continue;
       }
-      if (yHead < -kh) continue;
-      c.globalAlpha = n.judged === 'm' ? 0.25 : 1;
+      if (yHead < -kh || fa <= 0.01) continue;
+      c.globalAlpha = (n.judged === 'm' ? 0.25 : 1) * fa;
       if (n.type === 2) {
         var gc = this.o.win11 ? '#60CDFF' : ACCENT;
         if (n.next && !n.next.done) {                     // линия к следующей ноте глиссандо
           var ny = by - (n.next.t - t) * pxs - kh * 0.35;
           c.strokeStyle = gc; c.globalAlpha *= 0.45; c.lineWidth = 3; c.lineCap = 'round';
           c.beginPath(); c.moveTo(n.lane * lw + lw / 2, yHead - kh * 0.35); c.lineTo(n.next.lane * lw + lw / 2, ny); c.stroke();
-          c.globalAlpha = n.judged === 'm' ? 0.25 : 1;
+          c.globalAlpha = (n.judged === 'm' ? 0.25 : 1) * fa;
         }
         var gh = kh * 0.7;
         c.fillStyle = gc; rr(c, x + w * 0.08, yHead - gh, w * 0.84, gh, this.rad); c.fill();
@@ -372,11 +382,10 @@
   var PA = 2.4;                                   // сила перспективы: вдали клавиша ~0.3 размера
   Game.prototype.proj = function (dt) {
     var by = this.barY, z = dt / this.fall;
-    if (z <= 0) return { s: 1, y: by - dt * (by / this.fall) };
-    var s1 = 1 / (1 + PA), top = this.H * 0.1;
-    var hy = (top - by * s1) / (1 - s1);           // точка схода
+    var hy = this.H * 0.025;                       // единственная точка схода — в самом верху экрана
     this.hy = hy;
-    var s = 1 / (1 + PA * z);
+    if (z <= 0) return { s: 1, y: by - dt * (by - hy) / this.fall, z: z };
+    var s = Math.max(0, 1 - z) / (1 + PA * z);     // у точки схода размер 0: клавиши вылетают из точки и растут
     return { s: s, y: hy + (by - hy) * s, z: z };
   };
   /* Многоугольник со скруглёнными углами. */
@@ -393,7 +402,7 @@
     var X = function (lane, s) { return cx + (lane * lw + lw / 2 - cx) * s; };
     this.proj(1);
     var hy = this.hy;
-    var sAt = function (y) { return Math.max(0.02, (y - hy) / (by - hy)); };
+    var sAt = function (y) { return Math.max(0.0005, (y - hy) / (by - hy)); };
     // клавиша-трапеция между лучами дорожки: низ на y0, верх на y1, ширина доли fw от дорожки
     var key = function (lane, y0, y1, fw, r) {
       var s0 = sAt(y0), s1 = sAt(y1), half = (lw / 2 - pad) * fw;
@@ -401,22 +410,23 @@
       var L = function (s) { return cx + (xc - half) * s; }, R = function (s) { return cx + (xc + half) * s; };
       rpoly(c, [[L(s1), y1], [R(s1), y1], [R(s0), y0], [L(s0), y0]], Math.max(1, r * s0));
     };
-    var far = function (z) { return z === undefined ? 1 : Math.max(0, Math.min(1, (1.12 - z) / 0.3)); };
+    var far = function (z) { return 1; };
     // лучи-дорожки
-    var p1 = this.proj(this.fall * 1.05);
+    var p1 = this.proj(this.fall * 0.999);
     c.strokeStyle = 'rgba(255,255,255,0.07)'; c.lineWidth = 1;
     c.beginPath();
     for (var l = 0; l <= LANES; l++) {
       var bx = l * lw; c.moveTo(cx + (bx - cx) * p1.s, p1.y); c.lineTo(bx, by);
     }
     c.stroke();
-    var w0 = lw - pad * 2, tMax = t + this.fall * 1.12;
+    var w0 = lw - pad * 2, tMax = t + this.fall;
     for (var i = this.first; i < this.notes.length; i++) {
       var n = this.notes[i];
       if (n.t > tMax) break;
       if (n.done && n.type !== 1) continue;
       var P = this.proj(n.t - t), s = P.s, xc = X(n.lane, s), w = w0 * s, h = kh * s, y = P.y;
-      var fade = far(P.z);
+      var fade = far(P.z) * (n.holding !== null ? 1 : this.fadeA(n.t - t));
+      if (fade <= 0.01 && n.type !== 1) continue;
       if (n.type === 1) {
         var holding = n.holding !== null;
         if (n.done && !holding && n.judged !== 'm') continue;

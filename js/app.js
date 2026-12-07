@@ -12,7 +12,7 @@
   if (isPC) document.body.classList.add('pc');
 
   var DEF_KEYS = ['KeyS', 'KeyD', 'KeyF', 'Space', 'KeyJ', 'KeyK', 'KeyL'];
-  var S = { latency: 0, bg: 'black', keys: DEF_KEYS.slice(), theme: 'silence', sound: 'grand', fps: 60, vib: 'on', orient: 'portrait', view: 'flat', song: null, mode: 'easy', speed: 2, best: {}, stars: {}, fingers: 3 };
+  var S = { latency: 0, bg: 'black', keys: DEF_KEYS.slice(), theme: 'silence', sound: 'grand', fps: 60, vib: 'on', orient: 'portrait', view: 'flat', song: null, mode: 'easy', speed: 2, best: {}, stars: {}, fingers: 3, fade: 'off' };
   try { var saved = JSON.parse(localStorage.getItem('allegro.settings') || '{}'); for (var k in saved) S[k] = saved[k]; } catch (e) {}
   if (!S.keys || S.keys.length !== 7) S.keys = DEF_KEYS.slice();
   if (!S.stars) S.stars = {};
@@ -57,6 +57,7 @@
   function show(name, push) {
     $$('.screen').forEach(function (s) { s.classList.remove('active'); });
     $('#scr-' + name).classList.add('active');
+    try { if (window.AllegroNative && window.AllegroNative.setGame) window.AllegroNative.setGame(name === 'game'); } catch (e) {}
     if (push) stack.push(name); else stack[stack.length - 1] = name;
   }
   function popTo(name) {
@@ -97,6 +98,7 @@
     $$('#bgs button').forEach(function (b) { b.classList.toggle('sel', b.dataset.v === S.bg); });
     $$('#themes button').forEach(function (b) { b.classList.toggle('sel', b.dataset.v === S.theme); });
     $$('#sound button').forEach(function (b) { b.classList.toggle('sel', b.dataset.v === S.sound); });
+    $$('#fade button').forEach(function (b) { b.classList.toggle('sel', b.dataset.v === S.fade); });
     $$('#fps button').forEach(function (b) { b.classList.toggle('sel', +b.dataset.v === S.fps); });
     $$('#vib button').forEach(function (b) { b.classList.toggle('sel', b.dataset.v === S.vib); });
     $$('#fingers button').forEach(function (b) { b.classList.toggle('sel', +b.dataset.v === S.fingers); });
@@ -304,7 +306,7 @@
       $('#h-score').textContent = '0'; $('#h-combo').textContent = ''; $('#h-prog').style.width = '0';
       game = new window.Game({
         canvas: $('#cv'), ctx: ctx, piano: piano, song: song, mode: S.mode, speed: S.speed,
-        latency: S.latency, fingers: S.fingers, isPC: isPC, fps: S.fps, persp: !isPC && S.view === 'persp', vibrate: !isPC && S.vib === 'on', win11: isPC && S.theme === 'win11', keyNames: S.keys.map(keyName),
+        latency: S.latency, fade: S.fade, fingers: S.fingers, isPC: isPC, fps: S.fps, persp: !isPC && S.view === 'persp', vibrate: !isPC && S.vib === 'on', win11: isPC && S.theme === 'win11', keyNames: S.keys.map(keyName),
         onHud: function (st, prog) {
           $('#h-score').textContent = st.score.toLocaleString('ru-RU');
           $('#h-combo').textContent = st.combo >= 5 ? '×' + st.combo : '';
@@ -466,6 +468,7 @@
     try { window.AllegroNative.setOrientation(S.orient); } catch (e) {}
   }; });
   if (canOrient && S.orient === 'landscape') { try { window.AllegroNative.setOrientation('landscape'); } catch (e) {} }
+  $$('#fade button').forEach(function (b) { b.onclick = function () { S.fade = b.dataset.v; save(); applyLook(); }; });
   $$('#fps button').forEach(function (b) { b.onclick = function () { S.fps = +b.dataset.v; save(); applyLook(); }; });
   $$('#vib button').forEach(function (b) { b.onclick = function () {
     S.vib = b.dataset.v; save(); applyLook();

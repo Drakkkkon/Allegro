@@ -9,7 +9,10 @@ import android.content.pm.PackageInstaller;
 import android.provider.Settings;
 import android.net.Uri;
 import android.os.Bundle;
+import android.graphics.Rect;
 import android.view.View;
+import android.view.Window;
+import android.view.WindowInsetsController;
 import android.view.WindowInsets;
 import android.webkit.JavascriptInterface;
 import android.webkit.ValueCallback;
@@ -59,7 +62,7 @@ public class MainActivity extends Activity {
     private static final String ORIGIN = "https://drakkkkon.github.io/Allegro/";
     private static final String APK_URL = "https://drakkkkon.github.io/maymani/allegro.html";
     /** версия оболочки и встроенной игры; поднимать вместе с versionCode */
-    private static final int SHELL = 10601;
+    private static final int SHELL = 10800;
     private static final String INSTALL_ACTION = "kz.drakkkkon.allegro.INSTALL";
 
     private WebView web;
@@ -365,6 +368,48 @@ public class MainActivity extends Activity {
         }
     }
 
+    private volatile boolean inGame;
+
+    /** Во время игры прячем системные полоски и запрещаем системные жесты у краёв экрана
+     *  (полоска «свайп домой/назад» не должна срабатывать от скольжения пальцем по клавишам). */
+    private void applyGameMode(boolean on) {
+        inGame = on;
+        Window w = getWindow();
+        if (android.os.Build.VERSION.SDK_INT >= 30) {
+            WindowInsetsController c = w.getInsetsController();
+            if (c != null) {
+                if (on) {
+                    c.setSystemBarsBehavior(WindowInsetsController.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE);
+                    c.hide(WindowInsets.Type.systemBars());
+                } else {
+                    c.show(WindowInsets.Type.systemBars());
+                }
+            }
+        } else {
+            int f = on ? (View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY | View.SYSTEM_UI_FLAG_HIDE_NAVIGATION
+                    | View.SYSTEM_UI_FLAG_FULLSCREEN | View.SYSTEM_UI_FLAG_LAYOUT_STABLE
+                    | View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION | View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN) : 0;
+            w.getDecorView().setSystemUiVisibility(f);
+        }
+        applyGestureExclusion();
+    }
+
+    private void applyGestureExclusion() {
+        if (android.os.Build.VERSION.SDK_INT < 29 || web == null) return;
+        if (inGame) {
+            web.post(() -> web.setSystemGestureExclusionRects(java.util.Collections.singletonList(
+                    new Rect(0, 0, web.getWidth(), web.getHeight()))));
+        } else {
+            web.post(() -> web.setSystemGestureExclusionRects(java.util.Collections.<Rect>emptyList()));
+        }
+    }
+
+    @Override
+    public void onWindowFocusChanged(boolean hasFocus) {
+        super.onWindowFocusChanged(hasFocus);
+        if (hasFocus && inGame) applyGameMode(true);
+    }
+
     private void applyOrientation(String o) {
         setRequestedOrientation("landscape".equals(o) ? ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE
                 : ActivityInfo.SCREEN_ORIENTATION_SENSOR_PORTRAIT);
@@ -405,6 +450,12 @@ public class MainActivity extends Activity {
         @JavascriptInterface
         public void openApk() {
             runOnUiThread(() -> browse(APK_URL));
+        }
+
+        /** true — идёт игра: системные полоски и жесты у краёв отключены */
+        @JavascriptInterface
+        public void setGame(boolean on) {
+            runOnUiThread(() -> applyGameMode(on));
         }
 
         /** Вертикальная или горизонтальная игра — выбирается в настройках. */
