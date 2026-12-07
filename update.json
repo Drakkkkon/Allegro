@@ -1,6 +1,6 @@
 {
- "version": "1.6.0",
- "code": 10600,
+ "version": "1.6.1",
+ "code": 10601,
  "minShell": 10100,
  "files": {
   "css/style.css": "705e2d791acd3b4691f7bd3f14802ec7ffab061bd4e06eab0b8aaf038116707f",
@@ -30,12 +30,12 @@
   "img/composers/sousa.png": "28d3eb1b104c1beafc0679e3cfcd297081f806fab45618c7d0941153e6b7e86b",
   "img/composers/strauss.png": "126dab3bb97a73eee68e31af5dc22a073c59fe1c415d87bc28240d9676f1fd0e",
   "index.html": "ad70fc193e2c926d5601826a5331516f6cbff24a227d457ac46ee2c61d3ca487",
-  "js/app.js": "f6b8a9b6189ea851c80aa9463d57d0abc30e71c8aeb43dee8481217f1e87673d",
+  "js/app.js": "ed8be31d706bc04d9b4527fe66d657e3f4f78a9d91ae14136bb9185a70861cf5",
   "js/game.js": "ff89d1b92dd5baa360adb847c38f1f2942ae117c39a0e8962dfc4173cc19bf42",
   "js/importer.js": "3ebcc0bd3ab9d0fd132f4b02d9f530dc9212166beb39fe34df30ba7d3d1669dd",
   "js/pianista.js": "6c51749bbe3625318f34c0acd2d42d5c0991ac921b690f3eba8e472dcc7f1728",
   "js/piano.js": "36a8bbcd78af4c4c0d7d309d99cb697d162d456bf82a15bcacf7fb23b647749d",
-  "js/version.js": "99116dc5353d8a95b68d18326fa25ed89d00317008adc05e8b448035671216ed",
+  "js/version.js": "e2097cf66d1a87bfb92f0b86d3ba4855a3a5eab34dc8bcfd9a5500c8b4ea0ad4",
   "songs/al_prel1.json": "7860c90fe43472f91d54b1cb0bd42ddc8caca793e7881f2a3f28a0d450ab294b",
   "songs/al_toccatina.json": "e0fa864c207e70fd4d1beb677d3608b4753b325e4d27738665c05f63bbaaff7b",
   "songs/appassionata2.json": "ee7ef5a5dfc6a20499476bdcb3906e87eb8c1ca1a0df8c04ef16a8fe6065bf2d",

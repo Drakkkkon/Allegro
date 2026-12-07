@@ -12,6 +12,7 @@ import android.os.Bundle;
 import android.view.View;
 import android.view.WindowInsets;
 import android.webkit.JavascriptInterface;
+import android.webkit.ValueCallback;
 import android.webkit.WebChromeClient;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebResourceResponse;
@@ -40,10 +41,25 @@ import java.util.Iterator;
  * (update.json со списком файлов и их SHA-256) и подменяют встроенные после перезапуска страницы.
  */
 public class MainActivity extends Activity {
+    private static final int REQ_FILE = 7301;
+    private ValueCallback<Uri[]> fileCb;
+
+    @Override
+    protected void onActivityResult(int req, int res, Intent data) {
+        if (req == REQ_FILE) {
+            ValueCallback<Uri[]> cb = fileCb; fileCb = null;
+            if (cb == null) return;
+            Uri u = res == RESULT_OK && data != null ? data.getData() : null;
+            cb.onReceiveValue(u != null ? new Uri[] { u } : null);
+            return;
+        }
+        super.onActivityResult(req, res, data);
+    }
+
     private static final String ORIGIN = "https://drakkkkon.github.io/Allegro/";
     private static final String APK_URL = "https://drakkkkon.github.io/maymani/allegro.html";
     /** версия оболочки и встроенной игры; поднимать вместе с versionCode */
-    private static final int SHELL = 10600;
+    private static final int SHELL = 10601;
     private static final String INSTALL_ACTION = "kz.drakkkkon.allegro.INSTALL";
 
     private WebView web;
@@ -75,7 +91,20 @@ public class MainActivity extends Activity {
         s.setDatabaseEnabled(true);
         s.setTextZoom(100);
         s.setMediaPlaybackRequiresUserGesture(false);
-        web.setWebChromeClient(new WebChromeClient());
+        web.setWebChromeClient(new WebChromeClient() {
+            @Override
+            public boolean onShowFileChooser(WebView v, ValueCallback<Uri[]> cb, FileChooserParams params) {
+                // выбор файла для «Импорта» (MIDI, MusicXML, ABC): системный выбор любого файла
+                if (fileCb != null) fileCb.onReceiveValue(null);
+                fileCb = cb;
+                Intent i = new Intent(Intent.ACTION_GET_CONTENT);
+                i.addCategory(Intent.CATEGORY_OPENABLE);
+                i.setType("*/*");
+                try { startActivityForResult(Intent.createChooser(i, "Выберите ноты"), REQ_FILE); }
+                catch (Exception e) { fileCb = null; cb.onReceiveValue(null); return false; }
+                return true;
+            }
+        });
         web.addJavascriptInterface(new Bridge(), "AllegroNative");
         web.setWebViewClient(new WebViewClient() {
             @Override

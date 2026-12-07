@@ -339,7 +339,14 @@
     if (!songs.length) loadIndex().catch(function () {});
     show('import', stack[stack.length - 1] !== 'import');
   }
-  $('#im-pick').onclick = function () { $('#im-file').value = ''; $('#im-file').click(); };
+  $('#im-pick').onclick = function () {
+    if (window.AllegroNative && shellCode() < 10601) {          // в APK до 1.6.1 Android не открывал выбор файла
+      $('#im-status').textContent = 'Чтобы выбирать файлы, нужна новая версия приложения — она скачивается…';
+      try { runUpdate(true); } catch (e) {}
+      return;
+    }
+    $('#im-file').value = ''; $('#im-file').click();
+  };
   $('#im-file').onchange = function () {
     var f = this.files[0]; if (!f) return;
     imFile = f; $('#im-name').textContent = f.name; $('#im-status').textContent = 'Читаю ноты…'; $('#im-make').disabled = true;
