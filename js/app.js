@@ -12,7 +12,7 @@
   if (isPC) document.body.classList.add('pc');
 
   var DEF_KEYS = ['KeyS', 'KeyD', 'KeyF', 'Space', 'KeyJ', 'KeyK', 'KeyL'];
-  var S = { latency: 0, bg: 'black', keys: DEF_KEYS.slice(), theme: 'silence', sound: 'grand', fps: 60, vib: 'on', song: null, mode: 'easy', speed: 2, best: {} };
+  var S = { latency: 0, bg: 'black', keys: DEF_KEYS.slice(), theme: 'silence', sound: 'grand', fps: 60, vib: 'on', orient: 'portrait', song: null, mode: 'easy', speed: 2, best: {} };
   try { var saved = JSON.parse(localStorage.getItem('allegro.settings') || '{}'); for (var k in saved) S[k] = saved[k]; } catch (e) {}
   if (!S.keys || S.keys.length !== 7) S.keys = DEF_KEYS.slice();
   function save() { try { localStorage.setItem('allegro.settings', JSON.stringify(S)); } catch (e) {} }
@@ -40,8 +40,18 @@
   $$('[data-back]').forEach(function (b) { b.onclick = back; });
 
   /* ---------- оформление ---------- */
+  var canOrient = !!(window.AllegroNative && typeof window.AllegroNative.setOrientation === 'function') || /[?&]orient=1/.test(location.search);
+  var oldShell = !!window.AllegroNative && !canOrient;          // старое приложение без поворота экрана
+  if (canOrient || oldShell) document.body.classList.add('can-orient');
+  if (oldShell) {
+    $('#orient-old').hidden = false;
+    $$('#orient button').forEach(function (b) { b.disabled = true; b.style.opacity = '.4'; });
+    $('#orient-apk').onclick = function (e) { e.preventDefault(); try { window.AllegroNative.openApk(); } catch (x) {} };
+  }
   function applyLook() {
     app.dataset.bg = S.bg;
+    document.body.classList.toggle('land', canOrient && S.orient === 'landscape');
+    $$('#orient button').forEach(function (b) { b.classList.toggle('sel', b.dataset.v === S.orient); });
     document.body.classList.toggle('win11', isPC && S.theme === 'win11');
     $$('#bgs button').forEach(function (b) { b.classList.toggle('sel', b.dataset.v === S.bg); });
     $$('#themes button').forEach(function (b) { b.classList.toggle('sel', b.dataset.v === S.theme); });
@@ -271,6 +281,11 @@
   $('#lat-plus').onclick = function () { S.latency = Math.min(250, S.latency + 5); showLat(); save(); };
   $$('#bgs button').forEach(function (b) { b.onclick = function () { S.bg = b.dataset.v; save(); applyLook(); }; });
   $$('#themes button').forEach(function (b) { b.onclick = function () { S.theme = b.dataset.v; save(); applyLook(); }; });
+  $$('#orient button').forEach(function (b) { b.onclick = function () {
+    S.orient = b.dataset.v; save(); applyLook();
+    try { window.AllegroNative.setOrientation(S.orient); } catch (e) {}
+  }; });
+  if (canOrient && S.orient === 'landscape') { try { window.AllegroNative.setOrientation('landscape'); } catch (e) {} }
   $$('#fps button').forEach(function (b) { b.onclick = function () { S.fps = +b.dataset.v; save(); applyLook(); }; });
   $$('#vib button').forEach(function (b) { b.onclick = function () {
     S.vib = b.dataset.v; save(); applyLook();

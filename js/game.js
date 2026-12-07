@@ -54,7 +54,7 @@
     var r = this.cv.getBoundingClientRect(), d = window.devicePixelRatio || 1;
     this.W = r.width; this.H = r.height; this.dpr = d;
     this.cv.width = Math.round(r.width * d); this.cv.height = Math.round(r.height * d);
-    this.barY = Math.round(this.H * 0.83);
+    this.barY = Math.round(this.H * (this.W > this.H ? 0.85 : 0.83));
     this.lw = this.W / LANES;
     var c = this.c2, by = this.barY;
     this.glow = c.createLinearGradient(0, by - 220, 0, by);         // кешируем градиент подсветки
@@ -300,7 +300,7 @@
         var life = e.big ? 0.38 : 0.3; if (e.age > life) { this.fx.splice(f, 1); continue; }
         var q = e.age / life;
         c.globalAlpha = (1 - q) * 0.85; c.strokeStyle = 'rgb(' + e.col + ')'; c.lineWidth = 2.5 * (1 - q) + 0.5;
-        c.beginPath(); c.ellipse(cx0, by, lw * (0.3 + q * (e.big ? 0.75 : 0.55)), kh * (0.3 + q * 0.7), 0, 0, Math.PI * 2); c.stroke();
+        c.beginPath(); c.ellipse(cx0, by, Math.min(lw, 70) * (0.3 + q * (e.big ? 0.75 : 0.55)), kh * (0.3 + q * 0.7), 0, 0, Math.PI * 2); c.stroke();
       } else {
         if (e.age > 0.45) { this.fx.splice(f, 1); continue; }
         e.x += e.vx * this.dt; e.y += e.vy * this.dt; e.vy += 600 * this.dt;

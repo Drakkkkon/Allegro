@@ -3,6 +3,7 @@ package kz.drakkkkon.allegro;
 import android.app.Activity;
 import android.content.Intent;
 import android.content.SharedPreferences;
+import android.content.pm.ActivityInfo;
 import android.net.Uri;
 import android.os.Bundle;
 import android.view.View;
@@ -38,7 +39,7 @@ public class MainActivity extends Activity {
     private static final String ORIGIN = "https://drakkkkon.github.io/Allegro/";
     private static final String APK_URL = "https://drakkkkon.github.io/maymani/allegro.html";
     /** версия оболочки и встроенной игры; поднимать вместе с versionCode */
-    private static final int SHELL = 10200;
+    private static final int SHELL = 10300;
 
     private WebView web;
     private SharedPreferences prefs;
@@ -49,6 +50,7 @@ public class MainActivity extends Activity {
     protected void onCreate(Bundle state) {
         super.onCreate(state);
         prefs = getSharedPreferences("allegro", MODE_PRIVATE);
+        applyOrientation(prefs.getString("orient", "portrait"));
         web = new WebView(this);
         web.setBackgroundColor(0xff000000);
         FrameLayout root = new FrameLayout(this);
@@ -228,6 +230,11 @@ public class MainActivity extends Activity {
         }
     }
 
+    private void applyOrientation(String o) {
+        setRequestedOrientation("landscape".equals(o) ? ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE
+                : ActivityInfo.SCREEN_ORIENTATION_SENSOR_PORTRAIT);
+    }
+
     private class Bridge {
         @JavascriptInterface
         public void booted() {
@@ -249,6 +256,13 @@ public class MainActivity extends Activity {
         @JavascriptInterface
         public void openApk() {
             runOnUiThread(() -> browse(APK_URL));
+        }
+
+        /** Вертикальная или горизонтальная игра — выбирается в настройках. */
+        @JavascriptInterface
+        public void setOrientation(String o) {
+            prefs.edit().putString("orient", o).apply();
+            runOnUiThread(() -> applyOrientation(o));
         }
 
 

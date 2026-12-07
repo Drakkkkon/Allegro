@@ -211,3 +211,13 @@ body.win11 .piece h3{font-size:20px;font-weight:600}
 .scroll{-webkit-overflow-scrolling:touch;touch-action:pan-y}
 .chips{touch-action:pan-x}
 .screen.scroll>*{flex-shrink:0}
+
+/* 1.3: горизонтальная игра (только Android) */
+body:not(.can-orient) .orient-only{display:none !important}
+body.land #app{width:100vw}
+body.land{--px:max(24px,calc((100vw - 640px) / 2))}
+body.land .pad{padding-left:var(--px);padding-right:var(--px);padding-top:calc(16px + env(safe-area-inset-top));gap:16px}
+body.land .screen:not(#scr-game){overflow-y:auto;-webkit-overflow-scrolling:touch;touch-action:pan-y}
+body.land .screen:not(#scr-game)>*{flex-shrink:0}
+body.land #scr-select .song-list{flex:none;overflow:visible;margin:0;padding:0}
+#orient-old a{color:var(--accent)}
