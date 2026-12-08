@@ -12,7 +12,7 @@
   "level": {
    "easy": 3,
    "hard": 6,
-   "virt": 10
+   "virt": 9
   },
   "pianista": true
  },
@@ -85,7 +85,7 @@
   "virt": 1269,
   "level": {
    "easy": 3,
-   "hard": 8,
+   "hard": 7,
    "virt": 10
   },
   "pianista": true
@@ -493,7 +493,7 @@
   "hard": 878,
   "virt": 1063,
   "level": {
-   "easy": 2,
+   "easy": 1,
    "hard": 5,
    "virt": 9
   },
@@ -744,8 +744,8 @@
   "hard": 298,
   "virt": 495,
   "level": {
-   "easy": 3,
-   "hard": 8,
+   "easy": 2,
+   "hard": 7,
    "virt": 9
   },
   "pianista": false,
@@ -804,8 +804,8 @@
   "hard": 445,
   "virt": 547,
   "level": {
-   "easy": 3,
-   "hard": 6,
+   "easy": 2,
+   "hard": 5,
    "virt": 9
   },
   "pianista": false,
@@ -924,7 +924,7 @@
   "hard": 331,
   "virt": 685,
   "level": {
-   "easy": 4,
+   "easy": 3,
    "hard": 7,
    "virt": 10
   },
@@ -944,7 +944,7 @@
   "hard": 232,
   "virt": 564,
   "level": {
-   "easy": 3,
+   "easy": 2,
    "hard": 6,
    "virt": 10
   },
@@ -964,7 +964,7 @@
   "hard": 275,
   "virt": 592,
   "level": {
-   "easy": 2,
+   "easy": 1,
    "hard": 6,
    "virt": 10
   },
@@ -985,7 +985,7 @@
   "virt": 477,
   "level": {
    "easy": 2,
-   "hard": 7,
+   "hard": 6,
    "virt": 10
   },
   "pianista": false,
@@ -1570,7 +1570,7 @@
   "virt": 1192,
   "level": {
    "easy": 2,
-   "hard": 8,
+   "hard": 7,
    "virt": 10
   },
   "pianista": false,
@@ -1605,7 +1605,7 @@
   "level": {
    "easy": 4,
    "hard": 6,
-   "virt": 10
+   "virt": 9
   },
   "pianista": false,
   "full": {
@@ -1752,7 +1752,7 @@
    "level": {
     "easy": 4,
     "hard": 8,
-    "virt": 11
+    "virt": 10
    },
    "easy": 946,
    "hard": 2409,
@@ -1786,7 +1786,7 @@
    "level": {
     "easy": 4,
     "hard": 8,
-    "virt": 11
+    "virt": 10
    },
    "easy": 946,
    "hard": 2409,
@@ -1809,7 +1809,7 @@
   "level": {
    "easy": 3,
    "hard": 7,
-   "virt": 11
+   "virt": 10
   },
   "pianista": false,
   "full": {
@@ -1820,7 +1820,7 @@
    "level": {
     "easy": 4,
     "hard": 8,
-    "virt": 11
+    "virt": 10
    },
    "easy": 946,
    "hard": 2409,
@@ -2256,7 +2256,7 @@
   "virt": 912,
   "level": {
    "easy": 2,
-   "hard": 7,
+   "hard": 6,
    "virt": 9
   },
   "pianista": false,
@@ -2784,7 +2784,7 @@
   "level": {
    "easy": 3,
    "hard": 8,
-   "virt": 11
+   "virt": 10
   },
   "pianista": false,
   "group": "c_ch_pr",
@@ -3004,7 +3004,7 @@
   "level": {
    "easy": 1,
    "hard": 8,
-   "virt": 11
+   "virt": 10
   },
   "pianista": false,
   "group": "c_ch_et",
@@ -3042,7 +3042,7 @@
   "hard": 389,
   "virt": 2209,
   "level": {
-   "easy": 3,
+   "easy": 2,
    "hard": 5,
    "virt": 11
   },
@@ -3896,7 +3896,7 @@
   "virt": 1184,
   "level": {
    "easy": 2,
-   "hard": 6,
+   "hard": 5,
    "virt": 9
   },
   "pianista": false,
@@ -4115,7 +4115,7 @@
   "hard": 967,
   "virt": 1897,
   "level": {
-   "easy": 4,
+   "easy": 3,
    "hard": 8,
    "virt": 10
   },
@@ -4350,7 +4350,7 @@
   "virt": 227,
   "level": {
    "easy": 3,
-   "hard": 7,
+   "hard": 6,
    "virt": 9
   },
   "pianista": false,
@@ -4530,7 +4530,7 @@
   "virt": 1982,
   "level": {
    "easy": 1,
-   "hard": 7,
+   "hard": 6,
    "virt": 9
   },
   "pianista": false,
@@ -4629,7 +4629,7 @@
   "hard": 600,
   "virt": 1152,
   "level": {
-   "easy": 4,
+   "easy": 3,
    "hard": 8,
    "virt": 10
   },
@@ -4769,7 +4769,7 @@
   "hard": 191,
   "virt": 334,
   "level": {
-   "easy": 3,
+   "easy": 2,
    "hard": 5,
    "virt": 9
   },
@@ -5411,7 +5411,7 @@
   "virt": 531,
   "level": {
    "easy": 2,
-   "hard": 6,
+   "hard": 5,
    "virt": 9
   },
   "pianista": false,
@@ -6803,7 +6803,7 @@
   "virt": 1296,
   "level": {
    "easy": 1,
-   "hard": 7,
+   "hard": 6,
    "virt": 9
   },
   "pianista": false,
@@ -6903,7 +6903,7 @@
   "virt": 2420,
   "level": {
    "easy": 4,
-   "hard": 8,
+   "hard": 7,
    "virt": 10
   },
   "pianista": false,
@@ -6923,7 +6923,7 @@
   "virt": 1838,
   "level": {
    "easy": 4,
-   "hard": 8,
+   "hard": 7,
    "virt": 10
   },
   "pianista": false,
@@ -7145,7 +7145,7 @@
   "virt": 1804,
   "level": {
    "easy": 4,
-   "hard": 8,
+   "hard": 7,
    "virt": 10
   },
   "pianista": false,
@@ -7214,7 +7214,7 @@
   "level": {
    "easy": 4,
    "hard": 8,
-   "virt": 11
+   "virt": 10
   },
   "pianista": false,
   "group": "waldstein",
@@ -7470,7 +7470,7 @@
   "hard": 2245,
   "virt": 3701,
   "level": {
-   "easy": 3,
+   "easy": 2,
    "hard": 8,
    "virt": 10
   },
@@ -7506,7 +7506,7 @@
   "level": {
    "easy": 4,
    "hard": 8,
-   "virt": 11
+   "virt": 10
   },
   "pianista": false,
   "group": "b_hammer",
@@ -7932,7 +7932,7 @@
   "virt": 1114,
   "level": {
    "easy": 2,
-   "hard": 8,
+   "hard": 7,
    "virt": 10
   },
   "pianista": false,
@@ -8012,7 +8012,7 @@
   "virt": 798,
   "level": {
    "easy": 2,
-   "hard": 8,
+   "hard": 7,
    "virt": 10
   },
   "pianista": false,
@@ -8208,7 +8208,7 @@
   "hard": 854,
   "virt": 1471,
   "level": {
-   "easy": 2,
+   "easy": 1,
    "hard": 6,
    "virt": 9
   },
@@ -8538,7 +8538,7 @@
   "level": {
    "easy": 4,
    "hard": 6,
-   "virt": 10
+   "virt": 9
   },
   "pianista": false,
   "group": "cl_36_2",
@@ -8741,7 +8741,7 @@
   "virt": 1150,
   "level": {
    "easy": 4,
-   "hard": 7,
+   "hard": 6,
    "virt": 10
   },
   "pianista": false,
@@ -9233,7 +9233,7 @@
   "virt": 919,
   "level": {
    "easy": 3,
-   "hard": 8,
+   "hard": 7,
    "virt": 10
   },
   "pianista": false,
@@ -9374,7 +9374,7 @@
   "level": {
    "easy": 2,
    "hard": 7,
-   "virt": 11
+   "virt": 10
   },
   "pianista": false,
   "group": "gr_lyric",
@@ -11254,7 +11254,7 @@
   "virt": 2182,
   "level": {
    "easy": 2,
-   "hard": 8,
+   "hard": 7,
    "virt": 10
   },
   "pianista": false,
@@ -11355,7 +11355,7 @@
   "level": {
    "easy": 2,
    "hard": 7,
-   "virt": 10
+   "virt": 9
   },
   "pianista": false,
   "group": "sb_784",
@@ -11569,7 +11569,7 @@
   "hard": 267,
   "virt": 401,
   "level": {
-   "easy": 3,
+   "easy": 2,
    "hard": 5,
    "virt": 9
   },
@@ -11919,26 +11919,6 @@
   "part": 8
  },
  {
-  "id": "pm_scn68_12",
-  "title": "Альбом для юношества: Knecht Ruprecht",
-  "composer": "Роберт Шуман",
-  "country": "Германия",
-  "years": "1810–1856",
-  "duration": 115.1,
-  "easy": 174,
-  "hard": 477,
-  "virt": 1329,
-  "level": {
-   "easy": 2,
-   "hard": 6,
-   "virt": 10
-  },
-  "pianista": false,
-  "group": "sch_alb68",
-  "groupTitle": "Альбом для юношества, op. 68",
-  "part": 0
- },
- {
   "id": "pm_fruehlingsrauschen",
   "title": "Шум весны, op. 32 № 3",
   "composer": "Кристиан Синдинг",
@@ -12114,5 +12094,354 @@
   "group": "ty_seasons",
   "groupTitle": "Времена года, op. 37a",
   "part": 0
+ },
+ {
+  "id": "mx_chopin_e104",
+  "title": "Этюд op. 10 № 4",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 124.1,
+  "easy": 239,
+  "hard": 568,
+  "virt": 2138,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": true
+ },
+ {
+  "id": "mx_liszt_hr6",
+  "title": "Венгерская рапсодия № 6",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "duration": 391.8,
+  "easy": 704,
+  "hard": 1827,
+  "virt": 4223,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "mx_liszt_sospiro",
+  "title": "Вздох (Un sospiro), концертный этюд № 3",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "duration": 356.2,
+  "easy": 467,
+  "hard": 1542,
+  "virt": 2778,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "mx_liszt_tarantella",
+  "title": "Тарантелла (Венеция и Неаполь)",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "duration": 492.8,
+  "easy": 900,
+  "hard": 2142,
+  "virt": 6725,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": true
+ },
+ {
+  "id": "mx_mozart_k511",
+  "title": "Рондо ля минор, K. 511",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 505.8,
+  "easy": 1095,
+  "hard": 2415,
+  "virt": 3634,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "mx_bach_jesu",
+  "title": "Иисус — радость моя, BWV 147",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 209.8,
+  "easy": 314,
+  "hard": 771,
+  "virt": 1255,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": true
+ },
+ {
+  "id": "mx_rach_mm4",
+  "title": "Музыкальный момент op. 16 № 4",
+  "composer": "Сергей Рахманинов",
+  "country": "Россия",
+  "years": "1873–1943",
+  "duration": 169.3,
+  "easy": 262,
+  "hard": 869,
+  "virt": 2725,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": true
+ },
+ {
+  "id": "mx_rimsky_bee",
+  "title": "Полёт шмеля (обр. Рахманинова)",
+  "composer": "Николай Римский-Корсаков",
+  "country": "Россия",
+  "years": "1844–1908",
+  "duration": 68.3,
+  "easy": 203,
+  "hard": 349,
+  "virt": 1239,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": true
+ },
+ {
+  "id": "mx_midsummer",
+  "title": "Сон в летнюю ночь: Скерцо (обр. Рахманинова)",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "duration": 258.7,
+  "easy": 518,
+  "hard": 1274,
+  "virt": 4093,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": true
+ },
+ {
+  "id": "mx_nutcracker",
+  "title": "Щелкунчик: концертная сюита (Плетнёв)",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "duration": 315.5,
+  "easy": 513,
+  "hard": 1407,
+  "virt": 3430,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "mx_glinka_lark",
+  "title": "Жаворонок (обр. Балакирева)",
+  "composer": "Михаил Глинка",
+  "country": "Россия",
+  "years": "1804–1857",
+  "duration": 299.3,
+  "easy": 537,
+  "hard": 1133,
+  "virt": 2132,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "mx_saint_danse",
+  "title": "Пляска смерти (обр. Листа и Горовица)",
+  "composer": "Камиль Сен-Санс",
+  "country": "Франция",
+  "years": "1835–1921",
+  "duration": 609.7,
+  "easy": 1096,
+  "hard": 2832,
+  "virt": 7922,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": true
+ },
+ {
+  "id": "mx_bizet_carmen",
+  "title": "Вариации на темы из «Кармен» (Хоровиц)",
+  "composer": "Жорж Бизе",
+  "country": "Франция",
+  "years": "1838–1875",
+  "duration": 236.5,
+  "easy": 430,
+  "hard": 1114,
+  "virt": 3514,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": false
+ },
+ {
+  "id": "mp_bvn_cello3_1",
+  "title": "Соната для виолончели № 3, часть I",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 666.1,
+  "easy": 1213,
+  "hard": 2955,
+  "virt": 6386,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": true,
+  "group": "cello3",
+  "groupTitle": "Соната для виолончели № 3, op. 69",
+  "part": 1
+ },
+ {
+  "id": "mp_bvn_cello3_2",
+  "title": "Соната для виолончели № 3, часть II",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 316.2,
+  "easy": 464,
+  "hard": 1502,
+  "virt": 3566,
+  "level": {
+   "easy": 2,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": true,
+  "group": "cello3",
+  "groupTitle": "Соната для виолончели № 3, op. 69",
+  "part": 2
+ },
+ {
+  "id": "mp_bvn_cello3_3",
+  "title": "Соната для виолончели № 3, часть III",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 486.1,
+  "easy": 764,
+  "hard": 2299,
+  "virt": 5514,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": true,
+  "group": "cello3",
+  "groupTitle": "Соната для виолончели № 3, op. 69",
+  "part": 3
+ },
+ {
+  "id": "mp_moz_k265",
+  "title": "12 вариаций «Ах, скажу я вам, мама» (для двух гитар)",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 537.4,
+  "easy": 536,
+  "hard": 1650,
+  "virt": 2325,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": true
+ },
+ {
+  "id": "mp_bvn_ode",
+  "title": "Ода к радости (Симфония № 9)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 43.4,
+  "easy": 61,
+  "hard": 108,
+  "virt": 190,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": true
+ },
+ {
+  "id": "mp_tch_neapol",
+  "title": "Лебединое озеро: Неаполитанский танец",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "duration": 94.2,
+  "easy": 165,
+  "hard": 372,
+  "virt": 733,
+  "level": {
+   "easy": 3,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": true
+ },
+ {
+  "id": "mx_schubert_serenade",
+  "title": "Серенада (Ständchen, Шуберт — Лист)",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "duration": 337.4,
+  "easy": 481,
+  "hard": 1097,
+  "virt": 2083,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": true
  }
 ]

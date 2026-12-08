@@ -282,6 +282,7 @@ func _render(name: String) -> void:
 	match name:
 		"menu": _menu()
 		"comps": _comps()
+		"pianista": _pianista()
 		"comp": _comp()
 		"setup": _setup()
 		"custom": _custom()
@@ -311,6 +312,7 @@ func _menu() -> void:
 	var bx := VBoxContainer.new()
 	bx.add_theme_constant_override("separation", 14)
 	bx.add_child(_btn("Играть", func(): _go("comps"), true))
+	bx.add_child(_btn("Pianista · плейлист", func(): _go("pianista")))
 	bx.add_child(_btn("Кастомные", func(): _go("custom")))
 	var rowb := HBoxContainer.new()
 	rowb.add_theme_constant_override("separation", 12)
@@ -425,6 +427,44 @@ func _song_btn(s: Dictionary, with_comp := false) -> Control:
 	var dur := int(s.duration) - 3
 	vb.add_child(_label("%d:%02d  ·  %s" % [dur / 60, dur % 60, "  ".join(Core.MODES.map(func(m): return str(lv[m])))], 19, Color(GOLD, 0.8)))
 	return _card(vb, func(): cur_song = s; vol_full = false; _go("setup"))
+
+func _pianista() -> void:
+	var v := _page("Pianista")
+	var more = JSON.parse_string(FileAccess.get_file_as_string("res://pianista_more.json"))
+	if not (more is Dictionary):
+		more = {}
+	var by := {}
+	for s in songs:
+		if s.get("pianista", false):
+			if not by.has(s.composer):
+				by[s.composer] = []
+			by[s.composer].append(s)
+	var have := 0
+	for c in by:
+		have += by[c].size()
+	var total := have
+	for c in more:
+		total += more[c].size()
+	v.add_child(_label("Произведения из Pianista. Золотые есть в Аллегро (%d из %d), серые пока без свободных нот." % [have, total], 19, DIM))
+	var list := _scroll(v)
+	for c in more:
+		if not by.has(c):
+			by[c] = []
+	var names: Array = by.keys()
+	names.sort_custom(func(a, b): return _surname(a.split(" (")[0]) < _surname(b.split(" (")[0]))
+	for c in names:
+		list.add_child(_label(c, 30, GOLD, true))
+		for s in by[c]:
+			list.add_child(_song_btn(s))
+		for t in more.get(c, []):
+			var pn := PanelContainer.new()
+			pn.add_theme_stylebox_override("panel", _style(Color(1, 1, 1, 0.03), Color(1, 1, 1, 0.08), 14))
+			var vb := VBoxContainer.new()
+			vb.add_child(_label(t, 24, Color(IVORY, 0.4), true))
+			vb.add_child(_label("нет в игре", 17, Color(DIM, 0.5)))
+			pn.add_child(vb)
+			list.add_child(pn)
+	_stagger(list, 0.015, 12)
 
 func _comp() -> void:
 	var v := _page(_surname(cur_comp))
