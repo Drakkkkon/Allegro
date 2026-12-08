@@ -1,5 +1,5 @@
 class_name RecLib
-## Режим «Pianista · записи»: готовые записи (.ogg) + автокарты на 4 дорожки.
+## Режим «Pianista · записи»: готовые записи (.ogg) + автокарты; в игре 6 дорожек, как в основном режиме.
 ## Данные лежат в res://data/pianista/ (подкладывает tools/build_godot.sh):
 ##   tracks.json            — каталог: id, название, композитор, длина (мс)
 ##   charts/{id}_4key.json  — карты нот: [{time_ms, lane 1..4, type}]
@@ -40,7 +40,7 @@ static func load_audio(id: int) -> AudioStream:
 		return AudioStreamOggVorbis.load_from_file(p)
 	return null
 
-## Карта в формате Аллегро: [t_сек, дорожка 0..3, тип, длительность]. Типы как в Pianista
+## Карта в формате Аллегро: [t_сек, дорожка 0..5, тип, длительность]. Типы как в Pianista
 ## (тап / длинная / глиссандо) расставляет Core.stylize. Нет файла или он пуст — простая запасная карта.
 static func load_chart(id: int, length_ms: int) -> Array:
 	var raw: Array = []
@@ -60,7 +60,28 @@ static func load_chart(id: int, length_ms: int) -> Array:
 	if raw.is_empty():
 		raw = _fallback(length_ms)
 	raw.sort_custom(Core._sort_t)
-	return Core.stylize(raw, "mid")
+	return Core.stylize(_to6(raw), "normal")
+
+## Файлы карт рассчитаны на 4 дорожки (по высоте звука). Разносим их на 6: у каждой из четырёх
+## две соседние позиции, повтор той же дорожки подряд уходит на соседнюю — порядок «ниже/выше» сохраняется.
+const SPREAD := [[0, 1], [2, 1], [3, 4], [5, 4]]
+static func _to6(raw: Array) -> Array:
+	var out: Array = []
+	var last_l4 := -1
+	var last_t := -9.0
+	var alt := {}
+	for n in raw:
+		var l4 := clampi(int(n[1]), 0, 3)
+		var pick := 0
+		if l4 == last_l4 and float(n[0]) - last_t < 0.6:
+			pick = 1 - int(alt.get(l4, 0))
+		alt[l4] = pick
+		var m: Array = (n as Array).duplicate()
+		m[1] = SPREAD[l4][pick]
+		out.append(m)
+		last_l4 = l4
+		last_t = float(n[0])
+	return out
 
 static func _min_lane(notes: Array) -> int:
 	var m := 99

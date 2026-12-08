@@ -47,43 +47,32 @@ const PORTRAIT := {
 	"Эрик Сати": "satie"
 }
 
-const MODES := ["lite", "easy", "mid", "hard", "virt"]
-const MODE_NAME := {"lite": "Лайт", "easy": "Начальный", "mid": "Средний", "hard": "Сложный", "virt": "Виртуоз"}
+## Сложность как в Pianista: Лайт, Нормал, Техника и Мастер; у каждой пьесы на каждой сложности свой уровень 1–9,
+## у Мастера уровень не показывается («?»). Дорожек всегда 6, как в Pianista.
+const MODES := ["light", "normal", "tech", "master"]
+const MODE_NAME := {"light": "Лайт", "normal": "Нормал", "tech": "Техника", "master": "Мастер"}
+const LANES := 6
+## Старые сохранения (пять уровней) переводятся на новые названия.
+const MODE_OLD := {"lite": "light", "easy": "light", "mid": "normal", "hard": "tech", "virt": "master"}
 const LMAP := {4: [0, 0, 1, 1, 2, 3, 3], 6: [0, 1, 2, 2, 3, 4, 5]}
 
 static func _sort_t(a: Array, b: Array) -> bool:
 	return a[0] < b[0] or (a[0] == b[0] and a[1] < b[1])
 
 static func derive_mode(song: Dictionary, mode: String) -> Array:
-	if mode == "lite":
-		return _thin(song.get("easy", []), 2.0, 0.6, 1, 0.38, true)
-	if mode == "lite_old":
-		var e: Array = (song.get("easy", []) as Array).duplicate()
-		e.sort_custom(func(a, b): return a[0] < b[0])
-		var out: Array = []
-		var last := -9.0
-		var busy := -9.0
-		for n in e:
-			if n[0] < busy or n[0] - last < 0.62:
-				continue
-			var m: Array = (n as Array).duplicate()
-			if int(m[2]) == 2 or (int(m[2]) == 1 and float(m[3]) < 0.45):
-				m[2] = 0
-				m[3] = 0.0
-			out.append(m)
-			last = m[0]
-			busy = (m[0] + m[3] + 0.15) if int(m[2]) == 1 else m[0]
-		return out
-	# Лайт — главная мелодия одной рукой; остальные уровни — игра двумя руками (мелодия сверху + бас/аккомпанемент),
-	# рисунок нот сохраняется, ограничивается только скорость (нот в секунду), повторы на дорожке и размер аккорда.
-	if mode == "easy":
-		return _thin(song.get("hard", []), 3.0, 0.5, 2, 0.30, true)
-	if mode == "mid":
-		return _thin(song.get("hard", []), 4.0, 0.4, 2, 0.22, true)
-	if mode == "hard":
-		return _thin(song.get("virt", []), 5.5, 0.22, 2, 0.15, false)
-	if mode == "virt":
-		return _thin(song.get("virt", []), 7.5, 0.15, 3, 0.10, false)
+	mode = MODE_OLD.get(mode, mode)
+	# Лайт — главная мелодия, одиночные ноты, редкие удержания: играется одним пальцем.
+	if mode == "light":
+		return _thin(song.get("easy", []), 2.2, 0.55, 1, 0.33, true)
+	# Нормал — «почти все ноты» мелодии и баса, появляются двойные, удержания и глиссандо.
+	if mode == "normal":
+		return _thin(song.get("hard", []), 3.8, 0.36, 2, 0.19, false)
+	# Техника — больше нот и сложнее связки: быстрые пассажи, частые двойные.
+	if mode == "tech":
+		return _thin(song.get("virt", []), 5.8, 0.2, 2, 0.12, false)
+	# Мастер — почти полный текст произведения, всё ещё проходимый двумя пальцами.
+	if mode == "master":
+		return _thin(song.get("virt", []), 8.0, 0.13, 2, 0.085, false)
 	return song.get(mode, [])
 
 ## Прореживание с сохранением рисунка. cap — максимум «моментов» (групп нот) в скользящем окне 1 с,
@@ -202,17 +191,40 @@ static func remap_lanes(raw: Array, n: int) -> Array:
 	return out
 
 ## Итоговая раскладка клавиш для игры: [t, lane, type, dur]
-static func chart(song: Dictionary, mode: String, fingers: int, lanes: int) -> Array:
+static func chart(song: Dictionary, mode: String, fingers: int, lanes: int = LANES) -> Array:
+	mode = MODE_OLD.get(mode, mode)
 	var raw := derive_mode(song, mode)
 	raw = stylize(raw, mode)
-	var lim := 2 if fingers == 2 else (0 if (mode == "easy" or mode == "lite") else 3)
+	var lim := 1 if mode == "light" else (2 if fingers == 2 else 3)
 	raw = limit_fingers(raw, lim)
-	return remap_lanes(raw, lanes)
+	if mode == "light":
+		raw = _light_holds(raw)
+	return remap_lanes(raw, LANES)
+
+## Лайт как в Pianista: в основном одиночные тапы, удержание — только на действительно долгих нотах
+## и не чаще, чем на каждой пятой ноте.
+static func _light_holds(raw: Array) -> Array:
+	var out: Array = []
+	var since := 99
+	for n in raw:
+		var m: Array = (n as Array).duplicate()
+		if int(m[2]) == 1:
+			if float(m[3]) >= 0.9 and since >= 4:
+				since = 0
+			else:
+				m[2] = 0
+				m[3] = 0.0
+				since += 1
+		else:
+			since += 1
+		out.append(m)
+	return out
 
 ## Как в Pianista: одиночные ноты, двойные (аккорд из двух), длинные и глиссандо — ряд светящихся нот на соседних дорожках,
 ## который проводится одним движением пальца. Типы: 0 тап, 1 удержание, 2 глиссандо.
 static func stylize(raw: Array, mode: String) -> Array:
-	if mode == "lite" or mode == "easy" or raw.size() < 4:
+	mode = MODE_OLD.get(mode, mode)
+	if mode == "light" or raw.size() < 4:
 		return raw
 	var arr: Array = raw.duplicate(true)
 	arr.sort_custom(_sort_t)
@@ -231,7 +243,8 @@ static func stylize(raw: Array, mode: String) -> Array:
 	gaps.sort()
 	var med: float = gaps[gaps.size() / 2] if gaps.size() > 0 else 0.4
 	var gapmax := clampf(med * 2.0, 0.2, 0.36)
-	var minrun := 5 if mode == "mid" else (4 if mode == "hard" else 3)
+	# глиссандо: в Нормале — только длинные ровные пробежки, в Технике и Мастере — короче и чаще
+	var minrun := 5 if mode == "normal" else (4 if mode == "tech" else 3)
 	var k := 0
 	while k < groups.size():
 		var g: Array = groups[k]
@@ -266,12 +279,19 @@ static func stylize(raw: Array, mode: String) -> Array:
 			if out[r][0] - n[0] > 0.02:
 				nxt = out[r][0]
 				break
-		if nxt - n[0] >= 0.9 and nxt < 90.0 and (q % 2 == 0):
+		# пауза после ноты, начиная с которой нота становится длинной: в Технике и Мастере — короче
+		var hold_gap := 0.9 if mode == "normal" else 0.55
+		if nxt - n[0] >= hold_gap and nxt < 90.0 and (q % 2 == 0):
 			n[2] = 1
-			n[3] = clampf(nxt - n[0] - 0.3, 0.4, 1.5)
+			n[3] = clampf(nxt - n[0] - 0.25, 0.3, 1.5)
 	return out
 
+## Уровни 1–9 для каждой сложности (по плотности нот из каталога). Мастер — 0, на экране «?».
 static func levels_of(lv: Dictionary) -> Dictionary:
 	var e: int = int(lv.get("easy", 1))
-	var h: int = int(lv.get("hard", e))
-	return {"lite": maxi(1, roundi(e * 0.6)), "easy": e, "mid": maxi(e, roundi((e + h) / 2.0)), "hard": h, "virt": int(lv.get("virt", h))}
+	var h: int = int(lv.get("hard", e + 4))
+	var v: int = int(lv.get("virt", h + 1))
+	return {"light": clampi(e, 1, 4), "normal": clampi(roundi((e + h) / 2.0), 2, 7), "tech": clampi(h + (1 if v >= 10 else 0), 4, 9), "master": 0}
+
+static func level_text(n: int) -> String:
+	return "?" if n <= 0 else str(n)

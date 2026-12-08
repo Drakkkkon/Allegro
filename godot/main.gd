@@ -15,7 +15,7 @@ const KEYSETS := {
 }
 const KEYNAMES := {4: ["D", "F", "J", "K"], 6: ["S", "D", "F", "J", "K", "L"], 7: ["S", "D", "F", "␣", "J", "K", "L"]}
 
-var data := {"view": "flat", "fade": "off", "voice": "grand", "lanes": 7, "fingers": 2, "latency": 0, "speed": 2, "speed_mode": "fixed", "speed_level": 5, "mode": "easy", "best": {}, "stars": {}}
+var data := {"view": "flat", "fade": "off", "voice": "grand", "lanes": 6, "fingers": 2, "latency": 0, "speed": 2, "speed_mode": "fixed", "speed_level": 5, "mode": "normal", "best": {}, "stars": {}}
 var songs: Array = []
 var sampler: Sampler
 var root: Control
@@ -112,6 +112,11 @@ func _load() -> void:
 		if d is Dictionary:
 			for k in d:
 				data[k] = d[k]
+	# с 2.2.0: сложность и число дорожек как в Pianista
+	data.mode = Core.MODE_OLD.get(str(data.mode), str(data.mode))
+	if not Core.MODES.has(data.mode):
+		data.mode = "normal"
+	data.lanes = Core.LANES
 
 func _save() -> void:
 	var f := FileAccess.open(SAVE, FileAccess.WRITE)
@@ -467,7 +472,7 @@ func _song_btn(s: Dictionary, with_comp := false) -> Control:
 	if with_comp:
 		vb.add_child(_label(s.composer, 19, DIM))
 	var dur := int(s.duration) - 3
-	vb.add_child(_label("%d:%02d  ·  %s" % [dur / 60, dur % 60, "  ".join(Core.MODES.map(func(m): return str(lv[m])))], 19, Color(GOLD, 0.8)))
+	vb.add_child(_label("%d:%02d  ·  %s" % [dur / 60, dur % 60, "  ".join(Core.MODES.map(func(m): return Core.level_text(lv[m])))], 19, Color(GOLD, 0.8)))
 	return _card(vb, func(): cur_song = s; vol_full = false; _go("setup"))
 
 ## «Pianista · записи»: готовые записи с автокартами, сгруппированы по композиторам.
@@ -607,7 +612,7 @@ func _setup() -> void:
 	for m in Core.MODES:
 		var key := "%s.%s" % [eff.id, m]
 		var stars := int(data.stars.get(key, 0))
-		var b := _btn("%s\n%d\n%s" % [Core.MODE_NAME[m], lv[m], "★".repeat(stars)], func(): data.mode = m; _save(); _render("setup"), false, data.mode == m)
+		var b := _btn("%s\n%s\n%s" % [Core.MODE_NAME[m], Core.level_text(lv[m]), "★".repeat(stars)], func(): data.mode = m; _save(); _render("setup"), false, data.mode == m)
 		b.add_theme_font_size_override("font_size", 17)
 		for st in ["normal", "hover", "pressed"]:
 			var sbx: StyleBoxFlat = b.get_theme_stylebox(st).duplicate()
@@ -675,15 +680,8 @@ func _settings() -> void:
 		var nm: String = "Рояль" if id == "grand" else Sampler.SYN[id].name
 		fl.add_child(_btn(nm, func(): data.voice = id; _save(); sampler.set_voice(id); sampler.note(60, 0.6, 90); _render("settings"), false, data.voice == id))
 	v.add_child(fl)
-	v.add_child(_label("Число дорожек", 24, Color(1, 1, 1, 0.5)))
-	var h := HBoxContainer.new()
-	h.add_theme_constant_override("separation", 8)
-	for n in [4, 6, 7]:
-		var b := _btn("%d" % n, func(): data.lanes = n; _save(); _render("settings"), false, data.lanes == n)
-		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		h.add_child(b)
-	v.add_child(h)
-	v.add_child(_label("Клавиши: " + " ".join(KEYNAMES[int(data.lanes)]), 22, Color(1, 1, 1, 0.5)))
+	v.add_child(_label("Дорожки: 6, как в Pianista", 24, Color(1, 1, 1, 0.5)))
+	v.add_child(_label("Клавиши: " + " ".join(KEYNAMES[Core.LANES]), 22, Color(1, 1, 1, 0.5)))
 	v.add_child(_label("Пальцы", 24, Color(1, 1, 1, 0.5)))
 	var h2 := HBoxContainer.new()
 	h2.add_theme_constant_override("separation", 8)
@@ -953,9 +951,9 @@ func _start() -> void:
 	var song := _load_song(eff.id)
 	if song.is_empty():
 		return
-	var chart := Core.chart(song, data.mode, int(data.fingers), int(data.lanes))
+	var chart := Core.chart(song, data.mode, int(data.fingers), Core.LANES)
 	cur_rec = {}
-	_launch(song, chart, eff.title, int(data.lanes), eff)
+	_launch(song, chart, eff.title, Core.LANES, eff)
 
 ## Общий запуск игрового поля. track — запись для режима Pianista (иначе ноты играет сэмплер).
 func _launch(song: Dictionary, chart: Array, title: String, n: int, eff: Dictionary, track: AudioStream = null) -> void:
@@ -982,7 +980,7 @@ func _launch(song: Dictionary, chart: Array, title: String, n: int, eff: Diction
 	pb.add_theme_font_size_override("font_size", 24)
 	game.add_child(pb)
 
-## Режим «Pianista · записи»: запись + автокарта, 4 дорожки (D F J K).
+## Режим «Pianista · записи»: запись + автокарта, 6 дорожек (S D F J K L), как в основной игре.
 func _start_rec(t: Dictionary) -> void:
 	_stop_preview()
 	var id := int(t.id)
@@ -993,7 +991,7 @@ func _start_rec(t: Dictionary) -> void:
 		return
 	var chart := RecLib.load_chart(id, int(t.get("length_ms", 0)))
 	cur_rec = t
-	_launch({"music": []}, chart, str(t.title), 4, {"id": "rec_%d" % id, "title": str(t.title)}, stream)
+	_launch({"music": []}, chart, str(t.title), Core.LANES, {"id": "rec_%d" % id, "title": str(t.title)}, stream)
 
 func _retry() -> void:
 	if cur_rec.is_empty():
