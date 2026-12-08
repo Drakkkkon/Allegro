@@ -1,7 +1,7 @@
 /* Аллегро — игровой движок: падающие клавиши, музыка, попадания. */
 (function () {
   'use strict';
-  var PERFECT = 0.06, GOOD = 0.12, CATCH = 0.14, LANES = 7;
+  var PERFECT = 0.06, GOOD = 0.12, CATCH = 0.14, LANES = 7;   // LANES задаётся при создании игры (4, 6 или 7)
   var JUDGE_TEXT = { p: 'Идеально', g: 'Хорошо', m: 'Промах' };
   var ACCENT = '#8EE3C8';
 
@@ -81,13 +81,30 @@
     return k;
   }
 
+  /* Сведение семи дорожек к 4 или 6; одинаковые клавиши в один момент и ноты в занятой «долгой» дорожке отбрасываются */
+  var LMAP = { 4: [0, 0, 1, 1, 2, 3, 3], 6: [0, 1, 2, 2, 3, 4, 5] };
+  function remapLanes(raw, n) {
+    var map = LMAP[n]; if (!map) return raw;
+    var out = [], busy = {};
+    raw.slice().sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; }).forEach(function (s) {
+      var l = map[s[1]], m = s.slice(); m[1] = l;
+      if (busy[l] !== undefined && m[0] < busy[l] - 0.001) return;
+      var dup = out.length && out.slice(-6).some(function (x) { return x[1] === l && Math.abs(x[0] - m[0]) < 0.02; });
+      if (dup) return;
+      out.push(m); busy[l] = m[2] === 1 ? m[0] + (m[3] || 0) + 0.05 : m[0] + 0.02;
+    });
+    return out;
+  }
+
   function Game(o) {
+    LANES = o.lanes || 7;
     this.o = o;
     this.cv = o.canvas; this.c2 = this.cv.getContext('2d');
     this.ctx = o.ctx; this.piano = o.piano;
     this.fall = 2.2 / o.speed;
     this.lat = (o.latency || 0) / 1000;
     var raw = limitFingers(deriveMode(o.song, o.mode), o.fingers === 2 ? 2 : ((o.mode === 'easy' || o.mode === 'lite') ? 0 : 3));
+    raw = remapLanes(raw, LANES);
     this.notes = raw.map(function (n, i) {
       return { i: i, t: n[0], lane: n[1], type: n[2], dur: n[3] || 0, judged: null, holding: null, held: 0, done: false };
     });

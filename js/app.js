@@ -15,6 +15,10 @@
   var S = { latency: 0, bg: 'black', keys: DEF_KEYS.slice(), theme: 'silence', sound: 'grand', fps: 60, vib: 'on', orient: 'portrait', view: 'flat', song: null, mode: 'easy', speed: 2, best: {}, stars: {}, fingers: 3, fade: 'off' };
   try { var saved = JSON.parse(localStorage.getItem('allegro.settings') || '{}'); for (var k in saved) S[k] = saved[k]; } catch (e) {}
   if (!S.keys || S.keys.length !== 7) S.keys = DEF_KEYS.slice();
+  if (S.lanes !== 4 && S.lanes !== 6) S.lanes = 7;
+  /* 4 дорожки — D F J K, 6 — S D F J K L, 7 — S D F Пробел J K L (клавиши берутся из настроек) */
+  var LANE_PICK = { 4: [1, 2, 4, 5], 6: [0, 1, 2, 4, 5, 6], 7: [0, 1, 2, 3, 4, 5, 6] };
+  function activeKeys() { return LANE_PICK[S.lanes].map(function (i) { return S.keys[i]; }); }
   if (!S.stars) S.stars = {};
   if (S.fingers !== 2) S.fingers = 3;
   if (!S.fv) { S.fv = 1; S.fingers = 2; }  // 1.8.2: по умолчанию два пальца
@@ -102,6 +106,7 @@
     $$('#bgs button').forEach(function (b) { b.classList.toggle('sel', b.dataset.v === S.bg); });
     $$('#themes button').forEach(function (b) { b.classList.toggle('sel', b.dataset.v === S.theme); });
     $$('#sound button').forEach(function (b) { b.classList.toggle('sel', b.dataset.v === S.sound); });
+    $$('#lanes button').forEach(function (b) { b.classList.toggle('sel', +b.dataset.v === S.lanes); });
     $$('#fade button').forEach(function (b) { b.classList.toggle('sel', b.dataset.v === S.fade); });
     $$('#fps button').forEach(function (b) { b.classList.toggle('sel', +b.dataset.v === S.fps); });
     $$('#vib button').forEach(function (b) { b.classList.toggle('sel', b.dataset.v === S.vib); });
@@ -405,7 +410,7 @@
       $('#h-score').textContent = '0'; $('#h-combo').textContent = ''; $('#h-prog').style.width = '0';
       game = new window.Game({
         canvas: $('#cv'), ctx: ctx, piano: piano, song: song, mode: S.mode, speed: S.speed,
-        latency: S.latency, fade: S.fade, fingers: S.fingers, isPC: isPC, fps: S.fps, persp: !isPC && S.view === 'persp', vibrate: !isPC && S.vib === 'on', win11: isPC && S.theme === 'win11', keyNames: S.keys.map(keyName),
+        latency: S.latency, fade: S.fade, fingers: S.fingers, isPC: isPC, fps: S.fps, persp: !isPC && S.view === 'persp', vibrate: !isPC && S.vib === 'on', win11: isPC && S.theme === 'win11', keyNames: activeKeys().map(keyName), lanes: S.lanes,
         onHud: function (st, prog) {
           $('#h-score').textContent = st.score.toLocaleString('ru-RU');
           $('#h-combo').textContent = st.combo >= 5 ? '×' + st.combo : '';
@@ -551,7 +556,7 @@
     }
     var cur = stack[stack.length - 1];
     if (cur === 'game' && game) {
-      var lane = S.keys.indexOf(e.code);
+      var lane = activeKeys().indexOf(e.code);
       if (lane >= 0) { e.preventDefault(); if (!e.repeat) game.keyDown(lane); return; }
       if (e.code === 'Escape' || e.code === 'KeyP') { e.preventDefault(); if (game.paused) resumeGame(); else pauseGame(); }
       return;
@@ -564,7 +569,7 @@
     }
   });
   document.addEventListener('keyup', function (e) {
-    if (game) { var lane = S.keys.indexOf(e.code); if (lane >= 0) game.keyUp(lane); }
+    if (game) { var lane = activeKeys().indexOf(e.code); if (lane >= 0) game.keyUp(lane); }
   });
 
   /* ---------- настройки ---------- */
@@ -608,6 +613,7 @@
   }
   $('#keys-reset').onclick = function () { S.keys = DEF_KEYS.slice(); save(); renderKeys(); };
 
+  $$('#lanes button').forEach(function (b) { b.onclick = function () { S.lanes = +b.dataset.v; save(); applyLook(); }; });
   function renderSettings() {
     showLat(); applyLook(); renderKeys();
     $('#ver').textContent = 'версия ' + window.APP.version;

@@ -62,7 +62,7 @@ public class MainActivity extends Activity {
     private static final String ORIGIN = "https://drakkkkon.github.io/Allegro/";
     private static final String APK_URL = "https://drakkkkon.github.io/maymani/allegro.html";
     /** версия оболочки и встроенной игры; поднимать вместе с versionCode */
-    private static final int SHELL = 10800;
+    private static final int SHELL = 10901;
     private static final String INSTALL_ACTION = "kz.drakkkkon.allegro.INSTALL";
 
     private WebView web;
@@ -91,6 +91,10 @@ public class MainActivity extends Activity {
         WebSettings s = web.getSettings();
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);
+        s.setAllowFileAccess(false);
+        s.setAllowContentAccess(false);
+        s.setAllowFileAccessFromFileURLs(false);
+        s.setAllowUniversalAccessFromFileURLs(false);
         s.setDatabaseEnabled(true);
         s.setTextZoom(100);
         s.setMediaPlaybackRequiresUserGesture(false);
@@ -442,7 +446,10 @@ public class MainActivity extends Activity {
         /** скачать и установить новый APK прямо из игры */
         @JavascriptInterface
         public void installApk(String url, String sha, String version) {
-            if (installing || url == null || !url.startsWith("https://")) return;
+            if (installing || url == null || sha == null || sha.length() != 64) return;
+            // качаем APK только с адресов автора (Pages и GitHub); подпись Android всё равно проверит сам
+            if (!(url.startsWith("https://drakkkkon.github.io/") || url.startsWith("https://github.com/Drakkkkon/")
+                    || url.startsWith("https://raw.githubusercontent.com/Drakkkkon/"))) return;
             installing = true;
             new Thread(() -> installApk(url, sha, version)).start();
         }
