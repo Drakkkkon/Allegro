@@ -56,6 +56,8 @@ static func _sort_t(a: Array, b: Array) -> bool:
 
 static func derive_mode(song: Dictionary, mode: String) -> Array:
 	if mode == "lite":
+		return _thin(song.get("easy", []), 2.0, 0.6, 1, 0.38, true)
+	if mode == "lite_old":
 		var e: Array = (song.get("easy", []) as Array).duplicate()
 		e.sort_custom(func(a, b): return a[0] < b[0])
 		var out: Array = []
@@ -72,44 +74,64 @@ static func derive_mode(song: Dictionary, mode: String) -> Array:
 			last = m[0]
 			busy = (m[0] + m[3] + 0.15) if int(m[2]) == 1 else m[0]
 		return out
+	# Лайт — главная мелодия одной рукой; остальные уровни — игра двумя руками (мелодия сверху + бас/аккомпанемент),
+	# рисунок нот сохраняется, ограничивается только скорость (нот в секунду), повторы на дорожке и размер аккорда.
 	if mode == "easy":
-		return _thin(song.get("easy", []), 0.30, 0.5, 1, true)
+		return _thin(song.get("hard", []), 2.5, 0.5, 2, 0.32, true)
 	if mode == "mid":
-		return _thin(song.get("hard", []), 0.36, 0.5, 2, true)
+		return _thin(song.get("hard", []), 3.5, 0.4, 2, 0.24, true)
 	if mode == "hard":
-		return _thin(song.get("hard", []), 0.2, 0.3, 2, false)
+		return _thin(song.get("hard", []), 4.5, 0.3, 2, 0.19, false)
 	if mode == "virt":
-		return _thin(song.get("virt", []), 0.15, 0.21, 2, false)
+		return _thin(song.get("virt", []), 5.5, 0.22, 2, 0.15, false)
 	return song.get(mode, [])
 
-## Прореживание: gap — мин. пауза между нотами, lane_gap — между повторами на одной дорожке, chord — макс. нот в аккорде.
-static func _thin(src: Array, gap: float, lane_gap: float, chord: int, no_gliss: bool) -> Array:
+## Прореживание с сохранением рисунка. cap — максимум «моментов» (групп нот) в скользящем окне 1 с,
+## lane_gap — мин. пауза между нотами на одной дорожке, chord — макс. нот в аккорде (остаются крайние: мелодия и бас),
+## min_gap — мин. пауза между моментами.
+static func _thin(src: Array, cap: float, lane_gap: float, chord: int, min_gap: float, no_gliss: bool) -> Array:
 	var h: Array = src.duplicate()
 	h.sort_custom(_sort_t)
 	var res: Array = []
 	var lane_last := {}
+	var kept_t: Array = []
 	var last_t := -9.0
-	var cnt := 0
-	for n in h:
-		var same: bool = absf(n[0] - last_t) < 0.02
-		if same and cnt >= chord:
+	var i := 0
+	while i < h.size():
+		var t: float = h[i][0]
+		var g: Array = []
+		while i < h.size() and h[i][0] - t < 0.02:
+			g.append(h[i])
+			i += 1
+		if t - last_t < min_gap:
 			continue
-		if not same and n[0] - last_t < gap:
+		if g.size() > 1 and t - last_t < 1.5 / cap:
+			g.sort_custom(func(a, b): return int(a[1]) < int(b[1]))
+			g = [g[-1]]
+		if g.size() > chord:
+			g.sort_custom(func(a, b): return int(a[1]) < int(b[1]))
+			g = [g[0], g[-1]] if chord >= 2 else [g[-1]]
+		var ok: Array = []
+		for n in g:
+			var ln := int(n[1])
+			if lane_last.has(ln) and t - lane_last[ln] < lane_gap:
+				continue
+			ok.append(n)
+		if ok.is_empty():
 			continue
-		var ln := int(n[1])
-		if lane_last.has(ln) and n[0] - lane_last[ln] < lane_gap:
+		while not kept_t.is_empty() and kept_t[0] < t - 1.0:
+			kept_t.pop_front()
+		if kept_t.size() >= int(cap):
 			continue
-		var m: Array = (n as Array).duplicate()
-		if no_gliss and int(m[2]) == 2:
-			m[2] = 0
-			m[3] = 0.0
-		res.append(m)
-		lane_last[int(m[1])] = m[0] + (m[3] if int(m[2]) == 1 else 0.0)
-		if not same:
-			last_t = m[0]
-			cnt = 1
-		else:
-			cnt += 1
+		for n in ok:
+			var m: Array = (n as Array).duplicate()
+			if no_gliss and int(m[2]) == 2:
+				m[2] = 0
+				m[3] = 0.0
+			res.append(m)
+			lane_last[int(m[1])] = t + (float(m[3]) if int(m[2]) == 1 else 0.0)
+		kept_t.append(t)
+		last_t = t
 	return res
 
 ## Модель рук: у каждого пальца своя дорожка и момент, когда он освободится (0.03 с на дорожку).
