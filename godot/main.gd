@@ -244,7 +244,16 @@ func _comps() -> void:
 		var names: Array = by.keys()
 		names.sort_custom(func(a, b): return by[a].size() > by[b].size() or (by[a].size() == by[b].size() and _surname(a) < _surname(b)))
 		for n in names:
-			list.add_child(_btn("%s · %d" % [n, by[n].size()], func(): cur_comp = n; _go("comp")))
+			var cb := _btn("%s · %d" % [n, by[n].size()], func(): cur_comp = n; _go("comp"))
+			cb.alignment = HORIZONTAL_ALIGNMENT_LEFT
+			if Core.PORTRAIT.has(n):
+				var tex = load("res://portraits/%s.png" % Core.PORTRAIT[n])
+				if tex:
+					cb.icon = tex
+					cb.expand_icon = true
+					cb.add_theme_constant_override("icon_max_width", 84)
+					cb.custom_minimum_size.y = 100
+			list.add_child(cb)
 	q.text_changed.connect(func(t): query = t; fill.call())
 	fill.call()
 
