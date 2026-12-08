@@ -72,35 +72,45 @@ static func derive_mode(song: Dictionary, mode: String) -> Array:
 			last = m[0]
 			busy = (m[0] + m[3] + 0.15) if int(m[2]) == 1 else m[0]
 		return out
+	if mode == "easy":
+		return _thin(song.get("easy", []), 0.30, 0.5, 1, true)
 	if mode == "mid":
-		var h: Array = (song.get("hard", []) as Array).duplicate()
-		h.sort_custom(_sort_t)
-		var res: Array = []
-		var lane_last := {}
-		var last_t := -9.0
-		var cnt := 0
-		for n in h:
-			var same: bool = absf(n[0] - last_t) < 0.02
-			if same and cnt >= 2:
-				continue
-			if not same and n[0] - last_t < 0.24:
-				continue
-			var ln := int(n[1])
-			if lane_last.has(ln) and n[0] - lane_last[ln] < 0.4:
-				continue
-			var m: Array = (n as Array).duplicate()
-			if int(m[2]) == 2:
-				m[2] = 0
-				m[3] = 0.0
-			res.append(m)
-			lane_last[int(m[1])] = m[0] + (m[3] if int(m[2]) == 1 else 0.0)
-			if not same:
-				last_t = m[0]
-				cnt = 1
-			else:
-				cnt += 1
-		return res
+		return _thin(song.get("hard", []), 0.36, 0.5, 2, true)
+	if mode == "hard":
+		return _thin(song.get("hard", []), 0.2, 0.3, 2, false)
+	if mode == "virt":
+		return _thin(song.get("virt", []), 0.15, 0.21, 2, false)
 	return song.get(mode, [])
+
+## Прореживание: gap — мин. пауза между нотами, lane_gap — между повторами на одной дорожке, chord — макс. нот в аккорде.
+static func _thin(src: Array, gap: float, lane_gap: float, chord: int, no_gliss: bool) -> Array:
+	var h: Array = src.duplicate()
+	h.sort_custom(_sort_t)
+	var res: Array = []
+	var lane_last := {}
+	var last_t := -9.0
+	var cnt := 0
+	for n in h:
+		var same: bool = absf(n[0] - last_t) < 0.02
+		if same and cnt >= chord:
+			continue
+		if not same and n[0] - last_t < gap:
+			continue
+		var ln := int(n[1])
+		if lane_last.has(ln) and n[0] - lane_last[ln] < lane_gap:
+			continue
+		var m: Array = (n as Array).duplicate()
+		if no_gliss and int(m[2]) == 2:
+			m[2] = 0
+			m[3] = 0.0
+		res.append(m)
+		lane_last[int(m[1])] = m[0] + (m[3] if int(m[2]) == 1 else 0.0)
+		if not same:
+			last_t = m[0]
+			cnt = 1
+		else:
+			cnt += 1
+	return res
 
 ## Модель рук: у каждого пальца своя дорожка и момент, когда он освободится (0.03 с на дорожку).
 static func limit_fingers(raw: Array, limit: int) -> Array:

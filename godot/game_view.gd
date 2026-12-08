@@ -299,7 +299,7 @@ func _sb(a: float, gliss: bool) -> StyleBoxFlat:
 	var sb := StyleBoxFlat.new()
 	var base := Color("d9ecdf") if gliss else Color("f7eccf")
 	sb.bg_color = Color(base, a)
-	sb.set_corner_radius_all(10)
+	sb.set_corner_radius_all(15)
 	sb.border_width_bottom = 4
 	sb.border_color = Color(0.59, 0.43, 0.16, 0.5 * a)
 	sb.shadow_color = Color(0.96, 0.8, 0.47, 0.5 * a)
@@ -358,7 +358,14 @@ func _draw() -> void:
 		if fa <= 0.02:
 			continue
 		var yy := minf(y, bar) if n.holding else y
-		draw_style_box(_sb(fa, n.type == 2), Rect2(x + 2, yy - 20, w - 4, 38))
+		draw_style_box(_sb(fa, n.type == 2), Rect2(x + 2, yy - 26, w - 4, 52))
+	# сцена под линией и золотые кольца-цели
+	draw_polygon(PackedVector2Array([Vector2(0, bar), Vector2(W, bar), Vector2(W, H), Vector2(0, H)]), PackedColorArray([Color(gold, 0.16), Color(gold, 0.16), Color(gold, 0.0), Color(gold, 0.0)]))
+	for l in lanes:
+		var rc := Vector2(l * lw + lw / 2.0, bar + (H - bar) * 0.42)
+		var ra: float = 0.35 + lane_flash[l] * 0.65
+		draw_arc(rc, 22.0, 0, TAU, 32, Color(gold, ra), 2.5)
+		draw_circle(rc, 6.0 + lane_flash[l] * 6.0, Color(1.0, 0.89, 0.64, ra))
 	# линия попадания: золотое свечение
 	draw_line(Vector2(0, bar), Vector2(W, bar), Color(gold, 0.25), 12.0)
 	draw_line(Vector2(0, bar), Vector2(W, bar), Color(1.0, 0.89, 0.64, 0.95), 3.0)

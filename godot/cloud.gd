@@ -136,8 +136,8 @@ func update_songs() -> String:
 	return "Каталог обновлён (файлов: %d)." % changed if changed > 0 else "Уже последняя версия каталога."
 
 # ---------- обновление приложения ----------
-const APP_CODE := 20002
-const APP_VERSION := "2.0.2"
+const APP_CODE := 20003
+const APP_VERSION := "2.0.3"
 const MANIFEST := "https://raw.githubusercontent.com/Drakkkkon/maymani/main/updates/allegro.json"
 
 ## Возвращает {"new": bool, "version": String, "url": String, "notes": String, "msg": String}

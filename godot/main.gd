@@ -387,10 +387,24 @@ func _comps() -> void:
 			vb.add_child(nl)
 			vb.add_child(_label("%d %s" % [by[n].size(), _pl(by[n].size())], 20, DIM))
 			h.add_child(vb)
+			var eq := Control.new()
+			eq.set_script(preload("res://mini_eq.gd"))
+			h.add_child(eq)
 			list.add_child(_card(h, func(): cur_comp = n; _go("comp")))
 		_stagger(list)
 	q.text_changed.connect(func(t): query = t; fill.call())
 	fill.call()
+	var pills := HFlowContainer.new()
+	pills.alignment = FlowContainer.ALIGNMENT_CENTER
+	pills.add_theme_constant_override("h_separation", 10)
+	pills.add_theme_constant_override("v_separation", 8)
+	for pr in [["Кастомные", "custom"], ["Импорт", "import"], ["Редактор", "editor"], ["Настройки", "settings"]]:
+		var pb := _btn(pr[0], func(): status_text = ""; _go(pr[1]), false)
+		pb.add_theme_font_size_override("font_size", 18)
+		pb.custom_minimum_size = Vector2(160, 54)
+		pb.clip_text = false
+		pills.add_child(pb)
+	v.add_child(pills)
 
 func _pl(n: int) -> String:
 	var m10 := n % 10
