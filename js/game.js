@@ -6,6 +6,35 @@
   var ACCENT = '#8EE3C8';
 
   /* Ограничение пальцев: одновременно не больше limit клавиш (вместе с удерживаемыми долгими). */
+  /* Производные уровни: «Лайт» — разрежённый «Начальный»; «Средний» — «Сложный» без быстрых
+     пассажей, скольжений и лишних нот в аккордах. Остальные уровни берутся из файла пьесы как есть. */
+  function deriveMode(song, mode) {
+    if (mode === 'lite') {
+      var e = (song.easy || []).slice().sort(function (a, b) { return a[0] - b[0]; }), out = [], last = -9, busy = -9;
+      e.forEach(function (n) {
+        if (n[0] < busy || n[0] - last < 0.62) return;
+        var m = n.slice();
+        if (m[2] === 2 || (m[2] === 1 && (m[3] || 0) < 0.45)) { m[2] = 0; m[3] = 0; }
+        out.push(m); last = m[0]; busy = m[2] === 1 ? m[0] + m[3] + 0.15 : m[0];
+      });
+      return out;
+    }
+    if (mode === 'mid') {
+      var h = (song.hard || []).slice().sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; }), res = [], laneLast = {}, lastT = -9, cnt = 0;
+      h.forEach(function (n) {
+        var same = Math.abs(n[0] - lastT) < 0.02;
+        if (same && cnt >= 2) return;
+        if (!same && n[0] - lastT < 0.24) return;
+        if (laneLast[n[1]] !== undefined && n[0] - laneLast[n[1]] < 0.4) return;
+        var m = n.slice(); if (m[2] === 2) { m[2] = 0; m[3] = 0; }
+        res.push(m); laneLast[m[1]] = m[0] + (m[2] === 1 ? m[3] : 0);
+        if (!same) { lastT = m[0]; cnt = 1; } else cnt++;
+      });
+      return res;
+    }
+    return song[mode] || [];
+  }
+
   /* Модель рук: у каждого пальца своя дорожка и время, когда он освободится. Нота попадает в игру,
      только если есть свободный палец и он успевает до неё дотянуться (0.03 с на дорожку).
      Долгие и скользящие ноты занимают палец на всё время. Лишние ноты отбрасываются:
@@ -58,7 +87,7 @@
     this.ctx = o.ctx; this.piano = o.piano;
     this.fall = 2.2 / o.speed;
     this.lat = (o.latency || 0) / 1000;
-    var raw = limitFingers(o.song[o.mode], o.fingers === 2 ? 2 : (o.mode === 'easy' ? 0 : 3));
+    var raw = limitFingers(deriveMode(o.song, o.mode), o.fingers === 2 ? 2 : ((o.mode === 'easy' || o.mode === 'lite') ? 0 : 3));
     this.notes = raw.map(function (n, i) {
       return { i: i, t: n[0], lane: n[1], type: n[2], dur: n[3] || 0, judged: null, holding: null, held: 0, done: false };
     });
@@ -541,7 +570,7 @@
   Game.prototype.keyUp = function (lane) { if (this.keysDown) this.keysDown[lane] = false; this.release(lane, 'k' + lane); };
 
   Game.stars = stars;
-  Game.limitFingers = limitFingers;
+  Game.limitFingers = limitFingers; Game.deriveMode = deriveMode;
   Game.maxScore = maxScore;
   window.Game = Game;
 })();

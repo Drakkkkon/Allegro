@@ -247,7 +247,7 @@ body.land .song-list.grid,body.pc .song-list.grid{grid-template-columns:repeat(3
 #su-cover .cover.big b{display:none}
 .lv{display:flex;align-items:center;gap:5px;margin-top:7px}
 .lv i{font-style:normal;font-size:11px;font-weight:800;min-width:22px;height:20px;padding:0 5px;border-radius:6px;border:1px solid var(--line2);display:inline-flex;align-items:center;justify-content:center;color:#ddd}
-.lv i:nth-child(3){background:#fff;color:#000;border-color:#fff}
+.lv i:nth-child(5){background:#fff;color:#000;border-color:#fff}
 .lv i.sup{background:var(--accent);border-color:var(--accent);color:#000;letter-spacing:.5px}
 .stars{display:inline-flex;gap:1px;margin-left:6px}
 .stars em{font-style:normal;font-size:12px;color:#3a3a3a}
@@ -274,7 +274,7 @@ body.win11 .tabs{border-radius:6px;padding:3px}
 body.win11 .tabs button{border-radius:4px;height:32px;font-weight:600}
 body.win11 .tabs button.sel{background:#60CDFF}
 body.win11 .cover{border-radius:8px}
-body.win11 .lv i:nth-child(3){background:#60CDFF;border-color:#60CDFF}
+body.win11 .lv i:nth-child(5){background:#60CDFF;border-color:#60CDFF}
 body.win11 .field{border-radius:4px;height:36px;font-size:14px}
 .menu-center{gap:44px}
 .song-list.grid>.cover{height:auto;aspect-ratio:auto;padding:0 0 100%;flex:none}
@@ -300,3 +300,5 @@ body.win11 #account button.mma-main{background:var(--accent);border-color:var(--
 .seg.wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.seg.wrap button{height:56px;font-size:14px;padding:0 4px}.seg.wrap button span{font-size:10px}
 .song{position:relative}.song .pv{position:absolute;right:58px;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:17px;border:1px solid var(--line2);display:flex;align-items:center;justify-content:center;font-size:12px;color:#fff}.song .pv.on{background:#fff;color:#000}.song .dur{margin-right:44px}
 #b-preview{margin:10px auto 0}
+
+.seg.five{grid-template-columns:repeat(5,minmax(0,1fr))}.seg.five button{font-size:11px;padding:0 1px;height:62px}.seg.five button span{font-size:9px;line-height:1.25}.lv{gap:3px}.lv i{min-width:18px;padding:0 3px}

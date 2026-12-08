@@ -156,13 +156,19 @@
     for (var i = 0; i < 5; i++) s += '<em class="' + (i < n ? 'on' : '') + '">★</em>';
     return '<span class="stars">' + s + '</span>';
   }
+  var MODES = ['lite', 'easy', 'mid', 'hard', 'virt'];
+  var MODE_NAME = { lite: 'Лайт', easy: 'Начальный', mid: 'Средний', hard: 'Сложный', virt: 'Виртуоз' };
+  function levelsOf(lv) {
+    lv = lv || {}; var e = lv.easy || 1, h = lv.hard || e;
+    return { lite: Math.max(1, Math.round(e * 0.6)), easy: e, mid: Math.max(e, Math.round((e + h) / 2)), hard: h, virt: lv.virt };
+  }
   function lvText(v) { return v >= 11 ? 'СУПЕР' : String(v || '?'); }
-  function bestStars(id) { var b = S.stars || {}; return Math.max(b[id + '.easy'] || 0, b[id + '.hard'] || 0, b[id + '.virt'] || 0); }
+  function bestStars(id) { var b = S.stars || {}; return Math.max.apply(null, MODES.map(function (m) { return b[id + '.' + m] || 0; })); }
   function songRow(s, withComp) {
     var b = document.createElement('button');
     b.className = 'song' + (s.id === S.song ? ' sel' : '');
-    var lv = s.level || {};
-    b.innerHTML = '<div><b></b><small></small><span class="lv"><i>' + lvText(lv.easy) + '</i><i>' + lvText(lv.hard) + '</i><i class="' + (lv.virt >= 11 ? 'sup' : '') + '">' + lvText(lv.virt) + '</i>' + stars(bestStars(s.id)) + '</span></div><span class="dur"></span>';
+    var lv = levelsOf(s.level);
+    b.innerHTML = '<div><b></b><small></small><span class="lv"><i>' + lvText(lv.lite) + '</i><i>' + lvText(lv.easy) + '</i><i>' + lvText(lv.mid) + '</i><i>' + lvText(lv.hard) + '</i><i class="' + (lv.virt >= 11 ? 'sup' : '') + '">' + lvText(lv.virt) + '</i>' + stars(bestStars(s.id)) + '</span></div><span class="dur"></span>';
     b.querySelector('b').textContent = s.title;
     var sm = b.querySelector('small');
     if (withComp) sm.textContent = s.composer; else sm.remove();
@@ -264,9 +270,9 @@
       }
       var ef = effSong();
       if (cur.full && S.vol === 'full') $('#su-title').textContent = cur.full.title;
-      var lv = ef.level || {};
+      var lv = levelsOf(ef.level);
       var st = S.stars || {};
-      ['easy', 'hard', 'virt'].forEach(function (m) {
+      MODES.forEach(function (m) {
         var n = st[ef.id + '.' + m] || 0;
         $('#lv-' + m).innerHTML = (lv[m] >= 11 ? '<b class="sup">СУПЕР</b>' : 'уровень ' + lvText(lv[m])) + '<br>' + stars(n);
       });
@@ -407,7 +413,7 @@
     var rs = $('#r-stars'); rs.innerHTML = stars(nst);
     $$('#r-stars em').forEach(function (e, i) { e.style.animationDelay = (0.15 + i * 0.18) + 's'; });
     $('#r-title').textContent = current.title;
-    $('#r-sub').textContent = ({ easy: 'Простой', hard: 'Сложный', virt: 'Виртуоз' }[S.mode] || 'Сложный') + ' · скорость ×' + S.speed;
+    $('#r-sub').textContent = (MODE_NAME[S.mode] || 'Сложный') + ' · скорость ×' + S.speed;
     $('#r-score').textContent = st.score.toLocaleString('ru-RU');
     $('#r-new').hidden = !(isNew && st.score > 0);
     $('#r-perfect').textContent = st.p; $('#r-good').textContent = st.g; $('#r-miss').textContent = st.m;
