@@ -386,3 +386,328 @@ static func build(parsed: Dictionary, opts: Dictionary, bounds: Dictionary) -> D
 	item["virt"] = _build_virt(all, beat)
 	finish_levels(item, bounds)
 	return item
+
+# ---------- MusicXML / MXL / ABC ----------
+const STEP := {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}
+
+static func parse_xml(text: PackedByteArray) -> Dictionary:
+	var x := XMLParser.new()
+	if x.open_buffer(text) != OK:
+		return {"error": "Не удалось прочитать MusicXML"}
+	var tracks := []
+	var notes := []
+	var stack := []
+	var title := ""
+	var composer := ""
+	var comp_type := false
+	var beat_sec := 0.5
+	var divs := 1
+	var tempo := 120.0
+	var t := 0.0
+	var last_start := 0.0
+	var ties := {}
+	var nd := {}
+	var in_part := false
+	while x.read() == OK:
+		var ty := x.get_node_type()
+		if ty == XMLParser.NODE_ELEMENT:
+			var name := x.get_node_name()
+			var empty := x.is_empty()
+			if name == "part":
+				in_part = true
+				divs = 1
+				tempo = 120.0
+				t = 0.0
+				last_start = 0.0
+				ties = {}
+				notes = []
+			elif name == "note":
+				nd = {"chord": false, "grace": false, "pitch": false, "dur": 0, "step": "C", "alter": 0.0, "oct": 4, "tie_start": false, "tie_stop": false}
+			elif name == "chord":
+				nd["chord"] = true
+			elif name == "grace":
+				nd["grace"] = true
+			elif name == "pitch":
+				nd["pitch"] = true
+			elif name == "tie":
+				if x.get_named_attribute_value_safe("type") == "start":
+					nd["tie_start"] = true
+				elif x.get_named_attribute_value_safe("type") == "stop":
+					nd["tie_stop"] = true
+			elif name == "sound" and x.has_attribute("tempo"):
+				tempo = maxf(1.0, float(x.get_named_attribute_value("tempo")))
+				beat_sec = 60.0 / tempo
+			elif name == "creator":
+				comp_type = x.get_named_attribute_value_safe("type") == "composer"
+			if not empty:
+				stack.append(name)
+			elif name == "note":
+				pass
+		elif ty == XMLParser.NODE_TEXT:
+			if stack.is_empty():
+				continue
+			var cur: String = stack[-1]
+			var par: String = stack[-2] if stack.size() > 1 else ""
+			var s := x.get_node_data().strip_edges()
+			if s == "":
+				continue
+			if cur == "divisions":
+				divs = maxi(1, int(s))
+			elif cur == "duration":
+				if par == "note":
+					nd["dur"] = int(s)
+				elif par == "backup":
+					t -= int(s) * 60.0 / tempo / divs
+				elif par == "forward":
+					t += int(s) * 60.0 / tempo / divs
+			elif cur == "step":
+				nd["step"] = s
+			elif cur == "alter":
+				nd["alter"] = float(s)
+			elif cur == "octave":
+				nd["oct"] = int(s)
+			elif (cur == "work-title" or cur == "movement-title") and title == "":
+				title = s
+			elif cur == "creator" and comp_type and composer == "":
+				composer = s
+		elif ty == XMLParser.NODE_ELEMENT_END:
+			var en := x.get_node_name()
+			if not stack.is_empty():
+				stack.pop_back()
+			if en == "note" and not nd.is_empty():
+				var dur: float = nd.dur * 60.0 / tempo / divs
+				if not nd.grace:
+					var chord: bool = nd.chord
+					var start := last_start if chord else t
+					if nd.pitch:
+						var midi: int = 12 * (int(nd.oct) + 1) + int(STEP.get(nd.step, 0)) + int(roundf(nd.alter))
+						if nd.tie_stop and ties.has(midi):
+							ties[midi][1] += dur
+							if not nd.tie_start:
+								ties.erase(midi)
+						else:
+							var n := [start, dur, midi, 80]
+							notes.append(n)
+							if nd.tie_start:
+								ties[midi] = n
+					if not chord:
+						last_start = t
+						t += dur
+				nd = {}
+			elif en == "part":
+				in_part = false
+				if notes.size() > 0:
+					tracks.append(notes)
+				notes = []
+	if tracks.is_empty():
+		return {"error": "В файле нет нот"}
+	return {"tracks": tracks, "beat": beat_sec, "title": title, "composer": composer}
+
+static func parse_mxl(b: PackedByteArray, tmp_path: String) -> Dictionary:
+	var f := FileAccess.open(tmp_path, FileAccess.WRITE)
+	if f == null:
+		return {"error": "Не удалось открыть архив"}
+	f.store_buffer(b)
+	f.close()
+	var z := ZIPReader.new()
+	if z.open(tmp_path) != OK:
+		return {"error": "Повреждённый .mxl"}
+	var pick := ""
+	if z.file_exists("META-INF/container.xml"):
+		var c := z.read_file("META-INF/container.xml").get_string_from_utf8()
+		var re := RegEx.new()
+		re.compile("full-path=\"([^\"]+)\"")
+		var m := re.search(c)
+		if m:
+			pick = m.get_string(1)
+	if pick == "" or not z.file_exists(pick):
+		pick = ""
+		for n in z.get_files():
+			if (n.ends_with(".xml") or n.ends_with(".musicxml")) and not n.begins_with("META-INF"):
+				pick = n
+				break
+	if pick == "":
+		z.close()
+		return {"error": "В архиве нет нот"}
+	var data := z.read_file(pick)
+	z.close()
+	DirAccess.remove_absolute(tmp_path)
+	return parse_xml(data)
+
+const KEYS := {"C": 0, "G": 1, "D": 2, "A": 3, "E": 4, "B": 5, "F#": 6, "C#": 7, "F": -1, "Bb": -2, "Eb": -3, "Ab": -4, "Db": -5, "Gb": -6, "Cb": -7}
+
+static func _key_sig(k: String) -> Dictionary:
+	var re := RegEx.new()
+	re.compile("^([A-Ga-g][#b]?)\\s*(m(?:in)?|maj|dor|mix)?")
+	var m := re.search(k.strip_edges())
+	var root := "C"
+	var mode := ""
+	if m:
+		root = m.get_string(1).substr(0, 1).to_upper() + m.get_string(1).substr(1)
+		mode = m.get_string(2).to_lower()
+	var n: int = KEYS.get(root, 0)
+	if mode == "m" or mode == "min":
+		n -= 3
+	var sharps := "FCGDAEB"
+	var order := sharps if n > 0 else sharps.reverse()
+	var acc := {}
+	for i in absi(n):
+		acc[order[i]] = 1 if n > 0 else -1
+	return acc
+
+static func parse_abc(text: String) -> Dictionary:
+	var title := ""
+	var composer := ""
+	var unit := 0.125
+	var bpm := 120.0
+	var qbeat := 0.25
+	var key := {}
+	var notes := []
+	var t := 0.0
+	var started := false
+	var body := PackedStringArray()
+	var hdr := RegEx.new()
+	hdr.compile("^([A-Za-z]):\\s*(.*)$")
+	for ln in text.replace("\r", "").split("\n"):
+		var h := hdr.search(ln)
+		if h and "XTCMLQKVWwN".contains(h.get_string(1)):
+			var v := h.get_string(2)
+			var k := h.get_string(1)
+			if k == "T" and title == "":
+				title = v
+			elif k == "C":
+				composer = v
+			elif k == "L":
+				var f := v.split("/")
+				if f.size() == 2 and float(f[1]) != 0.0:
+					unit = float(f[0]) / float(f[1])
+			elif k == "M" and not started:
+				var mm := v.split("/")
+				if mm.size() == 2 and float(mm[1]) != 0.0:
+					unit = 0.0625 if float(mm[0]) / float(mm[1]) < 0.75 else 0.125
+			elif k == "Q":
+				var q := RegEx.new()
+				q.compile("(?:(\\d+)/(\\d+)\\s*=\\s*)?(\\d+)")
+				var qm := q.search(v)
+				if qm:
+					bpm = float(qm.get_string(3))
+					if qm.get_string(1) != "":
+						qbeat = float(qm.get_string(1)) / float(qm.get_string(2))
+			elif k == "K":
+				key = _key_sig(v)
+				started = true
+			continue
+		if started and not ln.begins_with("%"):
+			body.append(ln.split("%")[0])
+	var src := " ".join(body)
+	for pat in ["\"[^\"]*\"", "![^!]*!", "\\{[^}]*\\}"]:
+		var r := RegEx.new()
+		r.compile(pat)
+		src = r.sub(src, "", true)
+	var sec_per_unit := unit / qbeat * 60.0 / bpm
+	var bar_acc := {}
+	var i := 0
+	var in_chord := false
+	var chord_start := 0.0
+	var chord_len := 0.0
+	var tie := false
+	var len_re := RegEx.new()
+	len_re.compile("^(\\d*)(/*)(\\d*)")
+	var note_re := RegEx.new()
+	note_re.compile("^([\\^=_]*)([A-Ga-gzx])([',]*)")
+	var guard := 0
+	while i < src.length() and guard < 400000:
+		guard += 1
+		var c := src[i]
+		if c == "|" or c == ":" or (c == "]" and not in_chord):
+			bar_acc = {}
+			i += 1
+			continue
+		if c == "[":
+			var rest := src.substr(i, 3)
+			var r2 := RegEx.new()
+			r2.compile("^\\[(\\d|[A-Za-z]:)")
+			if r2.search(rest):
+				var e := src.find("]", i)
+				i = e + 1 if e >= 0 else src.length()
+				continue
+			in_chord = true
+			chord_start = t
+			chord_len = 0.0
+			i += 1
+			continue
+		if c == "]" and in_chord:
+			in_chord = false
+			i += 1
+			var lm := len_re.search(src.substr(i))
+			i += lm.get_string().length()
+			var cl := _abc_len(lm)
+			t = chord_start + chord_len * cl
+			continue
+		if c == "-":
+			tie = true
+			i += 1
+			continue
+		var m := note_re.search(src.substr(i, 12))
+		if m == null:
+			i += 1
+			continue
+		i += m.get_string().length()
+		var lm2 := len_re.search(src.substr(i, 12))
+		i += lm2.get_string().length()
+		var l := _abc_len(lm2)
+		var dur := l * sec_per_unit
+		var ch := m.get_string(2)
+		if ch == "z" or ch == "x":
+			if not in_chord:
+				t += dur
+			continue
+		var up := ch == ch.to_lower()
+		var base := ch.to_upper()
+		var mods := m.get_string(3)
+		var oct := 4 + (1 if up else 0) + mods.count("'") - mods.count(",")
+		var accs := m.get_string(1)
+		var acc := 0
+		if accs != "":
+			acc = accs.count("^") - accs.count("_")
+			bar_acc[base + str(oct)] = acc
+		else:
+			acc = bar_acc.get(base + str(oct), key.get(base, 0))
+		var midi: int = 12 * (oct + 1) + int(STEP[base]) + acc
+		var st := chord_start if in_chord else t
+		var prev = notes[-1] if notes.size() > 0 else null
+		if tie and prev != null and prev[2] == midi:
+			prev[1] += dur
+		else:
+			notes.append([st, dur, midi, 80])
+		tie = false
+		if in_chord:
+			chord_len = maxf(chord_len, l)
+		else:
+			t += dur
+	if notes.is_empty():
+		return {"error": "В файле нет нот"}
+	return {"tracks": [notes], "beat": qbeat / 0.25 * 60.0 / bpm, "title": title, "composer": composer}
+
+static func _abc_len(m: RegExMatch) -> float:
+	var num := float(m.get_string(1)) if m.get_string(1) != "" else 1.0
+	var den := 1.0
+	var sl := m.get_string(2)
+	if sl != "":
+		den = float(m.get_string(3)) if m.get_string(3) != "" else pow(2.0, sl.length())
+	return num / den
+
+static func parse_any(path: String, bytes: PackedByteArray) -> Dictionary:
+	var ext := path.get_extension().to_lower()
+	if bytes.size() >= 4 and bytes.slice(0, 4).get_string_from_ascii() == "MThd":
+		return parse_midi(bytes)
+	if bytes.size() >= 2 and bytes[0] == 0x50 and bytes[1] == 0x4b:
+		return parse_mxl(bytes, "user://tmp.mxl")
+	if ext == "abc" or ext == "txt":
+		return parse_abc(bytes.get_string_from_utf8())
+	var txt := bytes.get_string_from_utf8()
+	if txt.contains("<score-partwise") or txt.contains("<score-timewise"):
+		return parse_xml(bytes)
+	if txt.contains("K:") and txt.contains("X:"):
+		return parse_abc(txt)
+	return {"error": "Не удалось определить формат файла"}

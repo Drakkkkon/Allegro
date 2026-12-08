@@ -23,6 +23,8 @@ var game: GameView
 var preview := {"id": "", "notes": [], "i": 0, "t0": 0.0, "on": false}
 var query := ""
 var bounds := {}
+var cloud: Cloud
+var cloud_msg := ""
 var customs: Array = []
 var status_text := ""
 const CUSTOM_DIR := "user://custom"
@@ -30,12 +32,14 @@ const CUSTOM_DIR := "user://custom"
 func _ready() -> void:
 	get_tree().set_auto_accept_quit(false)
 	_load()
-	var idx = JSON.parse_string(FileAccess.get_file_as_string("res://data/songs/index.json"))
+	var idx = JSON.parse_string(FileAccess.get_file_as_string(Cloud.data_path("songs/index.json")))
 	songs = idx if idx is Array else []
+	cloud = Cloud.new()
+	add_child(cloud)
 	sampler = Sampler.new()
 	add_child(sampler)
 	sampler.load_samples()
-	var bd = JSON.parse_string(FileAccess.get_file_as_string("res://data/songs/bounds.json"))
+	var bd = JSON.parse_string(FileAccess.get_file_as_string(Cloud.data_path("songs/bounds.json")))
 	bounds = bd if bd is Dictionary else {}
 	sampler.set_voice(str(data.voice))
 	DirAccess.make_dir_recursive_absolute(CUSTOM_DIR)
@@ -44,6 +48,9 @@ func _ready() -> void:
 	root.set_anchors_preset(Control.PRESET_FULL_RECT)
 	add_child(root)
 	_go("menu")
+	if str(data.get("acc_refresh", "")) != "":
+		if await cloud.restore(str(data.get("acc_email", "")), str(data.acc_refresh)):
+			_cloud_sync(false)
 
 func _notification(what: int) -> void:
 	if what == NOTIFICATION_WM_GO_BACK_REQUEST or what == NOTIFICATION_WM_CLOSE_REQUEST:
@@ -170,6 +177,7 @@ func _render(name: String) -> void:
 		"custom": _custom()
 		"import": _import()
 		"editor": _editor()
+		"account": _account()
 		"settings": _settings()
 		"result": pass
 
@@ -198,6 +206,7 @@ func _menu() -> void:
 	rowb.add_child(bi)
 	rowb.add_child(be)
 	v.add_child(rowb)
+	v.add_child(_btn("Аккаунт" if cloud.uid == "" else "Аккаунт · " + cloud.email, func(): _go("account")))
 	v.add_child(_btn("Настройки", func(): _go("settings")))
 	var sp3 := Control.new()
 	sp3.size_flags_vertical = Control.SIZE_EXPAND_FILL
@@ -375,6 +384,8 @@ func _settings() -> void:
 		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		h5.add_child(b)
 	v.add_child(h5)
+	v.add_child(_btn("Обновить каталог песен", _update_catalog))
+	v.add_child(_label(cloud_msg, 22, Color(0.6, 1, 0.8)))
 	v.add_child(_label("Задержка звука: %d мс" % int(data.latency), 24, Color(1, 1, 1, 0.5)))
 	var sl := HSlider.new()
 	sl.min_value = -200
@@ -384,6 +395,66 @@ func _settings() -> void:
 	sl.custom_minimum_size = Vector2(0, 50)
 	sl.value_changed.connect(func(x): data.latency = int(x); _save())
 	v.add_child(sl)
+
+# ---------- аккаунт и обновления ----------
+func _cloud_sync(show := true) -> void:
+	var r: Dictionary = await cloud.sync(data.best, data.stars)
+	if r.ok:
+		data.best = r.best
+		data.stars = r.stars
+		data.acc_refresh = cloud.refresh
+		_save()
+	cloud_msg = r.msg
+	if show and stack[-1] == "account":
+		_render("account")
+
+func _account() -> void:
+	var v := _page("Аккаунт")
+	v.add_child(_label("Общий аккаунт Drakkkkon: в облаке хранятся рекорды и звёзды. Свои уровни и настройки остаются на устройстве.", 22, Color(1, 1, 1, 0.6)))
+	if cloud.uid != "":
+		v.add_child(_label("Вы вошли: " + cloud.email, 28))
+		v.add_child(_btn("Синхронизировать", func(): cloud_msg = "Синхронизация…"; _render("account"); _cloud_sync(), true))
+		v.add_child(_btn("Выйти", func(): cloud.sign_out(); data.acc_refresh = ""; data.acc_email = ""; _save(); cloud_msg = ""; _render("account")))
+	else:
+		var em := LineEdit.new()
+		em.placeholder_text = "Почта"
+		em.text = str(data.get("acc_email", ""))
+		em.add_theme_font_size_override("font_size", 26)
+		v.add_child(em)
+		var pw := LineEdit.new()
+		pw.placeholder_text = "Пароль"
+		pw.secret = true
+		pw.add_theme_font_size_override("font_size", 26)
+		v.add_child(pw)
+		var go := func(reg: bool):
+			cloud_msg = "Подождите…"
+			var err: String = ""
+			if reg:
+				err = await cloud.sign_up(em.text.strip_edges(), pw.text)
+			else:
+				err = await cloud.sign_in(em.text.strip_edges(), pw.text)
+			if err != "":
+				cloud_msg = err
+				_render("account")
+				return
+			data.acc_email = cloud.email
+			data.acc_refresh = cloud.refresh
+			_save()
+			cloud_msg = "Вы вошли."
+			await _cloud_sync(false)
+			_render("account")
+		v.add_child(_btn("Войти", func(): go.call(false), true))
+		v.add_child(_btn("Создать аккаунт", func(): go.call(true)))
+	v.add_child(_label(cloud_msg, 24, Color(0.6, 1, 0.8)))
+
+func _update_catalog() -> void:
+	cloud_msg = "Проверяю обновления…"
+	_render("settings")
+	cloud_msg = await cloud.update_songs()
+	var idx = JSON.parse_string(FileAccess.get_file_as_string(Cloud.data_path("songs/index.json")))
+	songs = idx if idx is Array else songs
+	if stack[-1] == "settings":
+		_render("settings")
 
 # ---------- свои уровни ----------
 func _scan_customs() -> void:
@@ -424,7 +495,7 @@ func _custom() -> void:
 
 func _import() -> void:
 	var v := _page("Импорт")
-	v.add_child(_label("Загрузите MIDI-файл (.mid, .midi, .kar) — игра сама соберёт четыре уровня сложности.", 26, Color(1, 1, 1, 0.7)))
+	v.add_child(_label("Загрузите ноты: MIDI, MusicXML (.xml, .musicxml, .mxl) или ABC — игра сама соберёт четыре уровня сложности.", 26, Color(1, 1, 1, 0.7)))
 	v.add_child(_btn("Выбрать файл…", _pick_file, true))
 	v.add_child(_label("На ПК файл можно перетащить в окно игры.", 22, Color(1, 1, 1, 0.45)))
 	v.add_child(_label(status_text, 26, Color(0.6, 1, 0.8)))
@@ -436,7 +507,7 @@ func _pick_file() -> void:
 	fd.file_mode = FileDialog.FILE_MODE_OPEN_FILE
 	fd.access = FileDialog.ACCESS_FILESYSTEM
 	fd.use_native_dialog = true
-	fd.filters = PackedStringArray(["*.mid,*.midi,*.kar;MIDI"])
+	fd.filters = PackedStringArray(["*.mid,*.midi,*.kar,*.xml,*.musicxml,*.mxl,*.abc;Ноты"])
 	fd.file_selected.connect(func(p): _import_path(p); fd.queue_free())
 	fd.canceled.connect(func(): fd.queue_free())
 	add_child(fd)
@@ -448,7 +519,7 @@ func _import_path(path: String) -> void:
 		status_text = "Не удалось прочитать файл."
 		_render("import")
 		return
-	var parsed := Importer.parse_midi(bytes)
+	var parsed := Importer.parse_any(path, bytes)
 	if parsed.has("error"):
 		status_text = str(parsed.error)
 		_render("import")
@@ -498,7 +569,7 @@ func _stop_preview() -> void:
 		sampler.stop_all()
 
 func _load_song(id: String) -> Dictionary:
-	var path := "res://data/songs/%s.json" % id
+	var path := Cloud.data_path("songs/%s.json" % id)
 	if id.begins_with("c_"):
 		path = "%s/%s.json" % [CUSTOM_DIR, id]
 	var d = JSON.parse_string(FileAccess.get_file_as_string(path))
