@@ -18,8 +18,8 @@
     this.samples = null; this._loading = null;
     // лёгкая реверберация зала — только для рояля
     this.dry = ctx.createGain(); this.dry.gain.value = 1;
-    this.wet = ctx.createGain(); this.wet.gain.value = 0.26;
-    this.rev = ctx.createConvolver(); this.rev.buffer = hallImpulse(ctx, 2.4);
+    this.wet = ctx.createGain(); this.wet.gain.value = 0.34;
+    this.rev = ctx.createConvolver(); this.rev.buffer = hallImpulse(ctx, 3.6);
     this.dry.connect(this.out); this.dry.connect(this.rev); this.rev.connect(this.wet); this.wet.connect(this.out);
   }
   function hallImpulse(ctx, sec) {
@@ -83,24 +83,32 @@
   };
   Piano.prototype.grand = function (when, dur, midi, vel) {
     var vel0 = vel || 80, layer = vel0 < 56 ? 1 : vel0 < 92 ? 2 : 3;
-    var set = this.samples[layer], c = this.ctx, best = set[0];
-    for (var i = 1; i < set.length; i++)
-      if (Math.abs(set[i].midi - midi) < Math.abs(best.midi - midi)) best = set[i];
-    var v = Math.max(0.12, Math.min(1, vel0 / 112)); v = Math.pow(v, 0.85);
-    var src = c.createBufferSource(), g = c.createGain(), lp = c.createBiquadFilter();
-    src.buffer = best.buf; src.playbackRate.value = Math.pow(2, (midi - best.midi) / 12);
-    lp.type = 'lowpass'; lp.Q.value = 0.3;
-    lp.frequency.value = 9000 + 13000 * v;                   // тембр уже в записи — фильтр лишь чуть смягчает
-    var amp = 0.62 * (0.5 + 0.7 * v);
-    g.gain.setValueAtTime(amp, when);
-    var hold = Math.max(0.18, dur), end = when + hold;
-    var rel = midi < 48 ? 0.45 : midi < 72 ? 0.3 : 0.2;       // демпфер: басы гаснут дольше
-    g.gain.setValueAtTime(amp, end);
-    g.gain.setTargetAtTime(0.0001, end, rel / 3);
-    src.connect(lp); lp.connect(g); g.connect(this.dry);
-    src.start(when); src.stop(Math.min(when + best.buf.duration, end + rel * 2.5));
-    var live = this.live; live.push(src);
-    src.onended = function () { var j = live.indexOf(src); if (j >= 0) live.splice(j, 1); };
+    var c = this.ctx, v = Math.max(0.12, Math.min(1, vel0 / 112)); v = Math.pow(v, 0.85);
+    var hold = Math.max(0.35, dur), end = when + hold;
+    // педаль «на глаз»: после отпускания клавиши струна звучит ещё долго, ниже — дольше
+    var rel = midi < 48 ? 2.2 : midi < 60 ? 1.6 : midi < 72 ? 1.1 : midi < 84 ? 0.75 : 0.45;
+    var pan = c.createStereoPanner ? c.createStereoPanner() : null;
+    if (pan) pan.pan.value = Math.max(-0.6, Math.min(0.6, (midi - 64) / 50));
+    var out = pan || this.dry; if (pan) pan.connect(this.dry);
+    // основная запись + второй, чуть расстроенный и приглушённый «унисон» из соседнего слоя силы
+    var voices = [[layer, 0, 1, 14000 + 9000 * v]];
+    if (this.live.length < 28) voices.push([Math.max(1, Math.min(3, layer + (layer === 3 ? -1 : 1))), 5, 0.3, 4500]);
+    var live = this.live, self = this;
+    voices.forEach(function (vc) {
+      var set = self.samples[vc[0]], best = set[0];
+      for (var i = 1; i < set.length; i++) if (Math.abs(set[i].midi - midi) < Math.abs(best.midi - midi)) best = set[i];
+      var src = c.createBufferSource(), g = c.createGain(), lp = c.createBiquadFilter();
+      src.buffer = best.buf; src.playbackRate.value = Math.pow(2, (midi - best.midi) / 12 + vc[1] / 1200);
+      lp.type = 'lowpass'; lp.Q.value = 0.3; lp.frequency.value = vc[3];
+      var amp = 0.62 * (0.5 + 0.7 * v) * vc[2];
+      g.gain.setValueAtTime(amp, when);
+      g.gain.setValueAtTime(amp, end);
+      g.gain.setTargetAtTime(0.0001, end, rel / 3.2);
+      src.connect(lp); lp.connect(g); g.connect(out);
+      src.start(when); src.stop(Math.min(when + best.buf.duration, end + rel * 2.6));
+      live.push(src);
+      src.onended = function () { var j = live.indexOf(src); if (j >= 0) live.splice(j, 1); };
+    });
   };
   /* Универсальный синтезаторный голос: набор осцилляторов, огибающая, фильтр с огибающей, вибрато, FM. */
   var VOICES = {
