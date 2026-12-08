@@ -15,7 +15,7 @@ const KEYSETS := {
 }
 const KEYNAMES := {4: ["D", "F", "J", "K"], 6: ["S", "D", "F", "J", "K", "L"], 7: ["S", "D", "F", "␣", "J", "K", "L"]}
 
-var data := {"view": "flat", "fade": "off", "voice": "grand", "lanes": 6, "fingers": 2, "latency": 0, "speed": 2, "speed_mode": "fixed", "speed_level": 5, "mode": "normal", "best": {}, "stars": {}}
+var data := {"view": "stage", "fade": "off", "voice": "grand", "lanes": 6, "fingers": 2, "latency": 0, "speed": 2, "speed_mode": "fixed", "speed_level": 5, "mode": "normal", "best": {}, "stars": {}}
 var songs: Array = []
 var sampler: Sampler
 var root: Control
@@ -483,7 +483,7 @@ func _rec() -> void:
 	for t in tr:
 		if RecLib.has_audio(int(t.id)):
 			have += 1
-	v.add_child(_label("Записи с автокартами, 4 дорожки (D F J K или касание). Доступно записей: %d из %d." % [have, tr.size()], 19, DIM))
+	v.add_child(_label("Записи с автокартами, 6 дорожек (S D F J K L или касание). Доступно записей: %d из %d." % [have, tr.size()], 19, DIM))
 	if have == 0:
 		v.add_child(_label("Записей в этой сборке нет: соберите игру с PIANISTA_PACK=<папка import_pack> (см. README).", 19, Color(0.9, 0.6, 0.5)))
 	if rec_msg != "":
@@ -694,7 +694,7 @@ func _settings() -> void:
 	v.add_child(_label("Вид клавиш", 24, Color(1, 1, 1, 0.5)))
 	var h4 := HBoxContainer.new()
 	h4.add_theme_constant_override("separation", 8)
-	for pair in [["flat", "Плоский"], ["persp", "Перспектива"]]:
+	for pair in [["stage", "Сцена"], ["persp", "Перспектива"], ["flat", "Плоский"]]:
 		var b := _btn(pair[1], func(): data.view = pair[0]; _save(); _render("settings"), false, data.view == pair[0])
 		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		h4.add_child(b)
@@ -962,10 +962,9 @@ func _launch(song: Dictionary, chart: Array, title: String, n: int, eff: Diction
 	root.add_child(Backdrop.new())
 	game = GameView.new()
 	game.set_anchors_preset(Control.PRESET_FULL_RECT)
-	# в горизонтали поле — по центру и не шире GAME_W_MAX, иначе клавиши получаются слишком широкими
-	var side := maxf(0.0, (root.size.x - GAME_W_MAX) / 2.0)
-	game.offset_left = side
-	game.offset_right = -side
+	# игровое поле — на весь экран телефона (системные панели скрыты: immersive mode)
+	game.offset_left = 0
+	game.offset_right = 0
 	game.clip_contents = true
 	root.add_child(game)
 	game.setup(song, chart, {"lanes": n, "fall": _fall_time(), "latency": data.latency, "key_names": [],

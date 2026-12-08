@@ -86,6 +86,11 @@ func setup(song: Dictionary, chart: Array, o: Dictionary) -> void:
 				if notes[nj].type == 2 and absi(notes[nj].lane - notes[ni].lane) == 1:
 					notes[ni].link = nj
 					break
+	# двойные ноты (две клавиши в один момент) — для перемычки в виде «Сцена»
+	for ni in range(notes.size()):
+		notes[ni].pair = -1
+		if ni + 1 < notes.size() and absf(notes[ni + 1].t - notes[ni].t) < 0.02 and notes[ni + 1].lane != notes[ni].lane:
+			notes[ni].pair = ni + 1
 	held = []
 	lane_flash = []
 	for l in lanes:
@@ -382,6 +387,112 @@ func _draw_persp(bar: float) -> void:
 			col = Color(0.98, 0.86, 0.55)
 		_trap(n.lane, P.y, P.y - kh * P.x * (0.7 if n.type == 2 else 1.0), 8.0, 0.84 if n.type == 2 else 1.0, bar, Color(col, fa))
 
+## Вид «Сцена» (в духе Pianista, но свой рисунок): дорожек не видно, клавиши летят из глубины сцены
+## по перспективе; двойные соединены золотой перемычкой, глиссандо — светящейся цепочкой, удержание — лента.
+func _sx(lane: float, s: float) -> float:
+	var lw := size.x / lanes
+	var cx := size.x / 2.0
+	return cx + (lane * lw + lw / 2.0 - cx) * s
+
+func _pill(xc: float, y: float, hw: float, hh: float, col: Color, glow: float) -> void:
+	if glow > 0.0:
+		draw_rect(Rect2(xc - hw - 6.0, y - hh - 6.0, hw * 2.0 + 12.0, hh * 2.0 + 12.0), Color(1.0, 0.82, 0.45, glow * 0.18))
+	var r := minf(hh, hw)
+	var pts := PackedVector2Array()
+	for k in 9:
+		var a := PI / 2.0 + PI * k / 8.0
+		pts.append(Vector2(xc - hw + r + cos(a) * r, y + sin(a) * r * -1.0))
+	for k in 9:
+		var a := -PI / 2.0 + PI * k / 8.0
+		pts.append(Vector2(xc + hw - r + cos(a) * r, y - sin(a) * r))
+	draw_colored_polygon(pts, col)
+	draw_line(Vector2(xc - hw + r, y - hh + 1.5), Vector2(xc + hw - r, y - hh + 1.5), Color(1, 1, 1, col.a * 0.7), 2.0)
+
+func _draw_stage(bar: float) -> void:
+	var W := size.x
+	var H := size.y
+	var ct := clock - latency
+	var lw := W / lanes
+	var hy := size.y * 0.025
+	var gold := Color(0.91, 0.75, 0.45)
+	# пол сцены: трапеция от точки схода к линии попадания, тёмная вдали и тёплая у линии
+	var far := _proj(fall * 0.999, bar)
+	var fy := maxf(far.y, top_y + 6.0)
+	var fs := (fy - hy) / (bar - hy)
+	draw_polygon(PackedVector2Array([Vector2(W / 2.0 - W / 2.0 * fs, fy), Vector2(W / 2.0 + W / 2.0 * fs, fy), Vector2(W, bar), Vector2(0, bar)]),
+		PackedColorArray([Color(gold, 0.0), Color(gold, 0.0), Color(gold, 0.13), Color(gold, 0.13)]))
+	# поперечные «доли» уходят вдаль — ощущение движения без линий дорожек
+	var beat := 0.5
+	var ph := fmod(ct, beat)
+	var q := 0
+	while q < 12:
+		var dt := beat * (q + 1) - ph
+		if dt > fall:
+			break
+		var P := _proj(dt, bar)
+		if P.y > fy:
+			draw_line(Vector2(W / 2.0 - W / 2.0 * P.x, P.y), Vector2(W / 2.0 + W / 2.0 * P.x, P.y), Color(gold, 0.06 * P.x), 1.0)
+		q += 1
+	# ленты удержаний и связи (под клавишами)
+	for i in range(first, notes.size()):
+		var n = notes[i]
+		var dt: float = n.t - ct
+		if dt > fall:
+			break
+		var P := _proj(maxf(dt, 0.0) if n.holding else dt, bar)
+		var fa := 1.0 if n.holding else _fade_a(dt)
+		if n.type == 1 and n.dur > 0.0:
+			var T := _proj(minf(dt + n.dur, fall * 0.999), bar)
+			var w0: float = lw * 0.34 * P.x
+			var w1: float = lw * 0.34 * T.x
+			var x0 := _sx(n.lane, P.x)
+			var x1 := _sx(n.lane, T.x)
+			var ha := 0.55 if n.holding else 0.3 * fa
+			draw_polygon(PackedVector2Array([Vector2(x0 - w0, P.y), Vector2(x0 + w0, P.y), Vector2(x1 + w1, T.y), Vector2(x1 - w1, T.y)]),
+				PackedColorArray([Color(1, 0.88, 0.6, ha), Color(1, 0.88, 0.6, ha), Color(1, 0.88, 0.6, ha * 0.2), Color(1, 0.88, 0.6, ha * 0.2)]))
+		if n.judged:
+			continue
+		if n.pair >= 0 and not notes[n.pair].judged:
+			var xa := _sx(n.lane, P.x)
+			var xb := _sx(notes[n.pair].lane, P.x)
+			draw_line(Vector2(xa, P.y), Vector2(xb, P.y), Color(gold, 0.55 * fa), maxf(2.0, 6.0 * P.x))
+		if n.type == 2 and n.link >= 0 and not notes[n.link].judged:
+			var m = notes[n.link]
+			var Q := _proj(m.t - ct, bar)
+			draw_line(Vector2(_sx(n.lane, P.x), P.y), Vector2(_sx(m.lane, Q.x), Q.y), Color(1.0, 0.9, 0.6, 0.6 * fa), maxf(3.0, 9.0 * P.x))
+	# клавиши
+	for i in range(first, notes.size()):
+		var n = notes[i]
+		var dt: float = n.t - ct
+		if dt > fall:
+			break
+		if n.judged and not n.holding:
+			continue
+		var fa := 1.0 if n.holding else _fade_a(dt)
+		if fa <= 0.02:
+			continue
+		var P := Vector3(1.0, bar, 0.0) if n.holding else _proj(dt, bar)
+		if P.y < fy - 2.0:
+			continue
+		var xc := _sx(n.lane, P.x)
+		var hw: float = lw * 0.42 * P.x
+		var hh: float = maxf(4.0, 22.0 * P.x)
+		if n.type == 2:
+			# глиссандо: ромб-«искра»
+			var rr: float = maxf(5.0, 24.0 * P.x)
+			draw_colored_polygon(PackedVector2Array([Vector2(xc, P.y - rr), Vector2(xc + rr * 1.3, P.y), Vector2(xc, P.y + rr), Vector2(xc - rr * 1.3, P.y)]), Color(1.0, 0.88, 0.55, fa))
+			draw_circle(Vector2(xc, P.y), rr * 0.35, Color(1, 1, 1, fa * 0.9))
+			continue
+		var col := Color(0.97, 0.92, 0.81, fa)
+		if n.pair >= 0 or (i > 0 and notes[i - 1].get("pair", -1) == i):
+			col = Color(0.98, 0.84, 0.5, fa)   # двойные — золотые
+		if n.type == 3 or n.type == 4 or n.type == 5:
+			col = Color(0.98, 0.86, 0.55, fa)
+		_pill(xc, P.y, hw, hh, col, fa if n.type == 1 else 0.0)
+	# метки позиций на линии попадания (вместо линий дорожек)
+	for l in lanes:
+		draw_line(Vector2(l * lw + lw * 0.2, bar + 10.0), Vector2(l * lw + lw * 0.8, bar + 10.0), Color(gold, 0.18 + lane_flash[l] * 0.6), 3.0)
+
 func _sb(a: float, gliss: bool) -> StyleBoxFlat:
 	var k := "%d%s" % [int(a * 8.0), gliss]
 	if sbc.has(k):
@@ -436,13 +547,15 @@ func _draw() -> void:
 		var a: float = lane_flash[l] * 0.22 + (0.10 if held[l] > 0 else 0.0)
 		if a > 0:
 			draw_polygon(PackedVector2Array([Vector2(l * lw, bar), Vector2(l * lw + lw, bar), Vector2(l * lw + lw, bar - 520), Vector2(l * lw, bar - 520)]), PackedColorArray([Color(1, 0.84, 0.5, a), Color(1, 0.84, 0.5, a), Color(1, 0.84, 0.5, 0), Color(1, 0.84, 0.5, 0)]))
-		if l > 0 and view != "persp":
+		if l > 0 and view == "flat":
 			draw_polygon(PackedVector2Array([Vector2(l * lw - 0.7, top_y), Vector2(l * lw + 0.7, top_y), Vector2(l * lw + 0.7, bar), Vector2(l * lw - 0.7, bar)]), PackedColorArray([Color(gold, 0.0), Color(gold, 0.0), Color(gold, 0.3), Color(gold, 0.3)]))
 	var ct := clock - latency
 	var font := f_serif_i
 	if view == "persp":
 		_draw_persp(bar)
-	if view != "persp":
+	elif view == "stage":
+		_draw_stage(bar)
+	if view == "flat":
 		for i in range(first, notes.size()):
 			var n0 = notes[i]
 			var d0: float = n0.t - ct
@@ -455,7 +568,7 @@ func _draw() -> void:
 			var y1: float = bar * (1.0 - (n1.t - ct) / fall)
 			var a0: float = clampf((y0 - (top_y - 70.0)) / 80.0, 0.0, 1.0) * _fade_a(d0)
 			draw_line(Vector2(n0.lane * lw + lw / 2.0, y0), Vector2(n1.lane * lw + lw / 2.0, y1), Color(1.0, 0.9, 0.6, 0.55 * a0), 6.0)
-	for i in range(first, notes.size() if view != "persp" else first):
+	for i in range(first, notes.size() if view == "flat" else first):
 		var n = notes[i]
 		var dt: float = n.t - ct
 		if dt > fall:
