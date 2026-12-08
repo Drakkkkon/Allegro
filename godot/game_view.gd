@@ -17,6 +17,9 @@ var key_names: Array = []
 var keycodes: Array = []
 var sampler: Sampler
 var title := ""
+var view := "flat"
+var fade := "off"
+const PA := 2.4
 
 var clock := -0.5
 var running := false
@@ -39,6 +42,8 @@ func setup(song: Dictionary, chart: Array, o: Dictionary) -> void:
 	keycodes = o.keycodes
 	sampler = o.sampler
 	title = o.title
+	view = o.get("view", "flat")
+	fade = o.get("fade", "off")
 	music = (song.music as Array).duplicate()
 	music.sort_custom(func(a, b): return a[0] < b[0])
 	notes.clear()
@@ -199,6 +204,71 @@ func _input(e: InputEvent) -> void:
 func get_local_from_screen(p: Vector2) -> Vector2:
 	return get_global_transform_with_canvas().affine_inverse() * p
 
+func _fade_a(dt: float) -> float:
+	if fade == "off":
+		return 1.0
+	var f := dt / fall
+	if fade == "mid":
+		return clampf((0.72 - f) / 0.1, 0.0, 1.0) * clampf((f - 0.18) / 0.1, 0.0, 1.0)
+	return clampf((f - 0.38) / 0.14, 0.0, 1.0)
+
+## Перспектива: единственная точка схода вверху экрана, клавиши вылетают из неё и растут
+func _proj(dt: float, bar: float) -> Vector3:   # x = масштаб, y = экранная y, z = dt/fall
+	var hy := size.y * 0.025
+	var z := dt / fall
+	if z <= 0.0:
+		return Vector3(1.0, bar - dt * (bar - hy) / fall, z)
+	var s := maxf(0.0, 1.0 - z) / (1.0 + PA * z)
+	return Vector3(s, hy + (bar - hy) * s, z)
+
+func _trap(lane: int, y0: float, y1: float, fw: float, pad: float, bar: float, col: Color) -> void:
+	var hy := size.y * 0.025
+	var lw := size.x / lanes
+	var cx := size.x / 2.0
+	var s0 := maxf(0.0005, (y0 - hy) / (bar - hy))
+	var s1 := maxf(0.0005, (y1 - hy) / (bar - hy))
+	var half := (lw / 2.0 - pad) * fw
+	var xc := lane * lw + lw / 2.0 - cx
+	var pts := PackedVector2Array([Vector2(cx + (xc - half) * s1, y1), Vector2(cx + (xc + half) * s1, y1), Vector2(cx + (xc + half) * s0, y0), Vector2(cx + (xc - half) * s0, y0)])
+	draw_colored_polygon(pts, col)
+
+func _draw_persp(bar: float) -> void:
+	var W := size.x
+	var lw := W / lanes
+	var cx := W / 2.0
+	var ct := clock - latency
+	var kh := 46.0
+	var p1 := _proj(fall * 0.999, bar)
+	for l in range(lanes + 1):
+		var bx := l * lw
+		draw_line(Vector2(cx + (bx - cx) * p1.x, p1.y), Vector2(bx, bar), Color(1, 1, 1, 0.1), 1.5)
+	for i in range(first, notes.size()):
+		var n = notes[i]
+		var dt: float = n.t - ct
+		if dt > fall:
+			break
+		var P := _proj(dt, bar)
+		var fa := 1.0 if n.holding else _fade_a(dt)
+		var col := Color(0.56, 0.89, 0.78) if n.type == 2 else Color.WHITE
+		if n.type == 1 and n.dur > 0.0:
+			var T := _proj(dt + n.dur, bar)
+			var head := Vector3(1.0, bar, 0.0) if n.holding else P
+			var hw1: float = (lw - 16.0) * 0.32 * head.x
+			var hw2: float = (lw - 16.0) * 0.32 * T.x
+			var xh: float = cx + (n.lane * lw + lw / 2.0 - cx) * head.x
+			var xt: float = cx + (n.lane * lw + lw / 2.0 - cx) * T.x
+			draw_colored_polygon(PackedVector2Array([Vector2(xh - hw1, head.y), Vector2(xh + hw1, head.y), Vector2(xt + hw2, T.y), Vector2(xt - hw2, T.y)]), Color(1, 1, 1, 0.5 if n.holding else maxf(fa, 0.6) * 0.32))
+			if n.judged and not n.holding:
+				continue
+			if not n.holding:
+				_trap(n.lane, P.y, P.y - kh * P.x, 8.0, 1.0, bar, Color(1, 1, 1, fa))
+			continue
+		if n.judged:
+			continue
+		if fa <= 0.01:
+			continue
+		_trap(n.lane, P.y, P.y - kh * P.x * (0.7 if n.type == 2 else 1.0), 8.0, 0.84 if n.type == 2 else 1.0, bar, Color(col, fa))
+
 func _draw() -> void:
 	var W := size.x
 	var H := size.y
@@ -213,13 +283,17 @@ func _draw() -> void:
 			draw_line(Vector2(l * lw, 0), Vector2(l * lw, H), Color(1, 1, 1, 0.12), 2.0)
 	var ct := clock - latency
 	var font := ThemeDB.fallback_font
-	for i in range(first, notes.size()):
+	if view == "persp":
+		_draw_persp(bar)
+	for i in range(first, notes.size() if view != "persp" else first):
 		var n = notes[i]
 		var dt: float = n.t - ct
 		if dt > fall:
 			break
 		var y: float = bar * (1.0 - dt / fall)
 		var col := Color(0.56, 0.89, 0.78) if n.type == 2 else Color.WHITE
+		if not n.holding:
+			col.a = _fade_a(dt)
 		var x: float = n.lane * lw + 8.0
 		var w: float = lw - 16.0
 		if n.type == 1 and n.dur > 0.0:
