@@ -1,0 +1,490 @@
+[
+ {
+  "id": 100001,
+  "title": "Minuet, BWV Anh. 114",
+  "title_long": "Minuet in G major, BWV Anh 114",
+  "composer": "Иоганн Себастьян Бах",
+  "length_ms": 76000,
+  "hidden": false
+ },
+ {
+  "id": 100002,
+  "title": "Jesu, Joy of Man's Desiring",
+  "title_long": "Cantata, BWV 147, Jesu, Joy of Man's Desiring",
+  "composer": "Иоганн Себастьян Бах",
+  "length_ms": 117000,
+  "hidden": false
+ },
+ {
+  "id": 100003,
+  "title": "Toccata and Fugue, BWV 565",
+  "title_long": "Toccata and Fugue in D minor, BWV 565",
+  "composer": "Иоганн Себастьян Бах",
+  "length_ms": 138000,
+  "hidden": false
+ },
+ {
+  "id": 100004,
+  "title": "Lascia Ch'io Pianga from \"Rinaldo\"",
+  "title_long": "\"Lascia ch’io pianga\" from Opera \"Rinaldo\" HWV.7 (Act II / Scene IV)",
+  "composer": "Георг Фридрих Гендель",
+  "length_ms": 112000,
+  "hidden": false
+ },
+ {
+  "id": 100005,
+  "title": "Water Music, II. Alla hornpipe",
+  "title_long": "Suite No.2 in D major, HWV 349. Alla hornpipe",
+  "composer": "Георг Фридрих Гендель",
+  "length_ms": 74000,
+  "hidden": false
+ },
+ {
+  "id": 100006,
+  "title": "Arrival of the Queen of Sheba",
+  "title_long": "Concerto 4. Solomon, HWV 67. Arrival of the queen of Sheba",
+  "composer": "Георг Фридрих Гендель",
+  "length_ms": 123000,
+  "hidden": false
+ },
+ {
+  "id": 100007,
+  "title": "Serenade from String Quartet, OP.3, No.5",
+  "title_long": "String Quartet No.17 In F major Op.3-5 \"Serenade\" - II. Andante Cantabile",
+  "composer": "Йозеф Гайдн",
+  "length_ms": 91000,
+  "hidden": false
+ },
+ {
+  "id": 100008,
+  "title": "Trumpet Concerto, Mov. I",
+  "title_long": "Trumpet Concerto in Eb major - 1st movement ",
+  "composer": "Йозеф Гайдн",
+  "length_ms": 67000,
+  "hidden": false
+ },
+ {
+  "id": 100009,
+  "title": "Trumpet Concerto, Mov. III",
+  "title_long": "Trumpet Concerto in Eb major - 3rd movement ",
+  "composer": "Йозеф Гайдн",
+  "length_ms": 123000,
+  "hidden": false
+ },
+ {
+  "id": 100010,
+  "title": "Eine Kleine Nachtmusik, Mov. IV",
+  "title_long": "Mozart K.525 Serenade No.13 in G major, 4th movement, \"Eine Kleine Nachtmusik\" ",
+  "composer": "Вольфганг Амадей Моцарт",
+  "length_ms": 127000,
+  "hidden": false
+ },
+ {
+  "id": 100011,
+  "title": "Piano Sonata No.8, Mov. III",
+  "title_long": "Piano Sonata No.8 in A minor KV 310(300d) 3rd",
+  "composer": "Вольфганг Амадей Моцарт",
+  "length_ms": 119000,
+  "hidden": false
+ },
+ {
+  "id": 100012,
+  "title": "Turkish March",
+  "title_long": "Piano Sonata No.11 in A major, K. 331(300i). Rondo alla turca (Turkish March)",
+  "composer": "Вольфганг Амадей Моцарт",
+  "length_ms": 111000,
+  "hidden": false
+ },
+ {
+  "id": 100013,
+  "title": "Sonata Pathetique, Mov. II",
+  "title_long": "Piano Sonata No.8 in C minor, Op.13 \"Pathetique\" 2nd movement",
+  "composer": "Людвиг ван Бетховен",
+  "length_ms": 118000,
+  "hidden": false
+ },
+ {
+  "id": 100014,
+  "title": "The Tempest, Mov. III",
+  "title_long": "Piano Sonata No.17 in D minor, Op.31, No.2 \"The Tempest\" 3rd movement",
+  "composer": "Людвиг ван Бетховен",
+  "length_ms": 122000,
+  "hidden": false
+ },
+ {
+  "id": 100015,
+  "title": "Moonlight, Mov. III",
+  "title_long": "Piano Sonata No.14 in C# minor Op.27, No.2 \"Moonlight\" 3rd movement",
+  "composer": "Людвиг ван Бетховен",
+  "length_ms": 101000,
+  "hidden": false
+ },
+ {
+  "id": 100016,
+  "title": "Caprice No.24 (Franz Liszt)",
+  "title_long": "Caprice for Solo Violin Op.1, No.24",
+  "composer": "Никколо Паганини",
+  "length_ms": 120000,
+  "hidden": false
+ },
+ {
+  "id": 100017,
+  "title": "La Campanella (Franz Liszt)",
+  "title_long": "Grandes etudes de Paganini S.141 No.3 \"La Campanella\"",
+  "composer": "Никколо Паганини",
+  "length_ms": 129000,
+  "hidden": false
+ },
+ {
+  "id": 100018,
+  "title": "Serenade from \"Swan Song\"",
+  "title_long": "Standchen D.957, No.4",
+  "composer": "Франц Шуберт",
+  "length_ms": 104000,
+  "hidden": false
+ },
+ {
+  "id": 100019,
+  "title": "Three Marches Militaires, No.1",
+  "title_long": "Marche Militaire Op.51, D.733 March No.1",
+  "composer": "Франц Шуберт",
+  "length_ms": 100000,
+  "hidden": false
+ },
+ {
+  "id": 100020,
+  "title": "Der Erlkonig",
+  "title_long": "Der Erlkonig Op.1, D.328",
+  "composer": "Франц Шуберт",
+  "length_ms": 90000,
+  "hidden": true
+ },
+ {
+  "id": 100021,
+  "title": "Nocturne, Op.9, No.2",
+  "title_long": "Nocturne in Eb Major Op.9, No.2",
+  "composer": "Фредерик Шопен",
+  "length_ms": 107000,
+  "hidden": false
+ },
+ {
+  "id": 100022,
+  "title": "Revolutionary Etude",
+  "title_long": "Etude Op.10, No.12 \"Revolutionary\"",
+  "composer": "Фредерик Шопен",
+  "length_ms": 152000,
+  "hidden": false
+ },
+ {
+  "id": 100023,
+  "title": "Black Key Etude",
+  "title_long": "Etude Op.10, No.5 \"Black Keys\"",
+  "composer": "Фредерик Шопен",
+  "length_ms": 102000,
+  "hidden": false
+ },
+ {
+  "id": 100024,
+  "title": "La Donna e Mobile from \"Rigoletto\"",
+  "title_long": "La donna e mobile",
+  "composer": "Джузеппе Верди",
+  "length_ms": 111000,
+  "hidden": false
+ },
+ {
+  "id": 100025,
+  "title": "Brindisi from \"La Traviata\"",
+  "title_long": "La Traviata: Brindisi (The Drinking Song)",
+  "composer": "Джузеппе Верди",
+  "length_ms": 106000,
+  "hidden": false
+ },
+ {
+  "id": 100026,
+  "title": "Anvil Chorus from \"Il Trovatore\"",
+  "title_long": "Il Trovatore - The Anvil Chorus",
+  "composer": "Джузеппе Верди",
+  "length_ms": 88000,
+  "hidden": false
+ },
+ {
+  "id": 100027,
+  "title": "Waltz, Op.39, No.15",
+  "title_long": "Waltz in Ab Major Op.39, No.15",
+  "composer": "Иоганнес Брамс",
+  "length_ms": 93000,
+  "hidden": false
+ },
+ {
+  "id": 100028,
+  "title": "Piano Sonata No.3, Op.5, Mov. I",
+  "title_long": "Piano Sonata No.3 in F minor Op.5",
+  "composer": "Иоганнес Брамс",
+  "length_ms": 120000,
+  "hidden": false
+ },
+ {
+  "id": 100029,
+  "title": "Hungarian Dance No.5",
+  "title_long": "Hungarian Dance No.5 in G Minor WoO.1",
+  "composer": "Иоганнес Брамс",
+  "length_ms": 106000,
+  "hidden": false
+ },
+ {
+  "id": 100030,
+  "title": "Humoresque, Op.101, No.7",
+  "title_long": "Humoresque Op.101 No.7",
+  "composer": "Антонин Дворжак",
+  "length_ms": 78000,
+  "hidden": false
+ },
+ {
+  "id": 100031,
+  "title": "Slavonic Dances, Op.72, No.2",
+  "title_long": "Slavonic Dance Op.72, No.2 in E minor \"Dumka\"",
+  "composer": "Антонин Дворжак",
+  "length_ms": 96000,
+  "hidden": false
+ },
+ {
+  "id": 100032,
+  "title": "Slavonic Dances, Op.35, B.78, No.7",
+  "title_long": "Slavonic Dance Op.46, B.78, No.7 In C Minor \"Skocna\"",
+  "composer": "Антонин Дворжак",
+  "length_ms": 108000,
+  "hidden": false
+ },
+ {
+  "id": 100033,
+  "title": "Salut d'Amour, Op.12",
+  "title_long": "Salut d'amour, Op.12",
+  "composer": "Эдуард Элгар",
+  "length_ms": 120000,
+  "hidden": false
+ },
+ {
+  "id": 100034,
+  "title": "Pomp and Circumstance, Op.39, No.1",
+  "title_long": "Pomp and Circumstance Op.39, March No.1",
+  "composer": "Эдуард Элгар",
+  "length_ms": 148000,
+  "hidden": false
+ },
+ {
+  "id": 100035,
+  "title": "Suite Bergamasque, IV. Passepied",
+  "title_long": "Suite Bergamasque, L.75 - IV. Passepied",
+  "composer": "Клод Дебюсси",
+  "length_ms": 106000,
+  "hidden": false
+ },
+ {
+  "id": 100036,
+  "title": "Valse Romantique",
+  "title_long": "Valse Romantique L.71",
+  "composer": "Клод Дебюсси",
+  "length_ms": 108000,
+  "hidden": false
+ },
+ {
+  "id": 100037,
+  "title": "Arabesque No.1",
+  "title_long": "Arabesque No.1, L.66",
+  "composer": "Клод Дебюсси",
+  "length_ms": 110000,
+  "hidden": false
+ },
+ {
+  "id": 100038,
+  "title": "Piano Concerto No.2, Op.18, Mov. I",
+  "title_long": "Piano Concerto No.2 in C minor, Op.18, 1st movement",
+  "composer": "Сергей Рахманинов",
+  "length_ms": 144000,
+  "hidden": false
+ },
+ {
+  "id": 100039,
+  "title": "Six Moments Musicaux, Op.16, No.4",
+  "title_long": "Moments Musicaux Op.16 No.4",
+  "composer": "Сергей Рахманинов",
+  "length_ms": 111000,
+  "hidden": false
+ },
+ {
+  "id": 100040,
+  "title": "Flight of the Bumblebee (Rimsky-Korsakov)",
+  "title_long": "Flight of the Bumblebee (Rimsky-Korsakov)",
+  "composer": "Сергей Рахманинов",
+  "length_ms": 77000,
+  "hidden": false
+ },
+ {
+  "id": 100041,
+  "title": "L'Estro Armonico, Op.3, No.6",
+  "title_long": "L'Estro Armonico, Op.3, No.6",
+  "composer": "Антонио Вивальди",
+  "length_ms": 103000,
+  "hidden": false
+ },
+ {
+  "id": 100042,
+  "title": "Winter from \"The Four Seasons\"",
+  "title_long": "La Primavera from \"Le Quattro Stagioni\"",
+  "composer": "Антонио Вивальди",
+  "length_ms": 133000,
+  "hidden": false
+ },
+ {
+  "id": 100043,
+  "title": "Spring from \"The Four Seasons\"",
+  "title_long": "L'inverno from \"Le Quattro stagioni\"",
+  "composer": "Антонио Вивальди",
+  "length_ms": 128000,
+  "hidden": false
+ },
+ {
+  "id": 100044,
+  "title": "Nocturne",
+  "title_long": "Nocturne",
+  "composer": "Михаил Глинка",
+  "length_ms": 137000,
+  "hidden": false
+ },
+ {
+  "id": 100045,
+  "title": "The Lark",
+  "title_long": "The Lark from \"A Farewell to Saint Petersburg\"",
+  "composer": "Михаил Глинка",
+  "length_ms": 121000,
+  "hidden": false
+ },
+ {
+  "id": 100046,
+  "title": "Ruslan and Lyudmila",
+  "title_long": "Ruslan and Lyudmila",
+  "composer": "Михаил Глинка",
+  "length_ms": 95000,
+  "hidden": false
+ },
+ {
+  "id": 100048,
+  "title": "Swan Lake, Op.20",
+  "title_long": "Swan Lake, Op.20",
+  "composer": "Пётр Чайковский",
+  "length_ms": 134000,
+  "hidden": false
+ },
+ {
+  "id": 100049,
+  "title": "The Nutcracker, Op.71",
+  "title_long": "The Nutcracker, Op.71",
+  "composer": "Пётр Чайковский",
+  "length_ms": 113000,
+  "hidden": false
+ },
+ {
+  "id": 100050,
+  "title": "Piano Concerto No.1, Op.23, Mov. I",
+  "title_long": "Piano Concerto No.1, Op.23, Mov. I",
+  "composer": "Пётр Чайковский",
+  "length_ms": 135000,
+  "hidden": false
+ },
+ {
+  "id": 100051,
+  "title": "Bacchanale from \"Samson et Dalila, Op.47\"",
+  "title_long": "Bacchanale from Opera \"Samson et Dalila\" Op.47 (Act III / Scene II)",
+  "composer": "Камиль Сен-Санс",
+  "length_ms": 131000,
+  "hidden": false
+ },
+ {
+  "id": 100052,
+  "title": "Danse Macabre, Op.40",
+  "title_long": "Danse Macabre in G minor Op.40",
+  "composer": "Камиль Сен-Санс",
+  "length_ms": 122000,
+  "hidden": false
+ },
+ {
+  "id": 100053,
+  "title": "Songs Without Words, Op.62, No.6",
+  "title_long": "Songs Without Words, Op.62, No.6",
+  "composer": "Феликс Мендельсон",
+  "length_ms": 102000,
+  "hidden": false
+ },
+ {
+  "id": 100054,
+  "title": "Violin Concerto, Op.64",
+  "title_long": "Violin Concerto, Op.64",
+  "composer": "Феликс Мендельсон",
+  "length_ms": 94000,
+  "hidden": false
+ },
+ {
+  "id": 100055,
+  "title": "A Midsummer Night's Dream, Op.61, No.1",
+  "title_long": "A Midsummer Night's Dream, Op.61, No.1",
+  "composer": "Феликс Мендельсон",
+  "length_ms": 131000,
+  "hidden": false
+ },
+ {
+  "id": 100056,
+  "title": "Songs Without Words, Op.19, No.6",
+  "title_long": "Songs Without Words, Op.19, No.6",
+  "composer": "Феликс Мендельсон",
+  "length_ms": 139000,
+  "hidden": false
+ },
+ {
+  "id": 100057,
+  "title": "Symphony No.4, Mov. I",
+  "title_long": "Symphony No.4, Mov. I",
+  "composer": "Феликс Мендельсон",
+  "length_ms": 113000,
+  "hidden": false
+ },
+ {
+  "id": 100058,
+  "title": "Symphony No.5, Mov. I",
+  "title_long": "Symphony No.5, Mov. I",
+  "composer": "Людвиг ван Бетховен",
+  "length_ms": 121000,
+  "hidden": false
+ },
+ {
+  "id": 100059,
+  "title": "From the New World, Mov. IV",
+  "title_long": "From the New World, Mov. IV",
+  "composer": "Антонин Дворжак",
+  "length_ms": 118000,
+  "hidden": false
+ },
+ {
+  "id": 100060,
+  "title": "Symphony No.40, Mov. I",
+  "title_long": "Symphony No.40, Mov. I",
+  "composer": "Вольфганг Амадей Моцарт",
+  "length_ms": 113000,
+  "hidden": false
+ },
+ {
+  "id": 100061,
+  "title": "Minuet from \"L'arlesienne Suite No.2\"",
+  "title_long": "Minuet from \"L'arlesienne Suite No.2\"",
+  "composer": "Жорж Бизе",
+  "length_ms": 117000,
+  "hidden": false
+ },
+ {
+  "id": 100062,
+  "title": "Farandole from \"L'arlesienne Suite No.2\"",
+  "title_long": "Farandole from \"L'arlesienne Suite No.2\"",
+  "composer": "Жорж Бизе",
+  "length_ms": 130000,
+  "hidden": false
+ }
+]

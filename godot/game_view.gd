@@ -4,8 +4,9 @@ extends Control
 
 signal finished(stats: Dictionary)
 
-const PERFECT := 0.06
-const GOOD := 0.12
+const PERFECT := 0.04   # ±40 мс
+const GREAT := 0.08     # ±80 мс
+const GOOD := 0.12      # ±120 мс
 const CATCH := 0.14
 
 var notes: Array = []          # {t, lane, type, dur, judged, holding, end}
@@ -31,7 +32,12 @@ var touch_lane := {}
 var pending := {}              # touch index -> {note, x0, dt, age}
 const SWIPE_PX := 38.0
 var pop: Array = []            # {text, t, lane}
-var stats := {"p": 0, "g": 0, "m": 0, "combo": 0, "max_combo": 0, "score": 0, "total": 0}
+var stats := {"p": 0, "gt": 0, "g": 0, "m": 0, "combo": 0, "max_combo": 0, "score": 0, "total": 0}
+var track: AudioStream = null  # готовая запись (режим Pianista); null — играем ноты сэмплером
+var _player: AudioStreamPlayer
+var _track_on := false
+var top_y := 190.0
+var hs := 1.0
 var end_t := 0.0
 var _last_us := 0
 var lane_flash: Array = []
@@ -44,7 +50,7 @@ var combo_pulse := 0.0
 
 func setup(song: Dictionary, chart: Array, o: Dictionary) -> void:
 	lanes = o.lanes
-	fall = 2.2 / float(o.speed)
+	fall = float(o.fall) if o.has("fall") else 2.2 / float(o.get("speed", 2))
 	latency = float(o.latency) / 1000.0
 	key_names = o.key_names
 	keycodes = o.keycodes
@@ -56,7 +62,16 @@ func setup(song: Dictionary, chart: Array, o: Dictionary) -> void:
 	fx.clear()
 	view = o.get("view", "flat")
 	fade = o.get("fade", "off")
-	music = (song.music as Array).duplicate()
+	music = (song.get("music", []) as Array).duplicate()
+	track = o.get("track", null)
+	_track_on = false
+	if _player:
+		_player.stop()
+	if track:
+		if _player == null:
+			_player = AudioStreamPlayer.new()
+			add_child(_player)
+		_player.stream = track
 	music.sort_custom(func(a, b): return a[0] < b[0])
 	notes.clear()
 	for n in chart:
@@ -76,12 +91,14 @@ func setup(song: Dictionary, chart: Array, o: Dictionary) -> void:
 	for l in lanes:
 		held.append(0)
 		lane_flash.append(0.0)
-	stats = {"p": 0, "g": 0, "m": 0, "combo": 0, "max_combo": 0, "score": 0, "total": notes.size()}
+	stats = {"p": 0, "gt": 0, "g": 0, "m": 0, "combo": 0, "max_combo": 0, "score": 0, "total": notes.size()}
 	var last := 0.0
 	for n in notes:
 		last = maxf(last, n.t + n.dur)
 	if music.size():
 		last = maxf(last, music[-1][0] + music[-1][1])
+	if track:
+		last = maxf(last, track.get_length())
 	end_t = last + 1.5
 	clock = -0.6
 	mi = 0
@@ -96,6 +113,8 @@ func setup(song: Dictionary, chart: Array, o: Dictionary) -> void:
 func pause(on: bool) -> void:
 	paused = on
 	_last_us = Time.get_ticks_usec()
+	if _player:
+		_player.stream_paused = on
 	if on:
 		sampler.stop_all()
 
@@ -109,6 +128,8 @@ func _process(_d: float) -> void:
 		return
 	clock += (now - _last_us) / 1e6
 	_last_us = now
+	if track:
+		_sync_track()
 	var hear := clock + 0.015
 	while mi < music.size() and music[mi][0] <= hear:
 		sampler.note(int(music[mi][2]), float(music[mi][1]), int(music[mi][3]))
@@ -157,6 +178,22 @@ func _process(_d: float) -> void:
 		finished.emit(stats)
 	queue_redraw()
 
+## Часы игры подстраиваются под позицию воспроизведения записи (с поправкой на задержку вывода).
+func _sync_track() -> void:
+	if not _track_on:
+		if clock >= 0.0:
+			_player.play()
+			_track_on = true
+		return
+	if not _player.playing or _player.stream_paused:
+		return
+	var pos := _player.get_playback_position() + AudioServer.get_time_since_last_mix() - AudioServer.get_output_latency()
+	var drift := pos - clock
+	if absf(drift) > 0.15:
+		clock = pos
+	elif absf(drift) > 0.004:
+		clock += drift * 0.12
+
 func _break() -> void:
 	stats.combo = 0
 
@@ -167,16 +204,19 @@ func _hit(n: Dictionary, dt: float) -> void:
 	n.judged = true
 	n.holding = n.type == 1
 	var perfect := absf(dt) <= PERFECT
+	var great := not perfect and absf(dt) <= GREAT
 	if perfect:
 		stats.p += 1
+	elif great:
+		stats.gt += 1
 	else:
 		stats.g += 1
 	stats.combo += 1
 	stats.max_combo = maxi(stats.max_combo, stats.combo)
-	_add_score(100 if perfect else 60)
+	_add_score(100 if perfect else (80 if great else 60))
 	lane_flash[n.lane] = 1.0
 	fx.append({"lane": n.lane, "t": 0.0, "p": perfect})
-	pop.append({"text": "Идеально" if perfect else "Хорошо", "t": 0.0, "lane": n.lane, "p": perfect})
+	pop.append({"text": "Идеально" if perfect else ("Отлично" if great else "Хорошо"), "t": 0.0, "lane": n.lane, "p": perfect or great})
 
 func press(lane: int, idx := -99, px := 0.0) -> void:
 	if not running or paused or lane < 0 or lane >= lanes:
@@ -300,7 +340,7 @@ func _draw_persp(bar: float) -> void:
 	var p1 := _proj(fall * 0.999, bar)
 	for l in range(lanes + 1):
 		var bx := l * lw
-		var tp := Vector2(cx + (bx - cx) * p1.x, maxf(p1.y, 200.0))
+		var tp := Vector2(cx + (bx - cx) * p1.x, maxf(p1.y, top_y + 10.0))
 		var tx := bx + (tp.x - bx) * (bar - tp.y) / maxf(bar - p1.y, 1.0)
 		var d := Vector2(tx - bx, tp.y - bar).normalized().orthogonal() * 0.8
 		var A := Vector2(tx, tp.y)
@@ -387,6 +427,8 @@ func _draw_fx(bar: float) -> void:
 func _draw() -> void:
 	var W := size.x
 	var H := size.y
+	hs = clampf(H / 1000.0, 0.6, 1.0)   # шапка ужимается на низких (горизонтальных) экранах
+	top_y = 190.0 * hs
 	var lw := W / lanes
 	var bar := H * 0.88
 	var gold := Color(0.91, 0.75, 0.45)
@@ -395,7 +437,7 @@ func _draw() -> void:
 		if a > 0:
 			draw_polygon(PackedVector2Array([Vector2(l * lw, bar), Vector2(l * lw + lw, bar), Vector2(l * lw + lw, bar - 520), Vector2(l * lw, bar - 520)]), PackedColorArray([Color(1, 0.84, 0.5, a), Color(1, 0.84, 0.5, a), Color(1, 0.84, 0.5, 0), Color(1, 0.84, 0.5, 0)]))
 		if l > 0 and view != "persp":
-			draw_polygon(PackedVector2Array([Vector2(l * lw - 0.7, 190), Vector2(l * lw + 0.7, 190), Vector2(l * lw + 0.7, bar), Vector2(l * lw - 0.7, bar)]), PackedColorArray([Color(gold, 0.0), Color(gold, 0.0), Color(gold, 0.3), Color(gold, 0.3)]))
+			draw_polygon(PackedVector2Array([Vector2(l * lw - 0.7, top_y), Vector2(l * lw + 0.7, top_y), Vector2(l * lw + 0.7, bar), Vector2(l * lw - 0.7, bar)]), PackedColorArray([Color(gold, 0.0), Color(gold, 0.0), Color(gold, 0.3), Color(gold, 0.3)]))
 	var ct := clock - latency
 	var font := f_serif_i
 	if view == "persp":
@@ -411,7 +453,7 @@ func _draw() -> void:
 			var n1 = notes[n0.link]
 			var y0: float = bar * (1.0 - d0 / fall)
 			var y1: float = bar * (1.0 - (n1.t - ct) / fall)
-			var a0: float = clampf((y0 - 120.0) / 80.0, 0.0, 1.0) * _fade_a(d0)
+			var a0: float = clampf((y0 - (top_y - 70.0)) / 80.0, 0.0, 1.0) * _fade_a(d0)
 			draw_line(Vector2(n0.lane * lw + lw / 2.0, y0), Vector2(n1.lane * lw + lw / 2.0, y1), Color(1.0, 0.9, 0.6, 0.55 * a0), 6.0)
 	for i in range(first, notes.size() if view != "persp" else first):
 		var n = notes[i]
@@ -420,12 +462,12 @@ func _draw() -> void:
 			break
 		var y: float = bar * (1.0 - dt / fall)
 		var fa := 1.0 if n.holding else _fade_a(dt)
-		fa *= clampf((y - 120.0) / 80.0, 0.0, 1.0) if not n.holding else 1.0
+		fa *= clampf((y - (top_y - 70.0)) / 80.0, 0.0, 1.0) if not n.holding else 1.0
 		var x: float = n.lane * lw + 8.0
 		var w: float = lw - 16.0
 		if n.type == 1 and n.dur > 0.0:
 			var ty: float = bar * (1.0 - (dt + n.dur) / fall)
-			var top := maxf(ty, 190.0)
+			var top := maxf(ty, top_y)
 			var bot := minf(y, bar)
 			if bot > top:
 				var ha := 0.6 if n.judged else 0.42
@@ -465,14 +507,14 @@ func _draw() -> void:
 			col = Color(0.75, 0.45, 0.4, a)
 		draw_string(f_serif_i, Vector2(p.lane * lw + lw / 2.0 - 150.0, bar - 80 - p.t * 70.0), p.text, HORIZONTAL_ALIGNMENT_CENTER, 300, 38 if p.p else 30, col)
 	# шапка
-	draw_string(f_serif, Vector2(0, 78), _fmt(stats.score), HORIZONTAL_ALIGNMENT_CENTER, W, 68, Color("fff2d0"))
-	draw_string(f_body, Vector2(0, 108), "С Ч Ё Т", HORIZONTAL_ALIGNMENT_CENTER, W, 14, Color(0.7, 0.6, 0.39))
+	draw_string(f_serif, Vector2(0, 78.0 * hs), _fmt(stats.score), HORIZONTAL_ALIGNMENT_CENTER, W, int(68 * hs), Color("fff2d0"))
+	draw_string(f_body, Vector2(0, 108.0 * hs), "С Ч Ё Т", HORIZONTAL_ALIGNMENT_CENTER, W, maxi(11, int(14 * hs)), Color(0.7, 0.6, 0.39))
 	if stats.combo > 1:
-		var cs := int(44 + 5.0 * sin(combo_pulse))
-		draw_string(f_serif_i, Vector2(W - 190, 80), "×%d" % stats.combo, HORIZONTAL_ALIGNMENT_RIGHT, 170, cs, Color(1.0, 0.89, 0.64))
-	draw_string(f_serif_i, Vector2(0, 148), title, HORIZONTAL_ALIGNMENT_CENTER, W, 28, Color(0.91, 0.83, 0.63))
-	draw_rect(Rect2(26, 168, W - 52, 3), Color(1, 1, 1, 0.12))
-	draw_rect(Rect2(26, 168, (W - 52) * clampf(clock / maxf(end_t, 1.0), 0.0, 1.0), 3), gold)
+		var cs := int((44 + 5.0 * sin(combo_pulse)) * hs)
+		draw_string(f_serif_i, Vector2(W - 190, 80.0 * hs), "×%d" % stats.combo, HORIZONTAL_ALIGNMENT_RIGHT, 170, cs, Color(1.0, 0.89, 0.64))
+	draw_string(f_serif_i, Vector2(0, 148.0 * hs), title, HORIZONTAL_ALIGNMENT_CENTER, W, int(28 * hs), Color(0.91, 0.83, 0.63))
+	draw_rect(Rect2(26, 168.0 * hs, W - 52, 3), Color(1, 1, 1, 0.12))
+	draw_rect(Rect2(26, 168.0 * hs, (W - 52) * clampf(clock / maxf(end_t, 1.0), 0.0, 1.0), 3), gold)
 
 func _fmt(n: int) -> String:
 	var s := str(n)

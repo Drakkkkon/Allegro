@@ -1,0 +1,81 @@
+class_name RecLib
+## Режим «Pianista · записи»: готовые записи (.ogg) + автокарты на 4 дорожки.
+## Данные лежат в res://data/pianista/ (подкладывает tools/build_godot.sh):
+##   tracks.json            — каталог: id, название, композитор, длина (мс)
+##   charts/{id}_4key.json  — карты нот: [{time_ms, lane 1..4, type}]
+##   audio/{id}.ogg         — записи (в репозитории их нет, берутся из локального пака)
+## Любой отсутствующий файл обрабатывается без падения: трек просто недоступен или получает запасную карту.
+
+const DIR := "res://data/pianista/"
+const FALLBACK_LEAD_MS := 2000
+const FALLBACK_BEAT_MS := 500
+
+static func tracks() -> Array:
+	var path := DIR + "tracks.json"
+	if not FileAccess.file_exists(path):
+		return []
+	var raw = JSON.parse_string(FileAccess.get_file_as_string(path))
+	var out: Array = []
+	if raw is Array:
+		for t in raw:
+			if t is Dictionary and t.has("id") and not t.get("hidden", false):
+				out.append(t)
+	return out
+
+static func audio_path(id: int) -> String:
+	return "%saudio/%d.ogg" % [DIR, id]
+
+## Есть ли запись. В экспортированной сборке «сырых» .ogg нет, есть импортированный ресурс — его видит ResourceLoader.
+static func has_audio(id: int) -> bool:
+	var p := audio_path(id)
+	return ResourceLoader.exists(p) or FileAccess.file_exists(p)
+
+static func load_audio(id: int) -> AudioStream:
+	var p := audio_path(id)
+	if ResourceLoader.exists(p):
+		var s := load(p) as AudioStream
+		if s:
+			return s
+	if FileAccess.file_exists(p):
+		return AudioStreamOggVorbis.load_from_file(p)
+	return null
+
+## Карта в формате Аллегро: [t_сек, дорожка 0..3, тип, длительность]. Типы как в Pianista
+## (тап / длинная / глиссандо) расставляет Core.stylize. Нет файла или он пуст — простая запасная карта.
+static func load_chart(id: int, length_ms: int) -> Array:
+	var raw: Array = []
+	var path := "%scharts/%d_4key.json" % [DIR, id]
+	if FileAccess.file_exists(path):
+		var d = JSON.parse_string(FileAccess.get_file_as_string(path))
+		if d is Dictionary and d.get("notes") is Array:
+			var shift := 0 if _min_lane(d.notes) < 1 else 1   # в файлах дорожки 1..4
+			for n in d.notes:
+				if not (n is Dictionary) or not n.has("time_ms") or not n.has("lane"):
+					continue
+				var lane := int(n.lane) - shift
+				var t := int(n.time_ms)
+				if lane < 0 or lane > 3 or t < 0 or (length_ms > 0 and t > length_ms):
+					continue
+				raw.append([t / 1000.0, lane, 0, 0.0])
+	if raw.is_empty():
+		raw = _fallback(length_ms)
+	raw.sort_custom(Core._sort_t)
+	return Core.stylize(raw, "mid")
+
+static func _min_lane(notes: Array) -> int:
+	var m := 99
+	for n in notes:
+		if n is Dictionary and n.has("lane"):
+			m = mini(m, int(n.lane))
+	return m
+
+static func _fallback(length_ms: int) -> Array:
+	var out: Array = []
+	var order := [0, 2, 1, 3, 0, 3, 1, 2]
+	var t := FALLBACK_LEAD_MS
+	var i := 0
+	while t < length_ms - 2000:
+		out.append([t / 1000.0, order[i % order.size()], 0, 0.0])
+		t += FALLBACK_BEAT_MS
+		i += 1
+	return out

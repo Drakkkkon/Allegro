@@ -8,11 +8,11 @@ config/features=PackedStringArray("4.3", "Mobile")
 config/icon="res://icon.png"
 
 [display]
-window/size/viewport_width=720
-window/size/viewport_height=1280
+window/size/viewport_width=1280
+window/size/viewport_height=720
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
-window/handheld/orientation=1
+window/handheld/orientation=4
 
 [audio]
 buses/default_bus_layout=""

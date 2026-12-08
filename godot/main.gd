@@ -2,7 +2,12 @@ extends Control
 ## Аллегро (Godot): меню, каталог с папками, выбор сложности, игра, итоги, настройки.
 
 const SAVE := "user://allegro.json"
-const SPEEDS := [1, 2, 3, 5]
+## Скорость падения клавиш = время полёта от верха до линии (с). Фиксированная — одно значение для всех,
+## регулируемая — уровни 1..10 (от 2.2 с до 0.44 с, что покрывает прежние ×1…×5).
+const FIXED_FALL := 1.2
+const FALL_SLOWEST := 2.2
+const FALL_FASTEST := 0.44
+const GAME_W_MAX := 900.0   # ширина игрового поля в горизонтали
 const KEYSETS := {
 	4: [KEY_D, KEY_F, KEY_J, KEY_K],
 	6: [KEY_S, KEY_D, KEY_F, KEY_J, KEY_K, KEY_L],
@@ -10,12 +15,14 @@ const KEYSETS := {
 }
 const KEYNAMES := {4: ["D", "F", "J", "K"], 6: ["S", "D", "F", "J", "K", "L"], 7: ["S", "D", "F", "␣", "J", "K", "L"]}
 
-var data := {"view": "flat", "fade": "off", "voice": "grand", "lanes": 7, "fingers": 2, "latency": 0, "speed": 2, "mode": "easy", "best": {}, "stars": {}}
+var data := {"view": "flat", "fade": "off", "voice": "grand", "lanes": 7, "fingers": 2, "latency": 0, "speed": 2, "speed_mode": "fixed", "speed_level": 5, "mode": "easy", "best": {}, "stars": {}}
 var songs: Array = []
 var sampler: Sampler
 var root: Control
 var stack: Array = []
 var cur_song := {}
+var rec_msg := ""
+var cur_rec := {}              # трек режима «Pianista · записи» (пусто — обычная игра)
 var vol_full := false
 var open_groups := {}
 var cur_comp := ""
@@ -92,6 +99,12 @@ func _unhandled_key_input(e: InputEvent) -> void:
 			game.pause(not game.paused)
 		elif stack.size() > 1:
 			_back()
+
+func _fall_time() -> float:
+	if str(data.get("speed_mode", "fixed")) != "custom":
+		return FIXED_FALL
+	var t := (clampi(int(data.get("speed_level", 5)), 1, 10) - 1) / 9.0
+	return lerpf(FALL_SLOWEST, FALL_FASTEST, t)
 
 func _load() -> void:
 	if FileAccess.file_exists(SAVE):
@@ -283,6 +296,7 @@ func _render(name: String) -> void:
 		"menu": _menu()
 		"comps": _comps()
 		"pianista": _pianista()
+		"rec": _rec()
 		"comp": _comp()
 		"setup": _setup()
 		"custom": _custom()
@@ -293,48 +307,76 @@ func _render(name: String) -> void:
 		"result": pass
 
 func _menu() -> void:
+	var land: bool = root.size.x > root.size.y
 	var v := _page("", false)
-	var sp := Control.new()
-	sp.size_flags_vertical = Control.SIZE_EXPAND_FILL
-	v.add_child(sp)
-	var t := _label("Аллегро", 120, Color("fff2d0"), true)
+	var t := _label("Аллегро", 96 if land else 120, Color("fff2d0"), true)
 	t.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	v.add_child(t)
 	var tag := _label("К Л А С С И К А   В   Р И Т М Е", 22, DIM)
 	tag.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	v.add_child(tag)
 	var eq := EqBars.new()
 	eq.custom_minimum_size = Vector2(0, 70)
-	v.add_child(eq)
-	var sp2 := Control.new()
-	sp2.custom_minimum_size = Vector2(0, 30)
-	v.add_child(sp2)
-	var bx := VBoxContainer.new()
-	bx.add_theme_constant_override("separation", 14)
-	bx.add_child(_btn("Играть", func(): _go("comps"), true))
-	bx.add_child(_btn("Pianista · плейлист", func(): _go("pianista")))
-	bx.add_child(_btn("Кастомные", func(): _go("custom")))
-	var rowb := HBoxContainer.new()
-	rowb.add_theme_constant_override("separation", 12)
-	var bi := _btn("Импорт", func(): status_text = ""; _go("import"))
-	var be := _btn("Редактор", func(): _go("editor"))
-	bi.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	be.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	rowb.add_child(bi)
-	rowb.add_child(be)
-	bx.add_child(rowb)
-	if app_upd.get("new", false):
-		bx.add_child(_btn("Доступна версия %s — скачать" % app_upd.version, func(): OS.shell_open(app_upd.url), true))
-	bx.add_child(_btn("Аккаунт" if cloud.uid == "" else "Аккаунт · " + cloud.email, func(): _go("account")))
-	bx.add_child(_btn("Настройки", func(): _go("settings")))
-	v.add_child(bx)
-	_stagger(bx, 0.07)
-	var sp3 := Control.new()
-	sp3.custom_minimum_size = Vector2(0, 40)
-	v.add_child(sp3)
 	var info := _label("Версия " + Cloud.APP_VERSION, 20, Color(DIM, 0.7))
 	info.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	v.add_child(info)
+	var bx: Container
+	if land:
+		# горизонталь: слева заголовок, справа кнопки в две колонки
+		var row := HBoxContainer.new()
+		row.size_flags_vertical = Control.SIZE_EXPAND_FILL
+		row.add_theme_constant_override("separation", 40)
+		v.add_child(row)
+		var left := VBoxContainer.new()
+		left.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		left.alignment = BoxContainer.ALIGNMENT_CENTER
+		left.add_theme_constant_override("separation", 14)
+		row.add_child(left)
+		left.add_child(t)
+		left.add_child(tag)
+		left.add_child(eq)
+		left.add_child(info)
+		var g := GridContainer.new()
+		g.columns = 2
+		g.add_theme_constant_override("h_separation", 12)
+		g.add_theme_constant_override("v_separation", 12)
+		g.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		g.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+		row.add_child(g)
+		bx = g
+	else:
+		var sp := Control.new()
+		sp.size_flags_vertical = Control.SIZE_EXPAND_FILL
+		v.add_child(sp)
+		v.add_child(t)
+		v.add_child(tag)
+		v.add_child(eq)
+		var sp2 := Control.new()
+		sp2.custom_minimum_size = Vector2(0, 30)
+		v.add_child(sp2)
+		var vb := VBoxContainer.new()
+		vb.add_theme_constant_override("separation", 14)
+		v.add_child(vb)
+		bx = vb
+	var items: Array = [
+		["Играть", func(): _go("comps"), true],
+		["Pianista · записи", func(): _go("rec"), false],
+		["Pianista · плейлист", func(): _go("pianista"), false],
+		["Кастомные", func(): _go("custom"), false],
+		["Импорт", func(): status_text = ""; _go("import"), false],
+		["Редактор", func(): _go("editor"), false],
+	]
+	if app_upd.get("new", false):
+		items.append(["Версия %s — скачать" % app_upd.version, func(): OS.shell_open(app_upd.url), true])
+	items.append(["Аккаунт" if cloud.uid == "" else "Аккаунт · " + cloud.email, func(): _go("account"), false])
+	items.append(["Настройки", func(): _go("settings"), false])
+	for it in items:
+		var b := _btn(it[0], it[1], it[2])
+		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		bx.add_child(b)
+	_stagger(bx, 0.07)
+	if not land:
+		var sp3 := Control.new()
+		sp3.custom_minimum_size = Vector2(0, 40)
+		v.add_child(sp3)
+		v.add_child(info)
 	# заголовок «выплывает»
 	t.modulate.a = 0.0
 	t.scale = Vector2(0.92, 0.92)
@@ -427,6 +469,38 @@ func _song_btn(s: Dictionary, with_comp := false) -> Control:
 	var dur := int(s.duration) - 3
 	vb.add_child(_label("%d:%02d  ·  %s" % [dur / 60, dur % 60, "  ".join(Core.MODES.map(func(m): return str(lv[m])))], 19, Color(GOLD, 0.8)))
 	return _card(vb, func(): cur_song = s; vol_full = false; _go("setup"))
+
+## «Pianista · записи»: готовые записи с автокартами, сгруппированы по композиторам.
+func _rec() -> void:
+	var v := _page("Pianista · записи")
+	var tr := RecLib.tracks()
+	var have := 0
+	for t in tr:
+		if RecLib.has_audio(int(t.id)):
+			have += 1
+	v.add_child(_label("Записи с автокартами, 4 дорожки (D F J K или касание). Доступно записей: %d из %d." % [have, tr.size()], 19, DIM))
+	if have == 0:
+		v.add_child(_label("Записей в этой сборке нет: соберите игру с PIANISTA_PACK=<папка import_pack> (см. README).", 19, Color(0.9, 0.6, 0.5)))
+	if rec_msg != "":
+		v.add_child(_label(rec_msg, 20, Color(0.9, 0.6, 0.5)))
+		rec_msg = ""
+	var list := _scroll(v)
+	var by := {}
+	for t in tr:
+		if not by.has(t.composer):
+			by[t.composer] = []
+		by[t.composer].append(t)
+	var names: Array = by.keys()
+	names.sort_custom(func(a, b): return _surname(a) < _surname(b))
+	for c in names:
+		list.add_child(_label(c, 30, GOLD, true))
+		for t in by[c]:
+			var ok := RecLib.has_audio(int(t.id))
+			var best := int(data.best.get("rec_%d.rec" % int(t.id), 0))
+			var b := _btn(str(t.title) + ("   ·   рекорд %d" % best if best > 0 else ""), func(): _start_rec(t))
+			b.modulate.a = 1.0 if ok else 0.4
+			list.add_child(b)
+	_stagger(list, 0.015, 12)
 
 func _pianista() -> void:
 	var v := _page("Pianista")
@@ -544,14 +618,7 @@ func _setup() -> void:
 		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		h2.add_child(b)
 	v.add_child(h2)
-	v.add_child(_label("Скорость клавиш", 24, Color(1, 1, 1, 0.5)))
-	var h3 := HBoxContainer.new()
-	h3.add_theme_constant_override("separation", 8)
-	for sp in SPEEDS:
-		var b := _btn("×%d" % sp, func(): data.speed = sp; _save(); _render("setup"), false, data.speed == sp)
-		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		h3.add_child(b)
-	v.add_child(h3)
+	_speed_controls(v, "setup")
 	var best := int(data.best.get("%s.%s" % [eff.id, data.mode], 0))
 	if best > 0:
 		v.add_child(_label("Рекорд %d" % best, 26, Color(1, 1, 1, 0.7)))
@@ -560,6 +627,41 @@ func _setup() -> void:
 	v.add_child(sp4)
 	v.add_child(_btn("■ Остановить" if preview.on else "▶ Прослушать отрывок", _toggle_preview))
 	v.add_child(_btn("Начать", _start, true))
+
+## Выбор скорости падения: фиксированная или регулируемая (уровни 1..10). Всё в одной строке, чтобы помещалось в горизонтали.
+func _speed_controls(v: VBoxContainer, page: String) -> void:
+	var custom: bool = str(data.get("speed_mode", "fixed")) == "custom"
+	var lvl := clampi(int(data.get("speed_level", 5)), 1, 10)
+	var tl := _label(_speed_text(custom, lvl), 24, Color(1, 1, 1, 0.5))
+	v.add_child(tl)
+	var h := HBoxContainer.new()
+	h.add_theme_constant_override("separation", 8)
+	for pair in [["fixed", "Фиксированная"], ["custom", "Регулируемая"]]:
+		var b := _btn(pair[1], func(): data.speed_mode = pair[0]; _save(); _render(page), false, (pair[0] == "custom") == custom)
+		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		b.size_flags_stretch_ratio = 1.0
+		h.add_child(b)
+	if custom:
+		var sl := HSlider.new()
+		sl.min_value = 1
+		sl.max_value = 10
+		sl.step = 1
+		sl.value = lvl
+		sl.custom_minimum_size = Vector2(0, 50)
+		sl.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		sl.size_flags_stretch_ratio = 1.6
+		sl.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+		sl.value_changed.connect(func(x):
+			data.speed_level = int(x)
+			_save()
+			tl.text = _speed_text(true, int(x)))
+		h.add_child(sl)
+	v.add_child(h)
+
+func _speed_text(custom: bool, lvl: int) -> String:
+	if custom:
+		return "Скорость падения · уровень %d из 10 (%.1f с до линии)" % [lvl, _fall_time()]
+	return "Скорость падения · фиксированная (%.1f с до линии)" % FIXED_FALL
 
 func _settings() -> void:
 	var v := _page("Настройки")
@@ -590,6 +692,7 @@ func _settings() -> void:
 		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		h2.add_child(b)
 	v.add_child(h2)
+	_speed_controls(v, "settings")
 	v.add_child(_label("Вид клавиш", 24, Color(1, 1, 1, 0.5)))
 	var h4 := HBoxContainer.new()
 	h4.add_theme_constant_override("separation", 8)
@@ -851,17 +954,25 @@ func _start() -> void:
 	if song.is_empty():
 		return
 	var chart := Core.chart(song, data.mode, int(data.fingers), int(data.lanes))
+	cur_rec = {}
+	_launch(song, chart, eff.title, int(data.lanes), eff)
+
+## Общий запуск игрового поля. track — запись для режима Pianista (иначе ноты играет сэмплер).
+func _launch(song: Dictionary, chart: Array, title: String, n: int, eff: Dictionary, track: AudioStream = null) -> void:
 	for c in root.get_children():
 		c.queue_free()
 	root.add_child(Backdrop.new())
 	game = GameView.new()
 	game.set_anchors_preset(Control.PRESET_FULL_RECT)
+	# в горизонтали поле — по центру и не шире GAME_W_MAX, иначе клавиши получаются слишком широкими
+	var side := maxf(0.0, (root.size.x - GAME_W_MAX) / 2.0)
+	game.offset_left = side
+	game.offset_right = -side
 	game.clip_contents = true
 	root.add_child(game)
-	var n: int = int(data.lanes)
-	game.setup(song, chart, {"lanes": n, "speed": data.speed, "latency": data.latency, "key_names": [],
-		"keycodes": KEYSETS[n], "sampler": sampler, "title": eff.title, "view": data.view, "fade": data.fade,
-		"f_serif": f_serif, "f_serif_i": f_serif_i, "f_body": f_body})
+	game.setup(song, chart, {"lanes": n, "fall": _fall_time(), "latency": data.latency, "key_names": [],
+		"keycodes": KEYSETS[n], "sampler": sampler, "title": title, "view": data.view, "fade": data.fade,
+		"f_serif": f_serif, "f_serif_i": f_serif_i, "f_body": f_body, "track": track})
 	game.finished.connect(func(st): _result(eff, st))
 	stack.append("game")
 	var pb := _btn("II", func(): _pause_menu())
@@ -870,6 +981,25 @@ func _start() -> void:
 	pb.size = Vector2(66, 66)
 	pb.add_theme_font_size_override("font_size", 24)
 	game.add_child(pb)
+
+## Режим «Pianista · записи»: запись + автокарта, 4 дорожки (D F J K).
+func _start_rec(t: Dictionary) -> void:
+	_stop_preview()
+	var id := int(t.id)
+	var stream := RecLib.load_audio(id)
+	if stream == null:
+		rec_msg = "Нет записи для этого трека"
+		_render("rec")
+		return
+	var chart := RecLib.load_chart(id, int(t.get("length_ms", 0)))
+	cur_rec = t
+	_launch({"music": []}, chart, str(t.title), 4, {"id": "rec_%d" % id, "title": str(t.title)}, stream)
+
+func _retry() -> void:
+	if cur_rec.is_empty():
+		_start()
+	else:
+		_start_rec(cur_rec)
 
 func _pause_menu() -> void:
 	game.pause(true)
@@ -899,9 +1029,9 @@ func _result(eff: Dictionary, st: Dictionary) -> void:
 		game = null
 	sampler.stop_all()
 	var total: int = maxi(1, st.total)
-	var acc: float = (st.p + st.g * 0.6) / total
+	var acc: float = (st.p + st.gt * 0.8 + st.g * 0.6) / total
 	var stars := 5 if acc >= 0.95 else (4 if acc >= 0.85 else (3 if acc >= 0.7 else (2 if acc >= 0.5 else 1)))
-	var key := "%s.%s" % [eff.id, data.mode]
+	var key := ("%s.%s" % [eff.id, data.mode]) if cur_rec.is_empty() else "%s.rec" % eff.id
 	var is_new: bool = st.score > int(data.best.get(key, 0))
 	if is_new:
 		data.best[key] = st.score
@@ -909,22 +1039,40 @@ func _result(eff: Dictionary, st: Dictionary) -> void:
 	_save()
 	stack.pop_back()
 	var v := _page("Итоги", false)
+	# горизонталь: слева заголовок, счёт и звёзды, справа детали и кнопки
+	var land: bool = root.size.x > root.size.y
+	var L: VBoxContainer = v
+	var R: VBoxContainer = v
+	if land:
+		var row := HBoxContainer.new()
+		row.size_flags_vertical = Control.SIZE_EXPAND_FILL
+		row.add_theme_constant_override("separation", 40)
+		v.add_child(row)
+		L = VBoxContainer.new()
+		L.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		L.alignment = BoxContainer.ALIGNMENT_CENTER
+		row.add_child(L)
+		R = VBoxContainer.new()
+		R.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		R.alignment = BoxContainer.ALIGNMENT_CENTER
+		R.add_theme_constant_override("separation", 14)
+		row.add_child(R)
 	var tl := _label(eff.title, 36, Color("e8d3a0"), true)
 	tl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	v.add_child(tl)
+	L.add_child(tl)
 	var sc := _label("0", 110, Color("fff2d0"), true)
 	sc.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	v.add_child(sc)
+	L.add_child(sc)
 	var tw := create_tween()
 	tw.tween_method(func(x: float): sc.text = _fmt_n(int(x)), 0.0, float(st.score), 1.2).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
 	if is_new:
 		var nr := _label("новый рекорд", 28, GOLD, true)
 		nr.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-		v.add_child(nr)
+		L.add_child(nr)
 	var sr := HBoxContainer.new()
 	sr.alignment = BoxContainer.ALIGNMENT_CENTER
 	sr.add_theme_constant_override("separation", 14)
-	v.add_child(sr)
+	L.add_child(sr)
 	for i in 5:
 		var s := _label("★" if i < stars else "☆", 80, GOLD if i < stars else Color(DIM, 0.6))
 		s.pivot_offset = Vector2(34, 44)
@@ -933,14 +1081,15 @@ func _result(eff: Dictionary, st: Dictionary) -> void:
 		var t2 := s.create_tween()
 		t2.tween_interval(1.0 + i * 0.22)
 		t2.tween_property(s, "scale", Vector2(1, 1), 0.45).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
-	var det := _label("Идеально: %d\nХорошо: %d\nПромахов: %d\nМакс. серия: %d" % [st.p, st.g, st.m, st.max_combo], 30, Color(IVORY, 0.85))
+	var det := _label("Идеально: %d\nОтлично: %d\nХорошо: %d\nПромахов: %d\nМакс. серия: %d" % [st.p, st.gt, st.g, st.m, st.max_combo], 30, Color(IVORY, 0.85))
 	det.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	v.add_child(det)
+	R.add_child(det)
 	var sp := Control.new()
 	sp.size_flags_vertical = Control.SIZE_EXPAND_FILL
-	v.add_child(sp)
-	v.add_child(_btn("Ещё раз", _start, true))
-	v.add_child(_btn("К произведению", func(): _render(stack[-1])))
+	if not land:
+		v.add_child(sp)
+	R.add_child(_btn("Ещё раз", _retry, true))
+	R.add_child(_btn("К списку" if not cur_rec.is_empty() else "К произведению", func(): _render(stack[-1])))
 
 func _fmt_n(n: int) -> String:
 	var s := str(n)
