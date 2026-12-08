@@ -302,3 +302,8 @@ body.win11 #account button.mma-main{background:var(--accent);border-color:var(--
 #b-preview{margin:10px auto 0}
 
 .seg.five{grid-template-columns:repeat(5,minmax(0,1fr))}.seg.five button{font-size:11px;padding:0 1px;height:62px}.seg.five button span{font-size:9px;line-height:1.25}.lv{gap:3px}.lv i{min-width:18px;padding:0 3px}
+
+.folder{display:flex;align-items:center;gap:12px;width:100%;padding:14px 16px;margin:6px 0;border-radius:16px;background:var(--card,#101010);border:1px solid var(--line2);color:#fff;text-align:left}
+.folder svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:1.6;flex:none}.folder div{flex:1;min-width:0}.folder b{display:block;font-size:15px}.folder small{color:#999;font-size:12px}.folder i{font-style:normal;color:#aaa}
+.folder.open{border-color:#fff}.folder-box{margin:0 0 10px 14px;padding-left:10px;border-left:2px solid var(--line2)}
+.song .pv{right:14px!important}.song .dur{margin-right:48px!important}.folder-box .song{width:100%;box-sizing:border-box}

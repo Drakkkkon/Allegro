@@ -48,7 +48,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sat",
+  "groupTitle": "Сати",
+  "part": 0
  },
  {
   "id": "nocturne92",
@@ -65,7 +68,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": true
+  "pianista": true,
+  "group": "c_ch_noct",
+  "groupTitle": "Ноктюрны",
+  "part": 0
  },
  {
   "id": "minutewaltz",
@@ -78,7 +84,7 @@
   "hard": 506,
   "virt": 1269,
   "level": {
-   "easy": 4,
+   "easy": 3,
    "hard": 8,
    "virt": 10
   },
@@ -113,7 +119,7 @@
   "virt": 291,
   "level": {
    "easy": 1,
-   "hard": 6,
+   "hard": 5,
    "virt": 9
   },
   "pianista": false
@@ -146,9 +152,9 @@
   "hard": 655,
   "virt": 1366,
   "level": {
-   "easy": 3,
+   "easy": 2,
    "hard": 6,
-   "virt": 10
+   "virt": 9
   },
   "pianista": true
  },
@@ -201,7 +207,10 @@
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_li_cons",
+  "groupTitle": "Утешения",
+  "part": 0
  },
  {
   "id": "traumerei",
@@ -214,7 +223,7 @@
   "hard": 196,
   "virt": 298,
   "level": {
-   "easy": 2,
+   "easy": 1,
    "hard": 5,
    "virt": 9
   },
@@ -233,7 +242,7 @@
   "level": {
    "easy": 2,
    "hard": 6,
-   "virt": 10
+   "virt": 9
   },
   "pianista": false
  },
@@ -267,7 +276,7 @@
   "level": {
    "easy": 1,
    "hard": 7,
-   "virt": 10
+   "virt": 9
   },
   "pianista": true
  },
@@ -284,9 +293,12 @@
   "level": {
    "easy": 2,
    "hard": 5,
-   "virt": 10
+   "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_bu",
+  "groupTitle": "Бургмюллер: пьесы",
+  "part": 0
  },
  {
   "id": "fieldnocturne",
@@ -371,7 +383,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sat",
+  "groupTitle": "Сати",
+  "part": 0
  },
  {
   "id": "entertainer",
@@ -388,7 +403,10 @@
    "hard": 8,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_jo",
+  "groupTitle": "Регтаймы Скотта Джоплина",
+  "part": 0
  },
  {
   "id": "maple",
@@ -405,7 +423,10 @@
    "hard": 7,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_jo",
+  "groupTitle": "Регтаймы Скотта Джоплина",
+  "part": 0
  },
  {
   "id": "k545",
@@ -436,7 +457,10 @@
    "easy": 776,
    "hard": 1867,
    "virt": 3438
-  }
+  },
+  "group": "k545",
+  "groupTitle": "Соната K. 545",
+  "part": 1
  },
  {
   "id": "bachc",
@@ -453,7 +477,10 @@
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_wtc1",
+  "groupTitle": "Хорошо темперированный клавир, том I",
+  "part": 0
  },
  {
   "id": "moonlight1",
@@ -484,7 +511,10 @@
    "easy": 1297,
    "hard": 3614,
    "virt": 7309
-  }
+  },
+  "group": "moonlight",
+  "groupTitle": "Лунная соната",
+  "part": 1
  },
  {
   "id": "sakura",
@@ -514,11 +544,14 @@
   "hard": 133,
   "virt": 202,
   "level": {
-   "easy": 3,
+   "easy": 2,
    "hard": 5,
    "virt": 9
   },
-  "pianista": true
+  "pianista": true,
+  "group": "c_bach_anh",
+  "groupTitle": "Нотная тетрадь Анны Магдалены Бах",
+  "part": 0
  },
  {
   "id": "bach_anh115",
@@ -535,7 +568,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_bach_anh",
+  "groupTitle": "Нотная тетрадь Анны Магдалены Бах",
+  "part": 0
  },
  {
   "id": "bach_anh116",
@@ -552,7 +588,10 @@
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_bach_anh",
+  "groupTitle": "Нотная тетрадь Анны Магдалены Бах",
+  "part": 0
  },
  {
   "id": "bach_anh113",
@@ -569,7 +608,10 @@
    "hard": 7,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_bach_anh",
+  "groupTitle": "Нотная тетрадь Анны Магдалены Бах",
+  "part": 0
  },
  {
   "id": "bach_anh118",
@@ -586,7 +628,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_bach_anh",
+  "groupTitle": "Нотная тетрадь Анны Магдалены Бах",
+  "part": 0
  },
  {
   "id": "bach_anh120",
@@ -603,7 +648,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_bach_anh",
+  "groupTitle": "Нотная тетрадь Анны Магдалены Бах",
+  "part": 0
  },
  {
   "id": "bach_pol119",
@@ -620,7 +668,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_bach_anh",
+  "groupTitle": "Нотная тетрадь Анны Магдалены Бах",
+  "part": 0
  },
  {
   "id": "bach_march127",
@@ -637,7 +688,10 @@
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_bach_anh",
+  "groupTitle": "Нотная тетрадь Анны Магдалены Бах",
+  "part": 0
  },
  {
   "id": "bach_inv1",
@@ -654,7 +708,10 @@
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_inv",
+  "groupTitle": "Двухголосные инвенции",
+  "part": 0
  },
  {
   "id": "bach_inv2",
@@ -671,7 +728,10 @@
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_inv",
+  "groupTitle": "Двухголосные инвенции",
+  "part": 0
  },
  {
   "id": "bach_inv3",
@@ -688,7 +748,10 @@
    "hard": 8,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_inv",
+  "groupTitle": "Двухголосные инвенции",
+  "part": 0
  },
  {
   "id": "bach_inv4",
@@ -703,9 +766,12 @@
   "level": {
    "easy": 4,
    "hard": 8,
-   "virt": 10
+   "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_inv",
+  "groupTitle": "Двухголосные инвенции",
+  "part": 0
  },
  {
   "id": "bach_inv5",
@@ -722,7 +788,10 @@
    "hard": 7,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_inv",
+  "groupTitle": "Двухголосные инвенции",
+  "part": 0
  },
  {
   "id": "bach_inv6",
@@ -739,7 +808,10 @@
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_inv",
+  "groupTitle": "Двухголосные инвенции",
+  "part": 0
  },
  {
   "id": "bach_inv7",
@@ -756,7 +828,10 @@
    "hard": 8,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_inv",
+  "groupTitle": "Двухголосные инвенции",
+  "part": 0
  },
  {
   "id": "bach_inv8",
@@ -773,7 +848,10 @@
    "hard": 7,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_inv",
+  "groupTitle": "Двухголосные инвенции",
+  "part": 0
  },
  {
   "id": "bach_inv9",
@@ -787,10 +865,13 @@
   "virt": 558,
   "level": {
    "easy": 4,
-   "hard": 7,
-   "virt": 10
+   "hard": 6,
+   "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_inv",
+  "groupTitle": "Двухголосные инвенции",
+  "part": 0
  },
  {
   "id": "bach_inv10",
@@ -807,7 +888,10 @@
    "hard": 8,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_inv",
+  "groupTitle": "Двухголосные инвенции",
+  "part": 0
  },
  {
   "id": "bach_inv11",
@@ -822,9 +906,12 @@
   "level": {
    "easy": 4,
    "hard": 8,
-   "virt": 10
+   "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_inv",
+  "groupTitle": "Двухголосные инвенции",
+  "part": 0
  },
  {
   "id": "bach_inv12",
@@ -841,7 +928,10 @@
    "hard": 7,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_inv",
+  "groupTitle": "Двухголосные инвенции",
+  "part": 0
  },
  {
   "id": "bach_inv13",
@@ -858,7 +948,10 @@
    "hard": 6,
    "virt": 10
   },
-  "pianista": true
+  "pianista": true,
+  "group": "c_inv",
+  "groupTitle": "Двухголосные инвенции",
+  "part": 0
  },
  {
   "id": "bach_inv14",
@@ -875,7 +968,10 @@
    "hard": 6,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_inv",
+  "groupTitle": "Двухголосные инвенции",
+  "part": 0
  },
  {
   "id": "bach_inv15",
@@ -892,7 +988,10 @@
    "hard": 7,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_inv",
+  "groupTitle": "Двухголосные инвенции",
+  "part": 0
  },
  {
   "id": "bach_sin1",
@@ -924,9 +1023,12 @@
   "level": {
    "easy": 3,
    "hard": 8,
-   "virt": 11
+   "virt": 10
   },
-  "pianista": true
+  "pianista": true,
+  "group": "c_wtc1",
+  "groupTitle": "Хорошо темперированный клавир, том I",
+  "part": 0
  },
  {
   "id": "bach_wtc2f",
@@ -939,11 +1041,14 @@
   "hard": 456,
   "virt": 750,
   "level": {
-   "easy": 3,
-   "hard": 8,
+   "easy": 2,
+   "hard": 7,
    "virt": 9
   },
-  "pianista": true
+  "pianista": true,
+  "group": "c_wtc1",
+  "groupTitle": "Хорошо темперированный клавир, том I",
+  "part": 0
  },
  {
   "id": "bach_wtc1f",
@@ -960,7 +1065,10 @@
    "hard": 7,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_wtc1",
+  "groupTitle": "Хорошо темперированный клавир, том I",
+  "part": 0
  },
  {
   "id": "bach_wtc6p",
@@ -973,11 +1081,14 @@
   "hard": 322,
   "virt": 771,
   "level": {
-   "easy": 3,
+   "easy": 2,
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_wtc1",
+  "groupTitle": "Хорошо темперированный клавир, том I",
+  "part": 0
  },
  {
   "id": "bach_lp926",
@@ -1008,7 +1119,7 @@
   "virt": 1083,
   "level": {
    "easy": 3,
-   "hard": 7,
+   "hard": 6,
    "virt": 9
   },
   "pianista": false
@@ -1028,7 +1139,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_fr5",
+  "groupTitle": "Французская сюита № 5",
+  "part": 0
  },
  {
   "id": "bach_fr5bour",
@@ -1045,7 +1159,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_fr5",
+  "groupTitle": "Французская сюита № 5",
+  "part": 0
  },
  {
   "id": "bach_toccata",
@@ -1096,7 +1213,10 @@
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_bach_anh",
+  "groupTitle": "Нотная тетрадь Анны Магдалены Бах",
+  "part": 0
  },
  {
   "id": "moonlight2",
@@ -1127,7 +1247,10 @@
    "easy": 1297,
    "hard": 3614,
    "virt": 7309
-  }
+  },
+  "group": "moonlight",
+  "groupTitle": "Лунная соната",
+  "part": 2
  },
  {
   "id": "pathetique1",
@@ -1158,7 +1281,10 @@
    "easy": 1480,
    "hard": 3749,
    "virt": 7707
-  }
+  },
+  "group": "pathetique",
+  "groupTitle": "Патетическая соната",
+  "part": 1
  },
  {
   "id": "pathetique2",
@@ -1189,7 +1315,10 @@
    "easy": 1480,
    "hard": 3749,
    "virt": 7707
-  }
+  },
+  "group": "pathetique",
+  "groupTitle": "Патетическая соната",
+  "part": 2
  },
  {
   "id": "pathetique3",
@@ -1220,7 +1349,10 @@
    "easy": 1480,
    "hard": 3749,
    "virt": 7707
-  }
+  },
+  "group": "pathetique",
+  "groupTitle": "Патетическая соната",
+  "part": 3
  },
  {
   "id": "b_son19_1",
@@ -1251,7 +1383,10 @@
    "easy": 545,
    "hard": 1597,
    "virt": 3177
-  }
+  },
+  "group": "b_son19",
+  "groupTitle": "Соната № 19",
+  "part": 1
  },
  {
   "id": "b_son19_2",
@@ -1282,7 +1417,10 @@
    "easy": 545,
    "hard": 1597,
    "virt": 3177
-  }
+  },
+  "group": "b_son19",
+  "groupTitle": "Соната № 19",
+  "part": 2
  },
  {
   "id": "b_son20_1",
@@ -1295,7 +1433,7 @@
   "hard": 953,
   "virt": 1605,
   "level": {
-   "easy": 4,
+   "easy": 3,
    "hard": 7,
    "virt": 10
   },
@@ -1313,7 +1451,10 @@
    "easy": 756,
    "hard": 1655,
    "virt": 2881
-  }
+  },
+  "group": "b_son20",
+  "groupTitle": "Соната № 20",
+  "part": 1
  },
  {
   "id": "b_son20_2",
@@ -1344,7 +1485,10 @@
    "easy": 756,
    "hard": 1655,
    "virt": 2881
-  }
+  },
+  "group": "b_son20",
+  "groupTitle": "Соната № 20",
+  "part": 2
  },
  {
   "id": "b_son25_1",
@@ -1375,7 +1519,10 @@
    "easy": 725,
    "hard": 1707,
    "virt": 3916
-  }
+  },
+  "group": "b_son25",
+  "groupTitle": "Соната № 25 «Кукушка»",
+  "part": 1
  },
  {
   "id": "b_son25_2",
@@ -1389,7 +1536,7 @@
   "virt": 779,
   "level": {
    "easy": 3,
-   "hard": 7,
+   "hard": 6,
    "virt": 9
   },
   "pianista": false,
@@ -1406,7 +1553,10 @@
    "easy": 725,
    "hard": 1707,
    "virt": 3916
-  }
+  },
+  "group": "b_son25",
+  "groupTitle": "Соната № 25 «Кукушка»",
+  "part": 2
  },
  {
   "id": "b_son25_3",
@@ -1437,7 +1587,10 @@
    "easy": 725,
    "hard": 1707,
    "virt": 3916
-  }
+  },
+  "group": "b_son25",
+  "groupTitle": "Соната № 25 «Кукушка»",
+  "part": 3
  },
  {
   "id": "b_son1_1",
@@ -1468,7 +1621,10 @@
    "easy": 1316,
    "hard": 3085,
    "virt": 6169
-  }
+  },
+  "group": "b_son1",
+  "groupTitle": "Соната № 1",
+  "part": 1
  },
  {
   "id": "b_son1_2",
@@ -1499,7 +1655,10 @@
    "easy": 1316,
    "hard": 3085,
    "virt": 6169
-  }
+  },
+  "group": "b_son1",
+  "groupTitle": "Соната № 1",
+  "part": 2
  },
  {
   "id": "b_son1_3",
@@ -1513,7 +1672,7 @@
   "virt": 582,
   "level": {
    "easy": 2,
-   "hard": 8,
+   "hard": 7,
    "virt": 10
   },
   "pianista": false,
@@ -1530,7 +1689,10 @@
    "easy": 1316,
    "hard": 3085,
    "virt": 6169
-  }
+  },
+  "group": "b_son1",
+  "groupTitle": "Соната № 1",
+  "part": 3
  },
  {
   "id": "b_son1_4",
@@ -1561,7 +1723,10 @@
    "easy": 1316,
    "hard": 3085,
    "virt": 6169
-  }
+  },
+  "group": "b_son1",
+  "groupTitle": "Соната № 1",
+  "part": 4
  },
  {
   "id": "b_son6_1",
@@ -1592,7 +1757,10 @@
    "easy": 946,
    "hard": 2409,
    "virt": 5212
-  }
+  },
+  "group": "b_son6",
+  "groupTitle": "Соната № 6",
+  "part": 1
  },
  {
   "id": "b_son6_2",
@@ -1623,7 +1791,10 @@
    "easy": 946,
    "hard": 2409,
    "virt": 5212
-  }
+  },
+  "group": "b_son6",
+  "groupTitle": "Соната № 6",
+  "part": 2
  },
  {
   "id": "b_son6_3",
@@ -1654,7 +1825,10 @@
    "easy": 946,
    "hard": 2409,
    "virt": 5212
-  }
+  },
+  "group": "b_son6",
+  "groupTitle": "Соната № 6",
+  "part": 3
  },
  {
   "id": "b_son5_1",
@@ -1667,7 +1841,7 @@
   "hard": 1210,
   "virt": 1900,
   "level": {
-   "easy": 4,
+   "easy": 3,
    "hard": 7,
    "virt": 9
   },
@@ -1678,14 +1852,17 @@
    "n": 2,
    "duration": 497.0,
    "level": {
-    "easy": 4,
-    "hard": 8,
+    "easy": 3,
+    "hard": 7,
     "virt": 10
    },
    "easy": 913,
    "hard": 1972,
    "virt": 3621
-  }
+  },
+  "group": "b_son5",
+  "groupTitle": "Соната № 5, части I и III",
+  "part": 1
  },
  {
   "id": "b_son5_3",
@@ -1698,8 +1875,8 @@
   "hard": 762,
   "virt": 1721,
   "level": {
-   "easy": 4,
-   "hard": 8,
+   "easy": 3,
+   "hard": 7,
    "virt": 10
   },
   "pianista": false,
@@ -1709,14 +1886,17 @@
    "n": 2,
    "duration": 497.0,
    "level": {
-    "easy": 4,
-    "hard": 8,
+    "easy": 3,
+    "hard": 7,
     "virt": 10
    },
    "easy": 913,
    "hard": 1972,
    "virt": 3621
-  }
+  },
+  "group": "b_son5",
+  "groupTitle": "Соната № 5, части I и III",
+  "part": 2
  },
  {
   "id": "b_son24_1",
@@ -1747,7 +1927,10 @@
    "easy": 691,
    "hard": 1596,
    "virt": 3560
-  }
+  },
+  "group": "b_son24",
+  "groupTitle": "Соната № 24 «Тереза»",
+  "part": 1
  },
  {
   "id": "b_son24_2",
@@ -1761,7 +1944,7 @@
   "virt": 1710,
   "level": {
    "easy": 3,
-   "hard": 7,
+   "hard": 6,
    "virt": 10
   },
   "pianista": false,
@@ -1778,7 +1961,10 @@
    "easy": 691,
    "hard": 1596,
    "virt": 3560
-  }
+  },
+  "group": "b_son24",
+  "groupTitle": "Соната № 24 «Тереза»",
+  "part": 2
  },
  {
   "id": "tempest1",
@@ -1809,7 +1995,10 @@
    "easy": 822,
    "hard": 2336,
    "virt": 4143
-  }
+  },
+  "group": "tempest",
+  "groupTitle": "Соната № 17 «Буря», части I–II",
+  "part": 1
  },
  {
   "id": "tempest2",
@@ -1822,7 +2011,7 @@
   "hard": 1099,
   "virt": 1485,
   "level": {
-   "easy": 2,
+   "easy": 1,
    "hard": 5,
    "virt": 9
   },
@@ -1840,7 +2029,10 @@
    "easy": 822,
    "hard": 2336,
    "virt": 4143
-  }
+  },
+  "group": "tempest",
+  "groupTitle": "Соната № 17 «Буря», части I–II",
+  "part": 2
  },
  {
   "id": "appassionata2",
@@ -1854,7 +2046,7 @@
   "virt": 1314,
   "level": {
    "easy": 4,
-   "hard": 8,
+   "hard": 7,
    "virt": 9
   },
   "pianista": false,
@@ -1871,7 +2063,10 @@
    "easy": 1265,
    "hard": 2867,
    "virt": 7956
-  }
+  },
+  "group": "appass",
+  "groupTitle": "Аппассионата, части II–III",
+  "part": 1
  },
  {
   "id": "b_menuett82",
@@ -1970,7 +2165,10 @@
    "easy": 776,
    "hard": 1867,
    "virt": 3438
-  }
+  },
+  "group": "k545",
+  "groupTitle": "Соната K. 545",
+  "part": 2
  },
  {
   "id": "k545_3",
@@ -2001,7 +2199,10 @@
    "easy": 776,
    "hard": 1867,
    "virt": 3438
-  }
+  },
+  "group": "k545",
+  "groupTitle": "Соната K. 545",
+  "part": 3
  },
  {
   "id": "k331_tema",
@@ -2014,11 +2215,14 @@
   "hard": 201,
   "virt": 444,
   "level": {
-   "easy": 2,
+   "easy": 1,
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_k331",
+  "groupTitle": "Соната K. 331: тема и вариации",
+  "part": 0
  },
  {
   "id": "k331_v1",
@@ -2031,11 +2235,14 @@
   "hard": 318,
   "virt": 624,
   "level": {
-   "easy": 4,
+   "easy": 3,
    "hard": 8,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_k331",
+  "groupTitle": "Соната K. 331: тема и вариации",
+  "part": 0
  },
  {
   "id": "k331_v2",
@@ -2052,7 +2259,10 @@
    "hard": 7,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_k331",
+  "groupTitle": "Соната K. 331: тема и вариации",
+  "part": 0
  },
  {
   "id": "k331_v3",
@@ -2065,11 +2275,14 @@
   "hard": 346,
   "virt": 940,
   "level": {
-   "easy": 4,
+   "easy": 3,
    "hard": 7,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_k331",
+  "groupTitle": "Соната K. 331: тема и вариации",
+  "part": 0
  },
  {
   "id": "k331_v4",
@@ -2086,7 +2299,10 @@
    "hard": 6,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_k331",
+  "groupTitle": "Соната K. 331: тема и вариации",
+  "part": 0
  },
  {
   "id": "k331_v6",
@@ -2100,10 +2316,13 @@
   "virt": 858,
   "level": {
    "easy": 4,
-   "hard": 8,
+   "hard": 7,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_k331",
+  "groupTitle": "Соната K. 331: тема и вариации",
+  "part": 0
  },
  {
   "id": "m_fantasy397",
@@ -2202,7 +2421,7 @@
   "virt": 2435,
   "level": {
    "easy": 2,
-   "hard": 7,
+   "hard": 6,
    "virt": 10
   },
   "pianista": true,
@@ -2213,13 +2432,16 @@
    "duration": 556.3,
    "level": {
     "easy": 2,
-    "hard": 7,
+    "hard": 6,
     "virt": 10
    },
    "easy": 659,
    "hard": 2175,
    "virt": 5249
-  }
+  },
+  "group": "nachtmusik",
+  "groupTitle": "Маленькая ночная серенада, части I и IV",
+  "part": 1
  },
  {
   "id": "nachtmusik4",
@@ -2233,7 +2455,7 @@
   "virt": 2814,
   "level": {
    "easy": 2,
-   "hard": 7,
+   "hard": 6,
    "virt": 10
   },
   "pianista": true,
@@ -2244,13 +2466,16 @@
    "duration": 556.3,
    "level": {
     "easy": 2,
-    "hard": 7,
+    "hard": 6,
     "virt": 10
    },
    "easy": 659,
    "hard": 2175,
    "virt": 5249
-  }
+  },
+  "group": "nachtmusik",
+  "groupTitle": "Маленькая ночная серенада, части I и IV",
+  "part": 2
  },
  {
   "id": "m_sym25",
@@ -2284,7 +2509,10 @@
    "hard": 7,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ch_noct",
+  "groupTitle": "Ноктюрны",
+  "part": 0
  },
  {
   "id": "ch_noct3",
@@ -2297,11 +2525,14 @@
   "hard": 1479,
   "virt": 2323,
   "level": {
-   "easy": 4,
+   "easy": 3,
    "hard": 8,
-   "virt": 10
+   "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ch_noct",
+  "groupTitle": "Ноктюрны",
+  "part": 0
  },
  {
   "id": "ch_noct8",
@@ -2314,11 +2545,14 @@
   "hard": 1001,
   "virt": 1784,
   "level": {
-   "easy": 3,
-   "hard": 7,
+   "easy": 2,
+   "hard": 6,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ch_noct",
+  "groupTitle": "Ноктюрны",
+  "part": 0
  },
  {
   "id": "ch_noct19",
@@ -2335,7 +2569,10 @@
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ch_noct",
+  "groupTitle": "Ноктюрны",
+  "part": 0
  },
  {
   "id": "ch_waltz692",
@@ -2350,7 +2587,7 @@
   "level": {
    "easy": 3,
    "hard": 7,
-   "virt": 10
+   "virt": 9
   },
   "pianista": true
  },
@@ -2369,7 +2606,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ch_pr",
+  "groupTitle": "24 прелюдии, op. 28",
+  "part": 0
  },
  {
   "id": "ch_pr3",
@@ -2386,7 +2626,10 @@
    "hard": 8,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ch_pr",
+  "groupTitle": "24 прелюдии, op. 28",
+  "part": 0
  },
  {
   "id": "ch_pr4",
@@ -2403,7 +2646,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ch_pr",
+  "groupTitle": "24 прелюдии, op. 28",
+  "part": 0
  },
  {
   "id": "ch_pr6",
@@ -2420,7 +2666,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ch_pr",
+  "groupTitle": "24 прелюдии, op. 28",
+  "part": 0
  },
  {
   "id": "ch_pr8",
@@ -2437,7 +2686,10 @@
    "hard": 5,
    "virt": 10
   },
-  "pianista": true
+  "pianista": true,
+  "group": "c_ch_pr",
+  "groupTitle": "24 прелюдии, op. 28",
+  "part": 0
  },
  {
   "id": "ch_pr9",
@@ -2451,10 +2703,13 @@
   "virt": 357,
   "level": {
    "easy": 3,
-   "hard": 6,
+   "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ch_pr",
+  "groupTitle": "24 прелюдии, op. 28",
+  "part": 0
  },
  {
   "id": "ch_pr12",
@@ -2471,7 +2726,10 @@
    "hard": 7,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ch_pr",
+  "groupTitle": "24 прелюдии, op. 28",
+  "part": 0
  },
  {
   "id": "ch_pr13",
@@ -2488,7 +2746,10 @@
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ch_pr",
+  "groupTitle": "24 прелюдии, op. 28",
+  "part": 0
  },
  {
   "id": "ch_pr15",
@@ -2505,7 +2766,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": true
+  "pianista": true,
+  "group": "c_ch_pr",
+  "groupTitle": "24 прелюдии, op. 28",
+  "part": 0
  },
  {
   "id": "ch_pr16",
@@ -2522,7 +2786,10 @@
    "hard": 8,
    "virt": 11
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ch_pr",
+  "groupTitle": "24 прелюдии, op. 28",
+  "part": 0
  },
  {
   "id": "ch_pr18",
@@ -2539,7 +2806,10 @@
    "hard": 8,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ch_pr",
+  "groupTitle": "24 прелюдии, op. 28",
+  "part": 0
  },
  {
   "id": "ch_pr19",
@@ -2554,9 +2824,12 @@
   "level": {
    "easy": 2,
    "hard": 6,
-   "virt": 11
+   "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ch_pr",
+  "groupTitle": "24 прелюдии, op. 28",
+  "part": 0
  },
  {
   "id": "ch_pr20",
@@ -2573,7 +2846,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ch_pr",
+  "groupTitle": "24 прелюдии, op. 28",
+  "part": 0
  },
  {
   "id": "ch_pr22",
@@ -2590,7 +2866,10 @@
    "hard": 7,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ch_pr",
+  "groupTitle": "24 прелюдии, op. 28",
+  "part": 0
  },
  {
   "id": "ch_pr23",
@@ -2607,7 +2886,10 @@
    "hard": 6,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ch_pr",
+  "groupTitle": "24 прелюдии, op. 28",
+  "part": 0
  },
  {
   "id": "ch_pr24",
@@ -2624,7 +2906,10 @@
    "hard": 8,
    "virt": 11
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ch_pr",
+  "groupTitle": "24 прелюдии, op. 28",
+  "part": 0
  },
  {
   "id": "ch_pr45",
@@ -2641,7 +2926,10 @@
    "hard": 7,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ch_pr",
+  "groupTitle": "24 прелюдии, op. 28",
+  "part": 0
  },
  {
   "id": "ch_et101",
@@ -2658,7 +2946,10 @@
    "hard": 7,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ch_et",
+  "groupTitle": "Этюды",
+  "part": 0
  },
  {
   "id": "ch_et102",
@@ -2672,10 +2963,13 @@
   "virt": 1146,
   "level": {
    "easy": 4,
-   "hard": 8,
+   "hard": 7,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ch_et",
+  "groupTitle": "Этюды",
+  "part": 0
  },
  {
   "id": "ch_et105",
@@ -2692,7 +2986,10 @@
    "hard": 6,
    "virt": 11
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ch_et",
+  "groupTitle": "Этюды",
+  "part": 0
  },
  {
   "id": "ch_et109",
@@ -2709,7 +3006,10 @@
    "hard": 8,
    "virt": 11
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ch_et",
+  "groupTitle": "Этюды",
+  "part": 0
  },
  {
   "id": "ch_et1012",
@@ -2726,7 +3026,10 @@
    "hard": 8,
    "virt": 10
   },
-  "pianista": true
+  "pianista": true,
+  "group": "c_ch_et",
+  "groupTitle": "Этюды",
+  "part": 0
  },
  {
   "id": "ch_et251",
@@ -2743,7 +3046,10 @@
    "hard": 5,
    "virt": 11
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ch_et",
+  "groupTitle": "Этюды",
+  "part": 0
  },
  {
   "id": "ch_et252",
@@ -2760,7 +3066,10 @@
    "hard": 7,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ch_et",
+  "groupTitle": "Этюды",
+  "part": 0
  },
  {
   "id": "ch_maz331",
@@ -2777,7 +3086,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ch_maz",
+  "groupTitle": "Мазурки",
+  "part": 0
  },
  {
   "id": "ch_maz61",
@@ -2794,7 +3106,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ch_maz",
+  "groupTitle": "Мазурки",
+  "part": 0
  },
  {
   "id": "ch_son2fin",
@@ -2828,7 +3143,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ch_et",
+  "groupTitle": "Этюды",
+  "part": 0
  },
  {
   "id": "sch_kind1",
@@ -2845,7 +3163,10 @@
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sch_kind",
+  "groupTitle": "Детские сцены, op. 15",
+  "part": 0
  },
  {
   "id": "sch_kind2",
@@ -2862,7 +3183,10 @@
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sch_kind",
+  "groupTitle": "Детские сцены, op. 15",
+  "part": 0
  },
  {
   "id": "sch_kind6",
@@ -2879,7 +3203,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sch_kind",
+  "groupTitle": "Детские сцены, op. 15",
+  "part": 0
  },
  {
   "id": "sch_alb1",
@@ -2892,11 +3219,14 @@
   "hard": 186,
   "virt": 303,
   "level": {
-   "easy": 2,
+   "easy": 1,
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sch_alb",
+  "groupTitle": "Альбом для юношества, op. 68",
+  "part": 0
  },
  {
   "id": "sch_alb2",
@@ -2913,7 +3243,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sch_alb",
+  "groupTitle": "Альбом для юношества, op. 68",
+  "part": 0
  },
  {
   "id": "sch_alb3",
@@ -2930,7 +3263,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sch_alb",
+  "groupTitle": "Альбом для юношества, op. 68",
+  "part": 0
  },
  {
   "id": "sch_alb4",
@@ -2947,7 +3283,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sch_alb",
+  "groupTitle": "Альбом для юношества, op. 68",
+  "part": 0
  },
  {
   "id": "sch_alb5",
@@ -2964,7 +3303,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sch_alb",
+  "groupTitle": "Альбом для юношества, op. 68",
+  "part": 0
  },
  {
   "id": "sch_alb6",
@@ -2981,7 +3323,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sch_alb",
+  "groupTitle": "Альбом для юношества, op. 68",
+  "part": 0
  },
  {
   "id": "sch_alb7",
@@ -2998,7 +3343,10 @@
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sch_alb",
+  "groupTitle": "Альбом для юношества, op. 68",
+  "part": 0
  },
  {
   "id": "sch_alb9",
@@ -3015,7 +3363,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sch_alb",
+  "groupTitle": "Альбом для юношества, op. 68",
+  "part": 0
  },
  {
   "id": "sch_alb10",
@@ -3032,7 +3383,10 @@
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sch_alb",
+  "groupTitle": "Альбом для юношества, op. 68",
+  "part": 0
  },
  {
   "id": "sch_alb11",
@@ -3049,7 +3403,10 @@
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sch_alb",
+  "groupTitle": "Альбом для юношества, op. 68",
+  "part": 0
  },
  {
   "id": "sch_alb12",
@@ -3063,10 +3420,13 @@
   "virt": 1329,
   "level": {
    "easy": 2,
-   "hard": 7,
+   "hard": 6,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sch_alb",
+  "groupTitle": "Альбом для юношества, op. 68",
+  "part": 0
  },
  {
   "id": "sch_alb13",
@@ -3083,7 +3443,10 @@
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sch_alb",
+  "groupTitle": "Альбом для юношества, op. 68",
+  "part": 0
  },
  {
   "id": "sch_alb14",
@@ -3100,7 +3463,10 @@
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sch_alb",
+  "groupTitle": "Альбом для юношества, op. 68",
+  "part": 0
  },
  {
   "id": "sch_alb16",
@@ -3117,7 +3483,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sch_alb",
+  "groupTitle": "Альбом для юношества, op. 68",
+  "part": 0
  },
  {
   "id": "sch_alb18",
@@ -3131,10 +3500,13 @@
   "virt": 436,
   "level": {
    "easy": 1,
-   "hard": 6,
+   "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sch_alb",
+  "groupTitle": "Альбом для юношества, op. 68",
+  "part": 0
  },
  {
   "id": "sch_alb36",
@@ -3147,11 +3519,14 @@
   "hard": 376,
   "virt": 831,
   "level": {
-   "easy": 4,
+   "easy": 3,
    "hard": 8,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sch_alb",
+  "groupTitle": "Альбом для юношества, op. 68",
+  "part": 0
  },
  {
   "id": "sch_romance",
@@ -3185,7 +3560,10 @@
    "hard": 8,
    "virt": 10
   },
-  "pianista": true
+  "pianista": true,
+  "group": "c_sb_impr",
+  "groupTitle": "Экспромты, op. 90",
+  "part": 0
  },
  {
   "id": "sb_impr3",
@@ -3199,10 +3577,13 @@
   "virt": 2561,
   "level": {
    "easy": 1,
-   "hard": 8,
+   "hard": 7,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sb_impr",
+  "groupTitle": "Экспромты, op. 90",
+  "part": 0
  },
  {
   "id": "sb_impr1",
@@ -3219,7 +3600,10 @@
    "hard": 8,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sb_impr",
+  "groupTitle": "Экспромты, op. 90",
+  "part": 0
  },
  {
   "id": "sb_impr4",
@@ -3233,10 +3617,13 @@
   "virt": 4536,
   "level": {
    "easy": 3,
-   "hard": 8,
+   "hard": 7,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sb_impr",
+  "groupTitle": "Экспромты, op. 90",
+  "part": 0
  },
  {
   "id": "sb_hung",
@@ -3251,7 +3638,7 @@
   "level": {
    "easy": 3,
    "hard": 6,
-   "virt": 10
+   "virt": 9
   },
   "pianista": false
  },
@@ -3301,7 +3688,7 @@
   "virt": 1432,
   "level": {
    "easy": 4,
-   "hard": 6,
+   "hard": 5,
    "virt": 9
   },
   "pianista": false
@@ -3338,7 +3725,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_li_cons",
+  "groupTitle": "Утешения",
+  "part": 0
  },
  {
   "id": "li_cons4",
@@ -3355,7 +3745,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_li_cons",
+  "groupTitle": "Утешения",
+  "part": 0
  },
  {
   "id": "tch_jan",
@@ -3368,11 +3761,14 @@
   "hard": 895,
   "virt": 1303,
   "level": {
-   "easy": 4,
+   "easy": 3,
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_tch_seasons",
+  "groupTitle": "Времена года, op. 37a",
+  "part": 0
  },
  {
   "id": "tch_feb",
@@ -3389,7 +3785,10 @@
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_tch_seasons",
+  "groupTitle": "Времена года, op. 37a",
+  "part": 0
  },
  {
   "id": "tch_aug",
@@ -3403,10 +3802,13 @@
   "virt": 2035,
   "level": {
    "easy": 1,
-   "hard": 7,
+   "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_tch_seasons",
+  "groupTitle": "Времена года, op. 37a",
+  "part": 0
  },
  {
   "id": "tch_prayer",
@@ -3437,8 +3839,8 @@
   "virt": 733,
   "level": {
    "easy": 4,
-   "hard": 8,
-   "virt": 10
+   "hard": 7,
+   "virt": 9
   },
   "pianista": true
  },
@@ -3457,7 +3859,10 @@
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ra_prel",
+  "groupTitle": "Прелюдии, op. 23",
+  "part": 0
  },
  {
   "id": "ra_23_2",
@@ -3474,7 +3879,10 @@
    "hard": 8,
    "virt": 11
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ra_prel",
+  "groupTitle": "Прелюдии, op. 23",
+  "part": 0
  },
  {
   "id": "ra_23_4",
@@ -3487,11 +3895,14 @@
   "hard": 899,
   "virt": 1184,
   "level": {
-   "easy": 3,
+   "easy": 2,
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ra_prel",
+  "groupTitle": "Прелюдии, op. 23",
+  "part": 0
  },
  {
   "id": "ra_23_5",
@@ -3508,7 +3919,10 @@
    "hard": 8,
    "virt": 10
   },
-  "pianista": true
+  "pianista": true,
+  "group": "c_ra_prel",
+  "groupTitle": "Прелюдии, op. 23",
+  "part": 0
  },
  {
   "id": "ra_23_6",
@@ -3525,7 +3939,10 @@
    "hard": 7,
    "virt": 9
   },
-  "pianista": true
+  "pianista": true,
+  "group": "c_ra_prel",
+  "groupTitle": "Прелюдии, op. 23",
+  "part": 0
  },
  {
   "id": "ra_23_10",
@@ -3542,7 +3959,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ra_prel",
+  "groupTitle": "Прелюдии, op. 23",
+  "part": 0
  },
  {
   "id": "scr_11",
@@ -3559,7 +3979,10 @@
    "hard": 7,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_scr",
+  "groupTitle": "Прелюдии Скрябина",
+  "part": 0
  },
  {
   "id": "scr_59",
@@ -3573,10 +3996,13 @@
   "virt": 683,
   "level": {
    "easy": 4,
-   "hard": 7,
-   "virt": 10
+   "hard": 6,
+   "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_scr",
+  "groupTitle": "Прелюдии Скрябина",
+  "part": 0
  },
  {
   "id": "scr_16_1",
@@ -3593,7 +4019,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_scr",
+  "groupTitle": "Прелюдии Скрябина",
+  "part": 0
  },
  {
   "id": "scr_16_2",
@@ -3608,9 +4037,12 @@
   "level": {
    "easy": 1,
    "hard": 5,
-   "virt": 10
+   "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_scr",
+  "groupTitle": "Прелюдии Скрябина",
+  "part": 0
  },
  {
   "id": "scr_16_3",
@@ -3627,7 +4059,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_scr",
+  "groupTitle": "Прелюдии Скрябина",
+  "part": 0
  },
  {
   "id": "scr_16_4",
@@ -3644,7 +4079,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_scr",
+  "groupTitle": "Прелюдии Скрябина",
+  "part": 0
  },
  {
   "id": "gr_ase",
@@ -3661,7 +4099,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_gr",
+  "groupTitle": "Лирические пьесы Грига",
+  "part": 0
  },
  {
   "id": "gr_dwarfs",
@@ -3678,7 +4119,10 @@
    "hard": 8,
    "virt": 10
   },
-  "pianista": true
+  "pianista": true,
+  "group": "c_gr",
+  "groupTitle": "Лирические пьесы Грига",
+  "part": 0
  },
  {
   "id": "gr_wedding",
@@ -3691,11 +4135,14 @@
   "hard": 1455,
   "virt": 3397,
   "level": {
-   "easy": 3,
-   "hard": 7,
+   "easy": 2,
+   "hard": 6,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_gr",
+  "groupTitle": "Лирические пьесы Грига",
+  "part": 0
  },
  {
   "id": "gr_album",
@@ -3710,9 +4157,12 @@
   "level": {
    "easy": 2,
    "hard": 7,
-   "virt": 10
+   "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_gr",
+  "groupTitle": "Лирические пьесы Грига",
+  "part": 0
  },
  {
   "id": "gr_lualat",
@@ -3729,7 +4179,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_gr",
+  "groupTitle": "Лирические пьесы Грига",
+  "part": 0
  },
  {
   "id": "deb_arab2",
@@ -3744,7 +4197,7 @@
   "level": {
    "easy": 1,
    "hard": 7,
-   "virt": 10
+   "virt": 9
   },
   "pianista": false
  },
@@ -3780,7 +4233,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sat",
+  "groupTitle": "Сати",
+  "part": 0
  },
  {
   "id": "gymno3",
@@ -3797,7 +4253,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sat",
+  "groupTitle": "Сати",
+  "part": 0
  },
  {
   "id": "gnossienne2",
@@ -3814,7 +4273,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sat",
+  "groupTitle": "Сати",
+  "part": 0
  },
  {
   "id": "gnossienne3",
@@ -3831,7 +4293,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sat",
+  "groupTitle": "Сати",
+  "part": 0
  },
  {
   "id": "sat_danse",
@@ -3846,9 +4311,12 @@
   "level": {
    "easy": 3,
    "hard": 6,
-   "virt": 10
+   "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sat",
+  "groupTitle": "Сати",
+  "part": 0
  },
  {
   "id": "sat_tyrol",
@@ -3862,10 +4330,13 @@
   "virt": 559,
   "level": {
    "easy": 1,
-   "hard": 6,
+   "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sat",
+  "groupTitle": "Сати",
+  "part": 0
  },
  {
   "id": "bu_candeur",
@@ -3878,11 +4349,14 @@
   "hard": 164,
   "virt": 227,
   "level": {
-   "easy": 4,
+   "easy": 3,
    "hard": 7,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_bu",
+  "groupTitle": "Бургмюллер: пьесы",
+  "part": 0
  },
  {
   "id": "bu_pastorale",
@@ -3899,7 +4373,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_bu",
+  "groupTitle": "Бургмюллер: пьесы",
+  "part": 0
  },
  {
   "id": "bu_reunion",
@@ -3916,7 +4393,10 @@
    "hard": 7,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_bu",
+  "groupTitle": "Бургмюллер: пьесы",
+  "part": 0
  },
  {
   "id": "bu_chasse",
@@ -3933,7 +4413,10 @@
    "hard": 6,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_bu",
+  "groupTitle": "Бургмюллер: пьесы",
+  "part": 0
  },
  {
   "id": "bu_fleur",
@@ -3950,7 +4433,10 @@
    "hard": 7,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_bu",
+  "groupTitle": "Бургмюллер: пьесы",
+  "part": 0
  },
  {
   "id": "bu_adieu",
@@ -3967,7 +4453,10 @@
    "hard": 6,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_bu",
+  "groupTitle": "Бургмюллер: пьесы",
+  "part": 0
  },
  {
   "id": "bu_consol",
@@ -3984,7 +4473,10 @@
    "hard": 7,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_bu",
+  "groupTitle": "Бургмюллер: пьесы",
+  "part": 0
  },
  {
   "id": "bu_styrienne",
@@ -3997,11 +4489,14 @@
   "hard": 153,
   "virt": 314,
   "level": {
-   "easy": 3,
+   "easy": 2,
    "hard": 6,
-   "virt": 10
+   "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_bu",
+  "groupTitle": "Бургмюллер: пьесы",
+  "part": 0
  },
  {
   "id": "bu_ballade",
@@ -4018,7 +4513,10 @@
    "hard": 6,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_bu",
+  "groupTitle": "Бургмюллер: пьесы",
+  "part": 0
  },
  {
   "id": "jo_elite",
@@ -4035,7 +4533,10 @@
    "hard": 7,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_jo",
+  "groupTitle": "Регтаймы Скотта Джоплина",
+  "part": 0
  },
  {
   "id": "jo_something",
@@ -4052,7 +4553,10 @@
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_jo",
+  "groupTitle": "Регтаймы Скотта Джоплина",
+  "part": 0
  },
  {
   "id": "jo_wallst",
@@ -4067,9 +4571,12 @@
   "level": {
    "easy": 1,
    "hard": 7,
-   "virt": 10
+   "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_jo",
+  "groupTitle": "Регтаймы Скотта Джоплина",
+  "part": 0
  },
  {
   "id": "jo_pineapple",
@@ -4082,11 +4589,14 @@
   "hard": 661,
   "virt": 2080,
   "level": {
-   "easy": 4,
+   "easy": 3,
    "hard": 6,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_jo",
+  "groupTitle": "Регтаймы Скотта Джоплина",
+  "part": 0
  },
  {
   "id": "jo_search",
@@ -4101,9 +4611,12 @@
   "level": {
    "easy": 1,
    "hard": 7,
-   "virt": 10
+   "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_jo",
+  "groupTitle": "Регтаймы Скотта Джоплина",
+  "part": 0
  },
  {
   "id": "jo_peach",
@@ -4120,7 +4633,10 @@
    "hard": 8,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_jo",
+  "groupTitle": "Регтаймы Скотта Джоплина",
+  "part": 0
  },
  {
   "id": "jo_easy",
@@ -4134,10 +4650,13 @@
   "virt": 2234,
   "level": {
    "easy": 1,
-   "hard": 7,
+   "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_jo",
+  "groupTitle": "Регтаймы Скотта Джоплина",
+  "part": 0
  },
  {
   "id": "jo_bethena",
@@ -4154,7 +4673,10 @@
    "hard": 7,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_jo",
+  "groupTitle": "Регтаймы Скотта Джоплина",
+  "part": 0
  },
  {
   "id": "jo_sunflower",
@@ -4168,10 +4690,13 @@
   "virt": 2254,
   "level": {
    "easy": 2,
-   "hard": 8,
+   "hard": 7,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_jo",
+  "groupTitle": "Регтаймы Скотта Джоплина",
+  "part": 0
  },
  {
   "id": "jo_sugar",
@@ -4188,7 +4713,10 @@
    "hard": 6,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_jo",
+  "groupTitle": "Регтаймы Скотта Джоплина",
+  "part": 0
  },
  {
   "id": "jo_solace",
@@ -4203,9 +4731,12 @@
   "level": {
    "easy": 2,
    "hard": 7,
-   "virt": 10
+   "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_jo",
+  "groupTitle": "Регтаймы Скотта Джоплина",
+  "part": 0
  },
  {
   "id": "jo_eugenia",
@@ -4219,10 +4750,13 @@
   "virt": 1516,
   "level": {
    "easy": 1,
-   "hard": 8,
+   "hard": 7,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_jo",
+  "groupTitle": "Регтаймы Скотта Джоплина",
+  "part": 0
  },
  {
   "id": "sw_folk2",
@@ -4239,7 +4773,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sw",
+  "groupTitle": "Шведские народные танцы",
+  "part": 0
  },
  {
   "id": "sw_folk33",
@@ -4252,11 +4789,14 @@
   "hard": 282,
   "virt": 545,
   "level": {
-   "easy": 4,
+   "easy": 3,
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sw",
+  "groupTitle": "Шведские народные танцы",
+  "part": 0
  },
  {
   "id": "sw_folk215",
@@ -4269,11 +4809,14 @@
   "hard": 188,
   "virt": 368,
   "level": {
-   "easy": 3,
+   "easy": 2,
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sw",
+  "groupTitle": "Шведские народные танцы",
+  "part": 0
  },
  {
   "id": "sw_folk312",
@@ -4286,11 +4829,14 @@
   "hard": 184,
   "virt": 326,
   "level": {
-   "easy": 3,
+   "easy": 2,
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sw",
+  "groupTitle": "Шведские народные танцы",
+  "part": 0
  },
  {
   "id": "ha_gavotte",
@@ -4307,7 +4853,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ha",
+  "groupTitle": "Сюиты и пьесы Генделя",
+  "part": 0
  },
  {
   "id": "ha_menuet",
@@ -4324,7 +4873,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ha",
+  "groupTitle": "Сюиты и пьесы Генделя",
+  "part": 0
  },
  {
   "id": "ha_air",
@@ -4341,7 +4893,10 @@
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ha",
+  "groupTitle": "Сюиты и пьесы Генделя",
+  "part": 0
  },
  {
   "id": "ha_allemande",
@@ -4358,7 +4913,10 @@
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ha",
+  "groupTitle": "Сюиты и пьесы Генделя",
+  "part": 0
  },
  {
   "id": "ha_toccata",
@@ -4371,11 +4929,14 @@
   "hard": 215,
   "virt": 363,
   "level": {
-   "easy": 4,
+   "easy": 3,
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ha",
+  "groupTitle": "Сюиты и пьесы Генделя",
+  "part": 0
  },
  {
   "id": "ha_sonatina",
@@ -4392,7 +4953,10 @@
    "hard": 7,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ha",
+  "groupTitle": "Сюиты и пьесы Генделя",
+  "part": 0
  },
  {
   "id": "ha_fireworks",
@@ -4409,7 +4973,10 @@
    "hard": 7,
    "virt": 10
   },
-  "pianista": true
+  "pianista": true,
+  "group": "c_ha",
+  "groupTitle": "Сюиты и пьесы Генделя",
+  "part": 0
  },
  {
   "id": "sc_c",
@@ -4426,7 +4993,10 @@
    "hard": 7,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sc",
+  "groupTitle": "Сонаты Скарлатти",
+  "part": 0
  },
  {
   "id": "sc_k11",
@@ -4443,7 +5013,10 @@
    "hard": 7,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sc",
+  "groupTitle": "Сонаты Скарлатти",
+  "part": 0
  },
  {
   "id": "sc_k491",
@@ -4460,7 +5033,10 @@
    "hard": 8,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sc",
+  "groupTitle": "Сонаты Скарлатти",
+  "part": 0
  },
  {
   "id": "sc_k455",
@@ -4477,7 +5053,10 @@
    "hard": 6,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_sc",
+  "groupTitle": "Сонаты Скарлатти",
+  "part": 0
  },
  {
   "id": "ra_sauvages",
@@ -4494,7 +5073,10 @@
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ra_p",
+  "groupTitle": "Рамо",
+  "part": 0
  },
  {
   "id": "ra_plaintes",
@@ -4511,7 +5093,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ra_p",
+  "groupTitle": "Рамо",
+  "part": 0
  },
  {
   "id": "ra_tambourin",
@@ -4528,7 +5113,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ra_p",
+  "groupTitle": "Рамо",
+  "part": 0
  },
  {
   "id": "hy_27_1",
@@ -4558,8 +5146,8 @@
   "hard": 433,
   "virt": 647,
   "level": {
-   "easy": 3,
-   "hard": 6,
+   "easy": 2,
+   "hard": 5,
    "virt": 9
   },
   "pianista": false
@@ -4611,7 +5199,7 @@
   "level": {
    "easy": 2,
    "hard": 7,
-   "virt": 10
+   "virt": 9
   },
   "pianista": false
  },
@@ -4644,7 +5232,10 @@
    "easy": 382,
    "hard": 713,
    "virt": 1136
-  }
+  },
+  "group": "cl_36_1",
+  "groupTitle": "Сонатина op. 36 № 1",
+  "part": 1
  },
  {
   "id": "cl_36_1_2",
@@ -4675,7 +5266,10 @@
    "easy": 382,
    "hard": 713,
    "virt": 1136
-  }
+  },
+  "group": "cl_36_1",
+  "groupTitle": "Сонатина op. 36 № 1",
+  "part": 2
  },
  {
   "id": "cl_36_1_3",
@@ -4706,7 +5300,10 @@
    "easy": 382,
    "hard": 713,
    "virt": 1136
-  }
+  },
+  "group": "cl_36_1",
+  "groupTitle": "Сонатина op. 36 № 1",
+  "part": 3
  },
  {
   "id": "cl_ahvous",
@@ -4736,8 +5333,8 @@
   "hard": 287,
   "virt": 558,
   "level": {
-   "easy": 4,
-   "hard": 7,
+   "easy": 3,
+   "hard": 6,
    "virt": 10
   },
   "pianista": false
@@ -4757,7 +5354,10 @@
    "hard": 7,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_du",
+  "groupTitle": "Лёгкие сонаты, op. 46",
+  "part": 0
  },
  {
   "id": "du_46_2",
@@ -4774,7 +5374,10 @@
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_du",
+  "groupTitle": "Лёгкие сонаты, op. 46",
+  "part": 0
  },
  {
   "id": "du_46_4",
@@ -4791,7 +5394,10 @@
    "hard": 7,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_du",
+  "groupTitle": "Лёгкие сонаты, op. 46",
+  "part": 0
  },
  {
   "id": "du_46_5",
@@ -4808,7 +5414,10 @@
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_du",
+  "groupTitle": "Лёгкие сонаты, op. 46",
+  "part": 0
  },
  {
   "id": "ku_20_1",
@@ -4825,7 +5434,10 @@
    "hard": 7,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ku",
+  "groupTitle": "Сонатина op. 20 № 1",
+  "part": 0
  },
  {
   "id": "ku_20_2",
@@ -4842,7 +5454,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ku",
+  "groupTitle": "Сонатина op. 20 № 1",
+  "part": 0
  },
  {
   "id": "ku_20_3",
@@ -4859,7 +5474,10 @@
    "hard": 8,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ku",
+  "groupTitle": "Сонатина op. 20 № 1",
+  "part": 0
  },
  {
   "id": "cz_840_1",
@@ -4876,7 +5494,10 @@
    "hard": 6,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_cz",
+  "groupTitle": "Мелодические этюды, op. 840",
+  "part": 0
  },
  {
   "id": "cz_840_3",
@@ -4889,11 +5510,14 @@
   "hard": 195,
   "virt": 384,
   "level": {
-   "easy": 4,
+   "easy": 3,
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_cz",
+  "groupTitle": "Мелодические этюды, op. 840",
+  "part": 0
  },
  {
   "id": "cz_840_4",
@@ -4910,7 +5534,10 @@
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_cz",
+  "groupTitle": "Мелодические этюды, op. 840",
+  "part": 0
  },
  {
   "id": "cz_840_10",
@@ -4923,11 +5550,14 @@
   "hard": 313,
   "virt": 577,
   "level": {
-   "easy": 4,
-   "hard": 8,
+   "easy": 3,
+   "hard": 7,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_cz",
+  "groupTitle": "Мелодические этюды, op. 840",
+  "part": 0
  },
  {
   "id": "me_gondola196",
@@ -4944,7 +5574,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": true
+  "pianista": true,
+  "group": "c_me_sww",
+  "groupTitle": "Песни без слов",
+  "part": 0
  },
  {
   "id": "me_gondola306",
@@ -4961,7 +5594,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_me_sww",
+  "groupTitle": "Песни без слов",
+  "part": 0
  },
  {
   "id": "me_851",
@@ -4978,7 +5614,10 @@
    "hard": 7,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_me_sww",
+  "groupTitle": "Песни без слов",
+  "part": 0
  },
  {
   "id": "me_1023",
@@ -4992,10 +5631,13 @@
   "virt": 1063,
   "level": {
    "easy": 3,
-   "hard": 8,
+   "hard": 7,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_me_sww",
+  "groupTitle": "Песни без слов",
+  "part": 0
  },
  {
   "id": "me_535",
@@ -5012,7 +5654,10 @@
    "hard": 8,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_me_sww",
+  "groupTitle": "Песни без слов",
+  "part": 0
  },
  {
   "id": "me_wedding",
@@ -5029,7 +5674,10 @@
    "hard": 7,
    "virt": 9
   },
-  "pianista": true
+  "pianista": true,
+  "group": "c_me_sww",
+  "groupTitle": "Песни без слов",
+  "part": 0
  },
  {
   "id": "mu_prom",
@@ -5042,11 +5690,14 @@
   "hard": 291,
   "virt": 436,
   "level": {
-   "easy": 2,
+   "easy": 1,
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_mu",
+  "groupTitle": "Картинки с выставки",
+  "part": 0
  },
  {
   "id": "mu_gnomus",
@@ -5063,7 +5714,10 @@
    "hard": 8,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_mu",
+  "groupTitle": "Картинки с выставки",
+  "part": 0
  },
  {
   "id": "mu_castle",
@@ -5080,7 +5734,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_mu",
+  "groupTitle": "Картинки с выставки",
+  "part": 0
  },
  {
   "id": "mu_tuileries",
@@ -5094,10 +5751,13 @@
   "virt": 501,
   "level": {
    "easy": 4,
-   "hard": 7,
+   "hard": 6,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_mu",
+  "groupTitle": "Картинки с выставки",
+  "part": 0
  },
  {
   "id": "mu_bydlo",
@@ -5114,7 +5774,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_mu",
+  "groupTitle": "Картинки с выставки",
+  "part": 0
  },
  {
   "id": "mu_chicks",
@@ -5128,10 +5791,13 @@
   "virt": 993,
   "level": {
    "easy": 3,
-   "hard": 8,
-   "virt": 11
+   "hard": 7,
+   "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_mu",
+  "groupTitle": "Картинки с выставки",
+  "part": 0
  },
  {
   "id": "mu_limoges",
@@ -5148,7 +5814,10 @@
    "hard": 6,
    "virt": 11
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_mu",
+  "groupTitle": "Картинки с выставки",
+  "part": 0
  },
  {
   "id": "mu_baba",
@@ -5165,7 +5834,10 @@
    "hard": 8,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_mu",
+  "groupTitle": "Картинки с выставки",
+  "part": 0
  },
  {
   "id": "mu_gate",
@@ -5182,7 +5854,10 @@
    "hard": 8,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_mu",
+  "groupTitle": "Картинки с выставки",
+  "part": 0
  },
  {
   "id": "ri_impromptu",
@@ -5199,7 +5874,10 @@
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ri",
+  "groupTitle": "Римский-Корсаков: пьесы",
+  "part": 0
  },
  {
   "id": "ri_scherzino",
@@ -5216,7 +5894,10 @@
    "hard": 6,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ri",
+  "groupTitle": "Римский-Корсаков: пьесы",
+  "part": 0
  },
  {
   "id": "ri_etude",
@@ -5233,7 +5914,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ri",
+  "groupTitle": "Римский-Корсаков: пьесы",
+  "part": 0
  },
  {
   "id": "ri_fugue",
@@ -5250,7 +5934,10 @@
    "hard": 5,
    "virt": 9
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_ri",
+  "groupTitle": "Римский-Корсаков: пьесы",
+  "part": 0
  },
  {
   "id": "al_prel1",
@@ -5369,7 +6056,10 @@
    "hard": 7,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_so",
+  "groupTitle": "Марши Соузы",
+  "part": 0
  },
  {
   "id": "so_stars",
@@ -5386,7 +6076,10 @@
    "hard": 7,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_so",
+  "groupTitle": "Марши Соузы",
+  "part": 0
  },
  {
   "id": "so_liberty",
@@ -5399,11 +6092,14 @@
   "hard": 690,
   "virt": 2340,
   "level": {
-   "easy": 3,
+   "easy": 2,
    "hard": 6,
    "virt": 10
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_so",
+  "groupTitle": "Марши Соузы",
+  "part": 0
  },
  {
   "id": "so_capitan",
@@ -5416,11 +6112,14 @@
   "hard": 475,
   "virt": 1332,
   "level": {
-   "easy": 4,
+   "easy": 3,
    "hard": 8,
    "virt": 11
   },
-  "pianista": false
+  "pianista": false,
+  "group": "c_so",
+  "groupTitle": "Марши Соузы",
+  "part": 0
  },
  {
   "id": "tu_stlouis",
@@ -5471,7 +6170,10 @@
    "hard": 8,
    "virt": 11
   },
-  "pianista": true
+  "pianista": true,
+  "group": "c_vi",
+  "groupTitle": "Времена года Вивальди",
+  "part": 0
  },
  {
   "id": "vi_summer",
@@ -5488,7 +6190,10 @@
    "hard": 8,
    "virt": 11
   },
-  "pianista": true
+  "pianista": true,
+  "group": "c_vi",
+  "groupTitle": "Времена года Вивальди",
+  "part": 0
  },
  {
   "id": "vi_autumn",
@@ -5501,11 +6206,14 @@
   "hard": 1083,
   "virt": 2358,
   "level": {
-   "easy": 3,
-   "hard": 8,
+   "easy": 2,
+   "hard": 7,
    "virt": 10
   },
-  "pianista": true
+  "pianista": true,
+  "group": "c_vi",
+  "groupTitle": "Времена года Вивальди",
+  "part": 0
  },
  {
   "id": "vi_winter",
@@ -5522,7 +6230,10 @@
    "hard": 7,
    "virt": 11
   },
-  "pianista": true
+  "pianista": true,
+  "group": "c_vi",
+  "groupTitle": "Времена года Вивальди",
+  "part": 0
  },
  {
   "id": "ve_brindisi",
@@ -5553,7 +6264,7 @@
   "virt": 1573,
   "level": {
    "easy": 3,
-   "hard": 8,
+   "hard": 7,
    "virt": 10
   },
   "pianista": true
@@ -5587,7 +6298,10 @@
    "easy": 1297,
    "hard": 3614,
    "virt": 7309
-  }
+  },
+  "group": "moonlight",
+  "groupTitle": "Лунная соната",
+  "part": 3
  },
  {
   "id": "pm_appass3",
@@ -5600,7 +6314,7 @@
   "hard": 2063,
   "virt": 6642,
   "level": {
-   "easy": 4,
+   "easy": 3,
    "hard": 8,
    "virt": 11
   },
@@ -5618,7 +6332,10 @@
    "easy": 1265,
    "hard": 2867,
    "virt": 7956
-  }
+  },
+  "group": "appass",
+  "groupTitle": "Аппассионата, части II–III",
+  "part": 2
  },
  {
   "id": "pm_ch_op25_11",
@@ -5650,7 +6367,7 @@
   "level": {
    "easy": 4,
    "hard": 8,
-   "virt": 11
+   "virt": 10
   },
   "pianista": true
  },
@@ -5734,7 +6451,7 @@
   "virt": 3676,
   "level": {
    "easy": 4,
-   "hard": 8,
+   "hard": 7,
    "virt": 11
   },
   "pianista": true
@@ -5801,9 +6518,9 @@
   "hard": 906,
   "virt": 1469,
   "level": {
-   "easy": 4,
+   "easy": 3,
    "hard": 7,
-   "virt": 10
+   "virt": 9
   },
   "pianista": true
  },
@@ -5856,7 +6573,10 @@
    "hard": 7,
    "virt": 10
   },
-  "pianista": true
+  "pianista": true,
+  "group": "c_tch_seasons",
+  "groupTitle": "Времена года, op. 37a",
+  "part": 0
  },
  {
   "id": "pm_sh_d960_3",
@@ -5904,7 +6624,10 @@
    "easy": 1886,
    "hard": 5602,
    "virt": 13037
-  }
+  },
+  "group": "wanderer",
+  "groupTitle": "Фантазия «Скиталец»",
+  "part": 1
  },
  {
   "id": "pm_wand2",
@@ -5935,7 +6658,10 @@
    "easy": 1886,
    "hard": 5602,
    "virt": 13037
-  }
+  },
+  "group": "wanderer",
+  "groupTitle": "Фантазия «Скиталец»",
+  "part": 2
  },
  {
   "id": "pm_wand3",
@@ -5966,7 +6692,10 @@
    "easy": 1886,
    "hard": 5602,
    "virt": 13037
-  }
+  },
+  "group": "wanderer",
+  "groupTitle": "Фантазия «Скиталец»",
+  "part": 3
  },
  {
   "id": "pm_wand4",
@@ -5997,6 +6726,5393 @@
    "easy": 1886,
    "hard": 5602,
    "virt": 13037
+  },
+  "group": "wanderer",
+  "groupTitle": "Фантазия «Скиталец»",
+  "part": 4
+ },
+ {
+  "id": "pm_alb_esp1",
+  "title": "Прелюдия",
+  "composer": "Исаак Альбенис",
+  "country": "Испания",
+  "years": "1860–1909",
+  "duration": 98.3,
+  "easy": 116,
+  "hard": 318,
+  "virt": 628,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "alb_esp",
+  "groupTitle": "«Испания», op. 165",
+  "part": 1
+ },
+ {
+  "id": "pm_alb_esp2",
+  "title": "Танго",
+  "composer": "Исаак Альбенис",
+  "country": "Испания",
+  "years": "1860–1909",
+  "duration": 130.0,
+  "easy": 184,
+  "hard": 389,
+  "virt": 628,
+  "level": {
+   "easy": 3,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "alb_esp",
+  "groupTitle": "«Испания», op. 165",
+  "part": 2
+ },
+ {
+  "id": "pm_alb_esp3",
+  "title": "Малагенья",
+  "composer": "Исаак Альбенис",
+  "country": "Испания",
+  "years": "1860–1909",
+  "duration": 177.8,
+  "easy": 252,
+  "hard": 609,
+  "virt": 1174,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "alb_esp",
+  "groupTitle": "«Испания», op. 165",
+  "part": 3
+ },
+ {
+  "id": "pm_alb_esp4",
+  "title": "Серенада",
+  "composer": "Исаак Альбенис",
+  "country": "Испания",
+  "years": "1860–1909",
+  "duration": 195.9,
+  "easy": 177,
+  "hard": 806,
+  "virt": 1296,
+  "level": {
+   "easy": 1,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "alb_esp",
+  "groupTitle": "«Испания», op. 165",
+  "part": 4
+ },
+ {
+  "id": "pm_alb_esp5",
+  "title": "Капричо",
+  "composer": "Исаак Альбенис",
+  "country": "Испания",
+  "years": "1860–1909",
+  "duration": 125.7,
+  "easy": 135,
+  "hard": 510,
+  "virt": 843,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "alb_esp",
+  "groupTitle": "«Испания», op. 165",
+  "part": 5
+ },
+ {
+  "id": "pm_alb_esp6",
+  "title": "Сортсико",
+  "composer": "Исаак Альбенис",
+  "country": "Испания",
+  "years": "1860–1909",
+  "duration": 156.8,
+  "easy": 207,
+  "hard": 682,
+  "virt": 1346,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "alb_esp",
+  "groupTitle": "«Испания», op. 165",
+  "part": 6
+ },
+ {
+  "id": "pm_alb_se1",
+  "title": "Гранада",
+  "composer": "Исаак Альбенис",
+  "country": "Испания",
+  "years": "1860–1909",
+  "duration": 243.1,
+  "easy": 354,
+  "hard": 796,
+  "virt": 1549,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "alb_se",
+  "groupTitle": "Испанская сюита, op. 47",
+  "part": 1
+ },
+ {
+  "id": "pm_alb_se2",
+  "title": "Каталония",
+  "composer": "Исаак Альбенис",
+  "country": "Испания",
+  "years": "1860–1909",
+  "duration": 241.5,
+  "easy": 315,
+  "hard": 995,
+  "virt": 1734,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "alb_se",
+  "groupTitle": "Испанская сюита, op. 47",
+  "part": 2
+ },
+ {
+  "id": "pm_alb_se3",
+  "title": "Севилья",
+  "composer": "Исаак Альбенис",
+  "country": "Испания",
+  "years": "1860–1909",
+  "duration": 252.6,
+  "easy": 454,
+  "hard": 1080,
+  "virt": 2420,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "alb_se",
+  "groupTitle": "Испанская сюита, op. 47",
+  "part": 3
+ },
+ {
+  "id": "pm_alb_se4",
+  "title": "Кадис",
+  "composer": "Исаак Альбенис",
+  "country": "Испания",
+  "years": "1860–1909",
+  "duration": 222.9,
+  "easy": 379,
+  "hard": 921,
+  "virt": 1838,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "alb_se",
+  "groupTitle": "Испанская сюита, op. 47",
+  "part": 4
+ },
+ {
+  "id": "pm_alb_se5",
+  "title": "Астурия",
+  "composer": "Исаак Альбенис",
+  "country": "Испания",
+  "years": "1860–1909",
+  "duration": 306.5,
+  "easy": 306,
+  "hard": 1206,
+  "virt": 2565,
+  "level": {
+   "easy": 1,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "alb_se",
+  "groupTitle": "Испанская сюита, op. 47",
+  "part": 5
+ },
+ {
+  "id": "pm_alb_se6",
+  "title": "Арагон",
+  "composer": "Исаак Альбенис",
+  "country": "Испания",
+  "years": "1860–1909",
+  "duration": 243.2,
+  "easy": 414,
+  "hard": 1080,
+  "virt": 2892,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "alb_se",
+  "groupTitle": "Испанская сюита, op. 47",
+  "part": 6
+ },
+ {
+  "id": "pm_alb_se7",
+  "title": "Кастилия",
+  "composer": "Исаак Альбенис",
+  "country": "Испания",
+  "years": "1860–1909",
+  "duration": 156.5,
+  "easy": 256,
+  "hard": 789,
+  "virt": 2010,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "alb_se",
+  "groupTitle": "Испанская сюита, op. 47",
+  "part": 7
+ },
+ {
+  "id": "pm_alb_se8",
+  "title": "Куба",
+  "composer": "Исаак Альбенис",
+  "country": "Испания",
+  "years": "1860–1909",
+  "duration": 273.8,
+  "easy": 293,
+  "hard": 1221,
+  "virt": 1997,
+  "level": {
+   "easy": 1,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "alb_se",
+  "groupTitle": "Испанская сюита, op. 47",
+  "part": 8
+ },
+ {
+  "id": "pm_bach_850",
+  "title": "Прелюдия и фуга ре мажор, ХТК I, BWV 850",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 178.0,
+  "easy": 170,
+  "hard": 482,
+  "virt": 1449,
+  "level": {
+   "easy": 1,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_islamei",
+  "title": "«Исламей», восточная фантазия",
+  "composer": "Милий Балакирев",
+  "country": "Россия",
+  "years": "1837–1910",
+  "duration": 500.3,
+  "easy": 923,
+  "hard": 2212,
+  "virt": 7046,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_beethoven_opus10_2",
+  "title": "Соната № 5, часть II (Адажио)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 393.6,
+  "easy": 417,
+  "hard": 964,
+  "virt": 1499,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "b_son5",
+  "groupTitle": "Соната № 5, op. 10 № 1",
+  "part": 2
+ },
+ {
+  "id": "pm_beethoven_opus22_1",
+  "title": "Соната № 11, часть I (Аллегро)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 404.6,
+  "easy": 771,
+  "hard": 1922,
+  "virt": 4894,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "b_son11",
+  "groupTitle": "Соната № 11, op. 22",
+  "part": 1,
+  "full": {
+   "id": "full_b_son11",
+   "title": "Соната № 11, op. 22 целиком",
+   "n": 4,
+   "duration": 1204.9,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 2295,
+   "hard": 5114,
+   "virt": 11927
   }
+ },
+ {
+  "id": "pm_beethoven_opus22_2",
+  "title": "Соната № 11, часть II (Адажио)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 326.1,
+  "easy": 484,
+  "hard": 1044,
+  "virt": 1969,
+  "level": {
+   "easy": 4,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "b_son11",
+  "groupTitle": "Соната № 11, op. 22",
+  "part": 2,
+  "full": {
+   "id": "full_b_son11",
+   "title": "Соната № 11, op. 22 целиком",
+   "n": 4,
+   "duration": 1204.9,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 2295,
+   "hard": 5114,
+   "virt": 11927
+  }
+ },
+ {
+  "id": "pm_beethoven_opus22_3",
+  "title": "Соната № 11, часть III (Рондо)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 187.9,
+  "easy": 408,
+  "hard": 766,
+  "virt": 1804,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "b_son11",
+  "groupTitle": "Соната № 11, op. 22",
+  "part": 3,
+  "full": {
+   "id": "full_b_son11",
+   "title": "Соната № 11, op. 22 целиком",
+   "n": 4,
+   "duration": 1204.9,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 2295,
+   "hard": 5114,
+   "virt": 11927
+  }
+ },
+ {
+  "id": "pm_beethoven_opus22_4",
+  "title": "Соната № 11, часть IV",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 287.8,
+  "easy": 632,
+  "hard": 1382,
+  "virt": 3260,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "b_son11",
+  "groupTitle": "Соната № 11, op. 22",
+  "part": 4,
+  "full": {
+   "id": "full_b_son11",
+   "title": "Соната № 11, op. 22 целиком",
+   "n": 4,
+   "duration": 1204.9,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 2295,
+   "hard": 5114,
+   "virt": 11927
+  }
+ },
+ {
+  "id": "pm_waldstein_1",
+  "title": "«Аврора», часть I (Аллегро)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 623.4,
+  "easy": 1289,
+  "hard": 3161,
+  "virt": 7905,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": false,
+  "group": "waldstein",
+  "groupTitle": "Соната № 21 «Аврора», op. 53",
+  "part": 1,
+  "full": {
+   "id": "full_waldstein",
+   "title": "Соната № 21 «Аврора», op. 53 целиком",
+   "n": 3,
+   "duration": 1456.7,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 11
+   },
+   "easy": 1602,
+   "hard": 6100,
+   "virt": 15342
+  }
+ },
+ {
+  "id": "pm_waldstein_2",
+  "title": "«Аврора», часть II (Адажио)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 251.2,
+  "easy": 170,
+  "hard": 287,
+  "virt": 436,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "waldstein",
+  "groupTitle": "Соната № 21 «Аврора», op. 53",
+  "part": 2,
+  "full": {
+   "id": "full_waldstein",
+   "title": "Соната № 21 «Аврора», op. 53 целиком",
+   "n": 3,
+   "duration": 1456.7,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 11
+   },
+   "easy": 1602,
+   "hard": 6100,
+   "virt": 15342
+  }
+ },
+ {
+  "id": "pm_waldstein_3",
+  "title": "«Аврора», часть III (Рондо)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 583.1,
+  "easy": 143,
+  "hard": 2652,
+  "virt": 7001,
+  "level": {
+   "easy": 1,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": false,
+  "group": "waldstein",
+  "groupTitle": "Соната № 21 «Аврора», op. 53",
+  "part": 3,
+  "full": {
+   "id": "full_waldstein",
+   "title": "Соната № 21 «Аврора», op. 53 целиком",
+   "n": 3,
+   "duration": 1456.7,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 11
+   },
+   "easy": 1602,
+   "hard": 6100,
+   "virt": 15342
+  }
+ },
+ {
+  "id": "pm_appass_1",
+  "title": "Аппассионата, часть I",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 563.9,
+  "easy": 897,
+  "hard": 2535,
+  "virt": 6070,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "appass",
+  "groupTitle": "Аппассионата, op. 57",
+  "part": 1
+ },
+ {
+  "id": "pm_beethoven_les_adieux_1",
+  "title": "Соната № 26, часть I «Прощание»",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 346.9,
+  "easy": 578,
+  "hard": 1531,
+  "virt": 3013,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "b_adieux",
+  "groupTitle": "Соната № 26 «Прощальная», op. 81a",
+  "part": 1,
+  "full": {
+   "id": "full_b_adieux",
+   "title": "Соната № 26 «Прощальная», op. 81a целиком",
+   "n": 3,
+   "duration": 830.0,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 11
+   },
+   "easy": 1310,
+   "hard": 3531,
+   "virt": 8386
+  }
+ },
+ {
+  "id": "pm_beethoven_les_adieux_2",
+  "title": "Соната № 26, часть II «Отсутствие»",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 178.5,
+  "easy": 169,
+  "hard": 486,
+  "virt": 775,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "b_adieux",
+  "groupTitle": "Соната № 26 «Прощальная», op. 81a",
+  "part": 2,
+  "full": {
+   "id": "full_b_adieux",
+   "title": "Соната № 26 «Прощальная», op. 81a целиком",
+   "n": 3,
+   "duration": 830.0,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 11
+   },
+   "easy": 1310,
+   "hard": 3531,
+   "virt": 8386
+  }
+ },
+ {
+  "id": "pm_beethoven_les_adieux_3",
+  "title": "Соната № 26, часть III «Возвращение»",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 305.6,
+  "easy": 563,
+  "hard": 1514,
+  "virt": 4598,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": false,
+  "group": "b_adieux",
+  "groupTitle": "Соната № 26 «Прощальная», op. 81a",
+  "part": 3,
+  "full": {
+   "id": "full_b_adieux",
+   "title": "Соната № 26 «Прощальная», op. 81a целиком",
+   "n": 3,
+   "duration": 830.0,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 11
+   },
+   "easy": 1310,
+   "hard": 3531,
+   "virt": 8386
+  }
+ },
+ {
+  "id": "pm_beethoven_opus90_1",
+  "title": "Соната № 27, часть I",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 297.9,
+  "easy": 496,
+  "hard": 1167,
+  "virt": 2158,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "b_son27",
+  "groupTitle": "Соната № 27, op. 90",
+  "part": 1,
+  "full": {
+   "id": "full_b_son27",
+   "title": "Соната № 27, op. 90 целиком",
+   "n": 2,
+   "duration": 796.6,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 1224,
+   "hard": 3412,
+   "virt": 5859
+  }
+ },
+ {
+  "id": "pm_beethoven_opus90_2",
+  "title": "Соната № 27, часть II",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 499.2,
+  "easy": 728,
+  "hard": 2245,
+  "virt": 3701,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "b_son27",
+  "groupTitle": "Соната № 27, op. 90",
+  "part": 2,
+  "full": {
+   "id": "full_b_son27",
+   "title": "Соната № 27, op. 90 целиком",
+   "n": 2,
+   "duration": 796.6,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 1224,
+   "hard": 3412,
+   "virt": 5859
+  }
+ },
+ {
+  "id": "pm_beethoven_hammerklavier_1",
+  "title": "Хаммерклавир, часть I (Аллегро)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 597.2,
+  "easy": 1145,
+  "hard": 2797,
+  "virt": 7196,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": false,
+  "group": "b_hammer",
+  "groupTitle": "Соната № 29 «Хаммерклавир», op. 106",
+  "part": 1
+ },
+ {
+  "id": "pm_beethoven_hammerklavier_2",
+  "title": "Хаммерклавир, часть II (Скерцо)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 140.8,
+  "easy": 188,
+  "hard": 636,
+  "virt": 1640,
+  "level": {
+   "easy": 2,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "b_hammer",
+  "groupTitle": "Соната № 29 «Хаммерклавир», op. 106",
+  "part": 2
+ },
+ {
+  "id": "pm_beethoven_hammerklavier_3",
+  "title": "Хаммерклавир, часть III (Адажио)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 765.3,
+  "easy": 1061,
+  "hard": 2569,
+  "virt": 4206,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "b_hammer",
+  "groupTitle": "Соната № 29 «Хаммерклавир», op. 106",
+  "part": 3
+ },
+ {
+  "id": "pm_beethoven_hammerklavier_4",
+  "title": "Хаммерклавир, часть IV (Фуга)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "duration": 646.9,
+  "easy": 1524,
+  "hard": 3315,
+  "virt": 7850,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "b_hammer",
+  "groupTitle": "Соната № 29 «Хаммерклавир», op. 106",
+  "part": 4
+ },
+ {
+  "id": "pm_bor_ps1",
+  "title": "В монастыре",
+  "composer": "Александр Бородин",
+  "country": "Россия",
+  "years": "1833–1887",
+  "duration": 262.4,
+  "easy": 157,
+  "hard": 348,
+  "virt": 547,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "bor_ps",
+  "groupTitle": "Маленькая сюита",
+  "part": 1
+ },
+ {
+  "id": "pm_bor_ps2",
+  "title": "Интермеццо",
+  "composer": "Александр Бородин",
+  "country": "Россия",
+  "years": "1833–1887",
+  "duration": 167.4,
+  "easy": 306,
+  "hard": 699,
+  "virt": 1027,
+  "level": {
+   "easy": 3,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "bor_ps",
+  "groupTitle": "Маленькая сюита",
+  "part": 2
+ },
+ {
+  "id": "pm_bor_ps3",
+  "title": "Мазурка № 1",
+  "composer": "Александр Бородин",
+  "country": "Россия",
+  "years": "1833–1887",
+  "duration": 163.1,
+  "easy": 332,
+  "hard": 647,
+  "virt": 1132,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "bor_ps",
+  "groupTitle": "Маленькая сюита",
+  "part": 3
+ },
+ {
+  "id": "pm_bor_ps4",
+  "title": "Мазурка № 2",
+  "composer": "Александр Бородин",
+  "country": "Россия",
+  "years": "1833–1887",
+  "duration": 194.3,
+  "easy": 257,
+  "hard": 675,
+  "virt": 1182,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "bor_ps",
+  "groupTitle": "Маленькая сюита",
+  "part": 4
+ },
+ {
+  "id": "pm_bor_ps5",
+  "title": "Грёзы",
+  "composer": "Александр Бородин",
+  "country": "Россия",
+  "years": "1833–1887",
+  "duration": 99.8,
+  "easy": 109,
+  "hard": 190,
+  "virt": 299,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "bor_ps",
+  "groupTitle": "Маленькая сюита",
+  "part": 5
+ },
+ {
+  "id": "pm_bor_ps6",
+  "title": "Серенада",
+  "composer": "Александр Бородин",
+  "country": "Россия",
+  "years": "1833–1887",
+  "duration": 114.9,
+  "easy": 175,
+  "hard": 412,
+  "virt": 747,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "bor_ps",
+  "groupTitle": "Маленькая сюита",
+  "part": 6
+ },
+ {
+  "id": "pm_bor_ps7",
+  "title": "Ноктюрн",
+  "composer": "Александр Бородин",
+  "country": "Россия",
+  "years": "1833–1887",
+  "duration": 129.9,
+  "easy": 132,
+  "hard": 383,
+  "virt": 658,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "bor_ps",
+  "groupTitle": "Маленькая сюита",
+  "part": 7
+ },
+ {
+  "id": "pm_brahms_opus1_2",
+  "title": "Соната № 1, часть II (Анданте)",
+  "composer": "Иоганнес Брамс",
+  "country": "Германия",
+  "years": "1833–1897",
+  "duration": 282.0,
+  "easy": 258,
+  "hard": 749,
+  "virt": 1218,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "br_son1",
+  "groupTitle": "Соната № 1, op. 1",
+  "part": 1,
+  "full": {
+   "id": "full_br_son1",
+   "title": "Соната № 1, op. 1 целиком",
+   "n": 3,
+   "duration": 1089.0,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 1623,
+   "hard": 4305,
+   "virt": 9132
+  }
+ },
+ {
+  "id": "pm_brahms_opus1_3",
+  "title": "Соната № 1, часть III (Скерцо)",
+  "composer": "Иоганнес Брамс",
+  "country": "Германия",
+  "years": "1833–1897",
+  "duration": 386.8,
+  "easy": 574,
+  "hard": 1729,
+  "virt": 3572,
+  "level": {
+   "easy": 2,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "br_son1",
+  "groupTitle": "Соната № 1, op. 1",
+  "part": 2,
+  "full": {
+   "id": "full_br_son1",
+   "title": "Соната № 1, op. 1 целиком",
+   "n": 3,
+   "duration": 1089.0,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 1623,
+   "hard": 4305,
+   "virt": 9132
+  }
+ },
+ {
+  "id": "pm_brahms_opus1_4",
+  "title": "Соната № 1, часть IV (Финал)",
+  "composer": "Иоганнес Брамс",
+  "country": "Германия",
+  "years": "1833–1897",
+  "duration": 421.2,
+  "easy": 791,
+  "hard": 1827,
+  "virt": 4342,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "br_son1",
+  "groupTitle": "Соната № 1, op. 1",
+  "part": 3,
+  "full": {
+   "id": "full_br_son1",
+   "title": "Соната № 1, op. 1 целиком",
+   "n": 3,
+   "duration": 1089.0,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 1623,
+   "hard": 4305,
+   "virt": 9132
+  }
+ },
+ {
+  "id": "pm_br_im2",
+  "title": "Фантазия op. 116 № 2 (интермеццо)",
+  "composer": "Иоганнес Брамс",
+  "country": "Германия",
+  "years": "1833–1897",
+  "duration": 165.2,
+  "easy": 224,
+  "hard": 514,
+  "virt": 952,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_br_im6",
+  "title": "Фантазия op. 116 № 6 (интермеццо)",
+  "composer": "Иоганнес Брамс",
+  "country": "Германия",
+  "years": "1833–1897",
+  "duration": 145.3,
+  "easy": 219,
+  "hard": 461,
+  "virt": 669,
+  "level": {
+   "easy": 4,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_brahms_opus117_1",
+  "title": "Интермеццо ми-бемоль мажор, op. 117 № 1",
+  "composer": "Иоганнес Брамс",
+  "country": "Германия",
+  "years": "1833–1897",
+  "duration": 280.3,
+  "easy": 348,
+  "hard": 632,
+  "virt": 891,
+  "level": {
+   "easy": 3,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_brahms_opus117_2",
+  "title": "Интермеццо си-бемоль минор, op. 117 № 2",
+  "composer": "Иоганнес Брамс",
+  "country": "Германия",
+  "years": "1833–1897",
+  "duration": 229.6,
+  "easy": 269,
+  "hard": 866,
+  "virt": 1118,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_br_rhap",
+  "title": "Рапсодия ми-бемоль мажор, op. 119 № 4",
+  "composer": "Иоганнес Брамс",
+  "country": "Германия",
+  "years": "1833–1897",
+  "duration": 298.9,
+  "easy": 385,
+  "hard": 1193,
+  "virt": 2507,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_burg_perlen",
+  "title": "Жемчужины",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "duration": 88.5,
+  "easy": 301,
+  "hard": 603,
+  "virt": 887,
+  "level": {
+   "easy": 4,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "burg109",
+  "groupTitle": "Двадцать пять этюдов, op. 109 (избранное)",
+  "part": 0
+ },
+ {
+  "id": "pm_burg_quelle",
+  "title": "Источник",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "duration": 111.9,
+  "easy": 180,
+  "hard": 486,
+  "virt": 1114,
+  "level": {
+   "easy": 2,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "burg109",
+  "groupTitle": "Двадцать пять этюдов, op. 109 (избранное)",
+  "part": 0
+ },
+ {
+  "id": "pm_burg_agitato",
+  "title": "Взволнованность",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "duration": 95.5,
+  "easy": 103,
+  "hard": 381,
+  "virt": 845,
+  "level": {
+   "easy": 1,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "burg109",
+  "groupTitle": "Двадцать пять этюдов, op. 109 (избранное)",
+  "part": 0
+ },
+ {
+  "id": "pm_burg_geschwindigkeit",
+  "title": "Быстрота",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "duration": 71.5,
+  "easy": 328,
+  "hard": 424,
+  "virt": 862,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "burg109",
+  "groupTitle": "Двадцать пять этюдов, op. 109 (избранное)",
+  "part": 0
+ },
+ {
+  "id": "pm_burg_erwachen",
+  "title": "Пробуждение в лесу",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "duration": 82.7,
+  "easy": 83,
+  "hard": 361,
+  "virt": 1089,
+  "level": {
+   "easy": 1,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "burg109",
+  "groupTitle": "Двадцать пять этюдов, op. 109 (избранное)",
+  "part": 0
+ },
+ {
+  "id": "pm_burg_gewitter",
+  "title": "Гроза",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "duration": 82.3,
+  "easy": 129,
+  "hard": 292,
+  "virt": 798,
+  "level": {
+   "easy": 2,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "burg109",
+  "groupTitle": "Двадцать пять этюдов, op. 109 (избранное)",
+  "part": 0
+ },
+ {
+  "id": "pm_burg_sylphen",
+  "title": "Сильфы",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "duration": 92.4,
+  "easy": 107,
+  "hard": 364,
+  "virt": 957,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "burg109",
+  "groupTitle": "Двадцать пять этюдов, op. 109 (избранное)",
+  "part": 0
+ },
+ {
+  "id": "pm_burg_trennung",
+  "title": "Разлука",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "duration": 80.0,
+  "easy": 123,
+  "hard": 283,
+  "virt": 1056,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "burg109",
+  "groupTitle": "Двадцать пять этюдов, op. 109 (избранное)",
+  "part": 0
+ },
+ {
+  "id": "pm_burg_spinnerlied",
+  "title": "Песня прядильщицы",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "duration": 107.9,
+  "easy": 243,
+  "hard": 513,
+  "virt": 1104,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "burg109",
+  "groupTitle": "Двадцать пять этюдов, op. 109 (избранное)",
+  "part": 0
+ },
+ {
+  "id": "pm_chpn_op7_1",
+  "title": "Мазурка си-бемоль мажор, op. 7 № 1",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 140.9,
+  "easy": 252,
+  "hard": 461,
+  "virt": 1150,
+  "level": {
+   "easy": 3,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "c_ch_maz",
+  "groupTitle": "Мазурки",
+  "part": 0
+ },
+ {
+  "id": "pm_chpn_op7_2",
+  "title": "Мазурка ля минор, op. 7 № 2",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 164.8,
+  "easy": 282,
+  "hard": 541,
+  "virt": 1085,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "c_ch_maz",
+  "groupTitle": "Мазурки",
+  "part": 0
+ },
+ {
+  "id": "pm_chpn_op23",
+  "title": "Баллада № 1 соль минор, op. 23",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 543.0,
+  "easy": 925,
+  "hard": 2378,
+  "virt": 4458,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_chpn_op25_e3",
+  "title": "Этюд фа мажор, op. 25 № 3",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 106.0,
+  "easy": 146,
+  "hard": 388,
+  "virt": 1517,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 11
+  },
+  "pianista": false,
+  "group": "c_ch_et",
+  "groupTitle": "Этюды",
+  "part": 0
+ },
+ {
+  "id": "pm_chpn_op25_e4",
+  "title": "Этюд ля минор, op. 25 № 4",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 86.3,
+  "easy": 119,
+  "hard": 357,
+  "virt": 1008,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "c_ch_et",
+  "groupTitle": "Этюды",
+  "part": 0
+ },
+ {
+  "id": "pm_chpn_op25_e12",
+  "title": "Этюд «Океан», op. 25 № 12",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 141.3,
+  "easy": 220,
+  "hard": 443,
+  "virt": 2630,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 11
+  },
+  "pianista": false,
+  "group": "c_ch_et",
+  "groupTitle": "Этюды",
+  "part": 0
+ },
+ {
+  "id": "pm_chpn_op27_1",
+  "title": "Ноктюрн до-диез минор, op. 27 № 1",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 285.9,
+  "easy": 255,
+  "hard": 854,
+  "virt": 1471,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "c_ch_noct",
+  "groupTitle": "Ноктюрны",
+  "part": 0
+ },
+ {
+  "id": "pm_chpn_op33_2",
+  "title": "Мазурка ре мажор, op. 33 № 2",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 146.0,
+  "easy": 413,
+  "hard": 754,
+  "virt": 1579,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "c_ch_maz",
+  "groupTitle": "Мазурки",
+  "part": 0
+ },
+ {
+  "id": "pm_chpn_op33_4",
+  "title": "Мазурка си минор, op. 33 № 4",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 320.6,
+  "easy": 402,
+  "hard": 858,
+  "virt": 1910,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "c_ch_maz",
+  "groupTitle": "Мазурки",
+  "part": 0
+ },
+ {
+  "id": "pm_chpn_p1",
+  "title": "Прелюдия до мажор, op. 28 № 1",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 34.4,
+  "easy": 33,
+  "hard": 124,
+  "virt": 327,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "c_ch_pr",
+  "groupTitle": "24 прелюдии, op. 28",
+  "part": 0
+ },
+ {
+  "id": "pm_chpn_p5",
+  "title": "Прелюдия ре мажор, op. 28 № 5",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 34.7,
+  "easy": 60,
+  "hard": 130,
+  "virt": 457,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "c_ch_pr",
+  "groupTitle": "24 прелюдии, op. 28",
+  "part": 0
+ },
+ {
+  "id": "pm_chpn_p7",
+  "title": "Прелюдия ля мажор, op. 28 № 7",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 42.0,
+  "easy": 40,
+  "hard": 86,
+  "virt": 124,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "c_ch_pr",
+  "groupTitle": "24 прелюдии, op. 28",
+  "part": 0
+ },
+ {
+  "id": "pm_chpn_p11",
+  "title": "Прелюдия си мажор, op. 28 № 11",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 35.2,
+  "easy": 54,
+  "hard": 128,
+  "virt": 312,
+  "level": {
+   "easy": 1,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "c_ch_pr",
+  "groupTitle": "24 прелюдии, op. 28",
+  "part": 0
+ },
+ {
+  "id": "pm_chpn_p14",
+  "title": "Прелюдия ми-бемоль минор, op. 28 № 14",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 32.1,
+  "easy": 44,
+  "hard": 99,
+  "virt": 434,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "c_ch_pr",
+  "groupTitle": "24 прелюдии, op. 28",
+  "part": 0
+ },
+ {
+  "id": "pm_chpn_p17",
+  "title": "Прелюдия ля-бемоль мажор, op. 28 № 17",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 161.5,
+  "easy": 157,
+  "hard": 704,
+  "virt": 1529,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "c_ch_pr",
+  "groupTitle": "24 прелюдии, op. 28",
+  "part": 0
+ },
+ {
+  "id": "pm_chpn_p21",
+  "title": "Прелюдия си-бемоль мажор, op. 28 № 21",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 110.1,
+  "easy": 90,
+  "hard": 340,
+  "virt": 738,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "c_ch_pr",
+  "groupTitle": "24 прелюдии, op. 28",
+  "part": 0
+ },
+ {
+  "id": "pm_chpn_op35_1",
+  "title": "Соната № 2, часть I",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 397.3,
+  "easy": 530,
+  "hard": 1656,
+  "virt": 4535,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "ch_son2",
+  "groupTitle": "Соната № 2, op. 35",
+  "part": 1
+ },
+ {
+  "id": "pm_chpn_op35_2",
+  "title": "Соната № 2, Скерцо (часть II)",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 397.9,
+  "easy": 162,
+  "hard": 822,
+  "virt": 3319,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "ch_son2",
+  "groupTitle": "Соната № 2, op. 35",
+  "part": 2
+ },
+ {
+  "id": "pm_chpn_op35_3",
+  "title": "Соната № 2, Похоронный марш (часть III)",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 451.9,
+  "easy": 438,
+  "hard": 1093,
+  "virt": 1786,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "ch_son2",
+  "groupTitle": "Соната № 2, op. 35",
+  "part": 3
+ },
+ {
+  "id": "pm_clementi_opus36_2_1",
+  "title": "Сонатина op. 36 № 2, часть I",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "duration": 123.5,
+  "easy": 342,
+  "hard": 645,
+  "virt": 1104,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "cl_36_2",
+  "groupTitle": "Сонатина op. 36 № 2",
+  "part": 1,
+  "full": {
+   "id": "full_cl_36_2",
+   "title": "Сонатина op. 36 № 2 целиком",
+   "n": 3,
+   "duration": 291.8,
+   "level": {
+    "easy": 4,
+    "hard": 7,
+    "virt": 10
+   },
+   "easy": 659,
+   "hard": 1245,
+   "virt": 2085
+  }
+ },
+ {
+  "id": "pm_clementi_opus36_2_2",
+  "title": "Сонатина op. 36 № 2, часть II",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "duration": 71.0,
+  "easy": 74,
+  "hard": 169,
+  "virt": 251,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "cl_36_2",
+  "groupTitle": "Сонатина op. 36 № 2",
+  "part": 2,
+  "full": {
+   "id": "full_cl_36_2",
+   "title": "Сонатина op. 36 № 2 целиком",
+   "n": 3,
+   "duration": 291.8,
+   "level": {
+    "easy": 4,
+    "hard": 7,
+    "virt": 10
+   },
+   "easy": 659,
+   "hard": 1245,
+   "virt": 2085
+  }
+ },
+ {
+  "id": "pm_clementi_opus36_2_3",
+  "title": "Сонатина op. 36 № 2, часть III",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "duration": 98.3,
+  "easy": 243,
+  "hard": 431,
+  "virt": 730,
+  "level": {
+   "easy": 4,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "cl_36_2",
+  "groupTitle": "Сонатина op. 36 № 2",
+  "part": 3,
+  "full": {
+   "id": "full_cl_36_2",
+   "title": "Сонатина op. 36 № 2 целиком",
+   "n": 3,
+   "duration": 291.8,
+   "level": {
+    "easy": 4,
+    "hard": 7,
+    "virt": 10
+   },
+   "easy": 659,
+   "hard": 1245,
+   "virt": 2085
+  }
+ },
+ {
+  "id": "pm_clementi_opus36_3_1",
+  "title": "Сонатина op. 36 № 3, часть I",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "duration": 178.4,
+  "easy": 415,
+  "hard": 874,
+  "virt": 1515,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "cl_36_3",
+  "groupTitle": "Сонатина op. 36 № 3",
+  "part": 1,
+  "full": {
+   "id": "full_cl_36_3",
+   "title": "Сонатина op. 36 № 3 целиком",
+   "n": 3,
+   "duration": 354.3,
+   "level": {
+    "easy": 4,
+    "hard": 7,
+    "virt": 10
+   },
+   "easy": 755,
+   "hard": 1487,
+   "virt": 2649
+  }
+ },
+ {
+  "id": "pm_clementi_opus36_3_2",
+  "title": "Сонатина op. 36 № 3, часть II",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "duration": 92.8,
+  "easy": 114,
+  "hard": 174,
+  "virt": 271,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "cl_36_3",
+  "groupTitle": "Сонатина op. 36 № 3",
+  "part": 2,
+  "full": {
+   "id": "full_cl_36_3",
+   "title": "Сонатина op. 36 № 3 целиком",
+   "n": 3,
+   "duration": 354.3,
+   "level": {
+    "easy": 4,
+    "hard": 7,
+    "virt": 10
+   },
+   "easy": 755,
+   "hard": 1487,
+   "virt": 2649
+  }
+ },
+ {
+  "id": "pm_clementi_opus36_3_3",
+  "title": "Сонатина op. 36 № 3, часть III",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "duration": 84.1,
+  "easy": 226,
+  "hard": 439,
+  "virt": 863,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "cl_36_3",
+  "groupTitle": "Сонатина op. 36 № 3",
+  "part": 3,
+  "full": {
+   "id": "full_cl_36_3",
+   "title": "Сонатина op. 36 № 3 целиком",
+   "n": 3,
+   "duration": 354.3,
+   "level": {
+    "easy": 4,
+    "hard": 7,
+    "virt": 10
+   },
+   "easy": 755,
+   "hard": 1487,
+   "virt": 2649
+  }
+ },
+ {
+  "id": "pm_clementi_opus36_4_1",
+  "title": "Сонатина op. 36 № 4, часть I",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "duration": 203.5,
+  "easy": 388,
+  "hard": 908,
+  "virt": 1706,
+  "level": {
+   "easy": 3,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "cl_36_4",
+  "groupTitle": "Сонатина op. 36 № 4",
+  "part": 1,
+  "full": {
+   "id": "full_cl_36_4",
+   "title": "Сонатина op. 36 № 4 целиком",
+   "n": 3,
+   "duration": 423.3,
+   "level": {
+    "easy": 4,
+    "hard": 7,
+    "virt": 10
+   },
+   "easy": 811,
+   "hard": 1725,
+   "virt": 3322
+  }
+ },
+ {
+  "id": "pm_clementi_opus36_4_2",
+  "title": "Сонатина op. 36 № 4, часть II",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "duration": 109.1,
+  "easy": 130,
+  "hard": 298,
+  "virt": 466,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "cl_36_4",
+  "groupTitle": "Сонатина op. 36 № 4",
+  "part": 2,
+  "full": {
+   "id": "full_cl_36_4",
+   "title": "Сонатина op. 36 № 4 целиком",
+   "n": 3,
+   "duration": 423.3,
+   "level": {
+    "easy": 4,
+    "hard": 7,
+    "virt": 10
+   },
+   "easy": 811,
+   "hard": 1725,
+   "virt": 3322
+  }
+ },
+ {
+  "id": "pm_clementi_opus36_4_3",
+  "title": "Сонатина op. 36 № 4, часть III",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "duration": 111.7,
+  "easy": 293,
+  "hard": 519,
+  "virt": 1150,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "cl_36_4",
+  "groupTitle": "Сонатина op. 36 № 4",
+  "part": 3,
+  "full": {
+   "id": "full_cl_36_4",
+   "title": "Сонатина op. 36 № 4 целиком",
+   "n": 3,
+   "duration": 423.3,
+   "level": {
+    "easy": 4,
+    "hard": 7,
+    "virt": 10
+   },
+   "easy": 811,
+   "hard": 1725,
+   "virt": 3322
+  }
+ },
+ {
+  "id": "pm_clementi_opus36_5_1",
+  "title": "Сонатина op. 36 № 5, часть I",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "duration": 300.6,
+  "easy": 578,
+  "hard": 1413,
+  "virt": 2802,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "cl_36_5",
+  "groupTitle": "Сонатина op. 36 № 5",
+  "part": 1,
+  "full": {
+   "id": "full_cl_36_5",
+   "title": "Сонатина op. 36 № 5 целиком",
+   "n": 3,
+   "duration": 592.3,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 1199,
+   "hard": 2713,
+   "virt": 4980
+  }
+ },
+ {
+  "id": "pm_clementi_opus36_5_2",
+  "title": "Сонатина op. 36 № 5, часть II",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "duration": 111.7,
+  "easy": 140,
+  "hard": 419,
+  "virt": 714,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "cl_36_5",
+  "groupTitle": "Сонатина op. 36 № 5",
+  "part": 2,
+  "full": {
+   "id": "full_cl_36_5",
+   "title": "Сонатина op. 36 № 5 целиком",
+   "n": 3,
+   "duration": 592.3,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 1199,
+   "hard": 2713,
+   "virt": 4980
+  }
+ },
+ {
+  "id": "pm_clementi_opus36_5_3",
+  "title": "Сонатина op. 36 № 5, часть III",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "duration": 181.0,
+  "easy": 481,
+  "hard": 881,
+  "virt": 1464,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "cl_36_5",
+  "groupTitle": "Сонатина op. 36 № 5",
+  "part": 3,
+  "full": {
+   "id": "full_cl_36_5",
+   "title": "Сонатина op. 36 № 5 целиком",
+   "n": 3,
+   "duration": 592.3,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 1199,
+   "hard": 2713,
+   "virt": 4980
+  }
+ },
+ {
+  "id": "pm_clementi_opus36_6_1",
+  "title": "Сонатина op. 36 № 6, часть I",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "duration": 325.6,
+  "easy": 695,
+  "hard": 1716,
+  "virt": 3086,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "cl_36_6",
+  "groupTitle": "Сонатина op. 36 № 6",
+  "part": 1,
+  "full": {
+   "id": "full_cl_36_6",
+   "title": "Сонатина op. 36 № 6 целиком",
+   "n": 2,
+   "duration": 466.7,
+   "level": {
+    "easy": 4,
+    "hard": 7,
+    "virt": 10
+   },
+   "easy": 962,
+   "hard": 2376,
+   "virt": 4481
+  }
+ },
+ {
+  "id": "pm_clementi_opus36_6_2",
+  "title": "Сонатина op. 36 № 6, часть II",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "duration": 141.6,
+  "easy": 267,
+  "hard": 660,
+  "virt": 1395,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "cl_36_6",
+  "groupTitle": "Сонатина op. 36 № 6",
+  "part": 2,
+  "full": {
+   "id": "full_cl_36_6",
+   "title": "Сонатина op. 36 № 6 целиком",
+   "n": 2,
+   "duration": 466.7,
+   "level": {
+    "easy": 4,
+    "hard": 7,
+    "virt": 10
+   },
+   "easy": 962,
+   "hard": 2376,
+   "virt": 4481
+  }
+ },
+ {
+  "id": "pm_debussy_cc_1",
+  "title": "Доктор Градус ад Парнассум",
+  "composer": "Клод Дебюсси",
+  "country": "Франция",
+  "years": "1862–1918",
+  "duration": 148.4,
+  "easy": 204,
+  "hard": 594,
+  "virt": 1108,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "deb_cc",
+  "groupTitle": "Детский уголок",
+  "part": 1
+ },
+ {
+  "id": "pm_debussy_cc_2",
+  "title": "Колыбельная слонёнка",
+  "composer": "Клод Дебюсси",
+  "country": "Франция",
+  "years": "1862–1918",
+  "duration": 193.8,
+  "easy": 157,
+  "hard": 449,
+  "virt": 660,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "deb_cc",
+  "groupTitle": "Детский уголок",
+  "part": 2
+ },
+ {
+  "id": "pm_debussy_cc_3",
+  "title": "Серенада кукле",
+  "composer": "Клод Дебюсси",
+  "country": "Франция",
+  "years": "1862–1918",
+  "duration": 168.5,
+  "easy": 266,
+  "hard": 687,
+  "virt": 1139,
+  "level": {
+   "easy": 3,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "deb_cc",
+  "groupTitle": "Детский уголок",
+  "part": 3
+ },
+ {
+  "id": "pm_debussy_cc_4",
+  "title": "Снег танцует",
+  "composer": "Клод Дебюсси",
+  "country": "Франция",
+  "years": "1862–1918",
+  "duration": 148.4,
+  "easy": 206,
+  "hard": 657,
+  "virt": 1379,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "deb_cc",
+  "groupTitle": "Детский уголок",
+  "part": 4
+ },
+ {
+  "id": "pm_debussy_cc_5",
+  "title": "Маленький пастух",
+  "composer": "Клод Дебюсси",
+  "country": "Франция",
+  "years": "1862–1918",
+  "duration": 137.7,
+  "easy": 133,
+  "hard": 217,
+  "virt": 321,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "deb_cc",
+  "groupTitle": "Детский уголок",
+  "part": 5
+ },
+ {
+  "id": "pm_debussy_cc_6",
+  "title": "Кек-уок Голливога",
+  "composer": "Клод Дебюсси",
+  "country": "Франция",
+  "years": "1862–1918",
+  "duration": 148.0,
+  "easy": 184,
+  "hard": 534,
+  "virt": 1152,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "deb_cc",
+  "groupTitle": "Детский уголок",
+  "part": 6
+ },
+ {
+  "id": "pm_god_alb_esp2",
+  "title": "Транскрипция танго Альбениса",
+  "composer": "Леопольд Годовский",
+  "country": "Польша",
+  "years": "1870–1938",
+  "duration": 159.8,
+  "easy": 250,
+  "hard": 523,
+  "virt": 963,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_gra_esp_2",
+  "title": "Испанский танец № 2 «Восточный»",
+  "composer": "Энрике Гранадос",
+  "country": "Испания",
+  "years": "1867–1916",
+  "duration": 212.4,
+  "easy": 234,
+  "hard": 823,
+  "virt": 1385,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_gra_esp_3",
+  "title": "Испанский танец № 3 «Сарабанда»",
+  "composer": "Энрике Гранадос",
+  "country": "Испания",
+  "years": "1867–1916",
+  "duration": 193.5,
+  "easy": 382,
+  "hard": 808,
+  "virt": 2074,
+  "level": {
+   "easy": 3,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_gra_esp_4",
+  "title": "Испанский танец № 4 «Вилланеска»",
+  "composer": "Энрике Гранадос",
+  "country": "Испания",
+  "years": "1867–1916",
+  "duration": 287.4,
+  "easy": 494,
+  "hard": 1080,
+  "virt": 1638,
+  "level": {
+   "easy": 4,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_grieg_walzer",
+  "title": "Вальс, op. 12 № 2",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "duration": 112.4,
+  "easy": 114,
+  "hard": 306,
+  "virt": 562,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "gr_lyric",
+  "groupTitle": "Лирические пьесы",
+  "part": 0
+ },
+ {
+  "id": "pm_grieg_waechter",
+  "title": "Ночной сторож, op. 12 № 3",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "duration": 150.9,
+  "easy": 155,
+  "hard": 309,
+  "virt": 466,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "gr_lyric",
+  "groupTitle": "Лирические пьесы",
+  "part": 0
+ },
+ {
+  "id": "pm_grieg_elfentanz",
+  "title": "Танец эльфов, op. 12 № 4",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "duration": 59.0,
+  "easy": 151,
+  "hard": 240,
+  "virt": 662,
+  "level": {
+   "easy": 4,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "gr_lyric",
+  "groupTitle": "Лирические пьесы",
+  "part": 0
+ },
+ {
+  "id": "pm_grieg_berceuse",
+  "title": "Колыбельная, op. 38 № 1",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "duration": 163.6,
+  "easy": 169,
+  "hard": 496,
+  "virt": 886,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "gr_lyric",
+  "groupTitle": "Лирические пьесы",
+  "part": 0
+ },
+ {
+  "id": "pm_grieg_halling",
+  "title": "Халлинг, op. 38 № 4",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "duration": 56.0,
+  "easy": 66,
+  "hard": 226,
+  "virt": 392,
+  "level": {
+   "easy": 1,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "gr_lyric",
+  "groupTitle": "Лирические пьесы",
+  "part": 0
+ },
+ {
+  "id": "pm_grieg_butterfly",
+  "title": "Бабочка, op. 43 № 1",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "duration": 101.9,
+  "easy": 244,
+  "hard": 517,
+  "virt": 919,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "gr_lyric",
+  "groupTitle": "Лирические пьесы",
+  "part": 0
+ },
+ {
+  "id": "pm_grieg_wanderer",
+  "title": "Одинокий странник, op. 43 № 2",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "duration": 106.4,
+  "easy": 93,
+  "hard": 220,
+  "virt": 376,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "gr_lyric",
+  "groupTitle": "Лирические пьесы",
+  "part": 0
+ },
+ {
+  "id": "pm_grieg_voeglein",
+  "title": "Пташка, op. 43 № 4",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "duration": 99.1,
+  "easy": 112,
+  "hard": 305,
+  "virt": 843,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "gr_lyric",
+  "groupTitle": "Лирические пьесы",
+  "part": 0
+ },
+ {
+  "id": "pm_grieg_spring",
+  "title": "К весне, op. 43 № 6",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "duration": 159.2,
+  "easy": 146,
+  "hard": 669,
+  "virt": 1484,
+  "level": {
+   "easy": 1,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "gr_lyric",
+  "groupTitle": "Лирические пьесы",
+  "part": 0
+ },
+ {
+  "id": "pm_grieg_march",
+  "title": "Норвежское шествие, op. 54 № 2",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "duration": 185.6,
+  "easy": 279,
+  "hard": 782,
+  "virt": 1642,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "gr_lyric",
+  "groupTitle": "Лирические пьесы",
+  "part": 0
+ },
+ {
+  "id": "pm_grieg_brooklet",
+  "title": "Ручеёк, op. 62 № 4",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "duration": 88.3,
+  "easy": 143,
+  "hard": 368,
+  "virt": 1488,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": false,
+  "group": "gr_lyric",
+  "groupTitle": "Лирические пьесы",
+  "part": 0
+ },
+ {
+  "id": "pm_grieg_once_upon_a_time",
+  "title": "Давным-давно, op. 71 № 1",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "duration": 260.6,
+  "easy": 291,
+  "hard": 802,
+  "virt": 1356,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "gr_lyric",
+  "groupTitle": "Лирические пьесы",
+  "part": 0
+ },
+ {
+  "id": "pm_grieg_kobold",
+  "title": "Проказник, op. 71 № 3",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "duration": 89.4,
+  "easy": 110,
+  "hard": 358,
+  "virt": 1278,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 11
+  },
+  "pianista": false,
+  "group": "gr_lyric",
+  "groupTitle": "Лирические пьесы",
+  "part": 0
+ },
+ {
+  "id": "pm_haydn_7_1",
+  "title": "Соната до мажор, Hob. XVI:7, часть I",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "duration": 68.1,
+  "easy": 142,
+  "hard": 274,
+  "virt": 484,
+  "level": {
+   "easy": 4,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "hy_7",
+  "groupTitle": "Соната до мажор, Hob. XVI:7",
+  "part": 1,
+  "full": {
+   "id": "full_hy_7",
+   "title": "Соната до мажор, Hob. XVI:7 целиком",
+   "n": 3,
+   "duration": 306.9,
+   "level": {
+    "easy": 4,
+    "hard": 7,
+    "virt": 10
+   },
+   "easy": 563,
+   "hard": 1167,
+   "virt": 2106
+  }
+ },
+ {
+  "id": "pm_haydn_7_2",
+  "title": "Соната до мажор, Hob. XVI:7, часть II",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "duration": 144.4,
+  "easy": 302,
+  "hard": 488,
+  "virt": 772,
+  "level": {
+   "easy": 4,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "hy_7",
+  "groupTitle": "Соната до мажор, Hob. XVI:7",
+  "part": 2,
+  "full": {
+   "id": "full_hy_7",
+   "title": "Соната до мажор, Hob. XVI:7 целиком",
+   "n": 3,
+   "duration": 306.9,
+   "level": {
+    "easy": 4,
+    "hard": 7,
+    "virt": 10
+   },
+   "easy": 563,
+   "hard": 1167,
+   "virt": 2106
+  }
+ },
+ {
+  "id": "pm_haydn_7_3",
+  "title": "Соната до мажор, Hob. XVI:7, часть III",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "duration": 95.4,
+  "easy": 119,
+  "hard": 405,
+  "virt": 850,
+  "level": {
+   "easy": 1,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "hy_7",
+  "groupTitle": "Соната до мажор, Hob. XVI:7",
+  "part": 3,
+  "full": {
+   "id": "full_hy_7",
+   "title": "Соната до мажор, Hob. XVI:7 целиком",
+   "n": 3,
+   "duration": 306.9,
+   "level": {
+    "easy": 4,
+    "hard": 7,
+    "virt": 10
+   },
+   "easy": 563,
+   "hard": 1167,
+   "virt": 2106
+  }
+ },
+ {
+  "id": "pm_haydn_8_1",
+  "title": "Соната соль мажор, Hob. XVI:8, часть I",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "duration": 127.3,
+  "easy": 236,
+  "hard": 559,
+  "virt": 910,
+  "level": {
+   "easy": 3,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "hy_8",
+  "groupTitle": "Соната соль мажор, Hob. XVI:8",
+  "part": 1,
+  "full": {
+   "id": "full_hy_8",
+   "title": "Соната соль мажор, Hob. XVI:8 целиком",
+   "n": 4,
+   "duration": 327.4,
+   "level": {
+    "easy": 3,
+    "hard": 7,
+    "virt": 10
+   },
+   "easy": 536,
+   "hard": 1240,
+   "virt": 1940
+  }
+ },
+ {
+  "id": "pm_haydn_8_2",
+  "title": "Соната соль мажор, Hob. XVI:8, часть II",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "duration": 63.0,
+  "easy": 122,
+  "hard": 211,
+  "virt": 290,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "hy_8",
+  "groupTitle": "Соната соль мажор, Hob. XVI:8",
+  "part": 2,
+  "full": {
+   "id": "full_hy_8",
+   "title": "Соната соль мажор, Hob. XVI:8 целиком",
+   "n": 4,
+   "duration": 327.4,
+   "level": {
+    "easy": 3,
+    "hard": 7,
+    "virt": 10
+   },
+   "easy": 536,
+   "hard": 1240,
+   "virt": 1940
+  }
+ },
+ {
+  "id": "pm_haydn_8_3",
+  "title": "Соната соль мажор, Hob. XVI:8, часть III",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "duration": 93.2,
+  "easy": 110,
+  "hard": 266,
+  "virt": 344,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "hy_8",
+  "groupTitle": "Соната соль мажор, Hob. XVI:8",
+  "part": 3,
+  "full": {
+   "id": "full_hy_8",
+   "title": "Соната соль мажор, Hob. XVI:8 целиком",
+   "n": 4,
+   "duration": 327.4,
+   "level": {
+    "easy": 3,
+    "hard": 7,
+    "virt": 10
+   },
+   "easy": 536,
+   "hard": 1240,
+   "virt": 1940
+  }
+ },
+ {
+  "id": "pm_haydn_8_4",
+  "title": "Соната соль мажор, Hob. XVI:8, часть IV",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "duration": 45.4,
+  "easy": 68,
+  "hard": 204,
+  "virt": 396,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "hy_8",
+  "groupTitle": "Соната соль мажор, Hob. XVI:8",
+  "part": 4,
+  "full": {
+   "id": "full_hy_8",
+   "title": "Соната соль мажор, Hob. XVI:8 целиком",
+   "n": 4,
+   "duration": 327.4,
+   "level": {
+    "easy": 3,
+    "hard": 7,
+    "virt": 10
+   },
+   "easy": 536,
+   "hard": 1240,
+   "virt": 1940
+  }
+ },
+ {
+  "id": "pm_haydn_9_1",
+  "title": "Соната фа мажор, Hob. XVI:9, часть I",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "duration": 148.6,
+  "easy": 272,
+  "hard": 549,
+  "virt": 1054,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "hy_9",
+  "groupTitle": "Соната фа мажор, Hob. XVI:9",
+  "part": 1,
+  "full": {
+   "id": "full_hy_9",
+   "title": "Соната фа мажор, Hob. XVI:9 целиком",
+   "n": 3,
+   "duration": 377.8,
+   "level": {
+    "easy": 3,
+    "hard": 7,
+    "virt": 10
+   },
+   "easy": 732,
+   "hard": 1515,
+   "virt": 2723
+  }
+ },
+ {
+  "id": "pm_haydn_9_2",
+  "title": "Соната фа мажор, Hob. XVI:9, часть II",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "duration": 174.8,
+  "easy": 336,
+  "hard": 713,
+  "virt": 1167,
+  "level": {
+   "easy": 3,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "hy_9",
+  "groupTitle": "Соната фа мажор, Hob. XVI:9",
+  "part": 2,
+  "full": {
+   "id": "full_hy_9",
+   "title": "Соната фа мажор, Hob. XVI:9 целиком",
+   "n": 3,
+   "duration": 377.8,
+   "level": {
+    "easy": 3,
+    "hard": 7,
+    "virt": 10
+   },
+   "easy": 732,
+   "hard": 1515,
+   "virt": 2723
+  }
+ },
+ {
+  "id": "pm_haydn_9_3",
+  "title": "Соната фа мажор, Hob. XVI:9, часть III",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "duration": 55.4,
+  "easy": 124,
+  "hard": 253,
+  "virt": 502,
+  "level": {
+   "easy": 3,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "hy_9",
+  "groupTitle": "Соната фа мажор, Hob. XVI:9",
+  "part": 3,
+  "full": {
+   "id": "full_hy_9",
+   "title": "Соната фа мажор, Hob. XVI:9 целиком",
+   "n": 3,
+   "duration": 377.8,
+   "level": {
+    "easy": 3,
+    "hard": 7,
+    "virt": 10
+   },
+   "easy": 732,
+   "hard": 1515,
+   "virt": 2723
+  }
+ },
+ {
+  "id": "pm_haydn_33_1",
+  "title": "Соната ре мажор, Hob. XVI:33, часть I",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "duration": 343.4,
+  "easy": 730,
+  "hard": 1416,
+  "virt": 2618,
+  "level": {
+   "easy": 4,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "hy_33",
+  "groupTitle": "Соната ре мажор, Hob. XVI:33",
+  "part": 1,
+  "full": {
+   "id": "full_hy_33",
+   "title": "Соната ре мажор, Hob. XVI:33 целиком",
+   "n": 3,
+   "duration": 907.5,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 1614,
+   "hard": 3484,
+   "virt": 5676
+  }
+ },
+ {
+  "id": "pm_haydn_33_2",
+  "title": "Соната ре мажор, Hob. XVI:33, часть II",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "duration": 323.3,
+  "easy": 331,
+  "hard": 949,
+  "virt": 1346,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "hy_33",
+  "groupTitle": "Соната ре мажор, Hob. XVI:33",
+  "part": 2,
+  "full": {
+   "id": "full_hy_33",
+   "title": "Соната ре мажор, Hob. XVI:33 целиком",
+   "n": 3,
+   "duration": 907.5,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 1614,
+   "hard": 3484,
+   "virt": 5676
+  }
+ },
+ {
+  "id": "pm_haydn_33_3",
+  "title": "Соната ре мажор, Hob. XVI:33, часть III",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "duration": 241.8,
+  "easy": 553,
+  "hard": 1119,
+  "virt": 1712,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "hy_33",
+  "groupTitle": "Соната ре мажор, Hob. XVI:33",
+  "part": 3,
+  "full": {
+   "id": "full_hy_33",
+   "title": "Соната ре мажор, Hob. XVI:33 целиком",
+   "n": 3,
+   "duration": 907.5,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 1614,
+   "hard": 3484,
+   "virt": 5676
+  }
+ },
+ {
+  "id": "pm_haydn_35_1",
+  "title": "Соната до мажор, Hob. XVI:35, часть I",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "duration": 352.1,
+  "easy": 616,
+  "hard": 1619,
+  "virt": 3355,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "hy_35",
+  "groupTitle": "Соната до мажор, Hob. XVI:35",
+  "part": 1,
+  "full": {
+   "id": "full_hy_35",
+   "title": "Соната до мажор, Hob. XVI:35 целиком",
+   "n": 3,
+   "duration": 900.8,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 1283,
+   "hard": 3425,
+   "virt": 6691
+  }
+ },
+ {
+  "id": "pm_haydn_35_2",
+  "title": "Соната до мажор, Hob. XVI:35, часть II",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "duration": 400.4,
+  "easy": 427,
+  "hard": 1242,
+  "virt": 2053,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "hy_35",
+  "groupTitle": "Соната до мажор, Hob. XVI:35",
+  "part": 2,
+  "full": {
+   "id": "full_hy_35",
+   "title": "Соната до мажор, Hob. XVI:35 целиком",
+   "n": 3,
+   "duration": 900.8,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 1283,
+   "hard": 3425,
+   "virt": 6691
+  }
+ },
+ {
+  "id": "pm_haydn_35_3",
+  "title": "Соната до мажор, Hob. XVI:35, часть III",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "duration": 149.3,
+  "easy": 240,
+  "hard": 564,
+  "virt": 1283,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "hy_35",
+  "groupTitle": "Соната до мажор, Hob. XVI:35",
+  "part": 3,
+  "full": {
+   "id": "full_hy_35",
+   "title": "Соната до мажор, Hob. XVI:35 целиком",
+   "n": 3,
+   "duration": 900.8,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 1283,
+   "hard": 3425,
+   "virt": 6691
+  }
+ },
+ {
+  "id": "pm_hay_40_1",
+  "title": "Соната соль мажор, Hob. XVI:40, часть I",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "duration": 399.2,
+  "easy": 652,
+  "hard": 1540,
+  "virt": 3074,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "hy_40",
+  "groupTitle": "Соната соль мажор, Hob. XVI:40",
+  "part": 1,
+  "full": {
+   "id": "full_hy_40",
+   "title": "Соната соль мажор, Hob. XVI:40 целиком",
+   "n": 2,
+   "duration": 583.0,
+   "level": {
+    "easy": 3,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 1019,
+   "hard": 2438,
+   "virt": 5382
+  }
+ },
+ {
+  "id": "pm_hay_40_2",
+  "title": "Соната соль мажор, Hob. XVI:40, часть II",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "duration": 184.3,
+  "easy": 367,
+  "hard": 898,
+  "virt": 2308,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "hy_40",
+  "groupTitle": "Соната соль мажор, Hob. XVI:40",
+  "part": 2,
+  "full": {
+   "id": "full_hy_40",
+   "title": "Соната соль мажор, Hob. XVI:40 целиком",
+   "n": 2,
+   "duration": 583.0,
+   "level": {
+    "easy": 3,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 1019,
+   "hard": 2438,
+   "virt": 5382
+  }
+ },
+ {
+  "id": "pm_haydn_43_1",
+  "title": "Соната ля-бемоль мажор, Hob. XVI:43, часть I",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "duration": 382.7,
+  "easy": 770,
+  "hard": 1563,
+  "virt": 2999,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "hy_43",
+  "groupTitle": "Соната ля-бемоль мажор, Hob. XVI:43",
+  "part": 1,
+  "full": {
+   "id": "full_hy_43",
+   "title": "Соната ля-бемоль мажор, Hob. XVI:43 целиком",
+   "n": 3,
+   "duration": 847.4,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 1538,
+   "hard": 3477,
+   "virt": 6100
+  }
+ },
+ {
+  "id": "pm_haydn_43_2",
+  "title": "Соната ля-бемоль мажор, Hob. XVI:43, часть II",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "duration": 153.8,
+  "easy": 217,
+  "hard": 463,
+  "virt": 809,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "hy_43",
+  "groupTitle": "Соната ля-бемоль мажор, Hob. XVI:43",
+  "part": 2,
+  "full": {
+   "id": "full_hy_43",
+   "title": "Соната ля-бемоль мажор, Hob. XVI:43 целиком",
+   "n": 3,
+   "duration": 847.4,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 1538,
+   "hard": 3477,
+   "virt": 6100
+  }
+ },
+ {
+  "id": "pm_haydn_43_3",
+  "title": "Соната ля-бемоль мажор, Hob. XVI:43, часть III",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "duration": 311.9,
+  "easy": 551,
+  "hard": 1451,
+  "virt": 2292,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "hy_43",
+  "groupTitle": "Соната ля-бемоль мажор, Hob. XVI:43",
+  "part": 3,
+  "full": {
+   "id": "full_hy_43",
+   "title": "Соната ля-бемоль мажор, Hob. XVI:43 целиком",
+   "n": 3,
+   "duration": 847.4,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 1538,
+   "hard": 3477,
+   "virt": 6100
+  }
+ },
+ {
+  "id": "pm_liz_et1",
+  "title": "Большой этюд по Паганини № 1",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "duration": 290.6,
+  "easy": 292,
+  "hard": 1245,
+  "virt": 3701,
+  "level": {
+   "easy": 2,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_liz_et2",
+  "title": "Большой этюд по Паганини № 2",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "duration": 323.2,
+  "easy": 611,
+  "hard": 1275,
+  "virt": 2850,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_liz_et4",
+  "title": "Большой этюд по Паганини № 4",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "duration": 119.9,
+  "easy": 244,
+  "hard": 578,
+  "virt": 1375,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_liz_et5",
+  "title": "Большой этюд по Паганини № 5",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "duration": 187.0,
+  "easy": 330,
+  "hard": 915,
+  "virt": 1791,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_liz_et6",
+  "title": "Большой этюд по Паганини № 6",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "duration": 320.8,
+  "easy": 695,
+  "hard": 1519,
+  "virt": 4179,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_liz_et_trans5",
+  "title": "Трансцендентный этюд № 5 «Блуждающие огни»",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "duration": 201.0,
+  "easy": 465,
+  "hard": 1110,
+  "virt": 3999,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_liz_et_trans8",
+  "title": "Трансцендентный этюд № 8 «Дикая охота»",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "duration": 310.7,
+  "easy": 616,
+  "hard": 1410,
+  "virt": 4420,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_liz_rhap09",
+  "title": "Венгерская рапсодия № 9 «Карнавал в Пеште»",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "duration": 635.5,
+  "easy": 1402,
+  "hard": 3059,
+  "virt": 7314,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_liz_rhap10",
+  "title": "Венгерская рапсодия № 10",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "duration": 283.7,
+  "easy": 659,
+  "hard": 1456,
+  "virt": 3732,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_liz_rhap12",
+  "title": "Венгерская рапсодия № 12",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "duration": 528.4,
+  "easy": 906,
+  "hard": 2380,
+  "virt": 6132,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_liz_rhap15",
+  "title": "Венгерская рапсодия № 15 (Марш Ракоци)",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "duration": 362.3,
+  "easy": 844,
+  "hard": 1693,
+  "virt": 4642,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_mendel_op19_1",
+  "title": "Песня без слов, op. 19 № 1",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "duration": 168.4,
+  "easy": 242,
+  "hard": 665,
+  "virt": 1362,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "me_sww",
+  "groupTitle": "Песни без слов",
+  "part": 0
+ },
+ {
+  "id": "pm_mendel_op19_2",
+  "title": "Песня без слов, op. 19 № 2",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "duration": 173.4,
+  "easy": 243,
+  "hard": 564,
+  "virt": 857,
+  "level": {
+   "easy": 4,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "me_sww",
+  "groupTitle": "Песни без слов",
+  "part": 0
+ },
+ {
+  "id": "pm_mendel_op19_3",
+  "title": "Песня без слов, op. 19 № 3",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "duration": 142.6,
+  "easy": 279,
+  "hard": 608,
+  "virt": 1868,
+  "level": {
+   "easy": 3,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "me_sww",
+  "groupTitle": "Песни без слов",
+  "part": 0
+ },
+ {
+  "id": "pm_mendel_op19_4",
+  "title": "Песня без слов, op. 19 № 4",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "duration": 110.9,
+  "easy": 141,
+  "hard": 334,
+  "virt": 471,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "me_sww",
+  "groupTitle": "Песни без слов",
+  "part": 0
+ },
+ {
+  "id": "pm_mendel_op19_5",
+  "title": "Песня без слов, op. 19 № 5",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "duration": 180.6,
+  "easy": 414,
+  "hard": 827,
+  "virt": 2160,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "me_sww",
+  "groupTitle": "Песни без слов",
+  "part": 0
+ },
+ {
+  "id": "pm_mendel_op30_1",
+  "title": "Песня без слов, op. 30 № 1",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "duration": 260.1,
+  "easy": 282,
+  "hard": 627,
+  "virt": 1484,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "me_sww",
+  "groupTitle": "Песни без слов",
+  "part": 0
+ },
+ {
+  "id": "pm_mendel_op30_2",
+  "title": "Песня без слов, op. 30 № 2",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "duration": 129.2,
+  "easy": 194,
+  "hard": 640,
+  "virt": 1530,
+  "level": {
+   "easy": 2,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "me_sww",
+  "groupTitle": "Песни без слов",
+  "part": 0
+ },
+ {
+  "id": "pm_mendel_op30_3",
+  "title": "Песня без слов, op. 30 № 3",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "duration": 108.9,
+  "easy": 119,
+  "hard": 232,
+  "virt": 344,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "me_sww",
+  "groupTitle": "Песни без слов",
+  "part": 0
+ },
+ {
+  "id": "pm_mendel_op30_4",
+  "title": "Песня без слов, op. 30 № 4",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "duration": 165.1,
+  "easy": 321,
+  "hard": 712,
+  "virt": 2501,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": false,
+  "group": "me_sww",
+  "groupTitle": "Песни без слов",
+  "part": 0
+ },
+ {
+  "id": "pm_mendel_op30_5",
+  "title": "Песня без слов, op. 30 № 5",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "duration": 117.9,
+  "easy": 161,
+  "hard": 610,
+  "virt": 1301,
+  "level": {
+   "easy": 2,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "me_sww",
+  "groupTitle": "Песни без слов",
+  "part": 0
+ },
+ {
+  "id": "pm_mendel_op62_3",
+  "title": "Песня без слов «Траурный марш», op. 62 № 3",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "duration": 181.9,
+  "easy": 142,
+  "hard": 411,
+  "virt": 680,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "me_sww",
+  "groupTitle": "Песни без слов",
+  "part": 0
+ },
+ {
+  "id": "pm_mendel_op62_4",
+  "title": "Песня без слов «Утренняя песня», op. 62 № 4",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "duration": 79.2,
+  "easy": 103,
+  "hard": 298,
+  "virt": 573,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "me_sww",
+  "groupTitle": "Песни без слов",
+  "part": 0
+ },
+ {
+  "id": "pm_mos_op36_6",
+  "title": "Искры, op. 36 № 6",
+  "composer": "Мориц Мошковский",
+  "country": "Германия",
+  "years": "1854–1925",
+  "duration": 154.2,
+  "easy": 380,
+  "hard": 810,
+  "virt": 2797,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_mz_311_1",
+  "title": "Соната K. 311, часть I",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 264.7,
+  "easy": 599,
+  "hard": 1317,
+  "virt": 2871,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "mz_311",
+  "groupTitle": "Соната № 8 ре мажор, K. 311",
+  "part": 1,
+  "full": {
+   "id": "full_mz_311",
+   "title": "Соната № 8 ре мажор, K. 311 целиком",
+   "n": 2,
+   "duration": 634.5,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 1392,
+   "hard": 3158,
+   "virt": 6239
+  }
+ },
+ {
+  "id": "pm_mz_311_3",
+  "title": "Соната K. 311, часть III",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 370.3,
+  "easy": 793,
+  "hard": 1841,
+  "virt": 3368,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "mz_311",
+  "groupTitle": "Соната № 8 ре мажор, K. 311",
+  "part": 2,
+  "full": {
+   "id": "full_mz_311",
+   "title": "Соната № 8 ре мажор, K. 311 целиком",
+   "n": 2,
+   "duration": 634.5,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 1392,
+   "hard": 3158,
+   "virt": 6239
+  }
+ },
+ {
+  "id": "pm_mz_330_1",
+  "title": "Соната K. 330, часть I",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 542.8,
+  "easy": 1141,
+  "hard": 2543,
+  "virt": 4716,
+  "level": {
+   "easy": 3,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "mz_330",
+  "groupTitle": "Соната № 10 до мажор, K. 330",
+  "part": 1,
+  "full": {
+   "id": "full_mz_330",
+   "title": "Соната № 10 до мажор, K. 330 целиком",
+   "n": 3,
+   "duration": 1426.9,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 2708,
+   "hard": 5722,
+   "virt": 10350
+  }
+ },
+ {
+  "id": "pm_mz_330_2",
+  "title": "Соната K. 330, часть II",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 398.0,
+  "easy": 547,
+  "hard": 893,
+  "virt": 1340,
+  "level": {
+   "easy": 3,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "mz_330",
+  "groupTitle": "Соната № 10 до мажор, K. 330",
+  "part": 2,
+  "full": {
+   "id": "full_mz_330",
+   "title": "Соната № 10 до мажор, K. 330 целиком",
+   "n": 3,
+   "duration": 1426.9,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 2708,
+   "hard": 5722,
+   "virt": 10350
+  }
+ },
+ {
+  "id": "pm_mz_330_3",
+  "title": "Соната K. 330, часть III",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 487.1,
+  "easy": 1020,
+  "hard": 2286,
+  "virt": 4294,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "mz_330",
+  "groupTitle": "Соната № 10 до мажор, K. 330",
+  "part": 3,
+  "full": {
+   "id": "full_mz_330",
+   "title": "Соната № 10 до мажор, K. 330 целиком",
+   "n": 3,
+   "duration": 1426.9,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 2708,
+   "hard": 5722,
+   "virt": 10350
+  }
+ },
+ {
+  "id": "pm_mz_332_1",
+  "title": "Соната K. 332, часть I",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 575.7,
+  "easy": 1126,
+  "hard": 2633,
+  "virt": 4824,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "mz_332",
+  "groupTitle": "Соната № 12 фа мажор, K. 332",
+  "part": 1,
+  "full": {
+   "id": "full_mz_332",
+   "title": "Соната № 12 фа мажор, K. 332 целиком",
+   "n": 3,
+   "duration": 1438.0,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 2710,
+   "hard": 6348,
+   "virt": 11892
+  }
+ },
+ {
+  "id": "pm_mz_332_2",
+  "title": "Соната K. 332, часть II",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 268.4,
+  "easy": 384,
+  "hard": 763,
+  "virt": 1344,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "mz_332",
+  "groupTitle": "Соната № 12 фа мажор, K. 332",
+  "part": 2,
+  "full": {
+   "id": "full_mz_332",
+   "title": "Соната № 12 фа мажор, K. 332 целиком",
+   "n": 3,
+   "duration": 1438.0,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 2710,
+   "hard": 6348,
+   "virt": 11892
+  }
+ },
+ {
+  "id": "pm_mz_332_3",
+  "title": "Соната K. 332, часть III",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 594.9,
+  "easy": 1200,
+  "hard": 2952,
+  "virt": 5724,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "mz_332",
+  "groupTitle": "Соната № 12 фа мажор, K. 332",
+  "part": 3,
+  "full": {
+   "id": "full_mz_332",
+   "title": "Соната № 12 фа мажор, K. 332 целиком",
+   "n": 3,
+   "duration": 1438.0,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 2710,
+   "hard": 6348,
+   "virt": 11892
+  }
+ },
+ {
+  "id": "pm_mz_333_1",
+  "title": "Соната K. 333, часть I",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 634.3,
+  "easy": 1346,
+  "hard": 2989,
+  "virt": 5730,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "mz_333",
+  "groupTitle": "Соната № 13 си-бемоль мажор, K. 333",
+  "part": 1,
+  "full": {
+   "id": "full_mz_333",
+   "title": "Соната № 13 си-бемоль мажор, K. 333 целиком",
+   "n": 3,
+   "duration": 1513.8,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 2893,
+   "hard": 6562,
+   "virt": 11599
+  }
+ },
+ {
+  "id": "pm_mz_333_2",
+  "title": "Соната K. 333, часть II",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 527.4,
+  "easy": 777,
+  "hard": 1816,
+  "virt": 2757,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "mz_333",
+  "groupTitle": "Соната № 13 си-бемоль мажор, K. 333",
+  "part": 2,
+  "full": {
+   "id": "full_mz_333",
+   "title": "Соната № 13 си-бемоль мажор, K. 333 целиком",
+   "n": 3,
+   "duration": 1513.8,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 2893,
+   "hard": 6562,
+   "virt": 11599
+  }
+ },
+ {
+  "id": "pm_mz_333_3",
+  "title": "Соната K. 333, часть III",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 353.1,
+  "easy": 770,
+  "hard": 1757,
+  "virt": 3112,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "mz_333",
+  "groupTitle": "Соната № 13 си-бемоль мажор, K. 333",
+  "part": 3,
+  "full": {
+   "id": "full_mz_333",
+   "title": "Соната № 13 си-бемоль мажор, K. 333 целиком",
+   "n": 3,
+   "duration": 1513.8,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 2893,
+   "hard": 6562,
+   "virt": 11599
+  }
+ },
+ {
+  "id": "pm_mz_570_1",
+  "title": "Соната K. 570, часть I",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 481.1,
+  "easy": 1099,
+  "hard": 2120,
+  "virt": 4070,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "mz_570",
+  "groupTitle": "Соната № 17 си-бемоль мажор, K. 570",
+  "part": 1,
+  "full": {
+   "id": "full_mz_570",
+   "title": "Соната № 17 си-бемоль мажор, K. 570 целиком",
+   "n": 3,
+   "duration": 1144.9,
+   "level": {
+    "easy": 4,
+    "hard": 7,
+    "virt": 10
+   },
+   "easy": 2308,
+   "hard": 4356,
+   "virt": 7938
+  }
+ },
+ {
+  "id": "pm_mz_570_2",
+  "title": "Соната K. 570, часть II",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 459.5,
+  "easy": 761,
+  "hard": 1305,
+  "virt": 1954,
+  "level": {
+   "easy": 4,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "mz_570",
+  "groupTitle": "Соната № 17 си-бемоль мажор, K. 570",
+  "part": 2,
+  "full": {
+   "id": "full_mz_570",
+   "title": "Соната № 17 си-бемоль мажор, K. 570 целиком",
+   "n": 3,
+   "duration": 1144.9,
+   "level": {
+    "easy": 4,
+    "hard": 7,
+    "virt": 10
+   },
+   "easy": 2308,
+   "hard": 4356,
+   "virt": 7938
+  }
+ },
+ {
+  "id": "pm_mz_570_3",
+  "title": "Соната K. 570, часть III",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 205.3,
+  "easy": 448,
+  "hard": 931,
+  "virt": 1914,
+  "level": {
+   "easy": 3,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "mz_570",
+  "groupTitle": "Соната № 17 си-бемоль мажор, K. 570",
+  "part": 3,
+  "full": {
+   "id": "full_mz_570",
+   "title": "Соната № 17 си-бемоль мажор, K. 570 целиком",
+   "n": 3,
+   "duration": 1144.9,
+   "level": {
+    "easy": 4,
+    "hard": 7,
+    "virt": 10
+   },
+   "easy": 2308,
+   "hard": 4356,
+   "virt": 7938
+  }
+ },
+ {
+  "id": "pm_mz_331_2",
+  "title": "Соната K. 331, часть II (Менуэт)",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 370.6,
+  "easy": 625,
+  "hard": 1638,
+  "virt": 2618,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_rav_eau",
+  "title": "Игра воды",
+  "composer": "Морис Равель",
+  "country": "Франция",
+  "years": "1875–1937",
+  "duration": 306.4,
+  "easy": 620,
+  "hard": 1467,
+  "virt": 4001,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_ravel_miroirs_1",
+  "title": "Зеркала: Ночные мотыльки",
+  "composer": "Морис Равель",
+  "country": "Франция",
+  "years": "1875–1937",
+  "duration": 278.1,
+  "easy": 398,
+  "hard": 1130,
+  "virt": 2714,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_rav_ondi",
+  "title": "Ночной Гаспар: Ундина",
+  "composer": "Морис Равель",
+  "country": "Франция",
+  "years": "1875–1937",
+  "duration": 357.6,
+  "easy": 691,
+  "hard": 1495,
+  "virt": 4727,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_rav_gib",
+  "title": "Ночной Гаспар: Виселица",
+  "composer": "Морис Равель",
+  "country": "Франция",
+  "years": "1875–1937",
+  "duration": 369.3,
+  "easy": 208,
+  "hard": 393,
+  "virt": 884,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_rav_scarbo",
+  "title": "Ночной Гаспар: Скарбо",
+  "composer": "Морис Равель",
+  "country": "Франция",
+  "years": "1875–1937",
+  "duration": 512.2,
+  "easy": 735,
+  "hard": 2818,
+  "virt": 6865,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_rac_op23_3",
+  "title": "Прелюдия ре минор, op. 23 № 3",
+  "composer": "Сергей Рахманинов",
+  "country": "Россия",
+  "years": "1873–1943",
+  "duration": 236.4,
+  "easy": 341,
+  "hard": 1009,
+  "virt": 1799,
+  "level": {
+   "easy": 2,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "c_ra_prel",
+  "groupTitle": "Прелюдии, op. 23",
+  "part": 0
+ },
+ {
+  "id": "pm_rac_op23_7",
+  "title": "Прелюдия до минор, op. 23 № 7",
+  "composer": "Сергей Рахманинов",
+  "country": "Россия",
+  "years": "1873–1943",
+  "duration": 135.6,
+  "easy": 343,
+  "hard": 662,
+  "virt": 1744,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "c_ra_prel",
+  "groupTitle": "Прелюдии, op. 23",
+  "part": 0
+ },
+ {
+  "id": "pm_rac_op32_1",
+  "title": "Прелюдия до мажор, op. 32 № 1",
+  "composer": "Сергей Рахманинов",
+  "country": "Россия",
+  "years": "1873–1943",
+  "duration": 72.5,
+  "easy": 104,
+  "hard": 282,
+  "virt": 885,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_rac_op32_13",
+  "title": "Прелюдия ре-бемоль мажор, op. 32 № 13",
+  "composer": "Сергей Рахманинов",
+  "country": "Россия",
+  "years": "1873–1943",
+  "duration": 260.0,
+  "easy": 324,
+  "hard": 1058,
+  "virt": 2111,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_rac_op33_5",
+  "title": "Этюд-картина ре минор, op. 33 № 5",
+  "composer": "Сергей Рахманинов",
+  "country": "Россия",
+  "years": "1873–1943",
+  "duration": 97.9,
+  "easy": 225,
+  "hard": 507,
+  "virt": 1186,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_rac_op33_6",
+  "title": "Этюд-картина ми-бемоль минор, op. 33 № 6",
+  "composer": "Сергей Рахманинов",
+  "country": "Россия",
+  "years": "1873–1943",
+  "duration": 113.4,
+  "easy": 157,
+  "hard": 506,
+  "virt": 1307,
+  "level": {
+   "easy": 2,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_rac_op33_8",
+  "title": "Этюд-картина соль минор, op. 33 № 8",
+  "composer": "Сергей Рахманинов",
+  "country": "Россия",
+  "years": "1873–1943",
+  "duration": 148.7,
+  "easy": 185,
+  "hard": 599,
+  "virt": 1344,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_schumm_1",
+  "title": "Музыкальный момент № 1, op. 94",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "duration": 272.2,
+  "easy": 398,
+  "hard": 1156,
+  "virt": 2182,
+  "level": {
+   "easy": 2,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "sb_mm",
+  "groupTitle": "Музыкальные моменты, D. 780",
+  "part": 1
+ },
+ {
+  "id": "pm_schumm_2",
+  "title": "Музыкальный момент № 2, op. 94",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "duration": 325.4,
+  "easy": 325,
+  "hard": 798,
+  "virt": 1290,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "sb_mm",
+  "groupTitle": "Музыкальные моменты, D. 780",
+  "part": 2
+ },
+ {
+  "id": "pm_schumm_4",
+  "title": "Музыкальный момент № 4, op. 94",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "duration": 311.5,
+  "easy": 392,
+  "hard": 1218,
+  "virt": 2275,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "sb_mm",
+  "groupTitle": "Музыкальные моменты, D. 780",
+  "part": 4
+ },
+ {
+  "id": "pm_schumm_5",
+  "title": "Музыкальный момент № 5, op. 94",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "duration": 124.4,
+  "easy": 141,
+  "hard": 558,
+  "virt": 1718,
+  "level": {
+   "easy": 1,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "sb_mm",
+  "groupTitle": "Музыкальные моменты, D. 780",
+  "part": 5
+ },
+ {
+  "id": "pm_schumm_6",
+  "title": "Музыкальный момент № 6, op. 94",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "duration": 316.4,
+  "easy": 339,
+  "hard": 689,
+  "virt": 1230,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "sb_mm",
+  "groupTitle": "Музыкальные моменты, D. 780",
+  "part": 6
+ },
+ {
+  "id": "pm_schu_143_1",
+  "title": "Соната ля минор, D. 784, часть I (Аллегро)",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "duration": 749.5,
+  "easy": 971,
+  "hard": 2110,
+  "virt": 3914,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "sb_784",
+  "groupTitle": "Соната ля минор, D. 784",
+  "part": 1,
+  "full": {
+   "id": "full_sb_784",
+   "title": "Соната ля минор, D. 784 целиком",
+   "n": 3,
+   "duration": 1309.8,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 1966,
+   "hard": 4388,
+   "virt": 8015
+  }
+ },
+ {
+  "id": "pm_schu_143_2",
+  "title": "Соната ля минор, D. 784, часть II (Анданте)",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "duration": 230.2,
+  "easy": 261,
+  "hard": 603,
+  "virt": 1111,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "sb_784",
+  "groupTitle": "Соната ля минор, D. 784",
+  "part": 2,
+  "full": {
+   "id": "full_sb_784",
+   "title": "Соната ля минор, D. 784 целиком",
+   "n": 3,
+   "duration": 1309.8,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 1966,
+   "hard": 4388,
+   "virt": 8015
+  }
+ },
+ {
+  "id": "pm_schu_143_3",
+  "title": "Соната ля минор, D. 784, часть III (Аллегро вивачи)",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "duration": 331.1,
+  "easy": 734,
+  "hard": 1675,
+  "virt": 2990,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "sb_784",
+  "groupTitle": "Соната ля минор, D. 784",
+  "part": 3,
+  "full": {
+   "id": "full_sb_784",
+   "title": "Соната ля минор, D. 784 целиком",
+   "n": 3,
+   "duration": 1309.8,
+   "level": {
+    "easy": 4,
+    "hard": 8,
+    "virt": 10
+   },
+   "easy": 1966,
+   "hard": 4388,
+   "virt": 8015
+  }
+ },
+ {
+  "id": "pm_schubert_d935_1",
+  "title": "Экспромт D. 935 № 1",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "duration": 519.2,
+  "easy": 665,
+  "hard": 2269,
+  "virt": 5451,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "sb_935",
+  "groupTitle": "Экспромты, D. 935",
+  "part": 1
+ },
+ {
+  "id": "pm_schubert_d935_2",
+  "title": "Экспромт D. 935 № 2",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "duration": 387.7,
+  "easy": 493,
+  "hard": 1306,
+  "virt": 2160,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "sb_935",
+  "groupTitle": "Экспромты, D. 935",
+  "part": 2
+ },
+ {
+  "id": "pm_schubert_d935_3",
+  "title": "Экспромт D. 935 № 3",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "duration": 675.4,
+  "easy": 1328,
+  "hard": 3239,
+  "virt": 5711,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "sb_935",
+  "groupTitle": "Экспромты, D. 935",
+  "part": 3
+ },
+ {
+  "id": "pm_schubert_d935_4",
+  "title": "Экспромт D. 935 № 4",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "duration": 341.5,
+  "easy": 742,
+  "hard": 1847,
+  "virt": 4360,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "sb_935",
+  "groupTitle": "Экспромты, D. 935",
+  "part": 4
+ },
+ {
+  "id": "pm_schub_d960_2",
+  "title": "Соната D. 960, часть II (Анданте)",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "duration": 512.9,
+  "easy": 511,
+  "hard": 1502,
+  "virt": 2073,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_schub_d960_4",
+  "title": "Соната D. 960, часть IV (Финал)",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "duration": 485.7,
+  "easy": 805,
+  "hard": 2215,
+  "virt": 5327,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_scn15_7",
+  "title": "Детские сцены: Грёзы",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 133.3,
+  "easy": 185,
+  "hard": 267,
+  "virt": 401,
+  "level": {
+   "easy": 3,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "c_sch_kind",
+  "groupTitle": "Детские сцены, op. 15",
+  "part": 0
+ },
+ {
+  "id": "pm_scn15_3",
+  "title": "Детские сцены: Жмурки",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 36.4,
+  "easy": 120,
+  "hard": 197,
+  "virt": 397,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "sch_kind",
+  "groupTitle": "Детские сцены, op. 15",
+  "part": 3
+ },
+ {
+  "id": "pm_scn15_4",
+  "title": "Детские сцены: Просящий ребёнок",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 45.0,
+  "easy": 50,
+  "hard": 148,
+  "virt": 220,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "sch_kind",
+  "groupTitle": "Детские сцены, op. 15",
+  "part": 4
+ },
+ {
+  "id": "pm_scn15_5",
+  "title": "Детские сцены: У камина",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 66.6,
+  "easy": 76,
+  "hard": 214,
+  "virt": 665,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "sch_kind",
+  "groupTitle": "Детские сцены, op. 15",
+  "part": 5
+ },
+ {
+  "id": "pm_scn15_9",
+  "title": "Детские сцены: Верхом на палочке",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 42.9,
+  "easy": 48,
+  "hard": 144,
+  "virt": 502,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "sch_kind",
+  "groupTitle": "Детские сцены, op. 15",
+  "part": 9
+ },
+ {
+  "id": "pm_scn15_10",
+  "title": "Детские сцены: Почти слишком серьёзно",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 77.5,
+  "easy": 78,
+  "hard": 264,
+  "virt": 355,
+  "level": {
+   "easy": 1,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "sch_kind",
+  "groupTitle": "Детские сцены, op. 15",
+  "part": 10
+ },
+ {
+  "id": "pm_scn15_11",
+  "title": "Детские сцены: Пугало",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 81.4,
+  "easy": 116,
+  "hard": 333,
+  "virt": 683,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "sch_kind",
+  "groupTitle": "Детские сцены, op. 15",
+  "part": 11
+ },
+ {
+  "id": "pm_scn15_12",
+  "title": "Детские сцены: Засыпающий ребёнок",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 88.3,
+  "easy": 124,
+  "hard": 211,
+  "virt": 346,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "sch_kind",
+  "groupTitle": "Детские сцены, op. 15",
+  "part": 12
+ },
+ {
+  "id": "pm_scn15_13",
+  "title": "Детские сцены: Поэт говорит",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 82.5,
+  "easy": 63,
+  "hard": 139,
+  "virt": 204,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "sch_kind",
+  "groupTitle": "Детские сцены, op. 15",
+  "part": 13
+ },
+ {
+  "id": "pm_scn15_1",
+  "title": "Детские сцены: О чужих странах",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 84.0,
+  "easy": 84,
+  "hard": 240,
+  "virt": 444,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "sch_kind",
+  "groupTitle": "Детские сцены, op. 15",
+  "part": 1
+ },
+ {
+  "id": "pm_scn16_1",
+  "title": "Крейслериана № 1",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 164.0,
+  "easy": 287,
+  "hard": 549,
+  "virt": 1740,
+  "level": {
+   "easy": 3,
+   "hard": 5,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "sch_kr",
+  "groupTitle": "Крейслериана, op. 16",
+  "part": 1
+ },
+ {
+  "id": "pm_scn16_2",
+  "title": "Крейслериана № 2",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 442.4,
+  "easy": 542,
+  "hard": 1842,
+  "virt": 3224,
+  "level": {
+   "easy": 2,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "sch_kr",
+  "groupTitle": "Крейслериана, op. 16",
+  "part": 2
+ },
+ {
+  "id": "pm_scn16_3",
+  "title": "Крейслериана № 3",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 258.7,
+  "easy": 452,
+  "hard": 1079,
+  "virt": 1908,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "sch_kr",
+  "groupTitle": "Крейслериана, op. 16",
+  "part": 3
+ },
+ {
+  "id": "pm_scn16_4",
+  "title": "Крейслериана № 4",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 205.2,
+  "easy": 274,
+  "hard": 418,
+  "virt": 595,
+  "level": {
+   "easy": 3,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "sch_kr",
+  "groupTitle": "Крейслериана, op. 16",
+  "part": 4
+ },
+ {
+  "id": "pm_scn16_5",
+  "title": "Крейслериана № 5",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 200.1,
+  "easy": 352,
+  "hard": 841,
+  "virt": 1669,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "sch_kr",
+  "groupTitle": "Крейслериана, op. 16",
+  "part": 5
+ },
+ {
+  "id": "pm_scn16_6",
+  "title": "Крейслериана № 6",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 247.2,
+  "easy": 248,
+  "hard": 404,
+  "virt": 651,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "sch_kr",
+  "groupTitle": "Крейслериана, op. 16",
+  "part": 6
+ },
+ {
+  "id": "pm_scn16_7",
+  "title": "Крейслериана № 7",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 127.6,
+  "easy": 255,
+  "hard": 590,
+  "virt": 1359,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "sch_kr",
+  "groupTitle": "Крейслериана, op. 16",
+  "part": 7
+ },
+ {
+  "id": "pm_scn16_8",
+  "title": "Крейслериана № 8",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 237.7,
+  "easy": 346,
+  "hard": 962,
+  "virt": 1917,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "sch_kr",
+  "groupTitle": "Крейслериана, op. 16",
+  "part": 8
+ },
+ {
+  "id": "pm_scn68_12",
+  "title": "Альбом для юношества: Knecht Ruprecht",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "duration": 115.1,
+  "easy": 174,
+  "hard": 477,
+  "virt": 1329,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "sch_alb68",
+  "groupTitle": "Альбом для юношества, op. 68",
+  "part": 0
+ },
+ {
+  "id": "pm_fruehlingsrauschen",
+  "title": "Шум весны, op. 32 № 3",
+  "composer": "Кристиан Синдинг",
+  "country": "Норвегия",
+  "years": "1856–1941",
+  "duration": 152.0,
+  "easy": 289,
+  "hard": 706,
+  "virt": 1701,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false
+ },
+ {
+  "id": "pm_ty_mai",
+  "title": "Времена года: Май. Белые ночи",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "duration": 198.6,
+  "easy": 271,
+  "hard": 537,
+  "virt": 939,
+  "level": {
+   "easy": 3,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "ty_seasons",
+  "groupTitle": "Времена года, op. 37a",
+  "part": 0
+ },
+ {
+  "id": "pm_ty_juni",
+  "title": "Времена года: Июнь. Баркарола",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "duration": 236.5,
+  "easy": 382,
+  "hard": 840,
+  "virt": 1319,
+  "level": {
+   "easy": 4,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "ty_seasons",
+  "groupTitle": "Времена года, op. 37a",
+  "part": 0
+ },
+ {
+  "id": "pm_ty_juli",
+  "title": "Времена года: Июль. Песнь косаря",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "duration": 116.7,
+  "easy": 141,
+  "hard": 486,
+  "virt": 839,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "ty_seasons",
+  "groupTitle": "Времена года, op. 37a",
+  "part": 0
+ },
+ {
+  "id": "pm_ty_september",
+  "title": "Времена года: Сентябрь. Охота",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "duration": 166.4,
+  "easy": 266,
+  "hard": 676,
+  "virt": 1697,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "ty_seasons",
+  "groupTitle": "Времена года, op. 37a",
+  "part": 0
+ },
+ {
+  "id": "pm_ty_oktober",
+  "title": "Времена года: Октябрь. Осенняя песнь",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "duration": 195.8,
+  "easy": 196,
+  "hard": 527,
+  "virt": 769,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "ty_seasons",
+  "groupTitle": "Времена года, op. 37a",
+  "part": 0
+ },
+ {
+  "id": "pm_ty_november",
+  "title": "Времена года: Ноябрь. На тройке",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "duration": 180.4,
+  "easy": 303,
+  "hard": 818,
+  "virt": 1564,
+  "level": {
+   "easy": 2,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "ty_seasons",
+  "groupTitle": "Времена года, op. 37a",
+  "part": 0
+ },
+ {
+  "id": "pm_ty_maerz",
+  "title": "Времена года: Март. Песня жаворонка",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "duration": 139.6,
+  "easy": 183,
+  "hard": 324,
+  "virt": 568,
+  "level": {
+   "easy": 2,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": false,
+  "group": "ty_seasons",
+  "groupTitle": "Времена года, op. 37a",
+  "part": 0
+ },
+ {
+  "id": "pm_ty_april",
+  "title": "Времена года: Апрель. Подснежник",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "duration": 131.8,
+  "easy": 239,
+  "hard": 531,
+  "virt": 1195,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": false,
+  "group": "ty_seasons",
+  "groupTitle": "Времена года, op. 37a",
+  "part": 0
  }
 ]

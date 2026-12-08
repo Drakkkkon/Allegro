@@ -3,6 +3,13 @@
 Вертикальная музыкальная ритм-игра по классике (в духе Pianista) для Android и Windows.
 Играть в браузере: https://drakkkkon.github.io/Allegro/
 
+## Новое в 1.9.0
+
+- **Пять уровней сложности**: Лайт, Начальный, Средний, Сложный, Виртуоз. «Лайт» и «Средний» строятся из «Начального» и «Сложного» прямо в игре (`deriveMode` в `js/game.js`).
+- **Звук рояля**: долгий спад (как с педалью), второй расстроенный «унисон», стерео по высоте, зал длиннее.
+- **+227 пьес** из piano-midi.de (CC BY-SA 3.0 DE; список в разделе «Ноты и лицензии»), всего 547.
+- **Папки у композиторов**: сонаты и сборники лежат в папке, внутри все части и «Играть целиком».
+
 ## Новое в 1.8.2
 
 - **Два пальца**: новая модель рук — у каждого пальца своя дорожка, учитывается время перемещения и удержание долгих нот. По умолчанию два пальца на всех уровнях (можно вернуть три пальца в настройках).
@@ -430,3 +437,228 @@ python3 tools/add_song.py путь/к/файлу.mid --title "Название" 
 - **Фантазия «Скиталец», часть II** — Франц Шуберт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: Creative Commons Attribution-ShareAlike 3.0 Germany (CC BY-SA 3.0 DE).
 - **Фантазия «Скиталец», часть III** — Франц Шуберт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: Creative Commons Attribution-ShareAlike 3.0 Germany (CC BY-SA 3.0 DE).
 - **Фантазия «Скиталец», часть IV** — Франц Шуберт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: Creative Commons Attribution-ShareAlike 3.0 Germany (CC BY-SA 3.0 DE).
+- **Прелюдия** — Исаак Альбенис. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Танго** — Исаак Альбенис. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Малагенья** — Исаак Альбенис. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Серенада** — Исаак Альбенис. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Капричо** — Исаак Альбенис. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Сортсико** — Исаак Альбенис. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Гранада** — Исаак Альбенис. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Каталония** — Исаак Альбенис. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Севилья** — Исаак Альбенис. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Кадис** — Исаак Альбенис. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Астурия** — Исаак Альбенис. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Арагон** — Исаак Альбенис. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Кастилия** — Исаак Альбенис. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Куба** — Исаак Альбенис. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Прелюдия и фуга ре мажор, ХТК I, BWV 850** — Иоганн Себастьян Бах. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **«Исламей», восточная фантазия** — Милий Балакирев. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната № 5, часть II (Адажио)** — Людвиг ван Бетховен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната № 11, часть I (Аллегро)** — Людвиг ван Бетховен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната № 11, часть II (Адажио)** — Людвиг ван Бетховен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната № 11, часть III (Рондо)** — Людвиг ван Бетховен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната № 11, часть IV** — Людвиг ван Бетховен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **«Аврора», часть I (Аллегро)** — Людвиг ван Бетховен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **«Аврора», часть II (Адажио)** — Людвиг ван Бетховен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **«Аврора», часть III (Рондо)** — Людвиг ван Бетховен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Аппассионата, часть I** — Людвиг ван Бетховен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната № 26, часть I «Прощание»** — Людвиг ван Бетховен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната № 26, часть II «Отсутствие»** — Людвиг ван Бетховен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната № 26, часть III «Возвращение»** — Людвиг ван Бетховен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната № 27, часть I** — Людвиг ван Бетховен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната № 27, часть II** — Людвиг ван Бетховен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Хаммерклавир, часть I (Аллегро)** — Людвиг ван Бетховен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Хаммерклавир, часть II (Скерцо)** — Людвиг ван Бетховен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Хаммерклавир, часть III (Адажио)** — Людвиг ван Бетховен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Хаммерклавир, часть IV (Фуга)** — Людвиг ван Бетховен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **В монастыре** — Александр Бородин. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Интермеццо** — Александр Бородин. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Мазурка № 1** — Александр Бородин. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Мазурка № 2** — Александр Бородин. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Ноктюрн** — Александр Бородин. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната № 1, часть II (Анданте)** — Иоганнес Брамс. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната № 1, часть III (Скерцо)** — Иоганнес Брамс. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната № 1, часть IV (Финал)** — Иоганнес Брамс. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Фантазия op. 116 № 2 (интермеццо)** — Иоганнес Брамс. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Фантазия op. 116 № 6 (интермеццо)** — Иоганнес Брамс. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Интермеццо ми-бемоль мажор, op. 117 № 1** — Иоганнес Брамс. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Интермеццо си-бемоль минор, op. 117 № 2** — Иоганнес Брамс. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Рапсодия ми-бемоль мажор, op. 119 № 4** — Иоганнес Брамс. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Жемчужины** — Фридрих Бургмюллер. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Источник** — Фридрих Бургмюллер. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Взволнованность** — Фридрих Бургмюллер. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Быстрота** — Фридрих Бургмюллер. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Пробуждение в лесу** — Фридрих Бургмюллер. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Гроза** — Фридрих Бургмюллер. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Сильфы** — Фридрих Бургмюллер. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Разлука** — Фридрих Бургмюллер. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Песня прядильщицы** — Фридрих Бургмюллер. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Мазурка си-бемоль мажор, op. 7 № 1** — Фредерик Шопен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Мазурка ля минор, op. 7 № 2** — Фредерик Шопен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Баллада № 1 соль минор, op. 23** — Фредерик Шопен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Этюд фа мажор, op. 25 № 3** — Фредерик Шопен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Этюд ля минор, op. 25 № 4** — Фредерик Шопен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Этюд «Океан», op. 25 № 12** — Фредерик Шопен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Ноктюрн до-диез минор, op. 27 № 1** — Фредерик Шопен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Мазурка ре мажор, op. 33 № 2** — Фредерик Шопен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Мазурка си минор, op. 33 № 4** — Фредерик Шопен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Прелюдия до мажор, op. 28 № 1** — Фредерик Шопен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Прелюдия ре мажор, op. 28 № 5** — Фредерик Шопен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Прелюдия ля мажор, op. 28 № 7** — Фредерик Шопен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Прелюдия си мажор, op. 28 № 11** — Фредерик Шопен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Прелюдия ми-бемоль минор, op. 28 № 14** — Фредерик Шопен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Прелюдия ля-бемоль мажор, op. 28 № 17** — Фредерик Шопен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Прелюдия си-бемоль мажор, op. 28 № 21** — Фредерик Шопен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната № 2, часть I** — Фредерик Шопен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната № 2, Скерцо (часть II)** — Фредерик Шопен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната № 2, Похоронный марш (часть III)** — Фредерик Шопен. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Сонатина op. 36 № 2, часть I** — Муцио Клементи. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Сонатина op. 36 № 2, часть II** — Муцио Клементи. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Сонатина op. 36 № 2, часть III** — Муцио Клементи. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Сонатина op. 36 № 3, часть I** — Муцио Клементи. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Сонатина op. 36 № 3, часть II** — Муцио Клементи. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Сонатина op. 36 № 3, часть III** — Муцио Клементи. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Сонатина op. 36 № 4, часть I** — Муцио Клементи. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Сонатина op. 36 № 4, часть II** — Муцио Клементи. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Сонатина op. 36 № 4, часть III** — Муцио Клементи. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Сонатина op. 36 № 5, часть I** — Муцио Клементи. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Сонатина op. 36 № 5, часть II** — Муцио Клементи. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Сонатина op. 36 № 5, часть III** — Муцио Клементи. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Сонатина op. 36 № 6, часть I** — Муцио Клементи. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Сонатина op. 36 № 6, часть II** — Муцио Клементи. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Доктор Градус ад Парнассум** — Клод Дебюсси. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Колыбельная слонёнка** — Клод Дебюсси. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Серенада кукле** — Клод Дебюсси. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Снег танцует** — Клод Дебюсси. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Маленький пастух** — Клод Дебюсси. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Кек-уок Голливога** — Клод Дебюсси. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Транскрипция танго Альбениса** — Леопольд Годовский. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Испанский танец № 2 «Восточный»** — Энрике Гранадос. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Испанский танец № 3 «Сарабанда»** — Энрике Гранадос. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Испанский танец № 4 «Вилланеска»** — Энрике Гранадос. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Вальс, op. 12 № 2** — Эдвард Григ. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Ночной сторож, op. 12 № 3** — Эдвард Григ. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Танец эльфов, op. 12 № 4** — Эдвард Григ. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Колыбельная, op. 38 № 1** — Эдвард Григ. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Халлинг, op. 38 № 4** — Эдвард Григ. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Бабочка, op. 43 № 1** — Эдвард Григ. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Одинокий странник, op. 43 № 2** — Эдвард Григ. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Пташка, op. 43 № 4** — Эдвард Григ. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **К весне, op. 43 № 6** — Эдвард Григ. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Норвежское шествие, op. 54 № 2** — Эдвард Григ. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Ручеёк, op. 62 № 4** — Эдвард Григ. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Давным-давно, op. 71 № 1** — Эдвард Григ. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Проказник, op. 71 № 3** — Эдвард Григ. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната до мажор, Hob. XVI:7, часть I** — Йозеф Гайдн. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната до мажор, Hob. XVI:7, часть II** — Йозеф Гайдн. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната до мажор, Hob. XVI:7, часть III** — Йозеф Гайдн. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната соль мажор, Hob. XVI:8, часть I** — Йозеф Гайдн. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната соль мажор, Hob. XVI:8, часть II** — Йозеф Гайдн. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната соль мажор, Hob. XVI:8, часть III** — Йозеф Гайдн. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната соль мажор, Hob. XVI:8, часть IV** — Йозеф Гайдн. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната фа мажор, Hob. XVI:9, часть I** — Йозеф Гайдн. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната фа мажор, Hob. XVI:9, часть II** — Йозеф Гайдн. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната фа мажор, Hob. XVI:9, часть III** — Йозеф Гайдн. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната ре мажор, Hob. XVI:33, часть I** — Йозеф Гайдн. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната ре мажор, Hob. XVI:33, часть II** — Йозеф Гайдн. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната ре мажор, Hob. XVI:33, часть III** — Йозеф Гайдн. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната до мажор, Hob. XVI:35, часть I** — Йозеф Гайдн. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната до мажор, Hob. XVI:35, часть II** — Йозеф Гайдн. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната до мажор, Hob. XVI:35, часть III** — Йозеф Гайдн. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната соль мажор, Hob. XVI:40, часть I** — Йозеф Гайдн. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната соль мажор, Hob. XVI:40, часть II** — Йозеф Гайдн. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната ля-бемоль мажор, Hob. XVI:43, часть I** — Йозеф Гайдн. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната ля-бемоль мажор, Hob. XVI:43, часть II** — Йозеф Гайдн. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната ля-бемоль мажор, Hob. XVI:43, часть III** — Йозеф Гайдн. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Большой этюд по Паганини № 1** — Ференц Лист. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Большой этюд по Паганини № 2** — Ференц Лист. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Большой этюд по Паганини № 4** — Ференц Лист. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Большой этюд по Паганини № 5** — Ференц Лист. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Большой этюд по Паганини № 6** — Ференц Лист. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Трансцендентный этюд № 5 «Блуждающие огни»** — Ференц Лист. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Трансцендентный этюд № 8 «Дикая охота»** — Ференц Лист. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Венгерская рапсодия № 9 «Карнавал в Пеште»** — Ференц Лист. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Венгерская рапсодия № 10** — Ференц Лист. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Венгерская рапсодия № 12** — Ференц Лист. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Венгерская рапсодия № 15 (Марш Ракоци)** — Ференц Лист. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Песня без слов, op. 19 № 1** — Феликс Мендельсон. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Песня без слов, op. 19 № 2** — Феликс Мендельсон. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Песня без слов, op. 19 № 3** — Феликс Мендельсон. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Песня без слов, op. 19 № 4** — Феликс Мендельсон. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Песня без слов, op. 19 № 5** — Феликс Мендельсон. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Песня без слов, op. 30 № 1** — Феликс Мендельсон. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Песня без слов, op. 30 № 2** — Феликс Мендельсон. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Песня без слов, op. 30 № 3** — Феликс Мендельсон. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Песня без слов, op. 30 № 4** — Феликс Мендельсон. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Песня без слов, op. 30 № 5** — Феликс Мендельсон. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Песня без слов «Траурный марш», op. 62 № 3** — Феликс Мендельсон. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Песня без слов «Утренняя песня», op. 62 № 4** — Феликс Мендельсон. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Искры, op. 36 № 6** — Мориц Мошковский. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната K. 311, часть I** — Вольфганг Амадей Моцарт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната K. 311, часть III** — Вольфганг Амадей Моцарт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната K. 330, часть I** — Вольфганг Амадей Моцарт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната K. 330, часть II** — Вольфганг Амадей Моцарт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната K. 330, часть III** — Вольфганг Амадей Моцарт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната K. 332, часть I** — Вольфганг Амадей Моцарт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната K. 332, часть II** — Вольфганг Амадей Моцарт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната K. 332, часть III** — Вольфганг Амадей Моцарт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната K. 333, часть I** — Вольфганг Амадей Моцарт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната K. 333, часть II** — Вольфганг Амадей Моцарт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната K. 333, часть III** — Вольфганг Амадей Моцарт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната K. 570, часть I** — Вольфганг Амадей Моцарт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната K. 570, часть II** — Вольфганг Амадей Моцарт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната K. 570, часть III** — Вольфганг Амадей Моцарт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната K. 331, часть II (Менуэт)** — Вольфганг Амадей Моцарт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Игра воды** — Морис Равель. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Зеркала: Ночные мотыльки** — Морис Равель. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Ночной Гаспар: Ундина** — Морис Равель. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Ночной Гаспар: Виселица** — Морис Равель. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Ночной Гаспар: Скарбо** — Морис Равель. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Прелюдия ре минор, op. 23 № 3** — Сергей Рахманинов. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Прелюдия до минор, op. 23 № 7** — Сергей Рахманинов. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Прелюдия до мажор, op. 32 № 1** — Сергей Рахманинов. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Прелюдия ре-бемоль мажор, op. 32 № 13** — Сергей Рахманинов. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Этюд-картина ре минор, op. 33 № 5** — Сергей Рахманинов. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Этюд-картина ми-бемоль минор, op. 33 № 6** — Сергей Рахманинов. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Этюд-картина соль минор, op. 33 № 8** — Сергей Рахманинов. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Музыкальный момент № 1, op. 94** — Франц Шуберт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Музыкальный момент № 2, op. 94** — Франц Шуберт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Музыкальный момент № 4, op. 94** — Франц Шуберт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Музыкальный момент № 5, op. 94** — Франц Шуберт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Музыкальный момент № 6, op. 94** — Франц Шуберт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната ля минор, D. 784, часть I (Аллегро)** — Франц Шуберт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната ля минор, D. 784, часть II (Анданте)** — Франц Шуберт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната ля минор, D. 784, часть III (Аллегро вивачи)** — Франц Шуберт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Экспромт D. 935 № 1** — Франц Шуберт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Экспромт D. 935 № 2** — Франц Шуберт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Экспромт D. 935 № 3** — Франц Шуберт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Экспромт D. 935 № 4** — Франц Шуберт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната D. 960, часть II (Анданте)** — Франц Шуберт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Соната D. 960, часть IV (Финал)** — Франц Шуберт. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Детские сцены: Грёзы** — Роберт Шуман. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Детские сцены: Жмурки** — Роберт Шуман. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Детские сцены: Просящий ребёнок** — Роберт Шуман. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Детские сцены: У камина** — Роберт Шуман. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Детские сцены: Верхом на палочке** — Роберт Шуман. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Детские сцены: Почти слишком серьёзно** — Роберт Шуман. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Детские сцены: Пугало** — Роберт Шуман. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Детские сцены: Засыпающий ребёнок** — Роберт Шуман. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Детские сцены: Поэт говорит** — Роберт Шуман. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Детские сцены: О чужих странах** — Роберт Шуман. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Крейслериана № 1** — Роберт Шуман. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Крейслериана № 2** — Роберт Шуман. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Крейслериана № 3** — Роберт Шуман. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Крейслериана № 4** — Роберт Шуман. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Крейслериана № 5** — Роберт Шуман. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Крейслериана № 6** — Роберт Шуман. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Крейслериана № 7** — Роберт Шуман. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Крейслериана № 8** — Роберт Шуман. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Шум весны, op. 32 № 3** — Кристиан Синдинг. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Времена года: Май. Белые ночи** — Пётр Чайковский. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Времена года: Июнь. Баркарола** — Пётр Чайковский. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Времена года: Июль. Песнь косаря** — Пётр Чайковский. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Времена года: Сентябрь. Охота** — Пётр Чайковский. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Времена года: Октябрь. Осенняя песнь** — Пётр Чайковский. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Времена года: Ноябрь. На тройке** — Пётр Чайковский. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Времена года: Март. Песня жаворонка** — Пётр Чайковский. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.
+- **Времена года: Апрель. Подснежник** — Пётр Чайковский. Набор: piano-midi.de, Bernd Krüger (http://www.piano-midi.de). Лицензия: CC BY-SA 3.0 DE.

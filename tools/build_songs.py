@@ -525,6 +525,8 @@ def main():
                           country=s.get('country', ''), years=s.get('years', ''), duration=item['duration'],
                           easy=len(item['easy']), hard=len(item['hard']), virt=len(item.get('virt', [])),
                           level=lv, pianista=bool(s.get('pianista'))))
+        for k in ('group', 'groupTitle', 'part'):
+            if s.get(k) not in (None, ''): index[-1][k] = s[k]
     with open(os.path.join(ROOT, 'songs', 'index.json'), 'w', encoding='utf-8') as f:
         json.dump(index, f, ensure_ascii=False, indent=0, separators=(',', ':'))
 

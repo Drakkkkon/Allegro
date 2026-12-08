@@ -215,6 +215,7 @@
       list.appendChild(el);
     });
   }
+  var openGroups = {};
   function renderComp() {
     var c = comps().filter(function (x) { return x.name === curComp; })[0];
     if (!c) return;
@@ -226,7 +227,32 @@
     info.querySelector('b').textContent = c.name;
     info.querySelector('small').textContent = [g0.country, g0.years].filter(Boolean).join(' · ');
     head.appendChild(info); list.appendChild(head);
-    c.list.forEach(function (s) { list.appendChild(songRow(s)); });
+    // части одной сонаты / одного сборника лежат в «папке»: нажали — раскрылись все части
+    var seen = {}, groups = {};
+    c.list.forEach(function (s) { if (s.group) (groups[s.group] = groups[s.group] || []).push(s); });
+    c.list.forEach(function (s) {
+      var g = s.group && groups[s.group].length > 1 ? s.group : null;
+      if (!g) { list.appendChild(songRow(s)); return; }
+      if (seen[g]) return; seen[g] = 1;
+      var parts = groups[g].slice().sort(function (a, b) { return (a.part || 0) - (b.part || 0); });
+      var open = !!openGroups[g];
+      var f = document.createElement('button'); f.className = 'folder' + (open ? ' open' : '');
+      f.innerHTML = '<svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><div><b></b><small></small></div><i>' + (open ? '▾' : '▸') + '</i>';
+      f.querySelector('b').textContent = s.groupTitle || g;
+      f.querySelector('small').textContent = plural(parts.length);
+      f.onclick = function () { openGroups[g] = !openGroups[g]; renderComp(); };
+      list.appendChild(f);
+      if (!open) return;
+      var box = document.createElement('div'); box.className = 'folder-box';
+      var full = parts.filter(function (p) { return p.full; })[0];
+      if (full) {
+        var fr = songRow(Object.assign({}, parts[0], { id: parts[0].id, title: '▶ Играть целиком · ' + (full.full.title || ''), duration: full.full.duration }));
+        fr.querySelector('.pv').remove(); fr.onclick = function () { S.song = parts[0].id; S.vol = 'full'; save(); renderSelect(); show('setup', true); };
+        box.appendChild(fr);
+      }
+      parts.forEach(function (p) { var r = songRow(p); r.onclick = (function (id) { return function () { S.song = id; S.vol = 'part'; save(); renderSelect(); show('setup', true); }; })(p.id); box.appendChild(r); });
+      list.appendChild(box);
+    });
   }
   function renderPianista() {
     var list = $('#pn-list'); list.innerHTML = '';

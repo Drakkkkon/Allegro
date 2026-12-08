@@ -4827,5 +4827,4321 @@
   "pianista": true,
   "license": "CC BY-SA 3.0 DE",
   "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_alb_esp1",
+  "file": "pm_alb_esp1.mid",
+  "title": "Прелюдия",
+  "composer": "Исаак Альбенис",
+  "country": "Испания",
+  "years": "1860–1909",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "alb_esp",
+  "groupTitle": "«Испания», op. 165",
+  "part": 1,
+  "fullable": false
+ },
+ {
+  "id": "pm_alb_esp2",
+  "file": "pm_alb_esp2.mid",
+  "title": "Танго",
+  "composer": "Исаак Альбенис",
+  "country": "Испания",
+  "years": "1860–1909",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "alb_esp",
+  "groupTitle": "«Испания», op. 165",
+  "part": 2,
+  "fullable": false
+ },
+ {
+  "id": "pm_alb_esp3",
+  "file": "pm_alb_esp3.mid",
+  "title": "Малагенья",
+  "composer": "Исаак Альбенис",
+  "country": "Испания",
+  "years": "1860–1909",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "alb_esp",
+  "groupTitle": "«Испания», op. 165",
+  "part": 3,
+  "fullable": false
+ },
+ {
+  "id": "pm_alb_esp4",
+  "file": "pm_alb_esp4.mid",
+  "title": "Серенада",
+  "composer": "Исаак Альбенис",
+  "country": "Испания",
+  "years": "1860–1909",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "alb_esp",
+  "groupTitle": "«Испания», op. 165",
+  "part": 4,
+  "fullable": false
+ },
+ {
+  "id": "pm_alb_esp5",
+  "file": "pm_alb_esp5.mid",
+  "title": "Капричо",
+  "composer": "Исаак Альбенис",
+  "country": "Испания",
+  "years": "1860–1909",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "alb_esp",
+  "groupTitle": "«Испания», op. 165",
+  "part": 5,
+  "fullable": false
+ },
+ {
+  "id": "pm_alb_esp6",
+  "file": "pm_alb_esp6.mid",
+  "title": "Сортсико",
+  "composer": "Исаак Альбенис",
+  "country": "Испания",
+  "years": "1860–1909",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "alb_esp",
+  "groupTitle": "«Испания», op. 165",
+  "part": 6,
+  "fullable": false
+ },
+ {
+  "id": "pm_alb_se1",
+  "file": "pm_alb_se1.mid",
+  "title": "Гранада",
+  "composer": "Исаак Альбенис",
+  "country": "Испания",
+  "years": "1860–1909",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "alb_se",
+  "groupTitle": "Испанская сюита, op. 47",
+  "part": 1,
+  "fullable": false
+ },
+ {
+  "id": "pm_alb_se2",
+  "file": "pm_alb_se2.mid",
+  "title": "Каталония",
+  "composer": "Исаак Альбенис",
+  "country": "Испания",
+  "years": "1860–1909",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "alb_se",
+  "groupTitle": "Испанская сюита, op. 47",
+  "part": 2,
+  "fullable": false
+ },
+ {
+  "id": "pm_alb_se3",
+  "file": "pm_alb_se3.mid",
+  "title": "Севилья",
+  "composer": "Исаак Альбенис",
+  "country": "Испания",
+  "years": "1860–1909",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "alb_se",
+  "groupTitle": "Испанская сюита, op. 47",
+  "part": 3,
+  "fullable": false
+ },
+ {
+  "id": "pm_alb_se4",
+  "file": "pm_alb_se4.mid",
+  "title": "Кадис",
+  "composer": "Исаак Альбенис",
+  "country": "Испания",
+  "years": "1860–1909",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "alb_se",
+  "groupTitle": "Испанская сюита, op. 47",
+  "part": 4,
+  "fullable": false
+ },
+ {
+  "id": "pm_alb_se5",
+  "file": "pm_alb_se5.mid",
+  "title": "Астурия",
+  "composer": "Исаак Альбенис",
+  "country": "Испания",
+  "years": "1860–1909",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "alb_se",
+  "groupTitle": "Испанская сюита, op. 47",
+  "part": 5,
+  "fullable": false
+ },
+ {
+  "id": "pm_alb_se6",
+  "file": "pm_alb_se6.mid",
+  "title": "Арагон",
+  "composer": "Исаак Альбенис",
+  "country": "Испания",
+  "years": "1860–1909",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "alb_se",
+  "groupTitle": "Испанская сюита, op. 47",
+  "part": 6,
+  "fullable": false
+ },
+ {
+  "id": "pm_alb_se7",
+  "file": "pm_alb_se7.mid",
+  "title": "Кастилия",
+  "composer": "Исаак Альбенис",
+  "country": "Испания",
+  "years": "1860–1909",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "alb_se",
+  "groupTitle": "Испанская сюита, op. 47",
+  "part": 7,
+  "fullable": false
+ },
+ {
+  "id": "pm_alb_se8",
+  "file": "pm_alb_se8.mid",
+  "title": "Куба",
+  "composer": "Исаак Альбенис",
+  "country": "Испания",
+  "years": "1860–1909",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "alb_se",
+  "groupTitle": "Испанская сюита, op. 47",
+  "part": 8,
+  "fullable": false
+ },
+ {
+  "id": "pm_bach_850",
+  "file": "pm_bach_850.mid",
+  "title": "Прелюдия и фуга ре мажор, ХТК I, BWV 850",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_islamei",
+  "file": "pm_islamei.mid",
+  "title": "«Исламей», восточная фантазия",
+  "composer": "Милий Балакирев",
+  "country": "Россия",
+  "years": "1837–1910",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_beethoven_opus10_2",
+  "file": "pm_beethoven_opus10_2.mid",
+  "title": "Соната № 5, часть II (Адажио)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "b_son5",
+  "groupTitle": "Соната № 5, op. 10 № 1",
+  "part": 2,
+  "fullable": false
+ },
+ {
+  "id": "pm_beethoven_opus22_1",
+  "file": "pm_beethoven_opus22_1.mid",
+  "title": "Соната № 11, часть I (Аллегро)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "b_son11",
+  "groupTitle": "Соната № 11, op. 22",
+  "part": 1,
+  "fullable": true
+ },
+ {
+  "id": "pm_beethoven_opus22_2",
+  "file": "pm_beethoven_opus22_2.mid",
+  "title": "Соната № 11, часть II (Адажио)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "b_son11",
+  "groupTitle": "Соната № 11, op. 22",
+  "part": 2,
+  "fullable": true
+ },
+ {
+  "id": "pm_beethoven_opus22_3",
+  "file": "pm_beethoven_opus22_3.mid",
+  "title": "Соната № 11, часть III (Рондо)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "b_son11",
+  "groupTitle": "Соната № 11, op. 22",
+  "part": 3,
+  "fullable": true
+ },
+ {
+  "id": "pm_beethoven_opus22_4",
+  "file": "pm_beethoven_opus22_4.mid",
+  "title": "Соната № 11, часть IV",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "b_son11",
+  "groupTitle": "Соната № 11, op. 22",
+  "part": 4,
+  "fullable": true
+ },
+ {
+  "id": "pm_waldstein_1",
+  "file": "pm_waldstein_1.mid",
+  "title": "«Аврора», часть I (Аллегро)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "waldstein",
+  "groupTitle": "Соната № 21 «Аврора», op. 53",
+  "part": 1,
+  "fullable": true
+ },
+ {
+  "id": "pm_waldstein_2",
+  "file": "pm_waldstein_2.mid",
+  "title": "«Аврора», часть II (Адажио)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "waldstein",
+  "groupTitle": "Соната № 21 «Аврора», op. 53",
+  "part": 2,
+  "fullable": true
+ },
+ {
+  "id": "pm_waldstein_3",
+  "file": "pm_waldstein_3.mid",
+  "title": "«Аврора», часть III (Рондо)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "waldstein",
+  "groupTitle": "Соната № 21 «Аврора», op. 53",
+  "part": 3,
+  "fullable": true
+ },
+ {
+  "id": "pm_appass_1",
+  "file": "pm_appass_1.mid",
+  "title": "Аппассионата, часть I",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "appass",
+  "groupTitle": "Аппассионата, op. 57",
+  "part": 1,
+  "fullable": true
+ },
+ {
+  "id": "pm_beethoven_les_adieux_1",
+  "file": "pm_beethoven_les_adieux_1.mid",
+  "title": "Соната № 26, часть I «Прощание»",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "b_adieux",
+  "groupTitle": "Соната № 26 «Прощальная», op. 81a",
+  "part": 1,
+  "fullable": true
+ },
+ {
+  "id": "pm_beethoven_les_adieux_2",
+  "file": "pm_beethoven_les_adieux_2.mid",
+  "title": "Соната № 26, часть II «Отсутствие»",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "b_adieux",
+  "groupTitle": "Соната № 26 «Прощальная», op. 81a",
+  "part": 2,
+  "fullable": true
+ },
+ {
+  "id": "pm_beethoven_les_adieux_3",
+  "file": "pm_beethoven_les_adieux_3.mid",
+  "title": "Соната № 26, часть III «Возвращение»",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "b_adieux",
+  "groupTitle": "Соната № 26 «Прощальная», op. 81a",
+  "part": 3,
+  "fullable": true
+ },
+ {
+  "id": "pm_beethoven_opus90_1",
+  "file": "pm_beethoven_opus90_1.mid",
+  "title": "Соната № 27, часть I",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "b_son27",
+  "groupTitle": "Соната № 27, op. 90",
+  "part": 1,
+  "fullable": true
+ },
+ {
+  "id": "pm_beethoven_opus90_2",
+  "file": "pm_beethoven_opus90_2.mid",
+  "title": "Соната № 27, часть II",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "b_son27",
+  "groupTitle": "Соната № 27, op. 90",
+  "part": 2,
+  "fullable": true
+ },
+ {
+  "id": "pm_beethoven_hammerklavier_1",
+  "file": "pm_beethoven_hammerklavier_1.mid",
+  "title": "Хаммерклавир, часть I (Аллегро)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "b_hammer",
+  "groupTitle": "Соната № 29 «Хаммерклавир», op. 106",
+  "part": 1,
+  "fullable": false
+ },
+ {
+  "id": "pm_beethoven_hammerklavier_2",
+  "file": "pm_beethoven_hammerklavier_2.mid",
+  "title": "Хаммерклавир, часть II (Скерцо)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "b_hammer",
+  "groupTitle": "Соната № 29 «Хаммерклавир», op. 106",
+  "part": 2,
+  "fullable": false
+ },
+ {
+  "id": "pm_beethoven_hammerklavier_3",
+  "file": "pm_beethoven_hammerklavier_3.mid",
+  "title": "Хаммерклавир, часть III (Адажио)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "b_hammer",
+  "groupTitle": "Соната № 29 «Хаммерклавир», op. 106",
+  "part": 3,
+  "fullable": false
+ },
+ {
+  "id": "pm_beethoven_hammerklavier_4",
+  "file": "pm_beethoven_hammerklavier_4.mid",
+  "title": "Хаммерклавир, часть IV (Фуга)",
+  "composer": "Людвиг ван Бетховен",
+  "country": "Германия",
+  "years": "1770–1827",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "b_hammer",
+  "groupTitle": "Соната № 29 «Хаммерклавир», op. 106",
+  "part": 4,
+  "fullable": false
+ },
+ {
+  "id": "pm_bor_ps1",
+  "file": "pm_bor_ps1.mid",
+  "title": "В монастыре",
+  "composer": "Александр Бородин",
+  "country": "Россия",
+  "years": "1833–1887",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "bor_ps",
+  "groupTitle": "Маленькая сюита",
+  "part": 1,
+  "fullable": false
+ },
+ {
+  "id": "pm_bor_ps2",
+  "file": "pm_bor_ps2.mid",
+  "title": "Интермеццо",
+  "composer": "Александр Бородин",
+  "country": "Россия",
+  "years": "1833–1887",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "bor_ps",
+  "groupTitle": "Маленькая сюита",
+  "part": 2,
+  "fullable": false
+ },
+ {
+  "id": "pm_bor_ps3",
+  "file": "pm_bor_ps3.mid",
+  "title": "Мазурка № 1",
+  "composer": "Александр Бородин",
+  "country": "Россия",
+  "years": "1833–1887",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "bor_ps",
+  "groupTitle": "Маленькая сюита",
+  "part": 3,
+  "fullable": false
+ },
+ {
+  "id": "pm_bor_ps4",
+  "file": "pm_bor_ps4.mid",
+  "title": "Мазурка № 2",
+  "composer": "Александр Бородин",
+  "country": "Россия",
+  "years": "1833–1887",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "bor_ps",
+  "groupTitle": "Маленькая сюита",
+  "part": 4,
+  "fullable": false
+ },
+ {
+  "id": "pm_bor_ps5",
+  "file": "pm_bor_ps5.mid",
+  "title": "Грёзы",
+  "composer": "Александр Бородин",
+  "country": "Россия",
+  "years": "1833–1887",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "bor_ps",
+  "groupTitle": "Маленькая сюита",
+  "part": 5,
+  "fullable": false
+ },
+ {
+  "id": "pm_bor_ps6",
+  "file": "pm_bor_ps6.mid",
+  "title": "Серенада",
+  "composer": "Александр Бородин",
+  "country": "Россия",
+  "years": "1833–1887",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "bor_ps",
+  "groupTitle": "Маленькая сюита",
+  "part": 6,
+  "fullable": false
+ },
+ {
+  "id": "pm_bor_ps7",
+  "file": "pm_bor_ps7.mid",
+  "title": "Ноктюрн",
+  "composer": "Александр Бородин",
+  "country": "Россия",
+  "years": "1833–1887",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "bor_ps",
+  "groupTitle": "Маленькая сюита",
+  "part": 7,
+  "fullable": false
+ },
+ {
+  "id": "pm_brahms_opus1_2",
+  "file": "pm_brahms_opus1_2.mid",
+  "title": "Соната № 1, часть II (Анданте)",
+  "composer": "Иоганнес Брамс",
+  "country": "Германия",
+  "years": "1833–1897",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "br_son1",
+  "groupTitle": "Соната № 1, op. 1",
+  "part": 2,
+  "fullable": true
+ },
+ {
+  "id": "pm_brahms_opus1_3",
+  "file": "pm_brahms_opus1_3.mid",
+  "title": "Соната № 1, часть III (Скерцо)",
+  "composer": "Иоганнес Брамс",
+  "country": "Германия",
+  "years": "1833–1897",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "br_son1",
+  "groupTitle": "Соната № 1, op. 1",
+  "part": 3,
+  "fullable": true
+ },
+ {
+  "id": "pm_brahms_opus1_4",
+  "file": "pm_brahms_opus1_4.mid",
+  "title": "Соната № 1, часть IV (Финал)",
+  "composer": "Иоганнес Брамс",
+  "country": "Германия",
+  "years": "1833–1897",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "br_son1",
+  "groupTitle": "Соната № 1, op. 1",
+  "part": 4,
+  "fullable": true
+ },
+ {
+  "id": "pm_br_im2",
+  "file": "pm_br_im2.mid",
+  "title": "Фантазия op. 116 № 2 (интермеццо)",
+  "composer": "Иоганнес Брамс",
+  "country": "Германия",
+  "years": "1833–1897",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_br_im6",
+  "file": "pm_br_im6.mid",
+  "title": "Фантазия op. 116 № 6 (интермеццо)",
+  "composer": "Иоганнес Брамс",
+  "country": "Германия",
+  "years": "1833–1897",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_brahms_opus117_1",
+  "file": "pm_brahms_opus117_1.mid",
+  "title": "Интермеццо ми-бемоль мажор, op. 117 № 1",
+  "composer": "Иоганнес Брамс",
+  "country": "Германия",
+  "years": "1833–1897",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_brahms_opus117_2",
+  "file": "pm_brahms_opus117_2.mid",
+  "title": "Интермеццо си-бемоль минор, op. 117 № 2",
+  "composer": "Иоганнес Брамс",
+  "country": "Германия",
+  "years": "1833–1897",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_br_rhap",
+  "file": "pm_br_rhap.mid",
+  "title": "Рапсодия ми-бемоль мажор, op. 119 № 4",
+  "composer": "Иоганнес Брамс",
+  "country": "Германия",
+  "years": "1833–1897",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_burg_perlen",
+  "file": "pm_burg_perlen.mid",
+  "title": "Жемчужины",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "burg109",
+  "groupTitle": "Двадцать пять этюдов, op. 109 (избранное)",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_burg_quelle",
+  "file": "pm_burg_quelle.mid",
+  "title": "Источник",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "burg109",
+  "groupTitle": "Двадцать пять этюдов, op. 109 (избранное)",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_burg_agitato",
+  "file": "pm_burg_agitato.mid",
+  "title": "Взволнованность",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "burg109",
+  "groupTitle": "Двадцать пять этюдов, op. 109 (избранное)",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_burg_geschwindigkeit",
+  "file": "pm_burg_geschwindigkeit.mid",
+  "title": "Быстрота",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "burg109",
+  "groupTitle": "Двадцать пять этюдов, op. 109 (избранное)",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_burg_erwachen",
+  "file": "pm_burg_erwachen.mid",
+  "title": "Пробуждение в лесу",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "burg109",
+  "groupTitle": "Двадцать пять этюдов, op. 109 (избранное)",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_burg_gewitter",
+  "file": "pm_burg_gewitter.mid",
+  "title": "Гроза",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "burg109",
+  "groupTitle": "Двадцать пять этюдов, op. 109 (избранное)",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_burg_sylphen",
+  "file": "pm_burg_sylphen.mid",
+  "title": "Сильфы",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "burg109",
+  "groupTitle": "Двадцать пять этюдов, op. 109 (избранное)",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_burg_trennung",
+  "file": "pm_burg_trennung.mid",
+  "title": "Разлука",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "burg109",
+  "groupTitle": "Двадцать пять этюдов, op. 109 (избранное)",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_burg_spinnerlied",
+  "file": "pm_burg_spinnerlied.mid",
+  "title": "Песня прядильщицы",
+  "composer": "Фридрих Бургмюллер",
+  "country": "Германия",
+  "years": "1806–1874",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "burg109",
+  "groupTitle": "Двадцать пять этюдов, op. 109 (избранное)",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_chpn_op7_1",
+  "file": "pm_chpn_op7_1.mid",
+  "title": "Мазурка си-бемоль мажор, op. 7 № 1",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_chpn_op7_2",
+  "file": "pm_chpn_op7_2.mid",
+  "title": "Мазурка ля минор, op. 7 № 2",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_chpn_op23",
+  "file": "pm_chpn_op23.mid",
+  "title": "Баллада № 1 соль минор, op. 23",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_chpn_op25_e3",
+  "file": "pm_chpn_op25_e3.mid",
+  "title": "Этюд фа мажор, op. 25 № 3",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_chpn_op25_e4",
+  "file": "pm_chpn_op25_e4.mid",
+  "title": "Этюд ля минор, op. 25 № 4",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_chpn_op25_e12",
+  "file": "pm_chpn_op25_e12.mid",
+  "title": "Этюд «Океан», op. 25 № 12",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_chpn_op27_1",
+  "file": "pm_chpn_op27_1.mid",
+  "title": "Ноктюрн до-диез минор, op. 27 № 1",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_chpn_op33_2",
+  "file": "pm_chpn_op33_2.mid",
+  "title": "Мазурка ре мажор, op. 33 № 2",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_chpn_op33_4",
+  "file": "pm_chpn_op33_4.mid",
+  "title": "Мазурка си минор, op. 33 № 4",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_chpn_p1",
+  "file": "pm_chpn_p1.mid",
+  "title": "Прелюдия до мажор, op. 28 № 1",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_chpn_p5",
+  "file": "pm_chpn_p5.mid",
+  "title": "Прелюдия ре мажор, op. 28 № 5",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_chpn_p7",
+  "file": "pm_chpn_p7.mid",
+  "title": "Прелюдия ля мажор, op. 28 № 7",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_chpn_p11",
+  "file": "pm_chpn_p11.mid",
+  "title": "Прелюдия си мажор, op. 28 № 11",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_chpn_p14",
+  "file": "pm_chpn_p14.mid",
+  "title": "Прелюдия ми-бемоль минор, op. 28 № 14",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_chpn_p17",
+  "file": "pm_chpn_p17.mid",
+  "title": "Прелюдия ля-бемоль мажор, op. 28 № 17",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_chpn_p21",
+  "file": "pm_chpn_p21.mid",
+  "title": "Прелюдия си-бемоль мажор, op. 28 № 21",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_chpn_op35_1",
+  "file": "pm_chpn_op35_1.mid",
+  "title": "Соната № 2, часть I",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "ch_son2",
+  "groupTitle": "Соната № 2, op. 35",
+  "part": 1,
+  "fullable": false
+ },
+ {
+  "id": "pm_chpn_op35_2",
+  "file": "pm_chpn_op35_2.mid",
+  "title": "Соната № 2, Скерцо (часть II)",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "ch_son2",
+  "groupTitle": "Соната № 2, op. 35",
+  "part": 2,
+  "fullable": false
+ },
+ {
+  "id": "pm_chpn_op35_3",
+  "file": "pm_chpn_op35_3.mid",
+  "title": "Соната № 2, Похоронный марш (часть III)",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "ch_son2",
+  "groupTitle": "Соната № 2, op. 35",
+  "part": 3,
+  "fullable": false
+ },
+ {
+  "id": "pm_clementi_opus36_2_1",
+  "file": "pm_clementi_opus36_2_1.mid",
+  "title": "Сонатина op. 36 № 2, часть I",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "cl_36_2",
+  "groupTitle": "Сонатина op. 36 № 2",
+  "part": 1,
+  "fullable": true
+ },
+ {
+  "id": "pm_clementi_opus36_2_2",
+  "file": "pm_clementi_opus36_2_2.mid",
+  "title": "Сонатина op. 36 № 2, часть II",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "cl_36_2",
+  "groupTitle": "Сонатина op. 36 № 2",
+  "part": 2,
+  "fullable": true
+ },
+ {
+  "id": "pm_clementi_opus36_2_3",
+  "file": "pm_clementi_opus36_2_3.mid",
+  "title": "Сонатина op. 36 № 2, часть III",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "cl_36_2",
+  "groupTitle": "Сонатина op. 36 № 2",
+  "part": 3,
+  "fullable": true
+ },
+ {
+  "id": "pm_clementi_opus36_3_1",
+  "file": "pm_clementi_opus36_3_1.mid",
+  "title": "Сонатина op. 36 № 3, часть I",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "cl_36_3",
+  "groupTitle": "Сонатина op. 36 № 3",
+  "part": 1,
+  "fullable": true
+ },
+ {
+  "id": "pm_clementi_opus36_3_2",
+  "file": "pm_clementi_opus36_3_2.mid",
+  "title": "Сонатина op. 36 № 3, часть II",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "cl_36_3",
+  "groupTitle": "Сонатина op. 36 № 3",
+  "part": 2,
+  "fullable": true
+ },
+ {
+  "id": "pm_clementi_opus36_3_3",
+  "file": "pm_clementi_opus36_3_3.mid",
+  "title": "Сонатина op. 36 № 3, часть III",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "cl_36_3",
+  "groupTitle": "Сонатина op. 36 № 3",
+  "part": 3,
+  "fullable": true
+ },
+ {
+  "id": "pm_clementi_opus36_4_1",
+  "file": "pm_clementi_opus36_4_1.mid",
+  "title": "Сонатина op. 36 № 4, часть I",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "cl_36_4",
+  "groupTitle": "Сонатина op. 36 № 4",
+  "part": 1,
+  "fullable": true
+ },
+ {
+  "id": "pm_clementi_opus36_4_2",
+  "file": "pm_clementi_opus36_4_2.mid",
+  "title": "Сонатина op. 36 № 4, часть II",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "cl_36_4",
+  "groupTitle": "Сонатина op. 36 № 4",
+  "part": 2,
+  "fullable": true
+ },
+ {
+  "id": "pm_clementi_opus36_4_3",
+  "file": "pm_clementi_opus36_4_3.mid",
+  "title": "Сонатина op. 36 № 4, часть III",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "cl_36_4",
+  "groupTitle": "Сонатина op. 36 № 4",
+  "part": 3,
+  "fullable": true
+ },
+ {
+  "id": "pm_clementi_opus36_5_1",
+  "file": "pm_clementi_opus36_5_1.mid",
+  "title": "Сонатина op. 36 № 5, часть I",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "cl_36_5",
+  "groupTitle": "Сонатина op. 36 № 5",
+  "part": 1,
+  "fullable": true
+ },
+ {
+  "id": "pm_clementi_opus36_5_2",
+  "file": "pm_clementi_opus36_5_2.mid",
+  "title": "Сонатина op. 36 № 5, часть II",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "cl_36_5",
+  "groupTitle": "Сонатина op. 36 № 5",
+  "part": 2,
+  "fullable": true
+ },
+ {
+  "id": "pm_clementi_opus36_5_3",
+  "file": "pm_clementi_opus36_5_3.mid",
+  "title": "Сонатина op. 36 № 5, часть III",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "cl_36_5",
+  "groupTitle": "Сонатина op. 36 № 5",
+  "part": 3,
+  "fullable": true
+ },
+ {
+  "id": "pm_clementi_opus36_6_1",
+  "file": "pm_clementi_opus36_6_1.mid",
+  "title": "Сонатина op. 36 № 6, часть I",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "cl_36_6",
+  "groupTitle": "Сонатина op. 36 № 6",
+  "part": 1,
+  "fullable": true
+ },
+ {
+  "id": "pm_clementi_opus36_6_2",
+  "file": "pm_clementi_opus36_6_2.mid",
+  "title": "Сонатина op. 36 № 6, часть II",
+  "composer": "Муцио Клементи",
+  "country": "Италия",
+  "years": "1752–1832",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "cl_36_6",
+  "groupTitle": "Сонатина op. 36 № 6",
+  "part": 2,
+  "fullable": true
+ },
+ {
+  "id": "pm_debussy_cc_1",
+  "file": "pm_debussy_cc_1.mid",
+  "title": "Доктор Градус ад Парнассум",
+  "composer": "Клод Дебюсси",
+  "country": "Франция",
+  "years": "1862–1918",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "deb_cc",
+  "groupTitle": "Детский уголок",
+  "part": 1,
+  "fullable": false
+ },
+ {
+  "id": "pm_debussy_cc_2",
+  "file": "pm_debussy_cc_2.mid",
+  "title": "Колыбельная слонёнка",
+  "composer": "Клод Дебюсси",
+  "country": "Франция",
+  "years": "1862–1918",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "deb_cc",
+  "groupTitle": "Детский уголок",
+  "part": 2,
+  "fullable": false
+ },
+ {
+  "id": "pm_debussy_cc_3",
+  "file": "pm_debussy_cc_3.mid",
+  "title": "Серенада кукле",
+  "composer": "Клод Дебюсси",
+  "country": "Франция",
+  "years": "1862–1918",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "deb_cc",
+  "groupTitle": "Детский уголок",
+  "part": 3,
+  "fullable": false
+ },
+ {
+  "id": "pm_debussy_cc_4",
+  "file": "pm_debussy_cc_4.mid",
+  "title": "Снег танцует",
+  "composer": "Клод Дебюсси",
+  "country": "Франция",
+  "years": "1862–1918",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "deb_cc",
+  "groupTitle": "Детский уголок",
+  "part": 4,
+  "fullable": false
+ },
+ {
+  "id": "pm_debussy_cc_5",
+  "file": "pm_debussy_cc_5.mid",
+  "title": "Маленький пастух",
+  "composer": "Клод Дебюсси",
+  "country": "Франция",
+  "years": "1862–1918",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "deb_cc",
+  "groupTitle": "Детский уголок",
+  "part": 5,
+  "fullable": false
+ },
+ {
+  "id": "pm_debussy_cc_6",
+  "file": "pm_debussy_cc_6.mid",
+  "title": "Кек-уок Голливога",
+  "composer": "Клод Дебюсси",
+  "country": "Франция",
+  "years": "1862–1918",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "deb_cc",
+  "groupTitle": "Детский уголок",
+  "part": 6,
+  "fullable": false
+ },
+ {
+  "id": "pm_god_alb_esp2",
+  "file": "pm_god_alb_esp2.mid",
+  "title": "Транскрипция танго Альбениса",
+  "composer": "Леопольд Годовский",
+  "country": "Польша",
+  "years": "1870–1938",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_gra_esp_2",
+  "file": "pm_gra_esp_2.mid",
+  "title": "Испанский танец № 2 «Восточный»",
+  "composer": "Энрике Гранадос",
+  "country": "Испания",
+  "years": "1867–1916",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_gra_esp_3",
+  "file": "pm_gra_esp_3.mid",
+  "title": "Испанский танец № 3 «Сарабанда»",
+  "composer": "Энрике Гранадос",
+  "country": "Испания",
+  "years": "1867–1916",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_gra_esp_4",
+  "file": "pm_gra_esp_4.mid",
+  "title": "Испанский танец № 4 «Вилланеска»",
+  "composer": "Энрике Гранадос",
+  "country": "Испания",
+  "years": "1867–1916",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_grieg_walzer",
+  "file": "pm_grieg_walzer.mid",
+  "title": "Вальс, op. 12 № 2",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "gr_lyric",
+  "groupTitle": "Лирические пьесы",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_grieg_waechter",
+  "file": "pm_grieg_waechter.mid",
+  "title": "Ночной сторож, op. 12 № 3",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "gr_lyric",
+  "groupTitle": "Лирические пьесы",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_grieg_elfentanz",
+  "file": "pm_grieg_elfentanz.mid",
+  "title": "Танец эльфов, op. 12 № 4",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "gr_lyric",
+  "groupTitle": "Лирические пьесы",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_grieg_berceuse",
+  "file": "pm_grieg_berceuse.mid",
+  "title": "Колыбельная, op. 38 № 1",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "gr_lyric",
+  "groupTitle": "Лирические пьесы",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_grieg_halling",
+  "file": "pm_grieg_halling.mid",
+  "title": "Халлинг, op. 38 № 4",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "gr_lyric",
+  "groupTitle": "Лирические пьесы",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_grieg_butterfly",
+  "file": "pm_grieg_butterfly.mid",
+  "title": "Бабочка, op. 43 № 1",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "gr_lyric",
+  "groupTitle": "Лирические пьесы",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_grieg_wanderer",
+  "file": "pm_grieg_wanderer.mid",
+  "title": "Одинокий странник, op. 43 № 2",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "gr_lyric",
+  "groupTitle": "Лирические пьесы",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_grieg_voeglein",
+  "file": "pm_grieg_voeglein.mid",
+  "title": "Пташка, op. 43 № 4",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "gr_lyric",
+  "groupTitle": "Лирические пьесы",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_grieg_spring",
+  "file": "pm_grieg_spring.mid",
+  "title": "К весне, op. 43 № 6",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "gr_lyric",
+  "groupTitle": "Лирические пьесы",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_grieg_march",
+  "file": "pm_grieg_march.mid",
+  "title": "Норвежское шествие, op. 54 № 2",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "gr_lyric",
+  "groupTitle": "Лирические пьесы",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_grieg_brooklet",
+  "file": "pm_grieg_brooklet.mid",
+  "title": "Ручеёк, op. 62 № 4",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "gr_lyric",
+  "groupTitle": "Лирические пьесы",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_grieg_once_upon_a_time",
+  "file": "pm_grieg_once_upon_a_time.mid",
+  "title": "Давным-давно, op. 71 № 1",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "gr_lyric",
+  "groupTitle": "Лирические пьесы",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_grieg_kobold",
+  "file": "pm_grieg_kobold.mid",
+  "title": "Проказник, op. 71 № 3",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "gr_lyric",
+  "groupTitle": "Лирические пьесы",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_haydn_7_1",
+  "file": "pm_haydn_7_1.mid",
+  "title": "Соната до мажор, Hob. XVI:7, часть I",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "hy_7",
+  "groupTitle": "Соната до мажор, Hob. XVI:7",
+  "part": 1,
+  "fullable": true
+ },
+ {
+  "id": "pm_haydn_7_2",
+  "file": "pm_haydn_7_2.mid",
+  "title": "Соната до мажор, Hob. XVI:7, часть II",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "hy_7",
+  "groupTitle": "Соната до мажор, Hob. XVI:7",
+  "part": 2,
+  "fullable": true
+ },
+ {
+  "id": "pm_haydn_7_3",
+  "file": "pm_haydn_7_3.mid",
+  "title": "Соната до мажор, Hob. XVI:7, часть III",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "hy_7",
+  "groupTitle": "Соната до мажор, Hob. XVI:7",
+  "part": 3,
+  "fullable": true
+ },
+ {
+  "id": "pm_haydn_8_1",
+  "file": "pm_haydn_8_1.mid",
+  "title": "Соната соль мажор, Hob. XVI:8, часть I",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "hy_8",
+  "groupTitle": "Соната соль мажор, Hob. XVI:8",
+  "part": 1,
+  "fullable": true
+ },
+ {
+  "id": "pm_haydn_8_2",
+  "file": "pm_haydn_8_2.mid",
+  "title": "Соната соль мажор, Hob. XVI:8, часть II",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "hy_8",
+  "groupTitle": "Соната соль мажор, Hob. XVI:8",
+  "part": 2,
+  "fullable": true
+ },
+ {
+  "id": "pm_haydn_8_3",
+  "file": "pm_haydn_8_3.mid",
+  "title": "Соната соль мажор, Hob. XVI:8, часть III",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "hy_8",
+  "groupTitle": "Соната соль мажор, Hob. XVI:8",
+  "part": 3,
+  "fullable": true
+ },
+ {
+  "id": "pm_haydn_8_4",
+  "file": "pm_haydn_8_4.mid",
+  "title": "Соната соль мажор, Hob. XVI:8, часть IV",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "hy_8",
+  "groupTitle": "Соната соль мажор, Hob. XVI:8",
+  "part": 4,
+  "fullable": true
+ },
+ {
+  "id": "pm_haydn_9_1",
+  "file": "pm_haydn_9_1.mid",
+  "title": "Соната фа мажор, Hob. XVI:9, часть I",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "hy_9",
+  "groupTitle": "Соната фа мажор, Hob. XVI:9",
+  "part": 1,
+  "fullable": true
+ },
+ {
+  "id": "pm_haydn_9_2",
+  "file": "pm_haydn_9_2.mid",
+  "title": "Соната фа мажор, Hob. XVI:9, часть II",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "hy_9",
+  "groupTitle": "Соната фа мажор, Hob. XVI:9",
+  "part": 2,
+  "fullable": true
+ },
+ {
+  "id": "pm_haydn_9_3",
+  "file": "pm_haydn_9_3.mid",
+  "title": "Соната фа мажор, Hob. XVI:9, часть III",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "hy_9",
+  "groupTitle": "Соната фа мажор, Hob. XVI:9",
+  "part": 3,
+  "fullable": true
+ },
+ {
+  "id": "pm_haydn_33_1",
+  "file": "pm_haydn_33_1.mid",
+  "title": "Соната ре мажор, Hob. XVI:33, часть I",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "hy_33",
+  "groupTitle": "Соната ре мажор, Hob. XVI:33",
+  "part": 1,
+  "fullable": true
+ },
+ {
+  "id": "pm_haydn_33_2",
+  "file": "pm_haydn_33_2.mid",
+  "title": "Соната ре мажор, Hob. XVI:33, часть II",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "hy_33",
+  "groupTitle": "Соната ре мажор, Hob. XVI:33",
+  "part": 2,
+  "fullable": true
+ },
+ {
+  "id": "pm_haydn_33_3",
+  "file": "pm_haydn_33_3.mid",
+  "title": "Соната ре мажор, Hob. XVI:33, часть III",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "hy_33",
+  "groupTitle": "Соната ре мажор, Hob. XVI:33",
+  "part": 3,
+  "fullable": true
+ },
+ {
+  "id": "pm_haydn_35_1",
+  "file": "pm_haydn_35_1.mid",
+  "title": "Соната до мажор, Hob. XVI:35, часть I",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "hy_35",
+  "groupTitle": "Соната до мажор, Hob. XVI:35",
+  "part": 1,
+  "fullable": true
+ },
+ {
+  "id": "pm_haydn_35_2",
+  "file": "pm_haydn_35_2.mid",
+  "title": "Соната до мажор, Hob. XVI:35, часть II",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "hy_35",
+  "groupTitle": "Соната до мажор, Hob. XVI:35",
+  "part": 2,
+  "fullable": true
+ },
+ {
+  "id": "pm_haydn_35_3",
+  "file": "pm_haydn_35_3.mid",
+  "title": "Соната до мажор, Hob. XVI:35, часть III",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "hy_35",
+  "groupTitle": "Соната до мажор, Hob. XVI:35",
+  "part": 3,
+  "fullable": true
+ },
+ {
+  "id": "pm_hay_40_1",
+  "file": "pm_hay_40_1.mid",
+  "title": "Соната соль мажор, Hob. XVI:40, часть I",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "hy_40",
+  "groupTitle": "Соната соль мажор, Hob. XVI:40",
+  "part": 1,
+  "fullable": true
+ },
+ {
+  "id": "pm_hay_40_2",
+  "file": "pm_hay_40_2.mid",
+  "title": "Соната соль мажор, Hob. XVI:40, часть II",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "hy_40",
+  "groupTitle": "Соната соль мажор, Hob. XVI:40",
+  "part": 2,
+  "fullable": true
+ },
+ {
+  "id": "pm_haydn_43_1",
+  "file": "pm_haydn_43_1.mid",
+  "title": "Соната ля-бемоль мажор, Hob. XVI:43, часть I",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "hy_43",
+  "groupTitle": "Соната ля-бемоль мажор, Hob. XVI:43",
+  "part": 1,
+  "fullable": true
+ },
+ {
+  "id": "pm_haydn_43_2",
+  "file": "pm_haydn_43_2.mid",
+  "title": "Соната ля-бемоль мажор, Hob. XVI:43, часть II",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "hy_43",
+  "groupTitle": "Соната ля-бемоль мажор, Hob. XVI:43",
+  "part": 2,
+  "fullable": true
+ },
+ {
+  "id": "pm_haydn_43_3",
+  "file": "pm_haydn_43_3.mid",
+  "title": "Соната ля-бемоль мажор, Hob. XVI:43, часть III",
+  "composer": "Йозеф Гайдн",
+  "country": "Австрия",
+  "years": "1732–1809",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "hy_43",
+  "groupTitle": "Соната ля-бемоль мажор, Hob. XVI:43",
+  "part": 3,
+  "fullable": true
+ },
+ {
+  "id": "pm_liz_et1",
+  "file": "pm_liz_et1.mid",
+  "title": "Большой этюд по Паганини № 1",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_liz_et2",
+  "file": "pm_liz_et2.mid",
+  "title": "Большой этюд по Паганини № 2",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_liz_et4",
+  "file": "pm_liz_et4.mid",
+  "title": "Большой этюд по Паганини № 4",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_liz_et5",
+  "file": "pm_liz_et5.mid",
+  "title": "Большой этюд по Паганини № 5",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_liz_et6",
+  "file": "pm_liz_et6.mid",
+  "title": "Большой этюд по Паганини № 6",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_liz_et_trans5",
+  "file": "pm_liz_et_trans5.mid",
+  "title": "Трансцендентный этюд № 5 «Блуждающие огни»",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_liz_et_trans8",
+  "file": "pm_liz_et_trans8.mid",
+  "title": "Трансцендентный этюд № 8 «Дикая охота»",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_liz_rhap09",
+  "file": "pm_liz_rhap09.mid",
+  "title": "Венгерская рапсодия № 9 «Карнавал в Пеште»",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_liz_rhap10",
+  "file": "pm_liz_rhap10.mid",
+  "title": "Венгерская рапсодия № 10",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_liz_rhap12",
+  "file": "pm_liz_rhap12.mid",
+  "title": "Венгерская рапсодия № 12",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_liz_rhap15",
+  "file": "pm_liz_rhap15.mid",
+  "title": "Венгерская рапсодия № 15 (Марш Ракоци)",
+  "composer": "Ференц Лист",
+  "country": "Венгрия",
+  "years": "1811–1886",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_mendel_op19_1",
+  "file": "pm_mendel_op19_1.mid",
+  "title": "Песня без слов, op. 19 № 1",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "me_sww",
+  "groupTitle": "Песни без слов",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_mendel_op19_2",
+  "file": "pm_mendel_op19_2.mid",
+  "title": "Песня без слов, op. 19 № 2",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "me_sww",
+  "groupTitle": "Песни без слов",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_mendel_op19_3",
+  "file": "pm_mendel_op19_3.mid",
+  "title": "Песня без слов, op. 19 № 3",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "me_sww",
+  "groupTitle": "Песни без слов",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_mendel_op19_4",
+  "file": "pm_mendel_op19_4.mid",
+  "title": "Песня без слов, op. 19 № 4",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "me_sww",
+  "groupTitle": "Песни без слов",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_mendel_op19_5",
+  "file": "pm_mendel_op19_5.mid",
+  "title": "Песня без слов, op. 19 № 5",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "me_sww",
+  "groupTitle": "Песни без слов",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_mendel_op30_1",
+  "file": "pm_mendel_op30_1.mid",
+  "title": "Песня без слов, op. 30 № 1",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "me_sww",
+  "groupTitle": "Песни без слов",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_mendel_op30_2",
+  "file": "pm_mendel_op30_2.mid",
+  "title": "Песня без слов, op. 30 № 2",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "me_sww",
+  "groupTitle": "Песни без слов",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_mendel_op30_3",
+  "file": "pm_mendel_op30_3.mid",
+  "title": "Песня без слов, op. 30 № 3",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "me_sww",
+  "groupTitle": "Песни без слов",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_mendel_op30_4",
+  "file": "pm_mendel_op30_4.mid",
+  "title": "Песня без слов, op. 30 № 4",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "me_sww",
+  "groupTitle": "Песни без слов",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_mendel_op30_5",
+  "file": "pm_mendel_op30_5.mid",
+  "title": "Песня без слов, op. 30 № 5",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "me_sww",
+  "groupTitle": "Песни без слов",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_mendel_op62_3",
+  "file": "pm_mendel_op62_3.mid",
+  "title": "Песня без слов «Траурный марш», op. 62 № 3",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "me_sww",
+  "groupTitle": "Песни без слов",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_mendel_op62_4",
+  "file": "pm_mendel_op62_4.mid",
+  "title": "Песня без слов «Утренняя песня», op. 62 № 4",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "me_sww",
+  "groupTitle": "Песни без слов",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_mos_op36_6",
+  "file": "pm_mos_op36_6.mid",
+  "title": "Искры, op. 36 № 6",
+  "composer": "Мориц Мошковский",
+  "country": "Германия",
+  "years": "1854–1925",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_mz_311_1",
+  "file": "pm_mz_311_1.mid",
+  "title": "Соната K. 311, часть I",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "mz_311",
+  "groupTitle": "Соната № 8 ре мажор, K. 311",
+  "part": 1,
+  "fullable": true
+ },
+ {
+  "id": "pm_mz_311_3",
+  "file": "pm_mz_311_3.mid",
+  "title": "Соната K. 311, часть III",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "mz_311",
+  "groupTitle": "Соната № 8 ре мажор, K. 311",
+  "part": 3,
+  "fullable": true
+ },
+ {
+  "id": "pm_mz_330_1",
+  "file": "pm_mz_330_1.mid",
+  "title": "Соната K. 330, часть I",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "mz_330",
+  "groupTitle": "Соната № 10 до мажор, K. 330",
+  "part": 1,
+  "fullable": true
+ },
+ {
+  "id": "pm_mz_330_2",
+  "file": "pm_mz_330_2.mid",
+  "title": "Соната K. 330, часть II",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "mz_330",
+  "groupTitle": "Соната № 10 до мажор, K. 330",
+  "part": 2,
+  "fullable": true
+ },
+ {
+  "id": "pm_mz_330_3",
+  "file": "pm_mz_330_3.mid",
+  "title": "Соната K. 330, часть III",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "mz_330",
+  "groupTitle": "Соната № 10 до мажор, K. 330",
+  "part": 3,
+  "fullable": true
+ },
+ {
+  "id": "pm_mz_332_1",
+  "file": "pm_mz_332_1.mid",
+  "title": "Соната K. 332, часть I",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "mz_332",
+  "groupTitle": "Соната № 12 фа мажор, K. 332",
+  "part": 1,
+  "fullable": true
+ },
+ {
+  "id": "pm_mz_332_2",
+  "file": "pm_mz_332_2.mid",
+  "title": "Соната K. 332, часть II",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "mz_332",
+  "groupTitle": "Соната № 12 фа мажор, K. 332",
+  "part": 2,
+  "fullable": true
+ },
+ {
+  "id": "pm_mz_332_3",
+  "file": "pm_mz_332_3.mid",
+  "title": "Соната K. 332, часть III",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "mz_332",
+  "groupTitle": "Соната № 12 фа мажор, K. 332",
+  "part": 3,
+  "fullable": true
+ },
+ {
+  "id": "pm_mz_333_1",
+  "file": "pm_mz_333_1.mid",
+  "title": "Соната K. 333, часть I",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "mz_333",
+  "groupTitle": "Соната № 13 си-бемоль мажор, K. 333",
+  "part": 1,
+  "fullable": true
+ },
+ {
+  "id": "pm_mz_333_2",
+  "file": "pm_mz_333_2.mid",
+  "title": "Соната K. 333, часть II",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "mz_333",
+  "groupTitle": "Соната № 13 си-бемоль мажор, K. 333",
+  "part": 2,
+  "fullable": true
+ },
+ {
+  "id": "pm_mz_333_3",
+  "file": "pm_mz_333_3.mid",
+  "title": "Соната K. 333, часть III",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "mz_333",
+  "groupTitle": "Соната № 13 си-бемоль мажор, K. 333",
+  "part": 3,
+  "fullable": true
+ },
+ {
+  "id": "pm_mz_570_1",
+  "file": "pm_mz_570_1.mid",
+  "title": "Соната K. 570, часть I",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "mz_570",
+  "groupTitle": "Соната № 17 си-бемоль мажор, K. 570",
+  "part": 1,
+  "fullable": true
+ },
+ {
+  "id": "pm_mz_570_2",
+  "file": "pm_mz_570_2.mid",
+  "title": "Соната K. 570, часть II",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "mz_570",
+  "groupTitle": "Соната № 17 си-бемоль мажор, K. 570",
+  "part": 2,
+  "fullable": true
+ },
+ {
+  "id": "pm_mz_570_3",
+  "file": "pm_mz_570_3.mid",
+  "title": "Соната K. 570, часть III",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "mz_570",
+  "groupTitle": "Соната № 17 си-бемоль мажор, K. 570",
+  "part": 3,
+  "fullable": true
+ },
+ {
+  "id": "pm_mz_331_2",
+  "file": "pm_mz_331_2.mid",
+  "title": "Соната K. 331, часть II (Менуэт)",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_rav_eau",
+  "file": "pm_rav_eau.mid",
+  "title": "Игра воды",
+  "composer": "Морис Равель",
+  "country": "Франция",
+  "years": "1875–1937",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_ravel_miroirs_1",
+  "file": "pm_ravel_miroirs_1.mid",
+  "title": "Зеркала: Ночные мотыльки",
+  "composer": "Морис Равель",
+  "country": "Франция",
+  "years": "1875–1937",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_rav_ondi",
+  "file": "pm_rav_ondi.mid",
+  "title": "Ночной Гаспар: Ундина",
+  "composer": "Морис Равель",
+  "country": "Франция",
+  "years": "1875–1937",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_rav_gib",
+  "file": "pm_rav_gib.mid",
+  "title": "Ночной Гаспар: Виселица",
+  "composer": "Морис Равель",
+  "country": "Франция",
+  "years": "1875–1937",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_rav_scarbo",
+  "file": "pm_rav_scarbo.mid",
+  "title": "Ночной Гаспар: Скарбо",
+  "composer": "Морис Равель",
+  "country": "Франция",
+  "years": "1875–1937",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_rac_op23_3",
+  "file": "pm_rac_op23_3.mid",
+  "title": "Прелюдия ре минор, op. 23 № 3",
+  "composer": "Сергей Рахманинов",
+  "country": "Россия",
+  "years": "1873–1943",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_rac_op23_7",
+  "file": "pm_rac_op23_7.mid",
+  "title": "Прелюдия до минор, op. 23 № 7",
+  "composer": "Сергей Рахманинов",
+  "country": "Россия",
+  "years": "1873–1943",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_rac_op32_1",
+  "file": "pm_rac_op32_1.mid",
+  "title": "Прелюдия до мажор, op. 32 № 1",
+  "composer": "Сергей Рахманинов",
+  "country": "Россия",
+  "years": "1873–1943",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_rac_op32_13",
+  "file": "pm_rac_op32_13.mid",
+  "title": "Прелюдия ре-бемоль мажор, op. 32 № 13",
+  "composer": "Сергей Рахманинов",
+  "country": "Россия",
+  "years": "1873–1943",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_rac_op33_5",
+  "file": "pm_rac_op33_5.mid",
+  "title": "Этюд-картина ре минор, op. 33 № 5",
+  "composer": "Сергей Рахманинов",
+  "country": "Россия",
+  "years": "1873–1943",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_rac_op33_6",
+  "file": "pm_rac_op33_6.mid",
+  "title": "Этюд-картина ми-бемоль минор, op. 33 № 6",
+  "composer": "Сергей Рахманинов",
+  "country": "Россия",
+  "years": "1873–1943",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_rac_op33_8",
+  "file": "pm_rac_op33_8.mid",
+  "title": "Этюд-картина соль минор, op. 33 № 8",
+  "composer": "Сергей Рахманинов",
+  "country": "Россия",
+  "years": "1873–1943",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_schumm_1",
+  "file": "pm_schumm_1.mid",
+  "title": "Музыкальный момент № 1, op. 94",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "sb_mm",
+  "groupTitle": "Музыкальные моменты, D. 780",
+  "part": 1,
+  "fullable": false
+ },
+ {
+  "id": "pm_schumm_2",
+  "file": "pm_schumm_2.mid",
+  "title": "Музыкальный момент № 2, op. 94",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "sb_mm",
+  "groupTitle": "Музыкальные моменты, D. 780",
+  "part": 2,
+  "fullable": false
+ },
+ {
+  "id": "pm_schumm_4",
+  "file": "pm_schumm_4.mid",
+  "title": "Музыкальный момент № 4, op. 94",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "sb_mm",
+  "groupTitle": "Музыкальные моменты, D. 780",
+  "part": 4,
+  "fullable": false
+ },
+ {
+  "id": "pm_schumm_5",
+  "file": "pm_schumm_5.mid",
+  "title": "Музыкальный момент № 5, op. 94",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "sb_mm",
+  "groupTitle": "Музыкальные моменты, D. 780",
+  "part": 5,
+  "fullable": false
+ },
+ {
+  "id": "pm_schumm_6",
+  "file": "pm_schumm_6.mid",
+  "title": "Музыкальный момент № 6, op. 94",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "sb_mm",
+  "groupTitle": "Музыкальные моменты, D. 780",
+  "part": 6,
+  "fullable": false
+ },
+ {
+  "id": "pm_schu_143_1",
+  "file": "pm_schu_143_1.mid",
+  "title": "Соната ля минор, D. 784, часть I (Аллегро)",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "sb_784",
+  "groupTitle": "Соната ля минор, D. 784",
+  "part": 1,
+  "fullable": true
+ },
+ {
+  "id": "pm_schu_143_2",
+  "file": "pm_schu_143_2.mid",
+  "title": "Соната ля минор, D. 784, часть II (Анданте)",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "sb_784",
+  "groupTitle": "Соната ля минор, D. 784",
+  "part": 2,
+  "fullable": true
+ },
+ {
+  "id": "pm_schu_143_3",
+  "file": "pm_schu_143_3.mid",
+  "title": "Соната ля минор, D. 784, часть III (Аллегро вивачи)",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "sb_784",
+  "groupTitle": "Соната ля минор, D. 784",
+  "part": 3,
+  "fullable": true
+ },
+ {
+  "id": "pm_schubert_d935_1",
+  "file": "pm_schubert_d935_1.mid",
+  "title": "Экспромт D. 935 № 1",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "sb_935",
+  "groupTitle": "Экспромты, D. 935",
+  "part": 1,
+  "fullable": false
+ },
+ {
+  "id": "pm_schubert_d935_2",
+  "file": "pm_schubert_d935_2.mid",
+  "title": "Экспромт D. 935 № 2",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "sb_935",
+  "groupTitle": "Экспромты, D. 935",
+  "part": 2,
+  "fullable": false
+ },
+ {
+  "id": "pm_schubert_d935_3",
+  "file": "pm_schubert_d935_3.mid",
+  "title": "Экспромт D. 935 № 3",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "sb_935",
+  "groupTitle": "Экспромты, D. 935",
+  "part": 3,
+  "fullable": false
+ },
+ {
+  "id": "pm_schubert_d935_4",
+  "file": "pm_schubert_d935_4.mid",
+  "title": "Экспромт D. 935 № 4",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "sb_935",
+  "groupTitle": "Экспромты, D. 935",
+  "part": 4,
+  "fullable": false
+ },
+ {
+  "id": "pm_schub_d960_2",
+  "file": "pm_schub_d960_2.mid",
+  "title": "Соната D. 960, часть II (Анданте)",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_schub_d960_4",
+  "file": "pm_schub_d960_4.mid",
+  "title": "Соната D. 960, часть IV (Финал)",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_scn15_7",
+  "file": "pm_scn15_7.mid",
+  "title": "Детские сцены: Грёзы",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_scn15_3",
+  "file": "pm_scn15_3.mid",
+  "title": "Детские сцены: Жмурки",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "sch_kind",
+  "groupTitle": "Детские сцены, op. 15",
+  "part": 3,
+  "fullable": false
+ },
+ {
+  "id": "pm_scn15_4",
+  "file": "pm_scn15_4.mid",
+  "title": "Детские сцены: Просящий ребёнок",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "sch_kind",
+  "groupTitle": "Детские сцены, op. 15",
+  "part": 4,
+  "fullable": false
+ },
+ {
+  "id": "pm_scn15_5",
+  "file": "pm_scn15_5.mid",
+  "title": "Детские сцены: У камина",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "sch_kind",
+  "groupTitle": "Детские сцены, op. 15",
+  "part": 5,
+  "fullable": false
+ },
+ {
+  "id": "pm_scn15_9",
+  "file": "pm_scn15_9.mid",
+  "title": "Детские сцены: Верхом на палочке",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "sch_kind",
+  "groupTitle": "Детские сцены, op. 15",
+  "part": 9,
+  "fullable": false
+ },
+ {
+  "id": "pm_scn15_10",
+  "file": "pm_scn15_10.mid",
+  "title": "Детские сцены: Почти слишком серьёзно",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "sch_kind",
+  "groupTitle": "Детские сцены, op. 15",
+  "part": 10,
+  "fullable": false
+ },
+ {
+  "id": "pm_scn15_11",
+  "file": "pm_scn15_11.mid",
+  "title": "Детские сцены: Пугало",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "sch_kind",
+  "groupTitle": "Детские сцены, op. 15",
+  "part": 11,
+  "fullable": false
+ },
+ {
+  "id": "pm_scn15_12",
+  "file": "pm_scn15_12.mid",
+  "title": "Детские сцены: Засыпающий ребёнок",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "sch_kind",
+  "groupTitle": "Детские сцены, op. 15",
+  "part": 12,
+  "fullable": false
+ },
+ {
+  "id": "pm_scn15_13",
+  "file": "pm_scn15_13.mid",
+  "title": "Детские сцены: Поэт говорит",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "sch_kind",
+  "groupTitle": "Детские сцены, op. 15",
+  "part": 13,
+  "fullable": false
+ },
+ {
+  "id": "pm_scn15_1",
+  "file": "pm_scn15_1.mid",
+  "title": "Детские сцены: О чужих странах",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "sch_kind",
+  "groupTitle": "Детские сцены, op. 15",
+  "part": 1,
+  "fullable": false
+ },
+ {
+  "id": "pm_scn16_1",
+  "file": "pm_scn16_1.mid",
+  "title": "Крейслериана № 1",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "sch_kr",
+  "groupTitle": "Крейслериана, op. 16",
+  "part": 1,
+  "fullable": false
+ },
+ {
+  "id": "pm_scn16_2",
+  "file": "pm_scn16_2.mid",
+  "title": "Крейслериана № 2",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "sch_kr",
+  "groupTitle": "Крейслериана, op. 16",
+  "part": 2,
+  "fullable": false
+ },
+ {
+  "id": "pm_scn16_3",
+  "file": "pm_scn16_3.mid",
+  "title": "Крейслериана № 3",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "sch_kr",
+  "groupTitle": "Крейслериана, op. 16",
+  "part": 3,
+  "fullable": false
+ },
+ {
+  "id": "pm_scn16_4",
+  "file": "pm_scn16_4.mid",
+  "title": "Крейслериана № 4",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "sch_kr",
+  "groupTitle": "Крейслериана, op. 16",
+  "part": 4,
+  "fullable": false
+ },
+ {
+  "id": "pm_scn16_5",
+  "file": "pm_scn16_5.mid",
+  "title": "Крейслериана № 5",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "sch_kr",
+  "groupTitle": "Крейслериана, op. 16",
+  "part": 5,
+  "fullable": false
+ },
+ {
+  "id": "pm_scn16_6",
+  "file": "pm_scn16_6.mid",
+  "title": "Крейслериана № 6",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "sch_kr",
+  "groupTitle": "Крейслериана, op. 16",
+  "part": 6,
+  "fullable": false
+ },
+ {
+  "id": "pm_scn16_7",
+  "file": "pm_scn16_7.mid",
+  "title": "Крейслериана № 7",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "sch_kr",
+  "groupTitle": "Крейслериана, op. 16",
+  "part": 7,
+  "fullable": false
+ },
+ {
+  "id": "pm_scn16_8",
+  "file": "pm_scn16_8.mid",
+  "title": "Крейслериана № 8",
+  "composer": "Роберт Шуман",
+  "country": "Германия",
+  "years": "1810–1856",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "sch_kr",
+  "groupTitle": "Крейслериана, op. 16",
+  "part": 8,
+  "fullable": false
+ },
+ {
+  "id": "pm_fruehlingsrauschen",
+  "file": "pm_fruehlingsrauschen.mid",
+  "title": "Шум весны, op. 32 № 3",
+  "composer": "Кристиан Синдинг",
+  "country": "Норвегия",
+  "years": "1856–1941",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE"
+ },
+ {
+  "id": "pm_ty_mai",
+  "file": "pm_ty_mai.mid",
+  "title": "Времена года: Май. Белые ночи",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "ty_seasons",
+  "groupTitle": "Времена года, op. 37a",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_ty_juni",
+  "file": "pm_ty_juni.mid",
+  "title": "Времена года: Июнь. Баркарола",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "ty_seasons",
+  "groupTitle": "Времена года, op. 37a",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_ty_juli",
+  "file": "pm_ty_juli.mid",
+  "title": "Времена года: Июль. Песнь косаря",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "ty_seasons",
+  "groupTitle": "Времена года, op. 37a",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_ty_september",
+  "file": "pm_ty_september.mid",
+  "title": "Времена года: Сентябрь. Охота",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "ty_seasons",
+  "groupTitle": "Времена года, op. 37a",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_ty_oktober",
+  "file": "pm_ty_oktober.mid",
+  "title": "Времена года: Октябрь. Осенняя песнь",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "ty_seasons",
+  "groupTitle": "Времена года, op. 37a",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_ty_november",
+  "file": "pm_ty_november.mid",
+  "title": "Времена года: Ноябрь. На тройке",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "ty_seasons",
+  "groupTitle": "Времена года, op. 37a",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_ty_maerz",
+  "file": "pm_ty_maerz.mid",
+  "title": "Времена года: Март. Песня жаворонка",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "ty_seasons",
+  "groupTitle": "Времена года, op. 37a",
+  "part": 0,
+  "fullable": false
+ },
+ {
+  "id": "pm_ty_april",
+  "file": "pm_ty_april.mid",
+  "title": "Времена года: Апрель. Подснежник",
+  "composer": "Пётр Чайковский",
+  "country": "Россия",
+  "years": "1840–1893",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   2
+  ],
+  "pianista": false,
+  "license": "CC BY-SA 3.0 DE",
+  "source": "piano-midi.de, Bernd Krüger (http://www.piano-midi.de), CC BY-SA 3.0 DE",
+  "group": "ty_seasons",
+  "groupTitle": "Времена года, op. 37a",
+  "part": 0,
+  "fullable": false
  }
 ]
