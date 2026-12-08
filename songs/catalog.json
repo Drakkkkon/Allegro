@@ -9492,5 +9492,362 @@
   "pianista": true,
   "license": "CC BY-NC-SA 4.0",
   "source": "MAESTRO v3.0.0 (Google Magenta), запись участника Международного конкурса пианистов-е 2011, CC BY-NC-SA 4.0"
+ },
+ {
+  "id": "bm_moz_figaro",
+  "file": "bm_moz_figaro.mid",
+  "title": "Свадьба Фигаро — увертюра",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": 8,
+  "bass": null,
+  "split": 60,
+  "pianista": true,
+  "license": "не проверена (на риск пользователя)",
+  "source": "BitMidi, лицензия не проверена"
+ },
+ {
+  "id": "bm_moz_queen",
+  "file": "bm_moz_queen.mid",
+  "title": "Ария Царицы ночи («Волшебная флейта»)",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": 7,
+  "bass": [
+   3
+  ],
+  "split": 60,
+  "pianista": true,
+  "license": "не проверена (на риск пользователя)",
+  "source": "BitMidi, лицензия не проверена"
+ },
+ {
+  "id": "bm_moz_k387",
+  "file": "bm_moz_k387.mid",
+  "title": "Струнный квартет K. 387",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "factor": 1.0,
+  "melody": 0,
+  "bass": null,
+  "split": 60,
+  "pianista": true,
+  "license": "не проверена (на риск пользователя)",
+  "source": "BitMidi, лицензия не проверена"
+ },
+ {
+  "id": "bm_bach_1041",
+  "file": "bm_bach_1041.mid",
+  "title": "Скрипичный концерт BWV 1041",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   5
+  ],
+  "split": 60,
+  "pianista": true,
+  "license": "не проверена (на риск пользователя)",
+  "source": "BitMidi, лицензия не проверена"
+ },
+ {
+  "id": "bm_bach_bb3",
+  "file": "bm_bach_bb3.mid",
+  "title": "Бранденбургский концерт № 3",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   3,
+   4
+  ],
+  "split": 60,
+  "pianista": true,
+  "license": "не проверена (на риск пользователя)",
+  "source": "BitMidi, лицензия не проверена"
+ },
+ {
+  "id": "bm_cho_w64",
+  "file": "bm_cho_w64.mid",
+  "title": "Вальс до-диез минор, op. 64 № 2",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": null,
+  "split": 60,
+  "pianista": true,
+  "license": "не проверена (на риск пользователя)",
+  "source": "BitMidi, лицензия не проверена"
+ },
+ {
+  "id": "bm_deb_cortege",
+  "file": "bm_deb_cortege.mid",
+  "title": "Маленькая сюита: Кортеж",
+  "composer": "Клод Дебюсси",
+  "country": "Франция",
+  "years": "1862–1918",
+  "factor": 1.0,
+  "melody": 2,
+  "bass": [
+   1
+  ],
+  "split": 60,
+  "pianista": true,
+  "license": "не проверена (на риск пользователя)",
+  "source": "BitMidi, лицензия не проверена"
+ },
+ {
+  "id": "bm_men_62_6",
+  "file": "bm_men_62_6.mid",
+  "title": "Песня без слов op. 62 № 6 («Весенняя»)",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": null,
+  "split": 60,
+  "pianista": true,
+  "license": "не проверена (на риск пользователя)",
+  "source": "BitMidi, лицензия не проверена"
+ },
+ {
+  "id": "bm_men_clown",
+  "file": "bm_men_clown.mid",
+  "title": "Танец клоунов («Сон в летнюю ночь»)",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "factor": 1.0,
+  "melody": 9,
+  "bass": [
+   7
+  ],
+  "split": 60,
+  "pianista": true,
+  "license": "не проверена (на риск пользователя)",
+  "source": "BitMidi, лицензия не проверена"
+ },
+ {
+  "id": "bm_sch_trout",
+  "file": "bm_sch_trout.mid",
+  "title": "Квинтет «Форель», часть IV",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   3
+  ],
+  "split": 60,
+  "pianista": true,
+  "license": "не проверена (на риск пользователя)",
+  "source": "BitMidi, лицензия не проверена"
+ },
+ {
+  "id": "bm_gri_c1",
+  "file": "bm_gri_c1.mid",
+  "title": "Фортепианный концерт ля минор, часть I",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "factor": 1.0,
+  "melody": 2,
+  "bass": null,
+  "split": 60,
+  "pianista": true,
+  "license": "не проверена (на риск пользователя)",
+  "source": "BitMidi, лицензия не проверена"
+ },
+ {
+  "id": "bm_gri_morn",
+  "file": "bm_gri_morn.mid",
+  "title": "Утро («Пер Гюнт»)",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   6
+  ],
+  "split": 60,
+  "pianista": true,
+  "license": "не проверена (на риск пользователя)",
+  "source": "BitMidi, лицензия не проверена"
+ },
+ {
+  "id": "bm_han_horn",
+  "file": "bm_han_horn.mid",
+  "title": "Хорнпайп («Музыка на воде»)",
+  "composer": "Георг Фридрих Гендель",
+  "country": "Германия",
+  "years": "1685–1759",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   3
+  ],
+  "split": 60,
+  "pianista": true,
+  "license": "не проверена (на риск пользователя)",
+  "source": "BitMidi, лицензия не проверена"
+ },
+ {
+  "id": "bm_han_sheba",
+  "file": "bm_han_sheba.mid",
+  "title": "Прибытие царицы Савской",
+  "composer": "Георг Фридрих Гендель",
+  "country": "Германия",
+  "years": "1685–1759",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   6
+  ],
+  "split": 60,
+  "pianista": true,
+  "license": "не проверена (на риск пользователя)",
+  "source": "BitMidi, лицензия не проверена"
+ },
+ {
+  "id": "bm_han_sara",
+  "file": "bm_han_sara.mid",
+  "title": "Сарабанда ре минор",
+  "composer": "Георг Фридрих Гендель",
+  "country": "Германия",
+  "years": "1685–1759",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": null,
+  "split": 60,
+  "pianista": true,
+  "license": "не проверена (на риск пользователя)",
+  "source": "BitMidi, лицензия не проверена"
+ },
+ {
+  "id": "bm_han_cg",
+  "file": "bm_han_cg.mid",
+  "title": "Кончерто гроссо op. 6 № 4",
+  "composer": "Георг Фридрих Гендель",
+  "country": "Германия",
+  "years": "1685–1759",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   6
+  ],
+  "split": 60,
+  "pianista": true,
+  "license": "не проверена (на риск пользователя)",
+  "source": "BitMidi, лицензия не проверена"
+ },
+ {
+  "id": "bm_dvo_hum",
+  "file": "bm_dvo_hum.mid",
+  "title": "Юмореска op. 101 № 7",
+  "composer": "Антонин Дворжак",
+  "country": "Чехия",
+  "years": "1841–1904",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": null,
+  "split": 60,
+  "pianista": true,
+  "license": "не проверена (на риск пользователя)",
+  "source": "BitMidi, лицензия не проверена"
+ },
+ {
+  "id": "bm_elg_pomp",
+  "file": "bm_elg_pomp.mid",
+  "title": "Торжественные и церемониальные марши № 1",
+  "composer": "Эдуард Элгар",
+  "country": "Англия",
+  "years": "1857–1934",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": null,
+  "split": 60,
+  "pianista": true,
+  "license": "не проверена (на риск пользователя)",
+  "source": "BitMidi, лицензия не проверена"
+ },
+ {
+  "id": "bm_biz_hab",
+  "file": "bm_biz_hab.mid",
+  "title": "Хабанера («Кармен»)",
+  "composer": "Жорж Бизе",
+  "country": "Франция",
+  "years": "1838–1875",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": null,
+  "split": 60,
+  "pianista": true,
+  "license": "не проверена (на риск пользователя)",
+  "source": "BitMidi, лицензия не проверена"
+ },
+ {
+  "id": "bm_biz_tor",
+  "file": "bm_biz_tor.mid",
+  "title": "Куплеты Тореадора («Кармен»)",
+  "composer": "Жорж Бизе",
+  "country": "Франция",
+  "years": "1838–1875",
+  "factor": 1.0,
+  "melody": 3,
+  "bass": [
+   7
+  ],
+  "split": 60,
+  "pianista": true,
+  "license": "не проверена (на риск пользователя)",
+  "source": "BitMidi, лицензия не проверена"
+ },
+ {
+  "id": "bm_boc",
+  "file": "bm_boc.mid",
+  "title": "Менуэт",
+  "composer": "Луиджи Боккерини",
+  "country": "Италия",
+  "years": "1743–1805",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   4
+  ],
+  "split": 60,
+  "pianista": true,
+  "license": "не проверена (на риск пользователя)",
+  "source": "BitMidi, лицензия не проверена"
+ },
+ {
+  "id": "bm_cou",
+  "file": "bm_cou.mid",
+  "title": "Таинственные баррикады",
+  "composer": "Франсуа Куперен",
+  "country": "Франция",
+  "years": "1668–1733",
+  "factor": 1.0,
+  "melody": 1,
+  "bass": [
+   4
+  ],
+  "split": 60,
+  "pianista": true,
+  "license": "не проверена (на риск пользователя)",
+  "source": "BitMidi, лицензия не проверена"
  }
 ]

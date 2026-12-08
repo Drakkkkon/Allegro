@@ -744,7 +744,7 @@
   "hard": 298,
   "virt": 495,
   "level": {
-   "easy": 2,
+   "easy": 3,
    "hard": 7,
    "virt": 9
   },
@@ -886,7 +886,7 @@
   "level": {
    "easy": 2,
    "hard": 8,
-   "virt": 10
+   "virt": 9
   },
   "pianista": false,
   "group": "c_inv",
@@ -3877,7 +3877,7 @@
   "level": {
    "easy": 4,
    "hard": 8,
-   "virt": 11
+   "virt": 10
   },
   "pianista": false,
   "group": "c_ra_prel",
@@ -4511,7 +4511,7 @@
   "level": {
    "easy": 1,
    "hard": 6,
-   "virt": 10
+   "virt": 9
   },
   "pianista": false,
   "group": "c_bu",
@@ -4530,7 +4530,7 @@
   "virt": 1982,
   "level": {
    "easy": 1,
-   "hard": 6,
+   "hard": 7,
    "virt": 9
   },
   "pianista": false,
@@ -4751,7 +4751,7 @@
   "level": {
    "easy": 1,
    "hard": 7,
-   "virt": 10
+   "virt": 9
   },
   "pianista": false,
   "group": "c_jo",
@@ -6784,7 +6784,7 @@
   "level": {
    "easy": 3,
    "hard": 6,
-   "virt": 10
+   "virt": 9
   },
   "pianista": false,
   "group": "alb_esp",
@@ -6803,7 +6803,7 @@
   "virt": 1296,
   "level": {
    "easy": 1,
-   "hard": 6,
+   "hard": 7,
    "virt": 9
   },
   "pianista": false,
@@ -8012,7 +8012,7 @@
   "virt": 798,
   "level": {
    "easy": 2,
-   "hard": 7,
+   "hard": 8,
    "virt": 10
   },
   "pianista": false,
@@ -8741,7 +8741,7 @@
   "virt": 1150,
   "level": {
    "easy": 4,
-   "hard": 6,
+   "hard": 7,
    "virt": 10
   },
   "pianista": false,
@@ -12440,6 +12440,380 @@
   "level": {
    "easy": 3,
    "hard": 6,
+   "virt": 9
+  },
+  "pianista": true
+ },
+ {
+  "id": "bm_moz_figaro",
+  "title": "Свадьба Фигаро — увертюра",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 308.6,
+  "easy": 650,
+  "hard": 1457,
+  "virt": 5138,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 11
+  },
+  "pianista": true
+ },
+ {
+  "id": "bm_moz_queen",
+  "title": "Ария Царицы ночи («Волшебная флейта»)",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 202.3,
+  "easy": 250,
+  "hard": 722,
+  "virt": 2320,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "bm_moz_k387",
+  "title": "Струнный квартет K. 387",
+  "composer": "Вольфганг Амадей Моцарт",
+  "country": "Австрия",
+  "years": "1756–1791",
+  "duration": 86.2,
+  "easy": 104,
+  "hard": 293,
+  "virt": 690,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "bm_bach_1041",
+  "title": "Скрипичный концерт BWV 1041",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 226.6,
+  "easy": 509,
+  "hard": 930,
+  "virt": 2749,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "bm_bach_bb3",
+  "title": "Бранденбургский концерт № 3",
+  "composer": "Иоганн Себастьян Бах",
+  "country": "Германия",
+  "years": "1685–1750",
+  "duration": 122.7,
+  "easy": 218,
+  "hard": 529,
+  "virt": 1670,
+  "level": {
+   "easy": 4,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "bm_cho_w64",
+  "title": "Вальс до-диез минор, op. 64 № 2",
+  "composer": "Фредерик Шопен",
+  "country": "Польша",
+  "years": "1810–1849",
+  "duration": 233.0,
+  "easy": 516,
+  "hard": 1057,
+  "virt": 1743,
+  "level": {
+   "easy": 4,
+   "hard": 8,
+   "virt": 9
+  },
+  "pianista": true
+ },
+ {
+  "id": "bm_deb_cortege",
+  "title": "Маленькая сюита: Кортеж",
+  "composer": "Клод Дебюсси",
+  "country": "Франция",
+  "years": "1862–1918",
+  "duration": 186.7,
+  "easy": 329,
+  "hard": 846,
+  "virt": 1871,
+  "level": {
+   "easy": 3,
+   "hard": 8,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "bm_men_62_6",
+  "title": "Песня без слов op. 62 № 6 («Весенняя»)",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "duration": 150.1,
+  "easy": 253,
+  "hard": 549,
+  "virt": 1120,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": true
+ },
+ {
+  "id": "bm_men_clown",
+  "title": "Танец клоунов («Сон в летнюю ночь»)",
+  "composer": "Феликс Мендельсон",
+  "country": "Германия",
+  "years": "1809–1847",
+  "duration": 98.9,
+  "easy": 113,
+  "hard": 371,
+  "virt": 1143,
+  "level": {
+   "easy": 1,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "bm_sch_trout",
+  "title": "Квинтет «Форель», часть IV",
+  "composer": "Франц Шуберт",
+  "country": "Австрия",
+  "years": "1797–1828",
+  "duration": 430.9,
+  "easy": 680,
+  "hard": 1603,
+  "virt": 5387,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 11
+  },
+  "pianista": true
+ },
+ {
+  "id": "bm_gri_c1",
+  "title": "Фортепианный концерт ля минор, часть I",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "duration": 266.1,
+  "easy": 262,
+  "hard": 801,
+  "virt": 2473,
+  "level": {
+   "easy": 2,
+   "hard": 7,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "bm_gri_morn",
+  "title": "Утро («Пер Гюнт»)",
+  "composer": "Эдвард Григ",
+  "country": "Норвегия",
+  "years": "1843–1907",
+  "duration": 195.4,
+  "easy": 147,
+  "hard": 267,
+  "virt": 1920,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "bm_han_horn",
+  "title": "Хорнпайп («Музыка на воде»)",
+  "composer": "Георг Фридрих Гендель",
+  "country": "Германия",
+  "years": "1685–1759",
+  "duration": 196.9,
+  "easy": 131,
+  "hard": 513,
+  "virt": 1726,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "bm_han_sheba",
+  "title": "Прибытие царицы Савской",
+  "composer": "Георг Фридрих Гендель",
+  "country": "Германия",
+  "years": "1685–1759",
+  "duration": 196.0,
+  "easy": 252,
+  "hard": 631,
+  "virt": 2519,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "bm_han_sara",
+  "title": "Сарабанда ре минор",
+  "composer": "Георг Фридрих Гендель",
+  "country": "Германия",
+  "years": "1685–1759",
+  "duration": 171.6,
+  "easy": 169,
+  "hard": 314,
+  "virt": 448,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": true
+ },
+ {
+  "id": "bm_han_cg",
+  "title": "Кончерто гроссо op. 6 № 4",
+  "composer": "Георг Фридрих Гендель",
+  "country": "Германия",
+  "years": "1685–1759",
+  "duration": 160.3,
+  "easy": 260,
+  "hard": 405,
+  "virt": 711,
+  "level": {
+   "easy": 4,
+   "hard": 5,
+   "virt": 9
+  },
+  "pianista": true
+ },
+ {
+  "id": "bm_dvo_hum",
+  "title": "Юмореска op. 101 № 7",
+  "composer": "Антонин Дворжак",
+  "country": "Чехия",
+  "years": "1841–1904",
+  "duration": 191.1,
+  "easy": 263,
+  "hard": 616,
+  "virt": 1213,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": true
+ },
+ {
+  "id": "bm_elg_pomp",
+  "title": "Торжественные и церемониальные марши № 1",
+  "composer": "Эдуард Элгар",
+  "country": "Англия",
+  "years": "1857–1934",
+  "duration": 394.2,
+  "easy": 566,
+  "hard": 1297,
+  "virt": 2666,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "bm_biz_hab",
+  "title": "Хабанера («Кармен»)",
+  "composer": "Жорж Бизе",
+  "country": "Франция",
+  "years": "1838–1875",
+  "duration": 155.6,
+  "easy": 248,
+  "hard": 533,
+  "virt": 1022,
+  "level": {
+   "easy": 3,
+   "hard": 6,
+   "virt": 9
+  },
+  "pianista": true
+ },
+ {
+  "id": "bm_biz_tor",
+  "title": "Куплеты Тореадора («Кармен»)",
+  "composer": "Жорж Бизе",
+  "country": "Франция",
+  "years": "1838–1875",
+  "duration": 286.0,
+  "easy": 181,
+  "hard": 675,
+  "virt": 3493,
+  "level": {
+   "easy": 1,
+   "hard": 5,
+   "virt": 11
+  },
+  "pianista": true
+ },
+ {
+  "id": "bm_boc",
+  "title": "Менуэт",
+  "composer": "Луиджи Боккерини",
+  "country": "Италия",
+  "years": "1743–1805",
+  "duration": 203.1,
+  "easy": 283,
+  "hard": 797,
+  "virt": 2281,
+  "level": {
+   "easy": 2,
+   "hard": 6,
+   "virt": 10
+  },
+  "pianista": true
+ },
+ {
+  "id": "bm_cou",
+  "title": "Таинственные баррикады",
+  "composer": "Франсуа Куперен",
+  "country": "Франция",
+  "years": "1668–1733",
+  "duration": 122.5,
+  "easy": 120,
+  "hard": 376,
+  "virt": 902,
+  "level": {
+   "easy": 1,
+   "hard": 5,
    "virt": 9
   },
   "pianista": true
