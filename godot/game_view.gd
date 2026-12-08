@@ -1,0 +1,249 @@
+class_name GameView
+extends Control
+## Игровое поле: падающие клавиши, ввод (касания и клавиатура), оценка попаданий.
+
+signal finished(stats: Dictionary)
+
+const PERFECT := 0.06
+const GOOD := 0.12
+const CATCH := 0.14
+
+var notes: Array = []          # {t, lane, type, dur, judged, holding, end}
+var music: Array = []
+var lanes := 7
+var fall := 1.1
+var latency := 0.0
+var key_names: Array = []
+var keycodes: Array = []
+var sampler: Sampler
+var title := ""
+
+var clock := -0.5
+var running := false
+var paused := false
+var mi := 0
+var first := 0
+var held: Array = []
+var touch_lane := {}
+var pop: Array = []            # {text, t, lane}
+var stats := {"p": 0, "g": 0, "m": 0, "combo": 0, "max_combo": 0, "score": 0, "total": 0}
+var end_t := 0.0
+var _last_us := 0
+var lane_flash: Array = []
+
+func setup(song: Dictionary, chart: Array, o: Dictionary) -> void:
+	lanes = o.lanes
+	fall = 2.2 / float(o.speed)
+	latency = float(o.latency) / 1000.0
+	key_names = o.key_names
+	keycodes = o.keycodes
+	sampler = o.sampler
+	title = o.title
+	music = (song.music as Array).duplicate()
+	music.sort_custom(func(a, b): return a[0] < b[0])
+	notes.clear()
+	for n in chart:
+		notes.append({"t": float(n[0]), "lane": int(n[1]), "type": int(n[2]), "dur": float(n[3]), "judged": false, "holding": false})
+	notes.sort_custom(func(a, b): return a.t < b.t)
+	held = []
+	lane_flash = []
+	for l in lanes:
+		held.append(0)
+		lane_flash.append(0.0)
+	stats = {"p": 0, "g": 0, "m": 0, "combo": 0, "max_combo": 0, "score": 0, "total": notes.size()}
+	var last := 0.0
+	for n in notes:
+		last = maxf(last, n.t + n.dur)
+	if music.size():
+		last = maxf(last, music[-1][0] + music[-1][1])
+	end_t = last + 1.5
+	clock = -0.6
+	mi = 0
+	first = 0
+	pop.clear()
+	touch_lane.clear()
+	running = true
+	paused = false
+	_last_us = Time.get_ticks_usec()
+
+func pause(on: bool) -> void:
+	paused = on
+	_last_us = Time.get_ticks_usec()
+	if on:
+		sampler.stop_all()
+
+func _process(_d: float) -> void:
+	if not running:
+		return
+	var now := Time.get_ticks_usec()
+	if paused:
+		_last_us = now
+		queue_redraw()
+		return
+	clock += (now - _last_us) / 1e6
+	_last_us = now
+	var hear := clock + 0.015
+	while mi < music.size() and music[mi][0] <= hear:
+		sampler.note(int(music[mi][2]), float(music[mi][1]), int(music[mi][3]))
+		mi += 1
+	var ct := clock - latency
+	for i in range(first, notes.size()):
+		var n = notes[i]
+		if n.t > ct + CATCH + 0.05:
+			break
+		if n.judged:
+			if n.holding:
+				var end: float = n.t + n.dur
+				if ct >= end:
+					n.holding = false
+					_add_score(40)
+				elif held[n.lane] <= 0 and ct < end - 0.15:
+					n.holding = false
+					_break()
+			continue
+		if n.type == 2 and ct >= n.t - 0.03 and held[n.lane] > 0:
+			_hit(n, 0.0)
+		elif ct > n.t + GOOD:
+			n.judged = true
+			stats.m += 1
+			_break()
+			pop.append({"text": "Промах", "t": 0.0, "lane": n.lane})
+	while first < notes.size() and notes[first].judged and not notes[first].holding:
+		first += 1
+	for l in lanes:
+		lane_flash[l] = maxf(0.0, lane_flash[l] - get_process_delta_time() * 4.0)
+	for p in pop:
+		p.t += get_process_delta_time()
+	pop = pop.filter(func(p): return p.t < 0.6)
+	if clock > end_t:
+		running = false
+		finished.emit(stats)
+	queue_redraw()
+
+func _break() -> void:
+	stats.combo = 0
+
+func _add_score(v: int) -> void:
+	stats.score += int(v * (1.0 + minf(stats.combo, 100) / 50.0))
+
+func _hit(n: Dictionary, dt: float) -> void:
+	n.judged = true
+	n.holding = n.type == 1
+	var perfect := absf(dt) <= PERFECT
+	if perfect:
+		stats.p += 1
+	else:
+		stats.g += 1
+	stats.combo += 1
+	stats.max_combo = maxi(stats.max_combo, stats.combo)
+	_add_score(100 if perfect else 60)
+	lane_flash[n.lane] = 1.0
+	pop.append({"text": "Идеально" if perfect else "Хорошо", "t": 0.0, "lane": n.lane})
+
+func press(lane: int) -> void:
+	if not running or paused or lane < 0 or lane >= lanes:
+		return
+	held[lane] += 1
+	lane_flash[lane] = maxf(lane_flash[lane], 0.5)
+	var ct := clock - latency
+	var best = null
+	var bd := 9.0
+	for i in range(first, notes.size()):
+		var n = notes[i]
+		if n.t > ct + CATCH + 0.02:
+			break
+		if n.judged or n.lane != lane:
+			continue
+		var d := absf(n.t - ct)
+		var w := CATCH if n.type == 2 else GOOD
+		if d <= w and d < bd:
+			bd = d
+			best = n
+	if best:
+		_hit(best, ct - best.t)
+
+func release(lane: int) -> void:
+	if lane >= 0 and lane < lanes:
+		held[lane] = maxi(0, held[lane] - 1)
+
+func _lane_at(x: float) -> int:
+	return clampi(int(x / (size.x / lanes)), 0, lanes - 1)
+
+func _input(e: InputEvent) -> void:
+	if not running:
+		return
+	if e is InputEventKey and not e.echo:
+		var li := keycodes.find(e.physical_keycode)
+		if li >= 0:
+			if e.pressed:
+				press(li)
+			else:
+				release(li)
+	elif e is InputEventScreenTouch:
+		var pos: Vector2 = get_local_from_screen(e.position)
+		if e.pressed:
+			var l := _lane_at(pos.x)
+			touch_lane[e.index] = l
+			press(l)
+		elif touch_lane.has(e.index):
+			release(touch_lane[e.index])
+			touch_lane.erase(e.index)
+	elif e is InputEventScreenDrag:
+		if touch_lane.has(e.index):
+			var l := _lane_at(get_local_from_screen(e.position).x)
+			if l != touch_lane[e.index]:
+				release(touch_lane[e.index])
+				touch_lane[e.index] = l
+				press(l)
+
+func get_local_from_screen(p: Vector2) -> Vector2:
+	return get_global_transform_with_canvas().affine_inverse() * p
+
+func _draw() -> void:
+	var W := size.x
+	var H := size.y
+	var lw := W / lanes
+	var bar := H * 0.82
+	draw_rect(Rect2(0, 0, W, H), Color.BLACK)
+	for l in lanes:
+		var a: float = lane_flash[l] * 0.25 + (0.10 if held[l] > 0 else 0.0)
+		if a > 0:
+			draw_rect(Rect2(l * lw, 0, lw, H), Color(1, 1, 1, a))
+		if l > 0:
+			draw_line(Vector2(l * lw, 0), Vector2(l * lw, H), Color(1, 1, 1, 0.12), 2.0)
+	var ct := clock - latency
+	var font := ThemeDB.fallback_font
+	for i in range(first, notes.size()):
+		var n = notes[i]
+		var dt: float = n.t - ct
+		if dt > fall:
+			break
+		var y: float = bar * (1.0 - dt / fall)
+		var col := Color(0.56, 0.89, 0.78) if n.type == 2 else Color.WHITE
+		var x: float = n.lane * lw + 8.0
+		var w: float = lw - 16.0
+		if n.type == 1 and n.dur > 0.0:
+			var ty: float = bar * (1.0 - (dt + n.dur) / fall)
+			var top := maxf(ty, 0.0)
+			var alpha := 0.55 if n.judged else 0.4
+			draw_rect(Rect2(x + 14, top, w - 28, minf(y, bar) - top), Color(1, 1, 1, alpha))
+		if n.judged and not n.holding:
+			continue
+		var yy := minf(y, bar) if n.holding else y
+		draw_rect(Rect2(x, yy - 20, w, 40), col)
+	draw_line(Vector2(0, bar), Vector2(W, bar), Color.WHITE, 3.0)
+	for l in lanes:
+		var nm := ""
+		if l < key_names.size():
+			nm = str(key_names[l])
+		if nm != "":
+			draw_string(font, Vector2(l * lw, bar + 50), nm, HORIZONTAL_ALIGNMENT_CENTER, lw, 26, Color(1, 1, 1, 0.45))
+	for p in pop:
+		var a: float = 1.0 - p.t / 0.6
+		draw_string(font, Vector2(p.lane * lw + lw / 2.0 - 150.0, bar - 70 - p.t * 60.0), p.text, HORIZONTAL_ALIGNMENT_CENTER, 300, 28, Color(1, 1, 1, a))
+	draw_string(font, Vector2(0, 70), str(stats.score), HORIZONTAL_ALIGNMENT_CENTER, W, 56, Color.WHITE)
+	if stats.combo > 1:
+		draw_string(font, Vector2(0, 112), "×%d" % stats.combo, HORIZONTAL_ALIGNMENT_CENTER, W, 30, Color(1, 1, 1, 0.7))
+	draw_string(font, Vector2(0, 150), title, HORIZONTAL_ALIGNMENT_CENTER, W, 22, Color(1, 1, 1, 0.4))
+	draw_rect(Rect2(20, 168, W - 40, 4), Color(1, 1, 1, 0.12))
+	draw_rect(Rect2(20, 168, (W - 40) * clampf(clock / maxf(end_t, 1.0), 0.0, 1.0), 4), Color.WHITE)

@@ -1,0 +1,137 @@
+class_name Core
+## Чистая логика уровней: производные сложности, модель двух рук, сведение дорожек.
+## Порт из js/game.js (deriveMode, limitFingers, remapLanes) — результаты должны совпадать.
+
+const MODES := ["lite", "easy", "mid", "hard", "virt"]
+const MODE_NAME := {"lite": "Лайт", "easy": "Начальный", "mid": "Средний", "hard": "Сложный", "virt": "Виртуоз"}
+const LMAP := {4: [0, 0, 1, 1, 2, 3, 3], 6: [0, 1, 2, 2, 3, 4, 5]}
+
+static func _sort_t(a: Array, b: Array) -> bool:
+	return a[0] < b[0] or (a[0] == b[0] and a[1] < b[1])
+
+static func derive_mode(song: Dictionary, mode: String) -> Array:
+	if mode == "lite":
+		var e: Array = (song.get("easy", []) as Array).duplicate()
+		e.sort_custom(func(a, b): return a[0] < b[0])
+		var out: Array = []
+		var last := -9.0
+		var busy := -9.0
+		for n in e:
+			if n[0] < busy or n[0] - last < 0.62:
+				continue
+			var m: Array = (n as Array).duplicate()
+			if int(m[2]) == 2 or (int(m[2]) == 1 and float(m[3]) < 0.45):
+				m[2] = 0
+				m[3] = 0.0
+			out.append(m)
+			last = m[0]
+			busy = (m[0] + m[3] + 0.15) if int(m[2]) == 1 else m[0]
+		return out
+	if mode == "mid":
+		var h: Array = (song.get("hard", []) as Array).duplicate()
+		h.sort_custom(_sort_t)
+		var res: Array = []
+		var lane_last := {}
+		var last_t := -9.0
+		var cnt := 0
+		for n in h:
+			var same: bool = absf(n[0] - last_t) < 0.02
+			if same and cnt >= 2:
+				continue
+			if not same and n[0] - last_t < 0.24:
+				continue
+			var ln := int(n[1])
+			if lane_last.has(ln) and n[0] - lane_last[ln] < 0.4:
+				continue
+			var m: Array = (n as Array).duplicate()
+			if int(m[2]) == 2:
+				m[2] = 0
+				m[3] = 0.0
+			res.append(m)
+			lane_last[int(m[1])] = m[0] + (m[3] if int(m[2]) == 1 else 0.0)
+			if not same:
+				last_t = m[0]
+				cnt = 1
+			else:
+				cnt += 1
+		return res
+	return song.get(mode, [])
+
+## Модель рук: у каждого пальца своя дорожка и момент, когда он освободится (0.03 с на дорожку).
+static func limit_fingers(raw: Array, limit: int) -> Array:
+	if limit <= 0:
+		return raw
+	var arr: Array = raw.duplicate()
+	arr.sort_custom(_sort_t)
+	var fl: Array = []
+	for k in limit:
+		fl.append({"lane": -1, "free": -1.0})
+	var out: Array = []
+	var i := 0
+	while i < arr.size():
+		var t: float = arr[i][0]
+		var g: Array = []
+		while i < arr.size() and arr[i][0] - t < 0.02:
+			g.append(arr[i])
+			i += 1
+		g.sort_custom(func(a, b):
+			var ha := 1 if (int(a[2]) == 1 or int(a[2]) == 2) else 0
+			var hb := 1 if (int(b[2]) == 1 or int(b[2]) == 2) else 0
+			if ha != hb:
+				return ha > hb
+			return float(a[3]) > float(b[3]))
+		for n in g:
+			var best = null
+			var bd := 1e9
+			for f in fl:
+				if f.free > t + 0.005:
+					continue
+				var d: float = 0.0 if f.lane < 0 else absf(f.lane - int(n[1]))
+				if f.lane >= 0 and f.free + d * 0.03 > t + 0.005:
+					continue
+				if d < bd:
+					bd = d
+					best = f
+			if best == null:
+				continue
+			best.lane = int(n[1])
+			best.free = t + ((float(n[3]) + 0.03) if (int(n[2]) == 1 or int(n[2]) == 2) else 0.07)
+			out.append(n)
+	return out
+
+static func remap_lanes(raw: Array, n: int) -> Array:
+	if not LMAP.has(n):
+		return raw
+	var map: Array = LMAP[n]
+	var arr: Array = raw.duplicate()
+	arr.sort_custom(_sort_t)
+	var out: Array = []
+	var busy := {}
+	for s in arr:
+		var l: int = map[int(s[1])]
+		var m: Array = (s as Array).duplicate()
+		m[1] = l
+		if busy.has(l) and m[0] < busy[l] - 0.001:
+			continue
+		var dup := false
+		for k in range(maxi(0, out.size() - 6), out.size()):
+			if int(out[k][1]) == l and absf(out[k][0] - m[0]) < 0.02:
+				dup = true
+				break
+		if dup:
+			continue
+		out.append(m)
+		busy[l] = (m[0] + float(m[3]) + 0.05) if int(m[2]) == 1 else m[0] + 0.02
+	return out
+
+## Итоговая раскладка клавиш для игры: [t, lane, type, dur]
+static func chart(song: Dictionary, mode: String, fingers: int, lanes: int) -> Array:
+	var raw := derive_mode(song, mode)
+	var lim := 2 if fingers == 2 else (0 if (mode == "easy" or mode == "lite") else 3)
+	raw = limit_fingers(raw, lim)
+	return remap_lanes(raw, lanes)
+
+static func levels_of(lv: Dictionary) -> Dictionary:
+	var e: int = int(lv.get("easy", 1))
+	var h: int = int(lv.get("hard", e))
+	return {"lite": maxi(1, roundi(e * 0.6)), "easy": e, "mid": maxi(e, roundi((e + h) / 2.0)), "hard": h, "virt": int(lv.get("virt", h))}

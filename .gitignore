@@ -3,3 +3,6 @@
 *.pass
 node_modules/
 __pycache__/
+godot/data/
+godot/.godot/
+build/
