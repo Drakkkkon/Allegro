@@ -186,8 +186,6 @@ static func remap_lanes(raw: Array, n: int) -> Array:
 	var busy := {}
 	for s in arr:
 		var l: int = map[int(s[1])]
-		if int(s[2]) == 5:
-			l = mini(l, n - 2)
 		var m: Array = (s as Array).duplicate()
 		m[1] = l
 		if busy.has(l) and m[0] < busy[l] - 0.001:
@@ -211,8 +209,8 @@ static func chart(song: Dictionary, mode: String, fingers: int, lanes: int) -> A
 	raw = limit_fingers(raw, lim)
 	return remap_lanes(raw, lanes)
 
-## Разнообразие рисунка: широкие ноты на соседних дорожках, свайпы (флики) на пробегах, длинные ноты в медленных местах.
-## Типы: 0 тап, 1 удержание, 2 скольжение, 3 свайп вправо, 4 свайп влево, 5 широкая (две соседние дорожки).
+## Как в Pianista: одиночные ноты, двойные (аккорд из двух), длинные и глиссандо — ряд светящихся нот на соседних дорожках,
+## который проводится одним движением пальца. Типы: 0 тап, 1 удержание, 2 глиссандо.
 static func stylize(raw: Array, mode: String) -> Array:
 	if mode == "lite" or mode == "easy" or raw.size() < 4:
 		return raw
@@ -232,25 +230,12 @@ static func stylize(raw: Array, mode: String) -> Array:
 		gaps.append(groups[k][0][0] - groups[k - 1][0][0])
 	gaps.sort()
 	var med: float = gaps[gaps.size() / 2] if gaps.size() > 0 else 0.4
-	var gapmax := clampf(med * 2.0, 0.22, 0.4)
-	var minrun := 4 if mode == "mid" else 3
-	var spacing := 0.8 if mode == "mid" else (0.5 if mode == "hard" else 0.35)
-	# широкие ноты
-	for g in groups:
-		if g.size() == 2 and int(g[0][2]) == 0 and int(g[1][2]) == 0 and absi(int(g[0][1]) - int(g[1][1])) == 1:
-			var lo: Array = g[0] if int(g[0][1]) < int(g[1][1]) else g[1]
-			lo[2] = 5
-			lo[3] = 0.0
-			g.resize(1)
-			g[0] = lo
-	# свайпы на пробегах
-	var out: Array = []
-	var last_flick := -9.0
+	var gapmax := clampf(med * 2.0, 0.2, 0.36)
+	var minrun := 5 if mode == "mid" else (4 if mode == "hard" else 3)
 	var k := 0
 	while k < groups.size():
 		var g: Array = groups[k]
-		var ok := g.size() == 1 and int(g[0][2]) == 0
-		if ok and g[0][0] - last_flick >= spacing and k + minrun - 1 < groups.size():
+		if g.size() == 1 and int(g[0][2]) == 0:
 			var s := 0
 			var j := k
 			while j + 1 < groups.size() and groups[j + 1].size() == 1 and int(groups[j + 1][0][2]) == 0 and groups[j + 1][0][0] - groups[j][0][0] <= gapmax:
@@ -260,17 +245,16 @@ static func stylize(raw: Array, mode: String) -> Array:
 				s = signi(d)
 				j += 1
 			if j - k + 1 >= minrun and s != 0:
-				var f: Array = (groups[k][0] as Array).duplicate()
-				f[2] = 3 if s > 0 else 4
-				f[3] = 0.0
-				out.append(f)
-				out.append((groups[j][0] as Array).duplicate())
-				last_flick = groups[j][0][0]
+				for q in range(k, j + 1):
+					groups[q][0][2] = 2
+					groups[q][0][3] = 0.0
 				k = j + 1
 				continue
+		k += 1
+	var out: Array = []
+	for g in groups:
 		for n in g:
 			out.append(n)
-		k += 1
 	# длинные ноты в медленных местах
 	out.sort_custom(_sort_t)
 	for q in range(out.size()):
@@ -282,9 +266,6 @@ static func stylize(raw: Array, mode: String) -> Array:
 			if out[r][0] - n[0] > 0.02:
 				nxt = out[r][0]
 				break
-		var prv := 99.0
-		if q > 0:
-			prv = n[0] - out[q - 1][0]
 		if nxt - n[0] >= 0.9 and nxt < 90.0 and (q % 2 == 0):
 			n[2] = 1
 			n[3] = clampf(nxt - n[0] - 0.3, 0.4, 1.5)

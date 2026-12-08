@@ -62,6 +62,15 @@ func setup(song: Dictionary, chart: Array, o: Dictionary) -> void:
 	for n in chart:
 		notes.append({"t": float(n[0]), "lane": int(n[1]), "type": int(n[2]), "dur": float(n[3]), "judged": false, "holding": false})
 	notes.sort_custom(func(a, b): return a.t < b.t)
+	for ni in range(notes.size()):
+		notes[ni].link = -1
+		if notes[ni].type == 2:
+			for nj in range(ni + 1, mini(ni + 4, notes.size())):
+				if notes[nj].t - notes[ni].t > 0.45:
+					break
+				if notes[nj].type == 2 and absi(notes[nj].lane - notes[ni].lane) == 1:
+					notes[ni].link = nj
+					break
 	held = []
 	lane_flash = []
 	for l in lanes:
@@ -338,13 +347,13 @@ func _sb(a: float, gliss: bool) -> StyleBoxFlat:
 	if sbc.has(k):
 		return sbc[k]
 	var sb := StyleBoxFlat.new()
-	var base := Color("d9ecdf") if gliss else Color("f7eccf")
+	var base := Color("ffdf8a") if gliss else Color("f7eccf")
 	sb.bg_color = Color(base, a)
 	sb.set_corner_radius_all(15)
 	sb.border_width_bottom = 4
 	sb.border_color = Color(0.59, 0.43, 0.16, 0.5 * a)
-	sb.shadow_color = Color(0.96, 0.8, 0.47, 0.5 * a)
-	sb.shadow_size = 12
+	sb.shadow_color = Color(1.0, 0.82, 0.4, (0.85 if gliss else 0.5) * a)
+	sb.shadow_size = 20 if gliss else 12
 	sbc[k] = sb
 	return sb
 
@@ -391,6 +400,19 @@ func _draw() -> void:
 	var font := f_serif_i
 	if view == "persp":
 		_draw_persp(bar)
+	if view != "persp":
+		for i in range(first, notes.size()):
+			var n0 = notes[i]
+			var d0: float = n0.t - ct
+			if d0 > fall:
+				break
+			if n0.type != 2 or n0.link < 0 or n0.judged and n0.t - ct < -0.05:
+				continue
+			var n1 = notes[n0.link]
+			var y0: float = bar * (1.0 - d0 / fall)
+			var y1: float = bar * (1.0 - (n1.t - ct) / fall)
+			var a0: float = clampf((y0 - 120.0) / 80.0, 0.0, 1.0) * _fade_a(d0)
+			draw_line(Vector2(n0.lane * lw + lw / 2.0, y0), Vector2(n1.lane * lw + lw / 2.0, y1), Color(1.0, 0.9, 0.6, 0.55 * a0), 6.0)
 	for i in range(first, notes.size() if view != "persp" else first):
 		var n = notes[i]
 		var dt: float = n.t - ct
