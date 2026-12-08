@@ -27,6 +27,7 @@
         <button class="btn primary" id="b-play">Играть</button>
         <button class="btn ghost" id="b-pianista">Pianista</button>
         <button class="btn ghost" id="b-import">Импорт</button>
+        <button class="btn ghost" id="b-editor">Редактор</button>
         <button class="btn ghost" id="b-settings">Настройки</button>
       </div>
     </div>
@@ -54,6 +55,31 @@
     <header class="top"><button class="round back" aria-label="Назад" data-back><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><h2>Pianista</h2></header>
     <p class="note">Произведения из Pianista. Белые — есть в Аллегро, серые — пока нет свободных нот.</p>
     <div id="pn-list" class="song-list"></div>
+  </section>
+
+  <!-- Редактор уровней -->
+  <section id="scr-editor" class="screen pad" aria-label="Редактор">
+    <header class="top"><button class="round back" aria-label="Назад" data-back><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><h2>Редактор</h2></header>
+    <div class="ed-row"><input class="field" id="ed-title" maxlength="80" placeholder="Название уровня"><input class="field" id="ed-comp" maxlength="60" placeholder="Автор (необязательно)"></div>
+    <div class="ed-row">
+      <label>Темп <input class="field s" id="ed-bpm" type="number" min="40" max="240" value="100"></label>
+      <label>Тактов <input class="field s" id="ed-bars" type="number" min="2" max="64" value="16"></label>
+      <select class="field s" id="ed-scale" aria-label="Звукоряд"></select>
+    </div>
+    <div class="ed-row">
+      <div class="seg three" id="ed-tool"><button data-v="tap" class="sel">Нота</button><button data-v="hold">Долгая</button><button data-v="erase">Ластик</button></div>
+    </div>
+    <div class="ed-row"><span class="note" style="margin:0">Шаг сетки</span>
+      <div class="seg three" id="ed-snap"><button data-v="1">1/4</button><button data-v="0.5" class="sel">1/8</button><button data-v="0.25">1/16</button></div>
+    </div>
+    <div id="ed-wrap" class="ed-wrap"><canvas id="ed-cv"></canvas></div>
+    <p class="note" id="ed-status"></p>
+    <div class="ed-row">
+      <button class="btn ghost small" id="ed-play">▶ Слушать</button>
+      <button class="btn ghost small" id="ed-undo">Отменить</button>
+      <button class="btn ghost small" id="ed-clear">Очистить</button>
+      <button class="btn primary small" id="ed-save">Сохранить</button>
+    </div>
   </section>
 
   <!-- Импорт -->
@@ -266,6 +292,7 @@
 <script src="js/piano.js"></script>
 <script src="js/game.js"></script>
 <script src="js/importer.js"></script>
+<script src="js/editor.js"></script>
 <script src="js/pianista.js"></script>
 <script src="js/mm-account.js"></script>
 <script src="js/app.js"></script>

@@ -59,6 +59,7 @@
     $$('.screen').forEach(function (s) { s.classList.remove('active'); });
     $('#scr-' + name).classList.add('active');
     if (name === 'setup') { var pb = $('#b-preview'); if (pb) pb.textContent = (prev.id && prev.id === S.song) ? '■ Остановить' : '▶ Прослушать отрывок'; }
+    if (name !== 'editor' && window.AllegroEditor) window.AllegroEditor.close();
     if (typeof stopPreview === 'function' && name !== 'setup') { try { stopPreview(); if (piano) { piano.master.gain.cancelScheduledValues(0); piano.master.gain.setValueAtTime(0.9, actx.currentTime); } } catch (e) {} }
     try { if (window.AllegroNative && window.AllegroNative.setGame) window.AllegroNative.setGame(name === 'game'); } catch (e) {}
     if (push) stack.push(name); else stack[stack.length - 1] = name;
@@ -170,6 +171,7 @@
     var lv = levelsOf(s.level);
     b.innerHTML = '<div><b></b><small></small><span class="lv"><i>' + lvText(lv.lite) + '</i><i>' + lvText(lv.easy) + '</i><i>' + lvText(lv.mid) + '</i><i>' + lvText(lv.hard) + '</i><i class="' + (lv.virt >= 11 ? 'sup' : '') + '">' + lvText(lv.virt) + '</i>' + stars(bestStars(s.id)) + '</span></div><span class="dur"></span>';
     b.querySelector('b').textContent = s.title;
+    if (s.manual) { var tg = document.createElement('em'); tg.className = 'tag-manual'; tg.textContent = 'ручной'; b.querySelector('b').appendChild(tg); }
     var sm = b.querySelector('small');
     if (withComp) sm.textContent = s.composer; else sm.remove();
     b.querySelector('.dur').textContent = mmss(s.duration - 3);
@@ -453,6 +455,19 @@
   $('#b-play').onclick = function () { audio(); Promise.all([loadIndex(), loadCustoms()]).then(function () { renderCatalog(); show('select', true); }); };
   $('#b-pianista').onclick = function () { audio(); Promise.all([loadIndex(), loadCustoms()]).then(function () { renderPianista(); show('pianista', true); }); };
   $('#b-import').onclick = openImport;
+  window.AllegroEditor.init({
+    piano: function () { return piano; }, ctx: function () { return audio(); }, bounds: function () { return bounds; },
+    saved: function (item) {
+      loadCustoms().then(function () {
+        S.song = item.id; save(); filter.tab = 'custom'; filter.q = ''; $('#q').value = '';
+        stack = ['menu', 'select', 'setup']; renderCatalog(); renderSelect(); show('setup'); toast('Ручной уровень «' + item.title + '» сохранён');
+      });
+    }
+  });
+  $('#b-editor').onclick = function () {
+    if (!bounds) fetch('songs/bounds.json').then(function (r) { return r.json(); }).then(function (b) { bounds = b; }).catch(function () {});
+    show('editor', true); window.AllegroEditor.open();
+  };
   $('#b-del-custom').onclick = function () {
     var id = S.song;
     if (!/^c_/.test(id) || !confirm('Удалить этот уровень?')) return;

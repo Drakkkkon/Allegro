@@ -307,3 +307,8 @@ body.win11 #account button.mma-main{background:var(--accent);border-color:var(--
 .folder svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:1.6;flex:none}.folder div{flex:1;min-width:0}.folder b{display:block;font-size:15px}.folder small{color:#999;font-size:12px}.folder i{font-style:normal;color:#aaa}
 .folder.open{border-color:#fff}.folder-box{margin:0 0 10px 14px;padding-left:10px;border-left:2px solid var(--line2)}
 .song .pv{right:14px!important}.song .dur{margin-right:48px!important}.folder-box .song{width:100%;box-sizing:border-box}
+
+.ed-row{display:flex;gap:8px;align-items:center;margin:8px 0}.ed-row .field{flex:1;min-width:0}.ed-row label{font-size:12px;color:#aaa;display:flex;flex-direction:column;gap:4px;flex:1}.ed-row .field.s{height:40px;font-size:14px}
+.ed-row .seg{flex:1}.ed-row .seg button{height:40px;font-size:13px}.ed-row .btn.small{flex:1;height:44px;padding:0 6px;font-size:13px}
+.ed-wrap{height:46vh;overflow-y:auto;border:1px solid var(--line2);border-radius:14px;background:#050505;-webkit-overflow-scrolling:touch}#ed-cv{display:block;touch-action:pan-y}
+.tag-manual{font-style:normal;font-size:10px;font-weight:700;color:#000;background:#7fe;border-radius:5px;padding:1px 5px;margin-left:8px;vertical-align:2px}

@@ -339,6 +339,13 @@
     return item;
   }
 
+  /* уровни для готового «ручного» уровня: считаем сложность по плотности нот */
+  function finishManual(item, bounds) {
+    item.level = {};
+    ['easy', 'hard', 'virt'].forEach(function (m) { item.level[m] = toLevel(bounds, m, rawLevel(item[m], item.duration - LEAD)); });
+    return item;
+  }
+
   function parseFile(file) {
     var name = file.name.toLowerCase();
     if (/\.(mid|midi|kar)$/.test(name)) return file.arrayBuffer().then(parseMidi);
@@ -381,7 +388,7 @@
     list: function () {
       return tx('readonly', function (s) { return s.getAll(); }).then(function (all) {
         return (all || []).map(function (it) {
-          return { id: it.id, title: it.title, composer: it.composer, custom: true, created: it.created || 0, duration: it.duration,
+          return { id: it.id, title: it.title, composer: it.composer, custom: true, manual: !!it.manual, created: it.created || 0, duration: it.duration,
             easy: it.easy.length, hard: it.hard.length, virt: it.virt.length, level: it.level, country: '', years: '' };
         }).sort(function (a, b) { return b.created - a.created; });
       });
@@ -392,7 +399,7 @@
   };
 
   window.AllegroImport = {
-    parseFile: parseFile, build: build, store: Store,
+    parseFile: parseFile, build: build, finishManual: finishManual, store: Store,
     _parseMidi: parseMidi, _parseXml: parseXml, _parseAbc: parseAbc
   };
 })();
