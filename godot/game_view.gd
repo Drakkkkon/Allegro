@@ -28,6 +28,8 @@ var mi := 0
 var first := 0
 var held: Array = []
 var touch_lane := {}
+var pending := {}              # touch index -> {note, x0, dt, age}
+const SWIPE_PX := 38.0
 var pop: Array = []            # {text, t, lane}
 var stats := {"p": 0, "g": 0, "m": 0, "combo": 0, "max_combo": 0, "score": 0, "total": 0}
 var end_t := 0.0
@@ -77,6 +79,7 @@ func setup(song: Dictionary, chart: Array, o: Dictionary) -> void:
 	first = 0
 	pop.clear()
 	touch_lane.clear()
+	pending.clear()
 	running = true
 	paused = false
 	_last_us = Time.get_ticks_usec()
@@ -118,6 +121,8 @@ func _process(_d: float) -> void:
 			continue
 		if n.type == 2 and ct >= n.t - 0.03 and held[n.lane] > 0:
 			_hit(n, 0.0)
+		elif n.get("claimed", false) and ct < n.t + 0.45:
+			pass
 		elif ct > n.t + GOOD:
 			n.judged = true
 			stats.m += 1
@@ -125,6 +130,10 @@ func _process(_d: float) -> void:
 			pop.append({"text": "Промах", "t": 0.0, "lane": n.lane, "p": false, "miss": true})
 	while first < notes.size() and notes[first].judged and not notes[first].holding:
 		first += 1
+	for pi in pending.keys():
+		pending[pi].age += get_process_delta_time()
+		if pending[pi].age > 0.4:
+			_resolve_pending(pi, false)
 	for l in lanes:
 		lane_flash[l] = maxf(0.0, lane_flash[l] - get_process_delta_time() * 4.0)
 	for p in pop:
@@ -160,7 +169,7 @@ func _hit(n: Dictionary, dt: float) -> void:
 	fx.append({"lane": n.lane, "t": 0.0, "p": perfect})
 	pop.append({"text": "Идеально" if perfect else "Хорошо", "t": 0.0, "lane": n.lane, "p": perfect})
 
-func press(lane: int) -> void:
+func press(lane: int, idx := -99, px := 0.0) -> void:
 	if not running or paused or lane < 0 or lane >= lanes:
 		return
 	held[lane] += 1
@@ -172,7 +181,9 @@ func press(lane: int) -> void:
 		var n = notes[i]
 		if n.t > ct + CATCH + 0.02:
 			break
-		if n.judged or n.lane != lane:
+		if n.judged or (n.lane != lane and not (n.type == 5 and n.lane + 1 == lane)):
+			continue
+		if n.get("claimed", false):
 			continue
 		var d := absf(n.t - ct)
 		var w := CATCH if n.type == 2 else GOOD
@@ -180,7 +191,23 @@ func press(lane: int) -> void:
 			bd = d
 			best = n
 	if best:
-		_hit(best, ct - best.t)
+		if (best.type == 3 or best.type == 4) and idx != -99:
+			best.claimed = true
+			pending[idx] = {"note": best, "x0": px, "dt": ct - best.t, "age": 0.0}
+		elif best.type == 3 or best.type == 4:
+			_hit(best, 0.1)
+		else:
+			_hit(best, ct - best.t)
+
+func _resolve_pending(idx: int, swiped: bool) -> void:
+	if not pending.has(idx):
+		return
+	var pn: Dictionary = pending[idx]
+	pending.erase(idx)
+	var n: Dictionary = pn.note
+	if n.judged:
+		return
+	_hit(n, float(pn.dt) if swiped else 0.1)
 
 func release(lane: int) -> void:
 	if lane >= 0 and lane < lanes:
@@ -204,12 +231,19 @@ func _input(e: InputEvent) -> void:
 		if e.pressed:
 			var l := _lane_at(pos.x)
 			touch_lane[e.index] = l
-			press(l)
+			press(l, e.index, pos.x)
 		elif touch_lane.has(e.index):
+			_resolve_pending(e.index, false)
 			release(touch_lane[e.index])
 			touch_lane.erase(e.index)
 	elif e is InputEventScreenDrag:
-		if touch_lane.has(e.index):
+		if pending.has(e.index):
+			var pn: Dictionary = pending[e.index]
+			var dx := get_local_from_screen(e.position).x - float(pn.x0)
+			var want := 1.0 if pn.note.type == 3 else -1.0
+			if dx * want >= SWIPE_PX:
+				_resolve_pending(e.index, true)
+		elif touch_lane.has(e.index):
 			var l := _lane_at(get_local_from_screen(e.position).x)
 			if l != touch_lane[e.index]:
 				release(touch_lane[e.index])
@@ -290,6 +324,13 @@ func _draw_persp(bar: float) -> void:
 			continue
 		if fa <= 0.01:
 			continue
+		if n.type == 5:
+			var wc := Color(0.94, 0.81, 0.53, fa)
+			_trap(n.lane, P.y, P.y - kh * P.x, 8.0, 1.0, bar, wc)
+			_trap(n.lane + 1, P.y, P.y - kh * P.x, 8.0, 1.0, bar, wc)
+			continue
+		if n.type == 3 or n.type == 4:
+			col = Color(0.98, 0.86, 0.55)
 		_trap(n.lane, P.y, P.y - kh * P.x * (0.7 if n.type == 2 else 1.0), 8.0, 0.84 if n.type == 2 else 1.0, bar, Color(col, fa))
 
 func _sb(a: float, gliss: bool) -> StyleBoxFlat:
@@ -304,6 +345,20 @@ func _sb(a: float, gliss: bool) -> StyleBoxFlat:
 	sb.border_color = Color(0.59, 0.43, 0.16, 0.5 * a)
 	sb.shadow_color = Color(0.96, 0.8, 0.47, 0.5 * a)
 	sb.shadow_size = 12
+	sbc[k] = sb
+	return sb
+
+func _sbw(a: float) -> StyleBoxFlat:
+	var k := "w%d" % int(a * 8.0)
+	if sbc.has(k):
+		return sbc[k]
+	var sb := StyleBoxFlat.new()
+	sb.bg_color = Color("f0cf86", a)
+	sb.set_corner_radius_all(15)
+	sb.border_width_bottom = 4
+	sb.border_color = Color(0.5, 0.33, 0.08, 0.6 * a)
+	sb.shadow_color = Color(1.0, 0.82, 0.4, 0.65 * a)
+	sb.shadow_size = 16
 	sbc[k] = sb
 	return sb
 
@@ -358,7 +413,18 @@ func _draw() -> void:
 		if fa <= 0.02:
 			continue
 		var yy := minf(y, bar) if n.holding else y
+		if n.type == 5:
+			draw_style_box(_sbw(fa), Rect2(x + 2, yy - 26, w + lw - 4, 52))
+			draw_arc(Vector2(x + lw, yy), 9.0, 0, TAU, 20, Color(0.45, 0.3, 0.08, fa * 0.7), 2.5)
+			continue
 		draw_style_box(_sb(fa, n.type == 2), Rect2(x + 2, yy - 26, w - 4, 52))
+		if n.type == 3 or n.type == 4:
+			var dr := 1.0 if n.type == 3 else -1.0
+			var cxn := x + w / 2.0
+			var ac := Color(0.45, 0.3, 0.08, fa * 0.9)
+			for q in 3:
+				var ox := cxn + dr * (q - 1) * 16.0
+				draw_polyline(PackedVector2Array([Vector2(ox - dr * 7.0, yy - 11), Vector2(ox + dr * 5.0, yy), Vector2(ox - dr * 7.0, yy + 11)]), ac, 3.5)
 	# сцена под линией и золотые кольца-цели
 	draw_polygon(PackedVector2Array([Vector2(0, bar), Vector2(W, bar), Vector2(W, H), Vector2(0, H)]), PackedColorArray([Color(gold, 0.16), Color(gold, 0.16), Color(gold, 0.0), Color(gold, 0.0)]))
 	for l in lanes:

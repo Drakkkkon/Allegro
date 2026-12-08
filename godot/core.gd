@@ -77,13 +77,13 @@ static func derive_mode(song: Dictionary, mode: String) -> Array:
 	# Лайт — главная мелодия одной рукой; остальные уровни — игра двумя руками (мелодия сверху + бас/аккомпанемент),
 	# рисунок нот сохраняется, ограничивается только скорость (нот в секунду), повторы на дорожке и размер аккорда.
 	if mode == "easy":
-		return _thin(song.get("hard", []), 2.5, 0.5, 2, 0.32, true)
+		return _thin(song.get("hard", []), 3.0, 0.5, 2, 0.30, true)
 	if mode == "mid":
-		return _thin(song.get("hard", []), 3.5, 0.4, 2, 0.24, true)
+		return _thin(song.get("hard", []), 4.0, 0.4, 2, 0.22, true)
 	if mode == "hard":
-		return _thin(song.get("hard", []), 4.5, 0.3, 2, 0.19, false)
-	if mode == "virt":
 		return _thin(song.get("virt", []), 5.5, 0.22, 2, 0.15, false)
+	if mode == "virt":
+		return _thin(song.get("virt", []), 7.5, 0.15, 3, 0.10, false)
 	return song.get(mode, [])
 
 ## Прореживание с сохранением рисунка. cap — максимум «моментов» (групп нот) в скользящем окне 1 с,
@@ -186,6 +186,8 @@ static func remap_lanes(raw: Array, n: int) -> Array:
 	var busy := {}
 	for s in arr:
 		var l: int = map[int(s[1])]
+		if int(s[2]) == 5:
+			l = mini(l, n - 2)
 		var m: Array = (s as Array).duplicate()
 		m[1] = l
 		if busy.has(l) and m[0] < busy[l] - 0.001:
@@ -204,9 +206,89 @@ static func remap_lanes(raw: Array, n: int) -> Array:
 ## Итоговая раскладка клавиш для игры: [t, lane, type, dur]
 static func chart(song: Dictionary, mode: String, fingers: int, lanes: int) -> Array:
 	var raw := derive_mode(song, mode)
+	raw = stylize(raw, mode)
 	var lim := 2 if fingers == 2 else (0 if (mode == "easy" or mode == "lite") else 3)
 	raw = limit_fingers(raw, lim)
 	return remap_lanes(raw, lanes)
+
+## Разнообразие рисунка: широкие ноты на соседних дорожках, свайпы (флики) на пробегах, длинные ноты в медленных местах.
+## Типы: 0 тап, 1 удержание, 2 скольжение, 3 свайп вправо, 4 свайп влево, 5 широкая (две соседние дорожки).
+static func stylize(raw: Array, mode: String) -> Array:
+	if mode == "lite" or mode == "easy" or raw.size() < 4:
+		return raw
+	var arr: Array = raw.duplicate(true)
+	arr.sort_custom(_sort_t)
+	var groups: Array = []
+	var i := 0
+	while i < arr.size():
+		var t: float = arr[i][0]
+		var g: Array = []
+		while i < arr.size() and arr[i][0] - t < 0.02:
+			g.append(arr[i])
+			i += 1
+		groups.append(g)
+	var gaps: Array = []
+	for k in range(1, groups.size()):
+		gaps.append(groups[k][0][0] - groups[k - 1][0][0])
+	gaps.sort()
+	var med: float = gaps[gaps.size() / 2] if gaps.size() > 0 else 0.4
+	var gapmax := clampf(med * 2.0, 0.22, 0.4)
+	var minrun := 4 if mode == "mid" else 3
+	var spacing := 0.8 if mode == "mid" else (0.5 if mode == "hard" else 0.35)
+	# широкие ноты
+	for g in groups:
+		if g.size() == 2 and int(g[0][2]) == 0 and int(g[1][2]) == 0 and absi(int(g[0][1]) - int(g[1][1])) == 1:
+			var lo: Array = g[0] if int(g[0][1]) < int(g[1][1]) else g[1]
+			lo[2] = 5
+			lo[3] = 0.0
+			g.resize(1)
+			g[0] = lo
+	# свайпы на пробегах
+	var out: Array = []
+	var last_flick := -9.0
+	var k := 0
+	while k < groups.size():
+		var g: Array = groups[k]
+		var ok := g.size() == 1 and int(g[0][2]) == 0
+		if ok and g[0][0] - last_flick >= spacing and k + minrun - 1 < groups.size():
+			var s := 0
+			var j := k
+			while j + 1 < groups.size() and groups[j + 1].size() == 1 and int(groups[j + 1][0][2]) == 0 and groups[j + 1][0][0] - groups[j][0][0] <= gapmax:
+				var d := int(groups[j + 1][0][1]) - int(groups[j][0][1])
+				if absi(d) != 1 or (s != 0 and signi(d) != s):
+					break
+				s = signi(d)
+				j += 1
+			if j - k + 1 >= minrun and s != 0:
+				var f: Array = (groups[k][0] as Array).duplicate()
+				f[2] = 3 if s > 0 else 4
+				f[3] = 0.0
+				out.append(f)
+				out.append((groups[j][0] as Array).duplicate())
+				last_flick = groups[j][0][0]
+				k = j + 1
+				continue
+		for n in g:
+			out.append(n)
+		k += 1
+	# длинные ноты в медленных местах
+	out.sort_custom(_sort_t)
+	for q in range(out.size()):
+		var n: Array = out[q]
+		if int(n[2]) != 0:
+			continue
+		var nxt := 99.0
+		for r in range(q + 1, out.size()):
+			if out[r][0] - n[0] > 0.02:
+				nxt = out[r][0]
+				break
+		var prv := 99.0
+		if q > 0:
+			prv = n[0] - out[q - 1][0]
+		if nxt - n[0] >= 0.9 and nxt < 90.0 and (q % 2 == 0):
+			n[2] = 1
+			n[3] = clampf(nxt - n[0] - 0.3, 0.4, 1.5)
+	return out
 
 static func levels_of(lv: Dictionary) -> Dictionary:
 	var e: int = int(lv.get("easy", 1))
