@@ -33,6 +33,12 @@ var stats := {"p": 0, "g": 0, "m": 0, "combo": 0, "max_combo": 0, "score": 0, "t
 var end_t := 0.0
 var _last_us := 0
 var lane_flash: Array = []
+var fx: Array = []             # вспышки попаданий
+var f_serif: Font
+var f_serif_i: Font
+var f_body: Font
+var sbc := {}
+var combo_pulse := 0.0
 
 func setup(song: Dictionary, chart: Array, o: Dictionary) -> void:
 	lanes = o.lanes
@@ -42,6 +48,10 @@ func setup(song: Dictionary, chart: Array, o: Dictionary) -> void:
 	keycodes = o.keycodes
 	sampler = o.sampler
 	title = o.title
+	f_serif = o.get("f_serif", ThemeDB.fallback_font)
+	f_serif_i = o.get("f_serif_i", ThemeDB.fallback_font)
+	f_body = o.get("f_body", ThemeDB.fallback_font)
+	fx.clear()
 	view = o.get("view", "flat")
 	fade = o.get("fade", "off")
 	music = (song.music as Array).duplicate()
@@ -112,13 +122,17 @@ func _process(_d: float) -> void:
 			n.judged = true
 			stats.m += 1
 			_break()
-			pop.append({"text": "Промах", "t": 0.0, "lane": n.lane})
+			pop.append({"text": "Промах", "t": 0.0, "lane": n.lane, "p": false, "miss": true})
 	while first < notes.size() and notes[first].judged and not notes[first].holding:
 		first += 1
 	for l in lanes:
 		lane_flash[l] = maxf(0.0, lane_flash[l] - get_process_delta_time() * 4.0)
 	for p in pop:
 		p.t += get_process_delta_time()
+	for f in fx:
+		f.t += get_process_delta_time()
+	fx = fx.filter(func(f): return f.t < 0.55)
+	combo_pulse = fmod(combo_pulse + get_process_delta_time() * 6.0, TAU)
 	pop = pop.filter(func(p): return p.t < 0.6)
 	if clock > end_t:
 		running = false
@@ -143,7 +157,8 @@ func _hit(n: Dictionary, dt: float) -> void:
 	stats.max_combo = maxi(stats.max_combo, stats.combo)
 	_add_score(100 if perfect else 60)
 	lane_flash[n.lane] = 1.0
-	pop.append({"text": "Идеально" if perfect else "Хорошо", "t": 0.0, "lane": n.lane})
+	fx.append({"lane": n.lane, "t": 0.0, "p": perfect})
+	pop.append({"text": "Идеально" if perfect else "Хорошо", "t": 0.0, "lane": n.lane, "p": perfect})
 
 func press(lane: int) -> void:
 	if not running or paused or lane < 0 or lane >= lanes:
@@ -269,20 +284,48 @@ func _draw_persp(bar: float) -> void:
 			continue
 		_trap(n.lane, P.y, P.y - kh * P.x * (0.7 if n.type == 2 else 1.0), 8.0, 0.84 if n.type == 2 else 1.0, bar, Color(col, fa))
 
+func _sb(a: float, gliss: bool) -> StyleBoxFlat:
+	var k := "%d%s" % [int(a * 8.0), gliss]
+	if sbc.has(k):
+		return sbc[k]
+	var sb := StyleBoxFlat.new()
+	var base := Color("d9ecdf") if gliss else Color("f7eccf")
+	sb.bg_color = Color(base, a)
+	sb.set_corner_radius_all(10)
+	sb.border_width_bottom = 4
+	sb.border_color = Color(0.59, 0.43, 0.16, 0.5 * a)
+	sb.shadow_color = Color(0.96, 0.8, 0.47, 0.5 * a)
+	sb.shadow_size = 12
+	sbc[k] = sb
+	return sb
+
+func _draw_fx(bar: float) -> void:
+	var lw := size.x / lanes
+	for f in fx:
+		var u: float = f.t / 0.55
+		var c := Vector2(f.lane * lw + lw / 2.0, bar)
+		var col := Color(1.0, 0.89, 0.64, (1.0 - u))
+		draw_arc(c, 14.0 + u * (95.0 if f.p else 70.0), 0, TAU, 40, col, 4.0 * (1.0 - u) + 1.0)
+		draw_arc(c, 6.0 + u * 45.0, 0, TAU, 28, Color(1, 1, 1, (1.0 - u) * 0.8), 2.0)
+		for k in 7:
+			var ang: float = k * TAU / 7.0 + float(f.lane)
+			var d1 := 20.0 + u * 80.0
+			draw_line(c + Vector2(cos(ang), sin(ang)) * d1, c + Vector2(cos(ang), sin(ang)) * (d1 + 12.0 * (1.0 - u)), Color(1.0, 0.85, 0.5, 1.0 - u), 3.0)
+
 func _draw() -> void:
 	var W := size.x
 	var H := size.y
 	var lw := W / lanes
-	var bar := H * 0.82
-	draw_rect(Rect2(0, 0, W, H), Color.BLACK)
+	var bar := H * 0.88
+	var gold := Color(0.91, 0.75, 0.45)
 	for l in lanes:
-		var a: float = lane_flash[l] * 0.25 + (0.10 if held[l] > 0 else 0.0)
+		var a: float = lane_flash[l] * 0.22 + (0.10 if held[l] > 0 else 0.0)
 		if a > 0:
-			draw_rect(Rect2(l * lw, 0, lw, H), Color(1, 1, 1, a))
+			draw_polygon(PackedVector2Array([Vector2(l * lw, bar), Vector2(l * lw + lw, bar), Vector2(l * lw + lw, bar - 520), Vector2(l * lw, bar - 520)]), PackedColorArray([Color(1, 0.84, 0.5, a), Color(1, 0.84, 0.5, a), Color(1, 0.84, 0.5, 0), Color(1, 0.84, 0.5, 0)]))
 		if l > 0:
-			draw_line(Vector2(l * lw, 0), Vector2(l * lw, H), Color(1, 1, 1, 0.12), 2.0)
+			draw_polygon(PackedVector2Array([Vector2(l * lw - 0.7, 190), Vector2(l * lw + 0.7, 190), Vector2(l * lw + 0.7, bar), Vector2(l * lw - 0.7, bar)]), PackedColorArray([Color(gold, 0.0), Color(gold, 0.0), Color(gold, 0.3), Color(gold, 0.3)]))
 	var ct := clock - latency
-	var font := ThemeDB.fallback_font
+	var font := f_serif_i
 	if view == "persp":
 		_draw_persp(bar)
 	for i in range(first, notes.size() if view != "persp" else first):
@@ -291,33 +334,48 @@ func _draw() -> void:
 		if dt > fall:
 			break
 		var y: float = bar * (1.0 - dt / fall)
-		var col := Color(0.56, 0.89, 0.78) if n.type == 2 else Color.WHITE
-		if not n.holding:
-			col.a = _fade_a(dt)
+		var fa := 1.0 if n.holding else _fade_a(dt)
+		fa *= clampf((y - 120.0) / 80.0, 0.0, 1.0) if not n.holding else 1.0
 		var x: float = n.lane * lw + 8.0
 		var w: float = lw - 16.0
 		if n.type == 1 and n.dur > 0.0:
 			var ty: float = bar * (1.0 - (dt + n.dur) / fall)
-			var top := maxf(ty, 0.0)
-			var alpha := 0.55 if n.judged else 0.4
-			draw_rect(Rect2(x + 14, top, w - 28, minf(y, bar) - top), Color(1, 1, 1, alpha))
+			var top := maxf(ty, 190.0)
+			var bot := minf(y, bar)
+			if bot > top:
+				var ha := 0.6 if n.judged else 0.42
+				draw_polygon(PackedVector2Array([Vector2(x + 12, top), Vector2(x + w - 12, top), Vector2(x + w - 12, bot), Vector2(x + 12, bot)]), PackedColorArray([Color(1, 0.93, 0.75, 0.0), Color(1, 0.93, 0.75, 0.0), Color(1, 0.93, 0.75, ha), Color(1, 0.93, 0.75, ha)]))
 		if n.judged and not n.holding:
 			continue
+		if fa <= 0.02:
+			continue
 		var yy := minf(y, bar) if n.holding else y
-		draw_rect(Rect2(x, yy - 20, w, 40), col)
-	draw_line(Vector2(0, bar), Vector2(W, bar), Color.WHITE, 3.0)
-	for l in lanes:
-		var nm := ""
-		if l < key_names.size():
-			nm = str(key_names[l])
-		if nm != "":
-			draw_string(font, Vector2(l * lw, bar + 50), nm, HORIZONTAL_ALIGNMENT_CENTER, lw, 26, Color(1, 1, 1, 0.45))
+		draw_style_box(_sb(fa, n.type == 2), Rect2(x + 2, yy - 20, w - 4, 38))
+	# линия попадания: золотое свечение
+	draw_line(Vector2(0, bar), Vector2(W, bar), Color(gold, 0.25), 12.0)
+	draw_line(Vector2(0, bar), Vector2(W, bar), Color(1.0, 0.89, 0.64, 0.95), 3.0)
+	_draw_fx(bar)
 	for p in pop:
 		var a: float = 1.0 - p.t / 0.6
-		draw_string(font, Vector2(p.lane * lw + lw / 2.0 - 150.0, bar - 70 - p.t * 60.0), p.text, HORIZONTAL_ALIGNMENT_CENTER, 300, 28, Color(1, 1, 1, a))
-	draw_string(font, Vector2(0, 70), str(stats.score), HORIZONTAL_ALIGNMENT_CENTER, W, 56, Color.WHITE)
+		var col := Color(1, 0.89, 0.64, a) if p.p else Color(0.9, 0.85, 0.75, a)
+		if p.get("miss", false):
+			col = Color(0.75, 0.45, 0.4, a)
+		draw_string(f_serif_i, Vector2(p.lane * lw + lw / 2.0 - 150.0, bar - 80 - p.t * 70.0), p.text, HORIZONTAL_ALIGNMENT_CENTER, 300, 38 if p.p else 30, col)
+	# шапка
+	draw_string(f_serif, Vector2(0, 78), _fmt(stats.score), HORIZONTAL_ALIGNMENT_CENTER, W, 68, Color("fff2d0"))
+	draw_string(f_body, Vector2(0, 108), "С Ч Ё Т", HORIZONTAL_ALIGNMENT_CENTER, W, 14, Color(0.7, 0.6, 0.39))
 	if stats.combo > 1:
-		draw_string(font, Vector2(0, 112), "×%d" % stats.combo, HORIZONTAL_ALIGNMENT_CENTER, W, 30, Color(1, 1, 1, 0.7))
-	draw_string(font, Vector2(0, 150), title, HORIZONTAL_ALIGNMENT_CENTER, W, 22, Color(1, 1, 1, 0.4))
-	draw_rect(Rect2(20, 168, W - 40, 4), Color(1, 1, 1, 0.12))
-	draw_rect(Rect2(20, 168, (W - 40) * clampf(clock / maxf(end_t, 1.0), 0.0, 1.0), 4), Color.WHITE)
+		var cs := int(44 + 5.0 * sin(combo_pulse))
+		draw_string(f_serif_i, Vector2(W - 190, 80), "×%d" % stats.combo, HORIZONTAL_ALIGNMENT_RIGHT, 170, cs, Color(1.0, 0.89, 0.64))
+	draw_string(f_serif_i, Vector2(0, 148), title, HORIZONTAL_ALIGNMENT_CENTER, W, 28, Color(0.91, 0.83, 0.63))
+	draw_rect(Rect2(26, 168, W - 52, 3), Color(1, 1, 1, 0.12))
+	draw_rect(Rect2(26, 168, (W - 52) * clampf(clock / maxf(end_t, 1.0), 0.0, 1.0), 3), gold)
+
+func _fmt(n: int) -> String:
+	var s := str(n)
+	var out := ""
+	for i in s.length():
+		if i > 0 and (s.length() - i) % 3 == 0:
+			out += " "
+		out += s[i]
+	return out

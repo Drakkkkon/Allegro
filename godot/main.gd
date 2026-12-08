@@ -28,9 +28,35 @@ var cloud_msg := ""
 var customs: Array = []
 var status_text := ""
 const CUSTOM_DIR := "user://custom"
+const GOLD := Color("e8c073")
+const IVORY := Color("f3e6c8")
+const DIM := Color("b39a63")
+const INK := Color("0a0807")
+var f_body: Font
+var f_serif: Font
+var f_serif_i: Font
+var circle_mat: ShaderMaterial
+
+func _fv(path: String, w: int) -> Font:
+	var base := load(path)
+	var v := FontVariation.new()
+	v.base_font = base
+	v.variation_opentype = {TextServerManager.get_primary_interface().name_to_tag("wght"): w}
+	return v
+
+func _init_ui() -> void:
+	f_body = _fv("res://fonts/Manrope[wght].ttf", 600)
+	f_serif = _fv("res://fonts/CormorantGaramond[wght].ttf", 600)
+	f_serif_i = _fv("res://fonts/CormorantGaramond-Italic[wght].ttf", 600)
+	var th := Theme.new()
+	th.default_font = f_body
+	theme = th
+	circle_mat = ShaderMaterial.new()
+	circle_mat.shader = load("res://circle.gdshader")
 
 func _ready() -> void:
 	get_tree().set_auto_accept_quit(false)
+	_init_ui()
 	_load()
 	var idx = JSON.parse_string(FileAccess.get_file_as_string(Cloud.data_path("songs/index.json")))
 	songs = idx if idx is Array else []
@@ -79,66 +105,149 @@ func _save() -> void:
 		f.store_string(JSON.stringify(data))
 
 # ---------- общие элементы ----------
-func _style(bg: Color, border: Color, r := 22) -> StyleBoxFlat:
-	var s := StyleBoxFlat.new()
-	s.bg_color = bg
-	s.border_color = border
-	s.set_border_width_all(2)
-	s.set_corner_radius_all(r)
-	s.content_margin_left = 20
-	s.content_margin_right = 20
-	s.content_margin_top = 14
-	s.content_margin_bottom = 14
-	return s
+func _style(bg: Color, border: Color, r := 20, bw := 1) -> StyleBoxFlat:
+	var sb := StyleBoxFlat.new()
+	sb.bg_color = bg
+	sb.set_corner_radius_all(r)
+	sb.set_border_width_all(bw)
+	sb.border_color = border
+	sb.content_margin_left = 22
+	sb.content_margin_right = 22
+	sb.content_margin_top = 16
+	sb.content_margin_bottom = 16
+	return sb
 
 func _btn(text: String, cb: Callable, primary := false, selected := false) -> Button:
 	var b := Button.new()
 	b.text = text
-	b.add_theme_font_size_override("font_size", 28)
-	var white := primary or selected
-	b.add_theme_stylebox_override("normal", _style(Color.WHITE if white else Color(0.06, 0.06, 0.06), Color(1, 1, 1, 0.25)))
-	b.add_theme_stylebox_override("hover", _style(Color.WHITE if white else Color(0.14, 0.14, 0.14), Color(1, 1, 1, 0.5)))
-	b.add_theme_stylebox_override("pressed", _style(Color(0.8, 0.8, 0.8), Color.WHITE))
-	var fc := Color.BLACK if white else Color.WHITE
+	b.clip_text = true
+	b.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
+	b.add_theme_font_size_override("font_size", 26)
+	var gold := primary or selected
+	b.add_theme_stylebox_override("normal", _style(GOLD if gold else Color(1, 0.93, 0.75, 0.05), Color(GOLD, 0.0 if gold else 0.34)))
+	b.add_theme_stylebox_override("hover", _style(GOLD.lightened(0.15) if gold else Color(1, 0.93, 0.75, 0.12), GOLD))
+	b.add_theme_stylebox_override("pressed", _style(GOLD.darkened(0.2), GOLD))
+	b.add_theme_stylebox_override("focus", StyleBoxEmpty.new())
+	var fc := INK if gold else IVORY
 	b.add_theme_color_override("font_color", fc)
 	b.add_theme_color_override("font_hover_color", fc)
-	b.add_theme_color_override("font_pressed_color", Color.BLACK)
+	b.add_theme_color_override("font_pressed_color", INK)
+	b.button_down.connect(func(): _pop(b, 0.96))
+	b.button_up.connect(func(): _pop(b, 1.0))
 	b.pressed.connect(cb)
 	return b
 
-func _label(text: String, size := 28, col := Color.WHITE) -> Label:
+func _pop(c: Control, to: float) -> void:
+	c.pivot_offset = c.size / 2.0
+	var tw := c.create_tween()
+	tw.tween_property(c, "scale", Vector2(to, to), 0.08)
+
+func _label(text: String, size := 28, col := IVORY, serif := false) -> Label:
 	var l := Label.new()
 	l.text = text
 	l.add_theme_font_size_override("font_size", size)
 	l.add_theme_color_override("font_color", col)
+	if serif:
+		l.add_theme_font_override("font", f_serif_i)
 	l.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	return l
 
 func _page(title: String, back := true) -> VBoxContainer:
 	for c in root.get_children():
 		c.queue_free()
-	var bg := ColorRect.new()
-	bg.color = Color.BLACK
-	bg.set_anchors_preset(Control.PRESET_FULL_RECT)
-	root.add_child(bg)
+	root.add_child(Backdrop.new())
 	var m := MarginContainer.new()
 	m.set_anchors_preset(Control.PRESET_FULL_RECT)
+	m.clip_contents = true
 	for s in ["left", "right", "top", "bottom"]:
-		m.add_theme_constant_override("margin_" + s, 28)
+		m.add_theme_constant_override("margin_" + s, 26)
 	root.add_child(m)
 	var v := VBoxContainer.new()
 	v.add_theme_constant_override("separation", 16)
+	v.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	m.add_child(v)
+	m.modulate.a = 0.0
+	m.create_tween().tween_property(m, "modulate:a", 1.0, 0.28)
 	if title != "":
 		var h := HBoxContainer.new()
 		h.add_theme_constant_override("separation", 16)
 		if back:
-			h.add_child(_btn("‹", _back))
-		var t := _label(title, 40)
+			var bb := _btn("‹", _back)
+			bb.custom_minimum_size = Vector2(72, 72)
+			h.add_child(bb)
+		var t := _label(title, 52, Color("fff2d0"), true)
 		t.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		t.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 		h.add_child(t)
 		v.add_child(h)
 	return v
+
+## Плавное появление списка: каждая карточка выезжает с небольшой задержкой
+func _stagger(box: Control, step := 0.045, max_n := 14) -> void:
+	var i := 0
+	for c in box.get_children():
+		if i >= max_n:
+			break
+		c.modulate.a = 0.0
+		var tw := c.create_tween()
+		tw.tween_interval(i * step)
+		tw.tween_property(c, "modulate:a", 1.0, 0.3)
+		i += 1
+
+func _mute(n: Node) -> void:
+	for c in n.get_children():
+		if c is Control:
+			c.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		_mute(c)
+
+## Карточка-строка: содержимое + прозрачная кнопка поверх; золотая рамка при наведении
+func _card(content: Control, cb: Callable, gold := false) -> PanelContainer:
+	var p := PanelContainer.new()
+	var normal := _style(Color(1, 0.93, 0.75, 0.06 if not gold else 0.14), Color(GOLD, 0.28 if not gold else 0.7), 18)
+	var hover := _style(Color(1, 0.93, 0.75, 0.12), GOLD, 18)
+	normal.content_margin_top = 10
+	normal.content_margin_bottom = 10
+	hover.content_margin_top = 10
+	hover.content_margin_bottom = 10
+	p.add_theme_stylebox_override("panel", normal)
+	content.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	p.add_child(content)
+	_mute(content)
+	var b := Button.new()
+	b.flat = true
+	b.focus_mode = Control.FOCUS_NONE
+	b.add_theme_stylebox_override("normal", StyleBoxEmpty.new())
+	b.add_theme_stylebox_override("hover", StyleBoxEmpty.new())
+	b.add_theme_stylebox_override("pressed", StyleBoxEmpty.new())
+	b.add_theme_stylebox_override("focus", StyleBoxEmpty.new())
+	b.mouse_entered.connect(func(): p.add_theme_stylebox_override("panel", hover))
+	b.mouse_exited.connect(func(): p.add_theme_stylebox_override("panel", normal); _pop(p, 1.0))
+	b.button_down.connect(func(): _pop(p, 0.97))
+	b.button_up.connect(func(): _pop(p, 1.0))
+	b.pressed.connect(cb)
+	p.add_child(b)
+	return p
+
+func _portrait(name: String, sz := 72) -> Control:
+	if Core.PORTRAIT.has(name):
+		var tex = load("res://portraits/%s.png" % Core.PORTRAIT[name])
+		if tex:
+			var tr := TextureRect.new()
+			tr.texture = tex
+			tr.custom_minimum_size = Vector2(sz, sz)
+			tr.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+			tr.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
+			tr.material = circle_mat
+			return tr
+	var pc := PanelContainer.new()
+	pc.custom_minimum_size = Vector2(sz, sz)
+	var sb := _style(Color(GOLD, 0.1), GOLD, sz / 2, 2)
+	pc.add_theme_stylebox_override("panel", sb)
+	var l := _label(_surname(name).substr(0, 1), int(sz * 0.5), GOLD, true)
+	l.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	l.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	pc.add_child(l)
+	return pc
 
 func _scroll(v: VBoxContainer) -> VBoxContainer:
 	var sc := ScrollContainer.new()
@@ -186,17 +295,22 @@ func _menu() -> void:
 	var sp := Control.new()
 	sp.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	v.add_child(sp)
-	var t := _label("Аллегро", 84)
+	var t := _label("Аллегро", 120, Color("fff2d0"), true)
 	t.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	v.add_child(t)
-	var tag := _label("классика в ритме", 28, Color(1, 1, 1, 0.5))
+	var tag := _label("К Л А С С И К А   В   Р И Т М Е", 22, DIM)
 	tag.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	v.add_child(tag)
+	var eq := EqBars.new()
+	eq.custom_minimum_size = Vector2(0, 70)
+	v.add_child(eq)
 	var sp2 := Control.new()
-	sp2.custom_minimum_size = Vector2(0, 60)
+	sp2.custom_minimum_size = Vector2(0, 30)
 	v.add_child(sp2)
-	v.add_child(_btn("Играть", func(): _go("comps"), true))
-	v.add_child(_btn("Кастомные", func(): _go("custom")))
+	var bx := VBoxContainer.new()
+	bx.add_theme_constant_override("separation", 14)
+	bx.add_child(_btn("Играть", func(): _go("comps"), true))
+	bx.add_child(_btn("Кастомные", func(): _go("custom")))
 	var rowb := HBoxContainer.new()
 	rowb.add_theme_constant_override("separation", 12)
 	var bi := _btn("Импорт", func(): status_text = ""; _go("import"))
@@ -205,15 +319,24 @@ func _menu() -> void:
 	be.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	rowb.add_child(bi)
 	rowb.add_child(be)
-	v.add_child(rowb)
-	v.add_child(_btn("Аккаунт" if cloud.uid == "" else "Аккаунт · " + cloud.email, func(): _go("account")))
-	v.add_child(_btn("Настройки", func(): _go("settings")))
+	bx.add_child(rowb)
+	bx.add_child(_btn("Аккаунт" if cloud.uid == "" else "Аккаунт · " + cloud.email, func(): _go("account")))
+	bx.add_child(_btn("Настройки", func(): _go("settings")))
+	v.add_child(bx)
+	_stagger(bx, 0.07)
 	var sp3 := Control.new()
-	sp3.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	sp3.custom_minimum_size = Vector2(0, 40)
 	v.add_child(sp3)
-	var info := _label("Версия на Godot", 20, Color(1, 1, 1, 0.35))
+	var info := _label("Версия 2.0", 20, Color(DIM, 0.7))
 	info.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	v.add_child(info)
+	# заголовок «выплывает»
+	t.modulate.a = 0.0
+	t.scale = Vector2(0.92, 0.92)
+	t.pivot_offset = Vector2(340, 70)
+	var tw := t.create_tween().set_parallel(true)
+	tw.tween_property(t, "modulate:a", 1.0, 0.9)
+	tw.tween_property(t, "scale", Vector2(1, 1), 0.9).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
 
 func _surname(n: String) -> String:
 	var p := n.split(" ")
@@ -225,6 +348,8 @@ func _comps() -> void:
 	q.placeholder_text = "Произведение или композитор"
 	q.text = query
 	q.add_theme_font_size_override("font_size", 26)
+	q.add_theme_stylebox_override("normal", _style(Color(0, 0, 0, 0.3), Color(GOLD, 0.35), 16))
+	q.add_theme_stylebox_override("focus", _style(Color(0, 0, 0, 0.3), GOLD, 16))
 	v.add_child(q)
 	var list := _scroll(v)
 	var fill := func():
@@ -232,9 +357,14 @@ func _comps() -> void:
 			c.queue_free()
 		var needle := query.strip_edges().to_lower()
 		if needle != "":
+			var n := 0
 			for s in songs:
 				if (s.title + " " + s.composer).to_lower().contains(needle):
 					list.add_child(_song_btn(s, true))
+					n += 1
+					if n >= 60:
+						break
+			_stagger(list)
 			return
 		var by := {}
 		for s in songs:
@@ -244,30 +374,40 @@ func _comps() -> void:
 		var names: Array = by.keys()
 		names.sort_custom(func(a, b): return by[a].size() > by[b].size() or (by[a].size() == by[b].size() and _surname(a) < _surname(b)))
 		for n in names:
-			var cb := _btn("%s · %d" % [n, by[n].size()], func(): cur_comp = n; _go("comp"))
-			cb.alignment = HORIZONTAL_ALIGNMENT_LEFT
-			if Core.PORTRAIT.has(n):
-				var tex = load("res://portraits/%s.png" % Core.PORTRAIT[n])
-				if tex:
-					cb.icon = tex
-					cb.expand_icon = true
-					cb.add_theme_constant_override("icon_max_width", 84)
-					cb.custom_minimum_size.y = 100
-			list.add_child(cb)
+			var h := HBoxContainer.new()
+			h.add_theme_constant_override("separation", 16)
+			h.add_child(_portrait(n, 72))
+			var vb := VBoxContainer.new()
+			vb.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+			vb.alignment = BoxContainer.ALIGNMENT_CENTER
+			var nl := _label(n, 30, IVORY, true)
+			vb.add_child(nl)
+			vb.add_child(_label("%d %s" % [by[n].size(), _pl(by[n].size())], 20, DIM))
+			h.add_child(vb)
+			list.add_child(_card(h, func(): cur_comp = n; _go("comp")))
+		_stagger(list)
 	q.text_changed.connect(func(t): query = t; fill.call())
 	fill.call()
 
-func _song_btn(s: Dictionary, with_comp := false) -> Button:
+func _pl(n: int) -> String:
+	var m10 := n % 10
+	var m100 := n % 100
+	if m10 == 1 and m100 != 11:
+		return "произведение"
+	if m10 >= 2 and m10 <= 4 and (m100 < 10 or m100 >= 20):
+		return "произведения"
+	return "произведений"
+
+func _song_btn(s: Dictionary, with_comp := false) -> Control:
 	var lv := Core.levels_of(s.get("level", {}))
-	var txt: String = s.title
+	var vb := VBoxContainer.new()
+	vb.add_theme_constant_override("separation", 2)
+	vb.add_child(_label(s.title, 26, IVORY, true))
 	if with_comp:
-		txt += "\n" + s.composer
+		vb.add_child(_label(s.composer, 19, DIM))
 	var dur := int(s.duration) - 3
-	txt += "\n%d:%02d · %s" % [dur / 60, dur % 60, " ".join(Core.MODES.map(func(m): return str(lv[m])))]
-	var b := _btn(txt, func(): cur_song = s; vol_full = false; _go("setup"))
-	b.alignment = HORIZONTAL_ALIGNMENT_LEFT
-	b.add_theme_font_size_override("font_size", 24)
-	return b
+	vb.add_child(_label("%d:%02d  ·  %s" % [dur / 60, dur % 60, "  ".join(Core.MODES.map(func(m): return str(lv[m])))], 19, Color(GOLD, 0.8)))
+	return _card(vb, func(): cur_song = s; vol_full = false; _go("setup"))
 
 func _comp() -> void:
 	var v := _page(_surname(cur_comp))
@@ -291,14 +431,25 @@ func _comp() -> void:
 		var parts: Array = groups[g].duplicate()
 		parts.sort_custom(func(a, b): return int(a.get("part", 0)) < int(b.get("part", 0)))
 		var open: bool = open_groups.get(g, false)
-		list.add_child(_btn("%s %s · %d" % ["▾" if open else "▸", s.get("groupTitle", g), parts.size()], func(): open_groups[g] = not open; _render("comp"), false, open))
+		var fh := HBoxContainer.new()
+		fh.add_theme_constant_override("separation", 14)
+		fh.add_child(_label("▾" if open else "▸", 28, GOLD))
+		var fl := _label("%s" % s.get("groupTitle", g), 28, Color("fff2d0"), true)
+		fl.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		fh.add_child(fl)
+		fh.add_child(_label(str(parts.size()), 24, GOLD))
+		list.add_child(_card(fh, func(): open_groups[g] = not open; _render("comp"), open))
 		if open:
+			var sub := VBoxContainer.new()
+			sub.add_theme_constant_override("separation", 10)
+			var mg := MarginContainer.new()
+			mg.add_theme_constant_override("margin_left", 40)
+			mg.add_child(sub)
 			for p in parts:
-				var b := _song_btn(p)
-				var row := MarginContainer.new()
-				row.add_theme_constant_override("margin_left", 36)
-				row.add_child(b)
-				list.add_child(row)
+				sub.add_child(_song_btn(p))
+			list.add_child(mg)
+			_stagger(sub, 0.08, 8)
+	_stagger(list, 0.03, 12)
 
 func _setup() -> void:
 	var s := cur_song
@@ -326,7 +477,13 @@ func _setup() -> void:
 		var key := "%s.%s" % [eff.id, m]
 		var stars := int(data.stars.get(key, 0))
 		var b := _btn("%s\n%d\n%s" % [Core.MODE_NAME[m], lv[m], "★".repeat(stars)], func(): data.mode = m; _save(); _render("setup"), false, data.mode == m)
-		b.add_theme_font_size_override("font_size", 20)
+		b.add_theme_font_size_override("font_size", 17)
+		for st in ["normal", "hover", "pressed"]:
+			var sbx: StyleBoxFlat = b.get_theme_stylebox(st).duplicate()
+			sbx.content_margin_left = 4
+			sbx.content_margin_right = 4
+			b.add_theme_stylebox_override(st, sbx)
+		b.clip_text = false
 		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		h2.add_child(b)
 	v.add_child(h2)
@@ -621,34 +778,45 @@ func _start() -> void:
 	var chart := Core.chart(song, data.mode, int(data.fingers), int(data.lanes))
 	for c in root.get_children():
 		c.queue_free()
+	root.add_child(Backdrop.new())
 	game = GameView.new()
 	game.set_anchors_preset(Control.PRESET_FULL_RECT)
+	game.clip_contents = true
 	root.add_child(game)
 	var n: int = int(data.lanes)
-	game.setup(song, chart, {"lanes": n, "speed": data.speed, "latency": data.latency, "key_names": KEYNAMES[n],
-		"keycodes": KEYSETS[n], "sampler": sampler, "title": eff.title, "view": data.view, "fade": data.fade})
+	game.setup(song, chart, {"lanes": n, "speed": data.speed, "latency": data.latency, "key_names": [],
+		"keycodes": KEYSETS[n], "sampler": sampler, "title": eff.title, "view": data.view, "fade": data.fade,
+		"f_serif": f_serif, "f_serif_i": f_serif_i, "f_body": f_body})
 	game.finished.connect(func(st): _result(eff, st))
 	stack.append("game")
 	var pb := _btn("II", func(): _pause_menu())
-	pb.position = Vector2(20, 20)
-	pb.add_theme_font_size_override("font_size", 22)
+	pb.position = Vector2(20, 22)
+	pb.custom_minimum_size = Vector2(66, 66)
+	pb.size = Vector2(66, 66)
+	pb.add_theme_font_size_override("font_size", 24)
 	game.add_child(pb)
 
 func _pause_menu() -> void:
 	game.pause(true)
 	var m := ColorRect.new()
-	m.color = Color(0, 0, 0, 0.85)
+	m.color = Color(0.03, 0.02, 0.01, 0.88)
 	m.set_anchors_preset(Control.PRESET_FULL_RECT)
 	m.name = "PauseMenu"
+	var cc := CenterContainer.new()
+	cc.set_anchors_preset(Control.PRESET_FULL_RECT)
+	m.add_child(cc)
 	var v := VBoxContainer.new()
-	v.set_anchors_preset(Control.PRESET_CENTER)
-	v.custom_minimum_size = Vector2(420, 0)
-	v.position = Vector2(150, 480)
+	v.custom_minimum_size = Vector2(460, 0)
 	v.add_theme_constant_override("separation", 16)
-	m.add_child(v)
+	cc.add_child(v)
+	var t := _label("Пауза", 64, Color("fff2d0"), true)
+	t.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	v.add_child(t)
 	v.add_child(_btn("Продолжить", func(): m.queue_free(); game.pause(false), true))
 	v.add_child(_btn("Выйти", func(): m.queue_free(); _back()))
 	game.add_child(m)
+	m.modulate.a = 0.0
+	m.create_tween().tween_property(m, "modulate:a", 1.0, 0.2)
 
 func _result(eff: Dictionary, st: Dictionary) -> void:
 	if game:
@@ -666,12 +834,44 @@ func _result(eff: Dictionary, st: Dictionary) -> void:
 	_save()
 	stack.pop_back()
 	var v := _page("Итоги", false)
-	v.add_child(_label(eff.title, 32))
-	v.add_child(_label("%d" % st.score + ("  · новый рекорд!" if is_new else ""), 64))
-	v.add_child(_label("★".repeat(stars) + "☆".repeat(5 - stars), 56))
-	v.add_child(_label("Идеально: %d\nХорошо: %d\nПромахов: %d\nМакс. серия: %d" % [st.p, st.g, st.m, st.max_combo], 30, Color(1, 1, 1, 0.8)))
+	var tl := _label(eff.title, 36, Color("e8d3a0"), true)
+	tl.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	v.add_child(tl)
+	var sc := _label("0", 110, Color("fff2d0"), true)
+	sc.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	v.add_child(sc)
+	var tw := create_tween()
+	tw.tween_method(func(x: float): sc.text = _fmt_n(int(x)), 0.0, float(st.score), 1.2).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
+	if is_new:
+		var nr := _label("новый рекорд", 28, GOLD, true)
+		nr.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		v.add_child(nr)
+	var sr := HBoxContainer.new()
+	sr.alignment = BoxContainer.ALIGNMENT_CENTER
+	sr.add_theme_constant_override("separation", 14)
+	v.add_child(sr)
+	for i in 5:
+		var s := _label("★" if i < stars else "☆", 80, GOLD if i < stars else Color(DIM, 0.6))
+		s.pivot_offset = Vector2(34, 44)
+		s.scale = Vector2.ZERO
+		sr.add_child(s)
+		var t2 := s.create_tween()
+		t2.tween_interval(1.0 + i * 0.22)
+		t2.tween_property(s, "scale", Vector2(1, 1), 0.45).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+	var det := _label("Идеально: %d\nХорошо: %d\nПромахов: %d\nМакс. серия: %d" % [st.p, st.g, st.m, st.max_combo], 30, Color(IVORY, 0.85))
+	det.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	v.add_child(det)
 	var sp := Control.new()
 	sp.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	v.add_child(sp)
 	v.add_child(_btn("Ещё раз", _start, true))
 	v.add_child(_btn("К произведению", func(): _render(stack[-1])))
+
+func _fmt_n(n: int) -> String:
+	var s := str(n)
+	var out := ""
+	for i in s.length():
+		if i > 0 and (s.length() - i) % 3 == 0:
+			out += " "
+		out += s[i]
+	return out
