@@ -246,6 +246,7 @@ func _trap(lane: int, y0: float, y1: float, fw: float, pad: float, bar: float, c
 	var xc := lane * lw + lw / 2.0 - cx
 	var pts := PackedVector2Array([Vector2(cx + (xc - half) * s1, y1), Vector2(cx + (xc + half) * s1, y1), Vector2(cx + (xc + half) * s0, y0), Vector2(cx + (xc - half) * s0, y0)])
 	draw_colored_polygon(pts, col)
+	draw_polyline(PackedVector2Array([pts[3], pts[0], pts[1], pts[2], pts[3]]), Color(0.91, 0.75, 0.45, col.a * 0.9), 2.0)
 
 func _draw_persp(bar: float) -> void:
 	var W := size.x
@@ -256,7 +257,14 @@ func _draw_persp(bar: float) -> void:
 	var p1 := _proj(fall * 0.999, bar)
 	for l in range(lanes + 1):
 		var bx := l * lw
-		draw_line(Vector2(cx + (bx - cx) * p1.x, p1.y), Vector2(bx, bar), Color(1, 1, 1, 0.1), 1.5)
+		var tp := Vector2(cx + (bx - cx) * p1.x, maxf(p1.y, 200.0))
+		var tx := bx + (tp.x - bx) * (bar - tp.y) / maxf(bar - p1.y, 1.0)
+		var d := Vector2(tx - bx, tp.y - bar).normalized().orthogonal() * 0.8
+		var A := Vector2(tx, tp.y)
+		var B := Vector2(bx, bar)
+		var gc := Color(0.91, 0.75, 0.45)
+		draw_polygon(PackedVector2Array([A - d, A + d, B + d, B - d]), PackedColorArray([Color(gc, 0.0), Color(gc, 0.0), Color(gc, 0.45), Color(gc, 0.45)]))
+	draw_line(Vector2(0, bar), Vector2(W, bar), Color(0.91, 0.75, 0.45, 0.35), 1.0)
 	for i in range(first, notes.size()):
 		var n = notes[i]
 		var dt: float = n.t - ct
@@ -264,7 +272,7 @@ func _draw_persp(bar: float) -> void:
 			break
 		var P := _proj(dt, bar)
 		var fa := 1.0 if n.holding else _fade_a(dt)
-		var col := Color(0.56, 0.89, 0.78) if n.type == 2 else Color.WHITE
+		var col := Color(0.85, 0.93, 0.87) if n.type == 2 else Color(0.97, 0.92, 0.81)
 		if n.type == 1 and n.dur > 0.0:
 			var T := _proj(dt + n.dur, bar)
 			var head := Vector3(1.0, bar, 0.0) if n.holding else P
@@ -272,11 +280,11 @@ func _draw_persp(bar: float) -> void:
 			var hw2: float = (lw - 16.0) * 0.32 * T.x
 			var xh: float = cx + (n.lane * lw + lw / 2.0 - cx) * head.x
 			var xt: float = cx + (n.lane * lw + lw / 2.0 - cx) * T.x
-			draw_colored_polygon(PackedVector2Array([Vector2(xh - hw1, head.y), Vector2(xh + hw1, head.y), Vector2(xt + hw2, T.y), Vector2(xt - hw2, T.y)]), Color(1, 1, 1, 0.5 if n.holding else maxf(fa, 0.6) * 0.32))
+			draw_colored_polygon(PackedVector2Array([Vector2(xh - hw1, head.y), Vector2(xh + hw1, head.y), Vector2(xt + hw2, T.y), Vector2(xt - hw2, T.y)]), Color(0.91, 0.75, 0.45, 0.55 if n.holding else maxf(fa, 0.6) * 0.34))
 			if n.judged and not n.holding:
 				continue
 			if not n.holding:
-				_trap(n.lane, P.y, P.y - kh * P.x, 8.0, 1.0, bar, Color(1, 1, 1, fa))
+				_trap(n.lane, P.y, P.y - kh * P.x, 8.0, 1.0, bar, Color(0.97, 0.92, 0.81, fa))
 			continue
 		if n.judged:
 			continue
@@ -322,7 +330,7 @@ func _draw() -> void:
 		var a: float = lane_flash[l] * 0.22 + (0.10 if held[l] > 0 else 0.0)
 		if a > 0:
 			draw_polygon(PackedVector2Array([Vector2(l * lw, bar), Vector2(l * lw + lw, bar), Vector2(l * lw + lw, bar - 520), Vector2(l * lw, bar - 520)]), PackedColorArray([Color(1, 0.84, 0.5, a), Color(1, 0.84, 0.5, a), Color(1, 0.84, 0.5, 0), Color(1, 0.84, 0.5, 0)]))
-		if l > 0:
+		if l > 0 and view != "persp":
 			draw_polygon(PackedVector2Array([Vector2(l * lw - 0.7, 190), Vector2(l * lw + 0.7, 190), Vector2(l * lw + 0.7, bar), Vector2(l * lw - 0.7, bar)]), PackedColorArray([Color(gold, 0.0), Color(gold, 0.0), Color(gold, 0.3), Color(gold, 0.3)]))
 	var ct := clock - latency
 	var font := f_serif_i

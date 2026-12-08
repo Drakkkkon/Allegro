@@ -62,6 +62,7 @@ func _ready() -> void:
 	songs = idx if idx is Array else []
 	cloud = Cloud.new()
 	add_child(cloud)
+	_auto_check.call_deferred()
 	sampler = Sampler.new()
 	add_child(sampler)
 	sampler.load_samples()
@@ -320,6 +321,8 @@ func _menu() -> void:
 	rowb.add_child(bi)
 	rowb.add_child(be)
 	bx.add_child(rowb)
+	if app_upd.get("new", false):
+		bx.add_child(_btn("Доступна версия %s — скачать" % app_upd.version, func(): OS.shell_open(app_upd.url), true))
 	bx.add_child(_btn("Аккаунт" if cloud.uid == "" else "Аккаунт · " + cloud.email, func(): _go("account")))
 	bx.add_child(_btn("Настройки", func(): _go("settings")))
 	v.add_child(bx)
@@ -327,7 +330,7 @@ func _menu() -> void:
 	var sp3 := Control.new()
 	sp3.custom_minimum_size = Vector2(0, 40)
 	v.add_child(sp3)
-	var info := _label("Версия 2.0", 20, Color(DIM, 0.7))
+	var info := _label("Версия " + Cloud.APP_VERSION, 20, Color(DIM, 0.7))
 	info.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	v.add_child(info)
 	# заголовок «выплывает»
@@ -550,6 +553,9 @@ func _settings() -> void:
 		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		h5.add_child(b)
 	v.add_child(h5)
+	v.add_child(_btn("Проверить обновление приложения", _check_app))
+	if app_upd.get("new", false):
+		v.add_child(_btn("Скачать версию %s" % app_upd.version, func(): OS.shell_open(app_upd.url), true))
 	v.add_child(_btn("Обновить каталог песен", _update_catalog))
 	v.add_child(_label(cloud_msg, 22, Color(0.6, 1, 0.8)))
 	v.add_child(_label("Задержка звука: %d мс" % int(data.latency), 24, Color(1, 1, 1, 0.5)))
@@ -612,6 +618,21 @@ func _account() -> void:
 		v.add_child(_btn("Войти", func(): go.call(false), true))
 		v.add_child(_btn("Создать аккаунт", func(): go.call(true)))
 	v.add_child(_label(cloud_msg, 24, Color(0.6, 1, 0.8)))
+
+var app_upd := {}
+
+func _auto_check() -> void:
+	app_upd = await cloud.check_app()
+	if app_upd.get("new", false) and stack.size() > 0 and stack[-1] == "menu":
+		_render("menu")
+
+func _check_app() -> void:
+	cloud_msg = "Проверяю обновления…"
+	_render("settings")
+	app_upd = await cloud.check_app()
+	cloud_msg = app_upd.msg
+	if stack[-1] == "settings":
+		_render("settings")
 
 func _update_catalog() -> void:
 	cloud_msg = "Проверяю обновления…"

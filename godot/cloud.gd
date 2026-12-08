@@ -134,3 +134,21 @@ func update_songs() -> String:
 	if failed > 0:
 		return "Обновлено файлов: %d, не скачалось: %d. Повторите позже." % [changed, failed]
 	return "Каталог обновлён (файлов: %d)." % changed if changed > 0 else "Уже последняя версия каталога."
+
+# ---------- обновление приложения ----------
+const APP_CODE := 20002
+const APP_VERSION := "2.0.2"
+const MANIFEST := "https://raw.githubusercontent.com/Drakkkkon/maymani/main/updates/allegro.json"
+
+## Возвращает {"new": bool, "version": String, "url": String, "notes": String, "msg": String}
+func check_app() -> Dictionary:
+	var r := await _req(MANIFEST, HTTPClient.METHOD_GET)
+	var j = _json(r)
+	if r.code != 200 or not (j is Dictionary) or not j.has("versionCode"):
+		return {"new": false, "msg": "Не удалось проверить обновления."}
+	var url: String = str(j.get("url", ""))
+	if OS.get_name() == "Windows" and j.has("windows"):
+		url = str(j.windows.get("url", url))
+	if int(j.versionCode) > APP_CODE and url != "":
+		return {"new": true, "version": str(j.get("version", "")), "url": url, "notes": str(j.get("notes", "")), "msg": "Доступна версия %s." % j.get("version", "")}
+	return {"new": false, "msg": "Установлена последняя версия (%s)." % APP_VERSION}
