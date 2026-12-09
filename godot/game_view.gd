@@ -557,11 +557,6 @@ func _draw() -> void:
 	# сцена под линией, клавиши и подписи
 	draw_polygon(PackedVector2Array([Vector2(0, bar), Vector2(W, bar), Vector2(W, H), Vector2(0, H)]), PackedColorArray([Color(GOLD, 0.16), Color(GOLD, 0.16), Color(GOLD, 0.0), Color(GOLD, 0.0)]))
 	for k in lanes:
-		var rc := Vector2(k * w + w / 2.0, bar + (H - bar) * 0.42)
-		var ra: float = 0.35 + lane_flash[k] * 0.65 + (0.3 if held[k] > 0 else 0.0)
-		var cc := BETWEEN if pair[k] and approach[k] > 0.0 else GOLD
-		draw_arc(rc, 22.0, 0, TAU, 32, Color(cc, minf(1.0, ra)), 2.5)
-		draw_circle(rc, 6.0 + lane_flash[k] * 6.0, Color(1.0, 0.89, 0.64, minf(1.0, ra)))
 		if lanes <= 6 and k < key_labels.size():
 			draw_string(f_body, Vector2(k * w, H - 6), key_labels[k], HORIZONTAL_ALIGNMENT_CENTER, w, 13, Color(1, 1, 1, 0.3))
 	draw_line(Vector2(0, bar), Vector2(W, bar), Color(GOLD, 0.25), 12.0)
