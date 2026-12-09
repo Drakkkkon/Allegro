@@ -69,7 +69,7 @@ func setup(song: Dictionary, chart: Array, o: Dictionary) -> void:
 	f_serif = o.get("f_serif", ThemeDB.fallback_font)
 	f_serif_i = o.get("f_serif_i", ThemeDB.fallback_font)
 	f_body = o.get("f_body", ThemeDB.fallback_font)
-	view = str(o.get("view", "stage"))
+	view = "persp"   # единственный вид: лучи из точки вверху по центру
 	debug = bool(o.get("debug", false))
 	debug_map.clear()
 	for g in Core.GRID:

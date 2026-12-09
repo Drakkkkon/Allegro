@@ -11,7 +11,7 @@ const GAME_W_MAX := 900.0   # ширина игрового поля в гори
 const RULES := [["table", "Как в Pianista"], ["between", "Равномерно"], ["nearest", "Ближайшая"], ["direct", "Прямо"]]
 const RULE_ID := {"table": LaneLayout.Rule.TABLE, "between": LaneLayout.Rule.BETWEEN, "nearest": LaneLayout.Rule.NEAREST, "direct": LaneLayout.Rule.DIRECT}
 
-var data := {"view": "stage", "fade": "off", "voice": "grand", "lanes": 6, "rec_diff": "normal", "rule": "table", "tol": 0.2, "debug": false, "fingers": 2, "latency": 0, "speed": 2, "speed_mode": "fixed", "speed_level": 5, "mode": "normal", "best": {}, "stars": {}}
+var data := {"view": "persp", "fade": "off", "voice": "grand", "lanes": 6, "rec_diff": "normal", "rule": "table", "tol": 0.2, "debug": false, "fingers": 2, "latency": 0, "speed": 2, "speed_mode": "fixed", "speed_level": 5, "mode": "normal", "best": {}, "stars": {}}
 var songs: Array = []
 var sampler: Sampler
 var root: Control
@@ -134,9 +134,9 @@ func _load() -> void:
 	if not Core.MODES.has(data.mode):
 		data.mode = "normal"
 	# с 2.3.0: сетка из 11 позиций, режимы 4 / 6 / 11 клавиш
-	if not InputConfig.MODES.has(int(data.lanes)):
-		data.lanes = 6
-	data.lanes = int(data.lanes)
+	data.view = "persp"
+	data.lanes = 11   # как в Pianista: всегда 11 клавиш
+	data.fingers = 2
 	if not RULE_ID.has(str(data.rule)) or not data.has("rule_v"):
 		data.rule = "table"   # с 2.3.0 по умолчанию таблица Pianista
 		data["rule_v"] = 1
@@ -719,34 +719,6 @@ func _settings() -> void:
 		var nm: String = "Рояль" if id == "grand" else Sampler.SYN[id].name
 		fl.add_child(_btn(nm, func(): data.voice = id; _save(); sampler.set_voice(id); sampler.note(60, 0.6, 90); _render("settings"), false, data.voice == id))
 	v.add_child(fl)
-	v.add_child(_label("Клавиши", 24, Color(1, 1, 1, 0.5)))
-	var hk := HBoxContainer.new()
-	hk.add_theme_constant_override("separation", 8)
-	for n in InputConfig.MODES:
-		var b := _btn("%d" % n, func(): data.lanes = n; rebind = -1; _save(); _render("settings"), false, int(data.lanes) == n)
-		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		hk.add_child(b)
-	v.add_child(hk)
-	v.add_child(_label("Ноты стоят на сетке позиций. «Как в Pianista»: у каждой позиции своё место (visual_slot) и клавиши, которые её принимают (accept_lanes); нота между клавишами (слот 0.5, 1.5…) берётся любой из двух соседних.", 19, Color(1, 1, 1, 0.4)))
-	v.add_child(_label("Позиции между клавишами", 24, Color(1, 1, 1, 0.5)))
-	var hr := HBoxContainer.new()
-	hr.add_theme_constant_override("separation", 8)
-	for pair in RULES:
-		var b := _btn(pair[1], func(): data.rule = pair[0]; _save(); _render("settings"), false, str(data.rule) == pair[0])
-		b.add_theme_font_size_override("font_size", 20)
-		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		hr.add_child(b)
-	v.add_child(hr)
-	if str(data.rule) == "between":
-		v.add_child(_label("Допуск центра: %d%%" % int(round(float(data.tol) * 100)), 20, Color(1, 1, 1, 0.45)))
-		var ts := HSlider.new()
-		ts.min_value = 0
-		ts.max_value = 45
-		ts.step = 5
-		ts.value = float(data.tol) * 100
-		ts.custom_minimum_size = Vector2(0, 44)
-		ts.drag_ended.connect(func(_c): data.tol = ts.value / 100.0; _save(); _render("settings"))
-		v.add_child(ts)
 	v.add_child(_label("Привязки (клавиатура и геймпад) — нажмите, затем нужную кнопку", 20, Color(1, 1, 1, 0.45)))
 	var kf := HFlowContainer.new()
 	kf.add_theme_constant_override("h_separation", 6)
@@ -759,23 +731,7 @@ func _settings() -> void:
 	v.add_child(kf)
 	v.add_child(_btn("Сбросить привязки", func(): InputConfig.reset_defaults(); InputConfig.save_bindings(); rebind = -1; _render("settings")))
 	v.add_child(_btn("Сетка отладки: " + ("вкл" if data.debug else "выкл"), func(): data.debug = not data.debug; _save(); _render("settings"), false, bool(data.debug)))
-	v.add_child(_label("Пальцы", 24, Color(1, 1, 1, 0.5)))
-	var h2 := HBoxContainer.new()
-	h2.add_theme_constant_override("separation", 8)
-	for n in [2, 3]:
-		var b := _btn("%d" % n, func(): data.fingers = n; _save(); _render("settings"), false, data.fingers == n)
-		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		h2.add_child(b)
-	v.add_child(h2)
 	_speed_controls(v, "settings")
-	v.add_child(_label("Вид клавиш", 24, Color(1, 1, 1, 0.5)))
-	var h4 := HBoxContainer.new()
-	h4.add_theme_constant_override("separation", 8)
-	for pair in [["stage", "Сцена"], ["persp", "Перспектива"], ["flat", "Плоский"]]:
-		var b := _btn(pair[1], func(): data.view = pair[0]; _save(); _render("settings"), false, data.view == pair[0])
-		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		h4.add_child(b)
-	v.add_child(h4)
 	v.add_child(_label("Фейд клавиш", 24, Color(1, 1, 1, 0.5)))
 	var h5 := HBoxContainer.new()
 	h5.add_theme_constant_override("separation", 8)
