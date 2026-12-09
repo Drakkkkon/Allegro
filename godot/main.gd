@@ -403,7 +403,7 @@ func _menu() -> void:
 		["Редактор", func(): _go("editor"), false],
 	]
 	if app_upd.get("new", false):
-		items.append(["Версия %s — скачать" % app_upd.version, func(): OS.shell_open(app_upd.url), true])
+		items.append(["Обновление %s — скачать" % app_upd.version, func(): OS.shell_open(app_upd.url), true])
 	items.append(["Аккаунт" if cloud.uid == "" else "Аккаунт · " + cloud.email, func(): _go("account"), false])
 	items.append(["Настройки", func(): _go("settings"), false])
 	for it in items:

@@ -140,8 +140,22 @@ const APP_CODE := 20300
 const APP_VERSION := "2.3.0"
 const MANIFEST := "https://raw.githubusercontent.com/Drakkkkon/maymani/main/updates/allegro.json"
 
+## Личная сборка: номер сборки (0 — обычная версия). Личные APK лежат в папке Google Диска «Аллегро APK»
+## (Allegro_personal_v<N>.apk); список собирает сайт Мое_Сайты в updates/allegro_personal.json.
+const PERSONAL_BUILD := 0
+const PERSONAL_MANIFEST := "https://raw.githubusercontent.com/Drakkkkon/maymani/main/updates/allegro_personal.json"
+
 ## Возвращает {"new": bool, "version": String, "url": String, "notes": String, "msg": String}
 func check_app() -> Dictionary:
+	if PERSONAL_BUILD > 0:
+		var pr := await _req(PERSONAL_MANIFEST, HTTPClient.METHOD_GET)
+		var pj = _json(pr)
+		if pr.code != 200 or not (pj is Dictionary):
+			return {"new": false, "msg": "Не удалось проверить обновления."}
+		var lt = pj.get("latest")
+		if lt is Dictionary and int(lt.get("build", 0)) > PERSONAL_BUILD:
+			return {"new": true, "version": "№%d" % int(lt.build), "url": str(lt.get("url", "")), "notes": "", "msg": "Доступна сборка %d." % int(lt.build)}
+		return {"new": false, "msg": "Установлена последняя сборка (%d)." % PERSONAL_BUILD}
 	var r := await _req(MANIFEST, HTTPClient.METHOD_GET)
 	var j = _json(r)
 	if r.code != 200 or not (j is Dictionary) or not j.has("versionCode"):
