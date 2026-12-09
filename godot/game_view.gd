@@ -19,7 +19,7 @@ const PA := 2.4
 const GOLD := Color("d9a441")
 const IVORY := Color("efe8d2")
 const BETWEEN := Color(0.66, 0.86, 1.0)
-const SLIDE_C := Color(1.0, 0.88, 0.58)
+const SLIDE_C := Color(0.86, 0.24, 0.22)   # красные клавиши свайпа, склеенные в полосу
 
 enum St { PENDING, HOLDING, DONE }
 
@@ -583,9 +583,15 @@ func _draw() -> void:
 		if n.kind == Core.SLIDE and i > 0:
 			var pv: Dictionary = notes[i - 1]
 			if n.t - pv.t < 0.3:
+				# склеенная полоса: клавиши свайпа стоят вплотную; у трели полоса вертикальная — достаточно держать палец
 				var A := _proj(maxf(pv.t - ct, 0.0), bar)
-				var B := _proj(d, bar)
-				draw_line(Vector2(_sx(pv.pos, A.x), A.y), Vector2(_sx(n.pos, B.x), B.y), Color(SLIDE_C, 0.6 * fa), maxf(3.0, 9.0 * B.x))
+				var B := _proj(minf(d, fall * 0.999), bar)
+				var ha := w * 0.5 * A.x
+				var hb := w * 0.5 * B.x
+				var xa := _sx(pv.pos, A.x)
+				var xb := _sx(n.pos, B.x)
+				draw_polygon(PackedVector2Array([Vector2(xa - ha, A.y), Vector2(xa + ha, A.y), Vector2(xb + hb, B.y), Vector2(xb - hb, B.y)]),
+					PackedColorArray([Color(SLIDE_C, 0.9 * fa)]))
 	# клавиши-ноты
 	for i in range(back, notes.size()):
 		var n: Dictionary = notes[i]
@@ -601,14 +607,13 @@ func _draw() -> void:
 		if P.y < fy - 2.0:
 			continue
 		var xc := _sx(n.pos, P.x)
-		if n.kind == Core.SLIDE:
-			var rr := maxf(5.0, 22.0 * P.x)
-			draw_colored_polygon(PackedVector2Array([Vector2(xc, P.y - rr), Vector2(xc + rr * 1.3, P.y), Vector2(xc, P.y + rr), Vector2(xc - rr * 1.3, P.y)]), Color(SLIDE_C, fa))
-			continue
 		var hw := w * (0.62 if n.between else 0.5) * P.x
 		var hh := maxf(2.5, 9.0 * P.x)
 		var col := BETWEEN if n.between else IVORY
-		if i + 1 < notes.size() and absf(notes[i + 1].t - n.t) < 0.02 or i > 0 and absf(notes[i - 1].t - n.t) < 0.02:
+		var chain_head: bool = n.kind != Core.SLIDE and i + 1 < notes.size() and notes[i + 1].kind == Core.SLIDE and notes[i + 1].t - n.t < 0.3
+		if n.kind == Core.SLIDE or chain_head:
+			col = SLIDE_C
+		if n.kind != Core.SLIDE and not chain_head and (i + 1 < notes.size() and absf(notes[i + 1].t - n.t) < 0.02 or i > 0 and absf(notes[i - 1].t - n.t) < 0.02):
 			col = Color(0.98, 0.84, 0.5) if not n.between else col
 		_pill(xc, P.y, hw, hh, Color(col, fa))
 		if n.between:
