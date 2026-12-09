@@ -523,8 +523,22 @@ func _draw() -> void:
 		var glow := maxf(approach[k] * 0.22, lane_flash[k] * 0.3) + (0.08 if held[k] > 0 else 0.0)
 		if glow > 0.0:
 			var c := BETWEEN if pair[k] else Color(1, 0.84, 0.5)
-			draw_polygon(PackedVector2Array([Vector2(k * w, bar), Vector2(k * w + w, bar), Vector2(k * w + w, bar - 300), Vector2(k * w, bar - 300)]),
-				PackedColorArray([Color(c, glow), Color(c, glow), Color(c, 0), Color(c, 0)]))
+			# свет идёт вверх вдоль площадки: границы дорожки сходятся к точке схода
+			var zs := [0.0, 0.16, 0.34, 0.55]
+			var al := [1.0, 0.55, 0.2, 0.0]
+			var prev_l := Vector2.ZERO
+			var prev_r := Vector2.ZERO
+			for q in zs.size():
+				var Pq := _proj(zs[q] * fall, bar)
+				var xl := _sx(float(k) - 0.5, Pq.x)
+				var xr := _sx(float(k) + 0.5, Pq.x)
+				var cur_l := Vector2(xl, Pq.y)
+				var cur_r := Vector2(xr, Pq.y)
+				if q > 0:
+					draw_polygon(PackedVector2Array([prev_l, prev_r, cur_r, cur_l]),
+						PackedColorArray([Color(c, glow * al[q - 1]), Color(c, glow * al[q - 1]), Color(c, glow * al[q]), Color(c, glow * al[q])]))
+				prev_l = cur_l
+				prev_r = cur_r
 		if view != "stage" and k > 0:
 			var top_s := far.x if view == "persp" else 1.0
 			var xt := _sx(float(k) - 0.5, top_s)
@@ -580,8 +594,8 @@ func _draw() -> void:
 			var rr := maxf(5.0, 22.0 * P.x)
 			draw_colored_polygon(PackedVector2Array([Vector2(xc, P.y - rr), Vector2(xc + rr * 1.3, P.y), Vector2(xc, P.y + rr), Vector2(xc - rr * 1.3, P.y)]), Color(SLIDE_C, fa))
 			continue
-		var hw := w * (0.52 if n.between else 0.42) * P.x
-		var hh := maxf(4.0, 22.0 * P.x)
+		var hw := w * (0.62 if n.between else 0.5) * P.x
+		var hh := maxf(2.5, 9.0 * P.x)
 		var col := BETWEEN if n.between else IVORY
 		if i + 1 < notes.size() and absf(notes[i + 1].t - n.t) < 0.02 or i > 0 and absf(notes[i - 1].t - n.t) < 0.02:
 			col = Color(0.98, 0.84, 0.5) if not n.between else col
