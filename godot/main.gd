@@ -76,6 +76,7 @@ func _ready() -> void:
 	sampler.set_voice(str(data.voice))
 	DirAccess.make_dir_recursive_absolute(CUSTOM_DIR)
 	get_window().files_dropped.connect(func(f: PackedStringArray): if f.size() > 0 and stack[-1] == "import": _import_path(f[0]))
+	add_child(TouchScroll.new())
 	root = Control.new()
 	root.set_anchors_preset(Control.PRESET_FULL_RECT)
 	add_child(root)
@@ -175,7 +176,7 @@ func _btn(text: String, cb: Callable, primary := false, selected := false) -> Bu
 	b.add_theme_color_override("font_pressed_color", INK)
 	b.button_down.connect(func(): _pop(b, 0.96))
 	b.button_up.connect(func(): _pop(b, 1.0))
-	b.pressed.connect(cb)
+	b.pressed.connect(TouchScroll.guard(cb))
 	return b
 
 func _pop(c: Control, to: float) -> void:
@@ -265,7 +266,7 @@ func _card(content: Control, cb: Callable, gold := false) -> PanelContainer:
 	b.mouse_exited.connect(func(): p.add_theme_stylebox_override("panel", normal); _pop(p, 1.0))
 	b.button_down.connect(func(): _pop(p, 0.97))
 	b.button_up.connect(func(): _pop(p, 1.0))
-	b.pressed.connect(cb)
+	b.pressed.connect(TouchScroll.guard(cb))
 	p.add_child(b)
 	return p
 
