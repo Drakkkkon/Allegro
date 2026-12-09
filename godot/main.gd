@@ -329,6 +329,8 @@ func _back() -> void:
 	_render(stack[-1])
 
 func _render(name: String) -> void:
+	if name != "player" and pl_node and pl_node.playing:
+		pl_node.stop()
 	match name:
 		"menu": _menu()
 		"comps": _program()
@@ -339,6 +341,7 @@ func _render(name: String) -> void:
 		"custom": _custom()
 		"import": _import()
 		"recdl": _recdl()
+		"player": _player()
 		"editor": _editor()
 		"account": _account()
 		"settings": _settings()
@@ -398,6 +401,7 @@ func _menu() -> void:
 		["Все произведения", func(): prog_sel = ""; _go("comps"), true],
 		["Кастомные", func(): _go("custom"), false],
 		["Редактор", func(): _go("editor"), false],
+		["Плеер", func(): _go("player"), false],
 		["Импорт и записи", func(): status_text = ""; _go("import"), false],
 	]
 	if app_upd.get("new", false):
@@ -930,6 +934,140 @@ func _import() -> void:
 	v.add_child(_btn("Скачать записи из облака", func(): _go("recdl"), true))
 	v.add_child(_label(status_text, 26, Color("2f6b45")))
 
+# ---------- Плеер: слушать записи (ogg / mp3) ----------
+const PLAYER_DIR := "user://player"
+var pl_node: AudioStreamPlayer
+var pl_id := ""
+var pl_title := ""
+var pl_btn: Button
+var pl_seek: HSlider
+var pl_time: Label
+var pl_name: Label
+var pl_drag := false
+
+func _player_items() -> Array:
+	var out: Array = []
+	for sg in songs:
+		if int(sg.get("live", 0)) == 1 and (FileAccess.file_exists("user://rec/%s.ogg" % sg.id) or ResourceLoader.exists("res://data/rec/%s.ogg" % sg.id)):
+			out.append({"id": "r:" + str(sg.id), "title": str(sg.title), "sub": str(sg.composer)})
+	var d := DirAccess.open(PLAYER_DIR)
+	if d:
+		for f in d.get_files():
+			if f.get_extension().to_lower() in ["mp3", "ogg"]:
+				out.append({"id": "f:" + f, "title": f.get_basename(), "sub": "Мои файлы"})
+	return out
+
+func _player_stream(id: String) -> AudioStream:
+	if id.begins_with("r:"):
+		return _rec_stream(id.substr(2))
+	var p := "%s/%s" % [PLAYER_DIR, id.substr(2)]
+	if p.get_extension().to_lower() == "mp3":
+		var mp := AudioStreamMP3.new()
+		mp.data = FileAccess.get_file_as_bytes(p)
+		return mp
+	return AudioStreamOggVorbis.load_from_file(p)
+
+func _player() -> void:
+	var v := _page("Плеер")
+	if pl_node == null:
+		pl_node = AudioStreamPlayer.new()
+		add_child(pl_node)
+		pl_node.finished.connect(func(): if pl_btn: pl_btn.text = "▶")
+	v.add_child(_btn("Добавить mp3 / ogg…", _player_pick, true))
+	var bar := PanelContainer.new()
+	bar.add_theme_stylebox_override("panel", _style(FILL, DIM, 0, 1))
+	var bv := VBoxContainer.new()
+	bar.add_child(bv)
+	pl_name = _label(pl_title if pl_title != "" else "Выберите запись", 26, IVORY, true)
+	pl_name.clip_text = true
+	bv.add_child(pl_name)
+	var hb := HBoxContainer.new()
+	hb.add_theme_constant_override("separation", 12)
+	pl_btn = _btn("⏸" if pl_node.playing else "▶", _player_toggle)
+	pl_btn.custom_minimum_size = Vector2(90, 0)
+	hb.add_child(pl_btn)
+	pl_seek = HSlider.new()
+	pl_seek.min_value = 0
+	pl_seek.max_value = 1
+	pl_seek.step = 0.001
+	pl_seek.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	pl_seek.custom_minimum_size = Vector2(0, 60)
+	pl_seek.drag_started.connect(func(): pl_drag = true)
+	pl_seek.drag_ended.connect(func(_c):
+		pl_drag = false
+		if pl_node.stream:
+			pl_node.play(pl_seek.value * pl_node.stream.get_length()))
+	hb.add_child(pl_seek)
+	pl_time = _label("0:00", 22, DIM)
+	hb.add_child(pl_time)
+	bv.add_child(hb)
+	v.add_child(bar)
+	var list := _scroll(v)
+	var items := _player_items()
+	if items.is_empty():
+		list.add_child(_label("Пока пусто. Скачайте записи в «Импорт и записи» или добавьте свои mp3 / ogg.", 24, DIM))
+	for it in items:
+		var b := _btn("%s  ·  %s" % [it.title, it.sub], func(): _player_play(it.id, it.title), false, it.id == pl_id)
+		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		b.alignment = HORIZONTAL_ALIGNMENT_LEFT
+		b.clip_text = true
+		list.add_child(b)
+
+func _player_play(id: String, title: String) -> void:
+	var st := _player_stream(id)
+	if st == null:
+		pl_name.text = "Не удалось открыть"
+		return
+	pl_id = id
+	pl_title = title
+	pl_node.stream = st
+	pl_node.play()
+	pl_name.text = title
+	pl_btn.text = "⏸"
+	_render("player")
+
+func _player_toggle() -> void:
+	if pl_node.stream == null:
+		return
+	if pl_node.playing:
+		pl_node.stream_paused = not pl_node.stream_paused
+		pl_btn.text = "▶" if pl_node.stream_paused else "⏸"
+	else:
+		pl_node.play()
+		pl_btn.text = "⏸"
+
+func _player_tick() -> void:
+	if stack[-1] != "player" or pl_node == null or pl_node.stream == null or not is_instance_valid(pl_seek):
+		return
+	var ln: float = pl_node.stream.get_length()
+	var pos: float = pl_node.get_playback_position()
+	if not pl_drag and ln > 0:
+		pl_seek.set_value_no_signal(pos / ln)
+	pl_time.text = "%d:%02d / %d:%02d" % [int(pos) / 60, int(pos) % 60, int(ln) / 60, int(ln) % 60]
+
+func _player_pick() -> void:
+	if OS.get_name() == "Android":
+		OS.request_permissions()
+	var fd := FileDialog.new()
+	fd.file_mode = FileDialog.FILE_MODE_OPEN_FILES
+	fd.access = FileDialog.ACCESS_FILESYSTEM
+	fd.use_native_dialog = true
+	fd.filters = PackedStringArray(["*.mp3,*.ogg;Аудио"])
+	fd.files_selected.connect(func(ps):
+		DirAccess.make_dir_recursive_absolute(PLAYER_DIR)
+		for p in ps:
+			var b := FileAccess.get_file_as_bytes(p)
+			if b.is_empty():
+				continue
+			var f := FileAccess.open("%s/%s" % [PLAYER_DIR, p.get_file()], FileAccess.WRITE)
+			if f:
+				f.store_buffer(b)
+		fd.queue_free()
+		_render("player"))
+	fd.canceled.connect(func(): fd.queue_free())
+	add_child(fd)
+	fd.popup_centered_ratio(0.9)
+
 ## Живая запись произведения: сначала user://rec (установленный пакет), затем внутри приложения.
 func _rec_stream(id: String) -> AudioStream:
 	var up := "user://rec/%s.ogg" % id
@@ -1062,6 +1200,7 @@ func _start_preview() -> void:
 	preview.on = true
 
 func _process(_d: float) -> void:
+	_player_tick()
 	if preview.on:
 		var el: float = Time.get_ticks_msec() / 1000.0 - preview.t0
 		while preview.i < preview.notes.size() and preview.notes[preview.i][0] - preview.start <= el:
