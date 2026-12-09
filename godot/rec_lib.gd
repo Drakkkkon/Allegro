@@ -40,9 +40,39 @@ static func load_audio(id: int) -> AudioStream:
 		return AudioStreamOggVorbis.load_from_file(p)
 	return null
 
-## Карта в формате Аллегро 2.3: [t_сек, позиция 0..10, тип, длительность]. Типы как в Pianista
-## (тап / длинная / глиссандо) расставляет Core.stylize. Нет файла или он пуст — простая запасная карта.
-static func load_chart(id: int, length_ms: int) -> Array:
+const DIFFS := ["light", "normal", "tech"]
+const DIFF_NAME := {"light": "Лайт", "normal": "Нормал", "tech": "Техника"}
+
+## Настоящая карта Pianista нужной сложности (только личная сборка: data/pianista/real/{id}_{light|normal|tech}.json).
+## Позиции 0..11 хранятся как есть, их переводит в клавиши таблица Pianista (LaneLayout).
+static func real_chart(id: int, diff: String) -> Array:
+	var path := "%sreal/%d_%s.json" % [DIR, id, diff]
+	if not FileAccess.file_exists(path):
+		return []
+	var d = JSON.parse_string(FileAccess.get_file_as_string(path))
+	if d is Dictionary and d.get("notes") is Array:
+		return d.notes
+	return []
+
+static func has_real(id: int) -> bool:
+	return FileAccess.file_exists("%sreal/%d_normal.json" % [DIR, id])
+
+## Карта в формате Аллегро 2.3: [t_сек, позиция 0..10, тип, длительность].
+## Есть настоящая карта Pianista — играется как есть. Иначе три сложности делаются из карты записи:
+## Лайт — только главные ноты без глиссандо, Нормал — прореженный рисунок, Техника — полный.
+static func load_chart(id: int, length_ms: int, diff := "normal") -> Array:
+	var real := real_chart(id, diff)
+	if not real.is_empty():
+		return real
+	var base := _base_chart(id, length_ms)
+	match diff:
+		"light":
+			return Core._thin(Core.stylize(base, "normal"), 2.2, 0.55, 1, 0.33, true)
+		"tech":
+			return Core.stylize(base, "tech")
+	return Core._thin(Core.stylize(base, "normal"), 3.8, 0.36, 2, 0.19, false)
+
+static func _base_chart(id: int, length_ms: int) -> Array:
 	var raw: Array = []
 	var path := "%scharts/%d_4key.json" % [DIR, id]
 	if FileAccess.file_exists(path):
@@ -62,7 +92,7 @@ static func load_chart(id: int, length_ms: int) -> Array:
 	if raw.is_empty():
 		raw = _fallback(length_ms)
 	raw.sort_custom(Core._sort_t)
-	return Core.stylize(_to_grid(raw), "normal")
+	return _to_grid(raw)
 
 ## Файлы карт рассчитаны на 4 дорожки (по высоте звука). Разносим их по сетке из 11 позиций: у каждой
 ## из четырёх две соседние позиции, повтор той же дорожки подряд уходит на соседнюю (в т.ч. между клавишами).

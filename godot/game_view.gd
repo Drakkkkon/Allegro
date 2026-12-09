@@ -55,6 +55,7 @@ var f_body: Font
 var combo_pulse := 0.0
 var key_labels := PackedStringArray()
 var debug := false
+var exact := false             # настоящая карта Pianista: ноты не прореживаются
 var debug_map: Array = []     # для сетки отладки: позиция 0..10 -> Slot
 
 func setup(song: Dictionary, chart: Array, o: Dictionary) -> void:
@@ -99,7 +100,11 @@ func setup(song: Dictionary, chart: Array, o: Dictionary) -> void:
 		var kind := int(n[2])
 		notes.append({"t": t, "end": t + (float(n[3]) if kind == Core.HOLD else 0.0), "kind": kind, "pos": s.visual_slot,
 			"keys": s.accept_lanes, "between": s.between, "state": St.PENDING, "ak": -1})
-	_fit_keys()
+	exact = bool(o.get("exact", false))
+	if exact:
+		_assign_exact()
+	else:
+		_fit_keys()
 	held.resize(lanes)
 	held.fill(0)
 	lane_flash.resize(lanes)
@@ -173,6 +178,27 @@ func _fit_keys() -> void:
 		i = j
 	out.sort_custom(func(a, b): return a.t < b.t)
 	notes = out
+
+## Рисунок Pianista сохраняется целиком: ни одна нота не убирается. Ключ ak — клавиша для подсказок и автоигры:
+## у одновременных нот разные клавиши, если есть выбор.
+func _assign_exact() -> void:
+	var i := 0
+	while i < notes.size():
+		var j := i
+		while j < notes.size() and notes[j].t - notes[i].t < 0.02:
+			j += 1
+		var group: Array = notes.slice(i, j)
+		group.sort_custom(func(a, b): return a.keys.size() < b.keys.size())
+		var used := {}
+		for n in group:
+			var pick: int = n.keys[0]
+			for k in n.keys:
+				if not used.has(k):
+					pick = k
+					break
+			n.ak = pick
+			used[pick] = true
+		i = j
 
 func pause(on: bool) -> void:
 	paused = on
@@ -349,7 +375,15 @@ func press(key: int) -> void:
 		if best < 0:
 			best = near[0]
 	if best >= 0:
-		_hit(best, ct - notes[best].t)
+		var bt: float = notes[best].t
+		_hit(best, ct - bt)
+		if exact:   # две ноты Pianista на одной клавише в один момент берутся одним нажатием
+			for i in range(first, notes.size()):
+				var q: Dictionary = notes[i]
+				if q.t > bt + 0.012:
+					break
+				if i != best and q.state == St.PENDING and q.kind != Core.SLIDE and absf(q.t - bt) <= 0.012 and q.keys.size() == 1 and q.keys[0] == key:
+					_hit(i, ct - q.t)
 	else:
 		_judge_time(ct)   # нажатие могло попасть в точку глиссандо
 

@@ -11,7 +11,7 @@ const GAME_W_MAX := 900.0   # ширина игрового поля в гори
 const RULES := [["table", "Как в Pianista"], ["between", "Равномерно"], ["nearest", "Ближайшая"], ["direct", "Прямо"]]
 const RULE_ID := {"table": LaneLayout.Rule.TABLE, "between": LaneLayout.Rule.BETWEEN, "nearest": LaneLayout.Rule.NEAREST, "direct": LaneLayout.Rule.DIRECT}
 
-var data := {"view": "stage", "fade": "off", "voice": "grand", "lanes": 6, "rule": "table", "tol": 0.2, "debug": false, "fingers": 2, "latency": 0, "speed": 2, "speed_mode": "fixed", "speed_level": 5, "mode": "normal", "best": {}, "stars": {}}
+var data := {"view": "stage", "fade": "off", "voice": "grand", "lanes": 6, "rec_diff": "normal", "rule": "table", "tol": 0.2, "debug": false, "fingers": 2, "latency": 0, "speed": 2, "speed_mode": "fixed", "speed_level": 5, "mode": "normal", "best": {}, "stars": {}}
 var songs: Array = []
 var sampler: Sampler
 var root: Control
@@ -506,7 +506,21 @@ func _rec() -> void:
 	for t in tr:
 		if RecLib.has_audio(int(t.id)):
 			have += 1
-	v.add_child(_label("Записи с автокартами, 6 дорожек (S D F J K L или касание). Доступно записей: %d из %d." % [have, tr.size()], 19, DIM))
+	var real_n := 0
+	for t in tr:
+		if RecLib.has_real(int(t.id)):
+			real_n += 1
+	var hint := "Записи, сложность как в Pianista. Доступно записей: %d из %d." % [have, tr.size()]
+	if real_n > 0:
+		hint += " Настоящие карты Pianista всех трёх сложностей: %d." % real_n
+	v.add_child(_label(hint, 19, DIM))
+	var hd := HBoxContainer.new()
+	hd.add_theme_constant_override("separation", 8)
+	for d in RecLib.DIFFS:
+		var db := _btn(RecLib.DIFF_NAME[d], func(): data.rec_diff = d; _save(); _render("rec"), false, str(data.rec_diff) == d)
+		db.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		hd.add_child(db)
+	v.add_child(hd)
 	if have == 0:
 		v.add_child(_label("Записей в этой сборке нет: соберите игру с PIANISTA_PACK=<папка import_pack> (см. README).", 19, Color(0.9, 0.6, 0.5)))
 	if rec_msg != "":
@@ -524,7 +538,7 @@ func _rec() -> void:
 		list.add_child(_label(c, 30, GOLD, true))
 		for t in by[c]:
 			var ok := RecLib.has_audio(int(t.id))
-			var best := int(data.best.get("rec_%d.rec" % int(t.id), 0))
+			var best := int(data.best.get("rec_%d.rec.%s" % [int(t.id), str(data.rec_diff)], 0))
 			var b := _btn(str(t.title) + ("   ·   рекорд %d" % best if best > 0 else ""), func(): _start_rec(t))
 			b.modulate.a = 1.0 if ok else 0.4
 			list.add_child(b)
@@ -1032,7 +1046,7 @@ func _launch(song: Dictionary, chart: Array, title: String, n: int, eff: Diction
 	root.add_child(game)
 	game.setup(song, chart, {"lanes": n, "fall": _fall_time(), "latency": data.latency,
 		"rule": RULE_ID.get(str(data.rule), LaneLayout.Rule.TABLE), "tolerance": float(data.tol), "debug": bool(data.debug), "sampler": sampler, "title": title, "view": data.view, "fade": data.fade,
-		"f_serif": f_serif, "f_serif_i": f_serif_i, "f_body": f_body, "track": track})
+		"f_serif": f_serif, "f_serif_i": f_serif_i, "f_body": f_body, "track": track, "exact": bool(eff.get("exact", false))})
 	game.finished.connect(func(st): _result(eff, st))
 	stack.append("game")
 	var pb := _btn("II", func(): _pause_menu())
@@ -1051,9 +1065,14 @@ func _start_rec(t: Dictionary) -> void:
 		rec_msg = "Нет записи для этого трека"
 		_render("rec")
 		return
-	var chart := RecLib.load_chart(id, int(t.get("length_ms", 0)))
+	var diff := str(data.rec_diff)
+	if not RecLib.DIFFS.has(diff):
+		diff = "normal"
+	var chart := RecLib.load_chart(id, int(t.get("length_ms", 0)), diff)
 	cur_rec = t
-	_launch({"music": []}, chart, str(t.title), int(data.lanes), {"id": "rec_%d" % id, "title": str(t.title)}, stream)
+	var title := "%s · %s" % [str(t.title), RecLib.DIFF_NAME[diff]]
+	_launch({"music": []}, chart, title, int(data.lanes), {"id": "rec_%d" % id, "title": title, "diff": diff,
+		"exact": RecLib.has_real(id)}, stream)
 
 func _retry() -> void:
 	if cur_rec.is_empty():
@@ -1091,7 +1110,7 @@ func _result(eff: Dictionary, st: Dictionary) -> void:
 	var total: int = maxi(1, st.total)
 	var acc: float = (st.p + st.gt * 0.8 + st.g * 0.6) / total
 	var stars := 5 if acc >= 0.95 else (4 if acc >= 0.85 else (3 if acc >= 0.7 else (2 if acc >= 0.5 else 1)))
-	var key := ("%s.%s" % [eff.id, data.mode]) if cur_rec.is_empty() else "%s.rec" % eff.id
+	var key := ("%s.%s" % [eff.id, data.mode]) if cur_rec.is_empty() else "%s.rec.%s" % [eff.id, eff.get("diff", "normal")]
 	var is_new: bool = st.score > int(data.best.get(key, 0))
 	if is_new:
 		data.best[key] = st.score
