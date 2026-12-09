@@ -94,12 +94,26 @@ def note_chroma(music, n):
             c[int(p) % 12, i0:i1] += vel / 100.0
     return c / (np.linalg.norm(c, axis=0, keepdims=True) + 1e-6)
 
-def align(d, src):
+def load_chroma(src):
     import librosa
     y, _ = librosa.load(src, sr=SR, mono=True)
-    ch = librosa.feature.chroma_cqt(y=y, sr=SR, hop_length=HOP, tuning=0.0)
+    step = HOP * 1200   # куски по ~2 минуты, чтобы не съесть память
+    parts = []
+    for a in range(0, len(y), step):
+        seg = y[a:a + step + HOP * 20]
+        c = librosa.feature.chroma_cqt(y=seg, sr=SR, hop_length=HOP, tuning=0.0)
+        parts.append(c[:, :min(c.shape[1], (min(step, len(y) - a) + HOP - 1) // HOP)])
+    ch = np.concatenate(parts, axis=1)
     ch = np.power(ch / (ch.max(axis=0, keepdims=True) + 1e-6), 2.0)
     ch = ch / (np.linalg.norm(ch, axis=0, keepdims=True) + 1e-6)
+    return ch.astype(np.float32), len(y) / SR
+
+def align(d, src):
+    ch, rl = load_chroma(src)
+    return align_from(d, ch, rl)
+
+def align_from(d, ch, rec_len):
+    import librosa
     music = d["music"]
     n = int(max(m[0] + m[1] for m in music) * 10) + 5
     q = note_chroma(music, n)
@@ -124,7 +138,7 @@ def align(d, src):
     def f(t):   # время в произведении -> время в записи (с)
         return float(np.interp((t - music[0][0]) * 10, ii, jj)) / 10.0
     ratio = (jj[-1] - jj[0]) / max(1.0, (ii[-1] - ii[0]))
-    return f, cost, ratio, len(y) / SR
+    return f, cost, ratio, rec_len
 
 def apply(d, f, src, out, sid):
     import librosa
