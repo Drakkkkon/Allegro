@@ -877,7 +877,52 @@ func _import() -> void:
 	v.add_child(_label("Загрузите ноты: MIDI, MusicXML (.xml, .musicxml, .mxl) или ABC — игра сама соберёт четыре уровня сложности.", 26, Color(1, 1, 1, 0.7)))
 	v.add_child(_btn("Выбрать файл…", _pick_file, true))
 	v.add_child(_label("На ПК файл можно перетащить в окно игры.", 22, Color(1, 1, 1, 0.45)))
+	v.add_child(_label("Живые записи произведений: выберите файл пакета (.zip) один раз — записи сохранятся на устройстве.", 22, Color(1, 1, 1, 0.55)))
+	v.add_child(_btn("Установить пакет записей…", _pick_pack))
 	v.add_child(_label(status_text, 26, Color(0.6, 1, 0.8)))
+
+## Живая запись произведения: сначала user://rec (установленный пакет), затем внутри приложения.
+func _rec_stream(id: String) -> AudioStream:
+	var up := "user://rec/%s.ogg" % id
+	if FileAccess.file_exists(up):
+		return AudioStreamOggVorbis.load_from_file(up)
+	var rp := "res://data/rec/%s.ogg" % id
+	if ResourceLoader.exists(rp):
+		return load(rp) as AudioStream
+	return null
+
+func _pick_pack() -> void:
+	if OS.get_name() == "Android":
+		OS.request_permissions()
+	var fd := FileDialog.new()
+	fd.file_mode = FileDialog.FILE_MODE_OPEN_FILE
+	fd.access = FileDialog.ACCESS_FILESYSTEM
+	fd.use_native_dialog = true
+	fd.filters = PackedStringArray(["*.zip;Пакет записей"])
+	fd.file_selected.connect(func(p): _install_pack(p); fd.queue_free())
+	fd.canceled.connect(func(): fd.queue_free())
+	add_child(fd)
+	fd.popup_centered_ratio(0.9)
+
+func _install_pack(path: String) -> void:
+	var z := ZIPReader.new()
+	if z.open(path) != OK:
+		status_text = "Не удалось открыть пакет."
+		_render("import")
+		return
+	DirAccess.make_dir_recursive_absolute("user://rec")
+	var n := 0
+	for f in z.get_files():
+		if str(f).get_extension().to_lower() != "ogg":
+			continue
+		var fa := FileAccess.open("user://rec/" + str(f).get_file(), FileAccess.WRITE)
+		if fa:
+			fa.store_buffer(z.read_file(f))
+			fa.close()
+			n += 1
+	z.close()
+	status_text = "Установлено записей: %d." % n
+	_render("import")
 
 func _pick_file() -> void:
 	if OS.get_name() == "Android":
@@ -990,7 +1035,17 @@ func _start() -> void:
 		return
 	var chart := Core.chart(song, data.mode, int(data.fingers), int(data.lanes))
 	cur_rec = {}
-	_launch(song, chart, eff.title, int(data.lanes), eff)
+	# живая запись: ноты подогнаны под звук, синтезатор не играет
+	var stream: AudioStream = null
+	if song.has("track"):
+		stream = _rec_stream(str(song.track))
+		if stream == null:
+			status_text = "Для «%s» нет записи. Установите пакет записей: Меню → Импорт → Пакет записей." % eff.title
+			_render("import")
+			return
+		song = song.duplicate()
+		song.music = []
+	_launch(song, chart, eff.title, int(data.lanes), eff, stream)
 
 ## Общий запуск игрового поля. track — запись для режима Pianista (иначе ноты играет сэмплер).
 func _launch(song: Dictionary, chart: Array, title: String, n: int, eff: Dictionary, track: AudioStream = null) -> void:

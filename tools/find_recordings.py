@@ -12,11 +12,11 @@ import numpy as np
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IA = "https://archive.org"
-SOURCES = {"Шопен": "musopen-chopin-complete-works-flac"}
+SOURCES = {"Шопен": ["musopen-chopin-complete-works-flac"], "Бах": ["bach-well-tempered-clavier-book-1"]}
 LEAD = 3.0          # время первой ноты в song.music начинается с 3 с
 SR, HOP = 22050, 2205   # 10 кадров в секунду
 
-def songs(composer):
+def songs(composer):  # composer — подстрока имени, например «Бах»
     for f in sorted(glob.glob(os.path.join(ROOT, "songs", "*.json"))):
         if f.endswith(("index.json", "bounds.json", "catalog.json")):
             continue
@@ -28,6 +28,15 @@ def songs(composer):
 def opkey(s):
     m = re.search(r"op\.?\s*(\d+)(?:[\s,\-–]*(?:№|no\.?)\s*(\d+))?", s, re.I)
     return (int(m.group(1)), int(m.group(2)) if m.group(2) else 0) if m else None
+
+def bwvkey(s):
+    m = re.search(r"BWV\s*(\d+)", s)
+    if not m or "Анх" in s:
+        return None
+    kind = "fug" if re.search(r"Фуга|Fugue", s) and not re.search(r"Прелюдия|Prelude", s) else "prel"
+    return (int(m.group(1)), kind)
+
+KEYS = {"Шопен": opkey, "Бах": bwvkey}
 
 def curl(url, out):
     subprocess.run(["curl", "-sL", "--fail", "-o", out, url], check=True)
@@ -42,23 +51,23 @@ def listing(item, cache):
 SKIP = re.compile(r"cello|concerto|trio|orchestra|quartet|duo|flute|violin|song|arrangement|variation", re.I)
 
 def find(composer, out):
-    item = SOURCES[composer]
-    files = listing(item, out)
+    kf = KEYS[composer]
     by = {}
-    for n in files:
-        if SKIP.search(n):
-            continue
-        k = opkey(n)
-        if k:
-            by.setdefault(k, []).append(n)
+    for item in SOURCES[composer]:
+        for n in listing(item, out):
+            if SKIP.search(n):
+                continue
+            k = kf(n)
+            if k:
+                lst = by.setdefault(k, [])
+                base = n.rsplit(".", 1)[0]
+                if not any(b[1].rsplit(".", 1)[0] == base for b in lst):   # mp3 и ogg одной записи — один кандидат
+                    lst.append((item, n))
     res = {}
     for d in songs(composer):
-        k = opkey(d["title"])
+        k = kf(d["title"])
         cand = by.get(k, []) if k else []
-        # соната: часть определяется по тексту названия
-        if cand and len(cand) > 1:
-            pass
-        res[d["id"]] = {"title": d["title"], "item": item, "file": cand[0] if len(cand) == 1 else None, "cands": cand}
+        res[d["id"]] = {"title": d["title"], "item": cand[0][0] if len(cand) == 1 else None, "file": cand[0][1] if len(cand) == 1 else None, "cands": [c[1] for c in cand]}
     json.dump(res, open(os.path.join(out, "found.json"), "w"), ensure_ascii=False, indent=1)
     ok = sum(1 for v in res.values() if v["file"])
     print(f"найдено {ok} из {len(res)}; неоднозначно {sum(1 for v in res.values() if len(v['cands'])>1)}; нет {sum(1 for v in res.values() if not v['cands'])}")
@@ -95,9 +104,17 @@ def align(d, src):
     n = int(max(m[0] + m[1] for m in music) * 10) + 5
     q = note_chroma(music, n)
     first = int(music[0][0] * 10); q = q[:, first:]      # без вступительной паузы
-    D, wp = librosa.sequence.dtw(X=q, Y=ch, metric="euclidean", subseq=True, step_sizes_sigma=np.array([[1, 1], [1, 2], [2, 1]]), weights_add=np.array([0, 0.15, 0.15]), weights_mul=np.array([1.0, 1.0, 1.0]))
-    wp = wp[::-1]
-    cost = float(np.mean([1 - float(q[:, i] @ ch[:, j]) for i, j in wp]))
+    best = None
+    for sub in (True, False):
+        try:
+            D, wp = librosa.sequence.dtw(X=q, Y=ch, metric="euclidean", subseq=sub, step_sizes_sigma=np.array([[1, 1], [1, 2], [2, 1]]), weights_add=np.array([0, 0.15, 0.15]), weights_mul=np.array([1.0, 1.0, 1.0]))
+        except Exception:
+            continue
+        wp = wp[::-1]
+        c = float(np.mean([1 - float(q[:, i] @ ch[:, j]) for i, j in wp]))
+        if best is None or c < best[0]:
+            best = (c, wp)
+    cost, wp = best
     # i (кадры произведения от первой ноты) -> j (кадры записи)
     xs, ys = {}, {}
     for i, j in wp:
@@ -110,30 +127,46 @@ def align(d, src):
     return f, cost, ratio, len(y) / SR
 
 def apply(d, f, src, out, sid):
-    t0 = f(d["music"][0][0]); t1 = f(d["music"][-1][0] + d["music"][-1][1])
+    import librosa
+    y, _ = librosa.load(src, sr=SR, mono=True)
+    from scipy.signal import find_peaks
+    env = librosa.onset.onset_strength(y=y, sr=SR, hop_length=256)
+    pk, _ = find_peaks(env, height=float(np.mean(env) + 0.5 * np.std(env)), distance=3)
+    onsets = pk * 256.0 / SR
+    m = d["music"]
+    t0 = f(m[0][0]); t1 = f(m[-1][0] + m[-1][1])
     start = max(0.0, t0 - LEAD)
-    end = t1 + 4.0
+    end = min(len(y) / SR, t1 + 4.0)
     os.makedirs(os.path.join(out, "ogg"), exist_ok=True)
     dst = os.path.join(out, "ogg", sid + ".ogg")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{start:.2f}", "-to", f"{end:.2f}", "-i", src, "-vn", "-ac", "2", "-c:a", "libvorbis", "-b:a", "192k", dst], check=True)
-    def w(t): return round(f(t) - start, 3)
+    def snap(t):   # время в записи -> ближайшая атака в пределах 0.09 с
+        i = int(np.searchsorted(onsets, t))
+        c = [onsets[k] for k in (i - 1, i) if 0 <= k < len(onsets)]
+        if c:
+            o = min(c, key=lambda v: abs(v - t))
+            if abs(o - t) <= 0.09:
+                return float(o)
+        return t
     nd = json.loads(json.dumps(d))
-    def warp(lst, tidx=0, durs=()):
-        for x in lst:
-            t, e = x[tidx], x[tidx] + (x[1] if tidx == 0 and len(x) > 1 and lst is nd["music"] else 0)
-            a = w(t)
-            if lst is nd["music"]:
-                x[1] = round(max(0.05, w(t + x[1]) - a), 3)
-            x[0] = a
-    warp(nd["music"])
+    for key in ("easy", "hard", "virt"):
+        for x in nd[key]:
+            a = snap(f(x[0]))
+            e = f(d_end(x, 0) ) if False else None
+            dur = x[3]
+            x[3] = round(max(0.0, f(x[0] + dur) - f(x[0])), 3) if dur else 0.0
+            x[0] = round(a - start, 3)
+        nd[key].sort(key=lambda r: r[0])
+    nd["music"] = []          # ноты звучат из записи, синтезатор не нужен
     nd["duration"] = round(end - start, 1)
-    nd["track"] = "ogg/%s.ogg" % sid
+    nd["track"] = sid
     return nd, dst
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("step", choices=["find", "all"])
     ap.add_argument("--composer", default="Шопен")
+    ap.add_argument("--prefix", default="")
     ap.add_argument("--out", default="/tmp/rec")
     ap.add_argument("--limit", type=int, default=0)
     a = ap.parse_args()
@@ -155,7 +188,10 @@ def main():
             f, cost, ratio, rl = align(d, src)
         except Exception as e:
             rep[sid] = {"error": str(e)}; print(sid, "ошибка", e); continue
-        rep[sid] = {"title": d["title"], "cost": round(cost, 3), "tempo_ratio": round(ratio, 2), "rec_len": round(rl, 1), "song_len": d["duration"]}
+        rep[sid] = {"title": d["title"], "cost": round(cost, 3), "tempo_ratio": round(float(ratio), 2), "rec_len": round(rl, 1), "song_len": d["duration"]}
+        nd, _ = apply(d, f, src, a.out, sid)
+        os.makedirs(os.path.join(a.out, "songs"), exist_ok=True)
+        json.dump(nd, open(os.path.join(a.out, "songs", sid + ".json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
         print(sid, rep[sid])
         json.dump(rep, open(os.path.join(a.out, "report.json"), "w"), ensure_ascii=False, indent=1)
 if __name__ == "__main__":
