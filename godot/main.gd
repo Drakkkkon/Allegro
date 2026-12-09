@@ -331,7 +331,7 @@ func _back() -> void:
 func _render(name: String) -> void:
 	match name:
 		"menu": _menu()
-		"comps": _comps()
+		"comps": _program()
 		"pianista": _pianista()
 		"rec": _rec()
 		"comp": _comp()
@@ -1076,6 +1076,8 @@ func _process(_d: float) -> void:
 			_stop_preview()
 			if stack[-1] == "setup":
 				_render("setup")
+			elif stack[-1] == "comps":
+				_prog_detail()
 
 # ---------- игра ----------
 func _start() -> void:
@@ -1327,3 +1329,242 @@ func _rec_download() -> void:
 	rec_dl_text = "Готово: скачано %d, не удалось %d." % [ok, fail] + (" Проверьте интернет и повторите." if fail > 0 else "")
 	if stack[-1] == "recdl":
 		_render("recdl")
+
+
+# ---------- «Программа»: список слева, карточка произведения справа (макет «Литография») ----------
+var prog_rows := {}      # id -> {btn, labels}
+var prog_detail: VBoxContainer
+
+func _prog_songs() -> Array:
+	var by := {}
+	for s in songs:
+		if not by.has(s.composer):
+			by[s.composer] = []
+		by[s.composer].append(s)
+	var names: Array = by.keys()
+	names.sort_custom(func(a, b): return by[a].size() > by[b].size() or (by[a].size() == by[b].size() and _surname(a) < _surname(b)))
+	var out: Array = []
+	for n in names:
+		out.append_array(by[n])
+	return out
+
+func _program() -> void:
+	prog_rows = {}
+	var land: bool = root.size.x > root.size.y
+	for c in root.get_children():
+		c.queue_free()
+	root.add_child(Backdrop.new())
+	var split: BoxContainer = HBoxContainer.new() if land else VBoxContainer.new()
+	split.clip_contents = true
+	split.set_anchors_preset(Control.PRESET_FULL_RECT)
+	split.add_theme_constant_override("separation", 0)
+	root.add_child(split)
+	# левая часть — программа
+	var left := MarginContainer.new()
+	left.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	left.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	left.size_flags_stretch_ratio = 1.15
+	for k in ["left", "right", "top", "bottom"]:
+		left.add_theme_constant_override("margin_" + k, 26)
+	split.add_child(left)
+	var lv := VBoxContainer.new()
+	lv.add_theme_constant_override("separation", 8)
+	left.add_child(lv)
+	var hd := HBoxContainer.new()
+	hd.add_theme_constant_override("separation", 14)
+	var bb := _btn("‹", _back)
+	bb.custom_minimum_size = Vector2(64, 64)
+	bb.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	hd.add_child(bb)
+	var tv := VBoxContainer.new()
+	tv.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	var tg := _label("ПРОГРАММА  ·  КЛАССИКА ДЛЯ ФОРТЕПИАНО", 16, DIM)
+	tg.autowrap_mode = TextServer.AUTOWRAP_OFF
+	tg.clip_text = true
+	tv.add_child(tg)
+	var tt := _label("Аллегро", 44, IVORY, true)
+	tt.autowrap_mode = TextServer.AUTOWRAP_OFF
+	tt.add_theme_font_override("font", f_serif_b)
+	tv.add_child(tt)
+	hd.add_child(tv)
+	lv.add_child(hd)
+	var q := LineEdit.new()
+	q.placeholder_text = "Произведение или композитор"
+	q.text = query
+	q.add_theme_font_size_override("font_size", 22)
+	q.add_theme_color_override("font_placeholder_color", Color(DIM, 0.8))
+	q.add_theme_color_override("font_color", IVORY)
+	q.add_theme_stylebox_override("normal", _style(PAPER2, GREEN_B, 0))
+	q.add_theme_stylebox_override("focus", _style(PAPER2, GOLD, 0))
+	lv.add_child(q)
+	var list := _scroll(lv)
+	list.add_theme_constant_override("separation", 0)
+	# правая часть — карточка
+	var right := PanelContainer.new()
+	right.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	right.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	var rsb := _style(PAPER2, GREEN_B, 0, 0)
+	rsb.border_width_left = 2 if land else 0
+	rsb.border_width_top = 0 if land else 2
+	rsb.content_margin_left = 34
+	rsb.content_margin_right = 34
+	rsb.content_margin_top = 24
+	rsb.content_margin_bottom = 24
+	right.add_theme_stylebox_override("panel", rsb)
+	split.add_child(right)
+	prog_detail = VBoxContainer.new()
+	prog_detail.add_theme_constant_override("separation", 12)
+	right.add_child(prog_detail)
+	var all := _prog_songs()
+	if cur_song.is_empty() or not cur_song.has("id"):
+		cur_song = all[0] if not all.is_empty() else {}
+	var fill := func():
+		for c in list.get_children():
+			c.queue_free()
+		prog_rows = {}
+		var needle := query.strip_edges().to_lower()
+		var n := 0
+		var idx := 0
+		for sg in all:
+			idx += 1
+			if needle != "" and not (sg.title + " " + sg.composer).to_lower().contains(needle):
+				continue
+			list.add_child(_prog_row(sg, idx))
+			n += 1
+			if needle != "" and n >= 80:
+				break
+		_prog_mark()
+	q.text_changed.connect(func(t): query = t; fill.call())
+	fill.call()
+	_prog_detail()
+
+func _prog_row(sg: Dictionary, idx: int) -> Control:
+	var b := Button.new()
+	b.focus_mode = Control.FOCUS_NONE
+	b.custom_minimum_size = Vector2(0, 50)
+	for st in ["normal", "hover", "pressed"]:
+		b.add_theme_stylebox_override(st, StyleBoxEmpty.new())
+	var h := HBoxContainer.new()
+	h.set_anchors_preset(Control.PRESET_FULL_RECT)
+	h.offset_left = 10
+	h.offset_right = -10
+	h.add_theme_constant_override("separation", 10)
+	h.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	var n := _label(_roman(idx), 22, GOLD, true)
+	n.autowrap_mode = TextServer.AUTOWRAP_OFF
+	n.custom_minimum_size = Vector2(86, 0)
+	n.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	var c := _label(_surname(sg.composer).to_upper(), 14, DIM)
+	c.autowrap_mode = TextServer.AUTOWRAP_OFF
+	c.custom_minimum_size = Vector2(120, 0)
+	c.clip_text = true
+	c.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	var t := _label(str(sg.title), 21, IVORY, true)
+	t.autowrap_mode = TextServer.AUTOWRAP_OFF
+	t.clip_text = true
+	t.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
+	t.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	t.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	for l in [n, c, t]:
+		l.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		h.add_child(l)
+	b.add_child(h)
+	b.pressed.connect(TouchScroll.guard(func():
+		cur_song = sg
+		vol_full = false
+		_stop_preview()
+		_prog_mark()
+		_prog_detail()))
+	prog_rows[sg.id] = {"btn": b, "n": n, "c": c, "t": t}
+	return b
+
+func _prog_mark() -> void:
+	for id in prog_rows:
+		var r: Dictionary = prog_rows[id]
+		var sel: bool = id == cur_song.get("id", "")
+		var sb := StyleBoxFlat.new()
+		sb.bg_color = GOLD if sel else Color(0, 0, 0, 0)
+		for st in ["normal", "hover", "pressed"]:
+			r.btn.add_theme_stylebox_override(st, sb)
+		r.n.add_theme_color_override("font_color", INK if sel else GOLD)
+		r.c.add_theme_color_override("font_color", INK if sel else DIM)
+		r.t.add_theme_color_override("font_color", INK if sel else IVORY)
+
+func _prog_detail() -> void:
+	for c in prog_detail.get_children():
+		c.queue_free()
+	var s := cur_song
+	if s.is_empty():
+		return
+	var v := prog_detail
+	var top := HBoxContainer.new()
+	top.add_theme_constant_override("separation", 14)
+	top.add_child(_portrait(s.composer, 64))
+	var info := VBoxContainer.new()
+	info.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	info.alignment = BoxContainer.ALIGNMENT_CENTER
+	var yrs := ("%s · %s" % [s.composer, s.get("years", "")]) if str(s.get("years", "")) != "" else str(s.composer)
+	var l1 := _label(yrs, 18, DIM, true)
+	info.add_child(l1)
+	top.add_child(info)
+	v.add_child(top)
+	var ttl := _label(str(s.title), 34, IVORY, true)
+	ttl.add_theme_font_override("font", f_serif_b)
+	v.add_child(ttl)
+	var dur := int(s.duration) - 3
+	var best := int(data.best.get("%s.%s" % [s.id, data.mode], 0))
+	var stars := int(data.stars.get("%s.%s" % [s.id, data.mode], 0))
+	var meta := "%d мин %02d с" % [dur / 60, dur % 60]
+	if best > 0:
+		meta += "  ·  рекорд %d" % best
+	if stars > 0:
+		meta += "  ·  " + "★".repeat(stars)
+	v.add_child(_label(meta, 17, DIM))
+	v.add_child(_label("С Л О Ж Н О С Т Ь", 15, DIM))
+	var lv := Core.levels_of(s.get("level", {}))
+	var row := HBoxContainer.new()
+	row.add_theme_constant_override("separation", 8)
+	var dyn := ["p", "mf", "f", "ff"]
+	var di := 0
+	for m in Core.MODES:
+		var sel: bool = data.mode == m
+		var b := _btn("", func(): data.mode = m; _save(); _prog_detail(), false, sel)
+		b.custom_minimum_size = Vector2(0, 96)
+		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		var inner := VBoxContainer.new()
+		inner.set_anchors_preset(Control.PRESET_FULL_RECT)
+		inner.alignment = BoxContainer.ALIGNMENT_CENTER
+		inner.add_theme_constant_override("separation", 0)
+		inner.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		var fc := INK if sel else IVORY
+		var g := _label(dyn[mini(di, 3)], 30, fc, true)
+		g.add_theme_font_override("font", f_serif_i)
+		var nm := _label(str(Core.MODE_NAME[m]).to_upper(), 12, fc)
+		var ls := str(Core.level_text(lv[m]))
+		var lvl := _label("уровень " + ls if ls != "?" else " ", 12, fc)
+		for l in [g, nm, lvl]:
+			l.autowrap_mode = TextServer.AUTOWRAP_OFF
+			l.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+			l.mouse_filter = Control.MOUSE_FILTER_IGNORE
+			inner.add_child(l)
+		b.add_child(inner)
+		row.add_child(b)
+		di += 1
+	v.add_child(row)
+	var sp := Control.new()
+	sp.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	v.add_child(sp)
+	var pv := _btn("■ Остановить" if preview.on else "▶ Прослушать отрывок", func(): _toggle_preview_prog())
+	pv.add_theme_font_size_override("font_size", 20)
+	v.add_child(pv)
+	var go := _btn("И Г Р А Т Ь", _start, true)
+	go.add_theme_font_override("font", f_serif_b)
+	go.add_theme_font_size_override("font_size", 30)
+	v.add_child(go)
+
+func _toggle_preview_prog() -> void:
+	if preview.on:
+		_stop_preview()
+	else:
+		_start_preview()
+	_prog_detail()
