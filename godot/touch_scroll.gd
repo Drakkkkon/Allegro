@@ -15,6 +15,8 @@ var _vel := 0.0
 var _fling: ScrollContainer = null
 var _index := -1
 var _released_ms := 0
+var _horiz := false
+var _fling_h := false
 
 ## Обёртка для обработчика кнопки: прокрутка не должна его вызывать.
 static func guard(cb: Callable) -> Callable:
@@ -51,24 +53,34 @@ func _input(e: InputEvent) -> void:
 			_released_ms = Time.get_ticks_msec()
 			if _active and _sc and absf(_vel) > 60.0:
 				_fling = _sc
+				_fling_h = _horiz
 			_sc = null
 			if _active:
 				get_viewport().set_input_as_handled()
 			_active = false
 	elif e is InputEventScreenDrag and e.index == _index and _sc != null:
 		var d: Vector2 = e.position - _start
+		# лента, прокручиваемая только вбок (например, портреты композиторов)
+		var horiz := _sc.vertical_scroll_mode == ScrollContainer.SCROLL_MODE_DISABLED and _sc.horizontal_scroll_mode != ScrollContainer.SCROLL_MODE_DISABLED
+		_horiz = horiz
+		var main_d := d.x if horiz else d.y
+		var cross_d := d.y if horiz else d.x
 		if not _active:
-			if absf(d.y) > THRESHOLD and absf(d.y) > absf(d.x):
+			if absf(main_d) > THRESHOLD and absf(main_d) > absf(cross_d):
 				_active = true
 				dragged = true
-			elif absf(d.x) > THRESHOLD * 2.0:
-				_sc = null     # горизонтальный жест — не прокрутка
+			elif absf(cross_d) > THRESHOLD * 2.0:
+				_sc = null     # жест поперёк прокрутки — не наш
 				return
 			else:
 				return
-		_sc.scroll_vertical -= int(e.relative.y)
+		var rel: float = e.relative.x if horiz else e.relative.y
+		if horiz:
+			_sc.scroll_horizontal -= int(rel)
+		else:
+			_sc.scroll_vertical -= int(rel)
 		var dt := maxf(get_process_delta_time(), 0.001)
-		_vel = lerpf(_vel, -e.relative.y / dt, 0.4)
+		_vel = lerpf(_vel, -rel / dt, 0.4)
 		get_viewport().set_input_as_handled()
 
 func _process(dt: float) -> void:
@@ -80,8 +92,12 @@ func _process(dt: float) -> void:
 	if not is_instance_valid(_fling) or not _fling.is_visible_in_tree():
 		_fling = null
 		return
-	var before := _fling.scroll_vertical
-	_fling.scroll_vertical = before + int(_vel * dt)
+	var before := _fling.scroll_horizontal if _fling_h else _fling.scroll_vertical
+	if _fling_h:
+		_fling.scroll_horizontal = before + int(_vel * dt)
+	else:
+		_fling.scroll_vertical = before + int(_vel * dt)
 	_vel *= pow(0.04, dt)    # затухание ~за секунду
-	if absf(_vel) < 30.0 or _fling.scroll_vertical == before:
+	var after := _fling.scroll_horizontal if _fling_h else _fling.scroll_vertical
+	if absf(_vel) < 30.0 or after == before:
 		_fling = null

@@ -373,7 +373,7 @@ func _menu() -> void:
 		left.add_child(eq)
 		left.add_child(info)
 		var g := GridContainer.new()
-		g.columns = 1
+		g.columns = 2
 		g.add_theme_constant_override("h_separation", 12)
 		g.add_theme_constant_override("v_separation", 12)
 		g.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -396,6 +396,8 @@ func _menu() -> void:
 		bx = vb
 	var items: Array = [
 		["Все произведения", func(): prog_sel = ""; _go("comps"), true],
+		["Кастомные", func(): _go("custom"), false],
+		["Редактор", func(): _go("editor"), false],
 		["Импорт и записи", func(): status_text = ""; _go("import"), false],
 	]
 	if app_upd.get("new", false):
@@ -910,11 +912,10 @@ func _custom() -> void:
 		var row := HBoxContainer.new()
 		row.add_theme_constant_override("separation", 8)
 		var b := _song_btn(s, true)
-		if s.manual:
-			b.text += "  · ручной"
 		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		row.add_child(b)
-		var x := _btn("✕", func(): DirAccess.remove_absolute("%s/%s.json" % [CUSTOM_DIR, s.id]); _render("custom"))
+		var x := _btn("Удалить", func(): DirAccess.remove_absolute("%s/%s.json" % [CUSTOM_DIR, s.id]); _render("custom"))
+		x.custom_minimum_size = Vector2(170, 0)
 		row.add_child(x)
 		list.add_child(row)
 
@@ -1358,6 +1359,7 @@ func _prog_entries() -> Array:
 	return all
 
 func _program() -> void:
+	_scan_customs()
 	prog_rows = {}
 	var land: bool = root.size.x > root.size.y
 	for c in root.get_children():
