@@ -329,6 +329,7 @@ func _render(name: String) -> void:
 		"setup": _setup()
 		"custom": _custom()
 		"import": _import()
+		"recdl": _recdl()
 		"editor": _editor()
 		"account": _account()
 		"settings": _settings()
@@ -814,6 +815,10 @@ func _account() -> void:
 var app_upd := {}
 
 func _auto_check() -> void:
+	if not data.get("rec_asked", false) and not _rec_missing().is_empty() and stack.size() > 0 and stack[-1] == "menu":
+		data["rec_asked"] = true
+		_save()
+		_go("recdl")
 	app_upd = await cloud.check_app()
 	if app_upd.get("new", false) and stack.size() > 0 and stack[-1] == "menu":
 		_render("menu")
@@ -879,6 +884,8 @@ func _import() -> void:
 	v.add_child(_label("На ПК файл можно перетащить в окно игры.", 22, Color(1, 1, 1, 0.45)))
 	v.add_child(_label("Живые записи произведений: выберите файл пакета (.zip) один раз — записи сохранятся на устройстве.", 22, Color(1, 1, 1, 0.55)))
 	v.add_child(_btn("Установить пакет записей…", _pick_pack))
+	v.add_child(_label("Или скачайте записи из облака — игра загрузит недостающие сама.", 22, Color(1, 1, 1, 0.55)))
+	v.add_child(_btn("Скачать записи из облака", func(): _go("recdl"), true))
 	v.add_child(_label(status_text, 26, Color(0.6, 1, 0.8)))
 
 ## Живая запись произведения: сначала user://rec (установленный пакет), затем внутри приложения.
@@ -1040,7 +1047,7 @@ func _start() -> void:
 	if song.has("track"):
 		stream = _rec_stream(str(song.track))
 		if stream == null:
-			status_text = "Для «%s» нет записи. Установите пакет записей: Меню → Импорт → Пакет записей." % eff.title
+			status_text = "Для «%s» нет записи. Скачайте записи: Меню → Импорт → «Скачать записи из облака» (или установите пакет)." % eff.title
 			_render("import")
 			return
 		song = song.duplicate()
@@ -1193,3 +1200,71 @@ func _fmt_n(n: int) -> String:
 			out += " "
 		out += s[i]
 	return out
+
+
+# ---------- Записи из облака (Google Диск, папка по ссылке) ----------
+var rec_dl_busy := false
+var rec_dl_text := ""
+
+func _rec_manifest() -> Dictionary:
+	var j = JSON.parse_string(FileAccess.get_file_as_string("res://data/rec_manifest.json"))
+	return j.files if j is Dictionary and j.has("files") else {}
+
+func _rec_missing() -> Array:
+	var out := []
+	var man := _rec_manifest()
+	for name in man:
+		if not FileAccess.file_exists("user://rec/" + str(name)):
+			out.append(name)
+	return out
+
+func _recdl() -> void:
+	var v := _page("Записи из облака")
+	var man := _rec_manifest()
+	var miss := _rec_missing()
+	v.add_child(_label("Живые записи фортепиано хранятся в облаке, чтобы приложение весило меньше. Скачайте их один раз — они сохранятся на устройстве.", 26, Color(1, 1, 1, 0.7)))
+	v.add_child(_label("Доступно: %d, уже на устройстве: %d, осталось скачать: %d." % [man.size(), man.size() - miss.size(), miss.size()], 26))
+	if not rec_dl_busy and not miss.is_empty():
+		v.add_child(_btn("Скачать недостающие", _rec_download, true))
+	v.add_child(_label(rec_dl_text, 24, Color(0.6, 1, 0.8)))
+
+func _rec_download() -> void:
+	if rec_dl_busy:
+		return
+	rec_dl_busy = true
+	DirAccess.make_dir_recursive_absolute("user://rec")
+	var man := _rec_manifest()
+	var miss := _rec_missing()
+	var ok := 0
+	var fail := 0
+	for i in miss.size():
+		var name := str(miss[i])
+		rec_dl_text = "Скачиваю %d из %d: %s" % [i + 1, miss.size(), name]
+		if stack[-1] == "recdl":
+			_render("recdl")
+		var tmp := "user://rec/" + name + ".part"
+		var h := HTTPRequest.new()
+		h.download_file = tmp
+		h.timeout = 120
+		add_child(h)
+		var url := "https://drive.google.com/uc?export=download&id=" + str(man[name])
+		var good := false
+		if h.request(url) == OK:
+			var res: Array = await h.request_completed
+			if int(res[0]) == HTTPRequest.RESULT_SUCCESS and int(res[1]) == 200:
+				var fa := FileAccess.open(tmp, FileAccess.READ)
+				if fa and fa.get_length() > 1000 and fa.get_buffer(4).get_string_from_ascii() == "OggS":
+					good = true
+				if fa:
+					fa.close()
+		h.queue_free()
+		if good:
+			DirAccess.rename_absolute(tmp, "user://rec/" + name)
+			ok += 1
+		else:
+			DirAccess.remove_absolute(tmp)
+			fail += 1
+	rec_dl_busy = false
+	rec_dl_text = "Готово: скачано %d, не удалось %d." % [ok, fail] + (" Проверьте интернет и повторите." if fail > 0 else "")
+	if stack[-1] == "recdl":
+		_render("recdl")
