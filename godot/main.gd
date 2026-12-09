@@ -8,10 +8,10 @@ const FIXED_FALL := 1.2
 const FALL_SLOWEST := 2.2
 const FALL_FASTEST := 0.44
 const GAME_W_MAX := 900.0   # ширина игрового поля в горизонтали
-const RULES := [["between", "Между клавишами"], ["nearest", "Ближайшая"], ["direct", "Прямо"]]
-const RULE_ID := {"between": LaneLayout.Rule.BETWEEN, "nearest": LaneLayout.Rule.NEAREST, "direct": LaneLayout.Rule.DIRECT}
+const RULES := [["table", "Как в Pianista"], ["between", "Равномерно"], ["nearest", "Ближайшая"], ["direct", "Прямо"]]
+const RULE_ID := {"table": LaneLayout.Rule.TABLE, "between": LaneLayout.Rule.BETWEEN, "nearest": LaneLayout.Rule.NEAREST, "direct": LaneLayout.Rule.DIRECT}
 
-var data := {"view": "stage", "fade": "off", "voice": "grand", "lanes": 6, "rule": "between", "tol": 0.2, "debug": false, "fingers": 2, "latency": 0, "speed": 2, "speed_mode": "fixed", "speed_level": 5, "mode": "normal", "best": {}, "stars": {}}
+var data := {"view": "stage", "fade": "off", "voice": "grand", "lanes": 6, "rule": "table", "tol": 0.2, "debug": false, "fingers": 2, "latency": 0, "speed": 2, "speed_mode": "fixed", "speed_level": 5, "mode": "normal", "best": {}, "stars": {}}
 var songs: Array = []
 var sampler: Sampler
 var root: Control
@@ -136,8 +136,9 @@ func _load() -> void:
 	if not InputConfig.MODES.has(int(data.lanes)):
 		data.lanes = 6
 	data.lanes = int(data.lanes)
-	if not RULE_ID.has(str(data.rule)):
-		data.rule = "between"
+	if not RULE_ID.has(str(data.rule)) or not data.has("rule_v"):
+		data.rule = "table"   # с 2.3.0 по умолчанию таблица Pianista
+		data["rule_v"] = 1
 
 func _save() -> void:
 	var f := FileAccess.open(SAVE, FileAccess.WRITE)
@@ -711,7 +712,7 @@ func _settings() -> void:
 		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		hk.add_child(b)
 	v.add_child(hk)
-	v.add_child(_label("Ноты стоят на сетке из 11 позиций. При 6 клавишах нечётные позиции — между клавишами: такую ноту берёт любая из двух соседних.", 19, Color(1, 1, 1, 0.4)))
+	v.add_child(_label("Ноты стоят на сетке позиций. «Как в Pianista»: у каждой позиции своё место (visual_slot) и клавиши, которые её принимают (accept_lanes); нота между клавишами (слот 0.5, 1.5…) берётся любой из двух соседних.", 19, Color(1, 1, 1, 0.4)))
 	v.add_child(_label("Позиции между клавишами", 24, Color(1, 1, 1, 0.5)))
 	var hr := HBoxContainer.new()
 	hr.add_theme_constant_override("separation", 8)
@@ -721,15 +722,16 @@ func _settings() -> void:
 		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		hr.add_child(b)
 	v.add_child(hr)
-	v.add_child(_label("Допуск центра: %d%%" % int(round(float(data.tol) * 100)), 20, Color(1, 1, 1, 0.45)))
-	var ts := HSlider.new()
-	ts.min_value = 0
-	ts.max_value = 45
-	ts.step = 5
-	ts.value = float(data.tol) * 100
-	ts.custom_minimum_size = Vector2(0, 44)
-	ts.drag_ended.connect(func(_c): data.tol = ts.value / 100.0; _save(); _render("settings"))
-	v.add_child(ts)
+	if str(data.rule) == "between":
+		v.add_child(_label("Допуск центра: %d%%" % int(round(float(data.tol) * 100)), 20, Color(1, 1, 1, 0.45)))
+		var ts := HSlider.new()
+		ts.min_value = 0
+		ts.max_value = 45
+		ts.step = 5
+		ts.value = float(data.tol) * 100
+		ts.custom_minimum_size = Vector2(0, 44)
+		ts.drag_ended.connect(func(_c): data.tol = ts.value / 100.0; _save(); _render("settings"))
+		v.add_child(ts)
 	v.add_child(_label("Привязки (клавиатура и геймпад) — нажмите, затем нужную кнопку", 20, Color(1, 1, 1, 0.45)))
 	var kf := HFlowContainer.new()
 	kf.add_theme_constant_override("h_separation", 6)
@@ -1028,7 +1030,7 @@ func _launch(song: Dictionary, chart: Array, title: String, n: int, eff: Diction
 	game.clip_contents = true
 	root.add_child(game)
 	game.setup(song, chart, {"lanes": n, "fall": _fall_time(), "latency": data.latency,
-		"rule": RULE_ID.get(str(data.rule), LaneLayout.Rule.BETWEEN), "tolerance": float(data.tol), "debug": bool(data.debug), "sampler": sampler, "title": title, "view": data.view, "fade": data.fade,
+		"rule": RULE_ID.get(str(data.rule), LaneLayout.Rule.TABLE), "tolerance": float(data.tol), "debug": bool(data.debug), "sampler": sampler, "title": title, "view": data.view, "fade": data.fade,
 		"f_serif": f_serif, "f_serif_i": f_serif_i, "f_body": f_body, "track": track})
 	game.finished.connect(func(st): _result(eff, st))
 	stack.append("game")

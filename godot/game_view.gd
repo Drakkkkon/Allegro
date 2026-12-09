@@ -59,7 +59,7 @@ var debug_map: Array = []     # для сетки отладки: позиция
 
 func setup(song: Dictionary, chart: Array, o: Dictionary) -> void:
 	lanes = int(o.get("lanes", 6))
-	layout = LaneLayout.new(lanes, int(o.get("rule", LaneLayout.Rule.BETWEEN)))
+	layout = LaneLayout.new(lanes, int(o.get("rule", LaneLayout.Rule.TABLE)))
 	layout.tolerance = float(o.get("tolerance", 0.2))
 	fall = float(o.get("fall", 1.2))
 	latency = float(o.get("latency", 0)) / 1000.0
@@ -97,8 +97,8 @@ func setup(song: Dictionary, chart: Array, o: Dictionary) -> void:
 			continue
 		var t := float(n[0])
 		var kind := int(n[2])
-		notes.append({"t": t, "end": t + (float(n[3]) if kind == Core.HOLD else 0.0), "kind": kind, "pos": s.pos,
-			"keys": s.keys, "between": s.between, "state": St.PENDING, "ak": -1})
+		notes.append({"t": t, "end": t + (float(n[3]) if kind == Core.HOLD else 0.0), "kind": kind, "pos": s.visual_slot,
+			"keys": s.accept_lanes, "between": s.between, "state": St.PENDING, "ak": -1})
 	_fit_keys()
 	held.resize(lanes)
 	held.fill(0)

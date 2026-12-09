@@ -52,6 +52,8 @@ static func load_chart(id: int, length_ms: int) -> Array:
 			for n in d.notes:
 				if not (n is Dictionary) or not n.has("time_ms") or not n.has("lane"):
 					continue
+				if not ["tap", "hold", "slide", "note", ""].has(str(n.get("type", "tap")).to_lower()):
+					continue   # маркеры (такт, темп, событие) — не игровые ноты
 				var lane := int(n.lane) - shift
 				var t := int(n.time_ms)
 				if lane < 0 or lane > 3 or t < 0 or (length_ms > 0 and t > length_ms):
