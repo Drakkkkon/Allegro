@@ -91,10 +91,10 @@ static func derive_mode(song: Dictionary, mode: String) -> Array:
 	mode = MODE_OLD.get(mode, mode)
 	# Лайт — главная мелодия, одиночные ноты, редкие удержания.
 	if mode == "light":
-		return _thin(grid_chart(song, "easy"), 2.2, 0.55, 1, 0.33, true)
+		return _fill_gaps(_thin(grid_chart(song, "easy"), 2.2, 0.55, 1, 0.33, true), _thin(grid_chart(song, "virt"), 2.2, 0.55, 1, 0.33, true))
 	# Нормал — мелодия и бас, двойные, удержания и глиссандо.
 	if mode == "normal":
-		return _thin(grid_chart(song, "hard"), 3.8, 0.36, 2, 0.19, false)
+		return _fill_gaps(_thin(grid_chart(song, "hard"), 3.8, 0.36, 2, 0.19, false), _thin(grid_chart(song, "virt"), 3.8, 0.36, 2, 0.19, false))
 	# Техника — больше нот и сложнее связки.
 	if mode == "tech":
 		return _thin(grid_chart(song, "virt"), 5.8, 0.2, 2, 0.12, false)
@@ -102,6 +102,38 @@ static func derive_mode(song: Dictionary, mode: String) -> Array:
 	if mode == "master":
 		return derive_mode(song, "tech")
 	return grid_chart(song, mode)
+
+## В части произведений в лёгких картах пропущены целые отрезки (по 10–60 с без нот, пока музыка играет).
+## Дыры длиннее GAP_MAX заполняются нотами из полной карты, прореженной по тем же правилам.
+const GAP_MAX := 7.0
+static func _fill_gaps(base: Array, src: Array) -> Array:
+	if src.is_empty():
+		return base
+	var b: Array = base.duplicate()
+	b.sort_custom(_sort_t)
+	var s: Array = src.duplicate()
+	s.sort_custom(_sort_t)
+	var extra: Array = []
+	var prev := float(s[0][0]) - 1.0 if b.is_empty() else minf(float(b[0][0]), float(s[0][0]) - 1.0)
+	var pts: Array = [-1.0]
+	for n in b:
+		pts.append(float(n[0]))
+	pts.append(float(s[-1][0]) + 99.0)
+	for i in range(pts.size() - 1):
+		var a: float = pts[i]
+		var e: float = pts[i + 1]
+		if e - a <= GAP_MAX:
+			continue
+		for n in s:
+			var t: float = n[0]
+			if t > a + 0.6 and t < e - 0.6:
+				extra.append(n)
+	if extra.is_empty():
+		return base
+	var out: Array = b + extra
+	out.sort_custom(_sort_t)
+	_fix_slides(out)
+	return out
 
 ## Прореживание с сохранением рисунка. cap — максимум моментов в окне 1 с, lane_gap — пауза между нотами
 ## на одной позиции, chord — нот в аккорде (остаются крайние), min_gap — пауза между моментами.
