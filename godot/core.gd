@@ -98,9 +98,9 @@ static func derive_mode(song: Dictionary, mode: String) -> Array:
 	# Техника — больше нот и сложнее связки.
 	if mode == "tech":
 		return _thin(grid_chart(song, "virt"), 5.8, 0.2, 2, 0.12, false)
-	# Мастер — почти полный текст произведения.
+	# Мастер — те же ноты, что в «Технике»; отличие только в правилах: две ошибки, на третьей игра начинается заново.
 	if mode == "master":
-		return _thin(grid_chart(song, "virt"), 8.0, 0.13, 2, 0.085, false)
+		return derive_mode(song, "tech")
 	return grid_chart(song, mode)
 
 ## Прореживание с сохранением рисунка. cap — максимум моментов в окне 1 с, lane_gap — пауза между нотами
@@ -227,6 +227,8 @@ static func limit_fingers(raw: Array, limit: int) -> Array:
 ## Итоговый чарт игры на сетке: [t, позиция 0..10, тип, длительность].
 static func chart(song: Dictionary, mode: String, fingers: int, _keys: int = LANES) -> Array:
 	mode = MODE_OLD.get(mode, mode)
+	if mode == "master":
+		mode = "tech"   # те же ноты; отличие «Мастера» — лимит ошибок
 	var raw := derive_mode(song, mode)
 	raw = stylize(raw, mode)
 	var lim := 1 if mode == "light" else (2 if fingers == 2 else 3)
@@ -317,12 +319,12 @@ static func stylize(raw: Array, mode: String) -> Array:
 			n[3] = clampf(nxt - n[0] - 0.25, 0.3, 1.5)
 	return out
 
-## Уровни 1–9 для каждой сложности (по плотности нот из каталога). Мастер — 0, на экране «?».
+## Уровни 1–9 для каждой сложности (по плотности нот из каталога). Мастер — как «Техника».
 static func levels_of(lv: Dictionary) -> Dictionary:
 	var e: int = int(lv.get("easy", 1))
 	var h: int = int(lv.get("hard", e + 4))
 	var v: int = int(lv.get("virt", h + 1))
-	return {"light": clampi(e, 1, 4), "normal": clampi(roundi((e + h) / 2.0), 2, 7), "tech": clampi(h + (1 if v >= 10 else 0), 4, 9), "master": 0}
+	return {"light": clampi(e, 1, 4), "normal": clampi(roundi((e + h) / 2.0), 2, 7), "tech": clampi(h + (1 if v >= 10 else 0), 4, 9), "master": clampi(h + (1 if v >= 10 else 0), 4, 9)}
 
 static func level_text(n: int) -> String:
 	return "?" if n <= 0 else str(n)

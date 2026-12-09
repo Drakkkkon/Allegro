@@ -6,6 +6,9 @@ extends Control
 ## клавиатура, геймпад (действия InputConfig) и касания с переходом пальца между колонками.
 
 signal finished(stats: Dictionary)
+signal failed
+var lives := -1          # допустимых промахов (-1 — без ограничения); на следующем игра начинается заново
+var misses_left := -1
 
 const PERFECT := 0.04   # ±40 мс
 const GREAT := 0.08     # ±80 мс
@@ -59,6 +62,8 @@ var exact := false             # настоящая карта Pianista: нот�
 var debug_map: Array = []     # для сетки отладки: позиция 0..10 -> Slot
 
 func setup(song: Dictionary, chart: Array, o: Dictionary) -> void:
+	lives = int(o.get("lives", -1))
+	misses_left = lives
 	lanes = int(o.get("lanes", 6))
 	layout = LaneLayout.new(lanes, int(o.get("rule", LaneLayout.Rule.TABLE)))
 	layout.tolerance = float(o.get("tolerance", 0.2))
@@ -298,6 +303,12 @@ func _miss(i: int) -> void:
 	n["missed"] = true
 	stats.m += 1
 	_break()
+	if lives >= 0:
+		if misses_left <= 0:
+			running = false
+			failed.emit()
+			return
+		misses_left -= 1
 	pop.append({"text": "Промах", "t": 0.0, "x": n.pos, "p": false, "miss": true})
 
 func _break() -> void:
@@ -622,6 +633,10 @@ func _draw() -> void:
 		draw_string(f_serif_i, Vector2(x_of(p.x) - 150.0, bar - 80 - p.t * 70.0), p.text, HORIZONTAL_ALIGNMENT_CENTER, 300, 38 if p.p else 30, col)
 	if debug:
 		_draw_debug(bar, ct)
+	if lives >= 0:
+		for hi in lives:
+			draw_circle(Vector2(112.0 + hi * 30.0, 56.0), 10.0, Color(GOLD, 1.0) if hi < misses_left else Color(1, 1, 1, 0.18))
+		draw_string(f_body, Vector2(98, 92), "ОШИБОК: %d" % lives, HORIZONTAL_ALIGNMENT_LEFT, 120, 12, Color(1, 1, 1, 0.4))
 	# шапка
 	draw_string(f_serif, Vector2(0, 78.0 * hs), _fmt(stats.score), HORIZONTAL_ALIGNMENT_CENTER, W, int(68 * hs), Color("fff2d0"))
 	draw_string(f_body, Vector2(0, 108.0 * hs), "С Ч Ё Т", HORIZONTAL_ALIGNMENT_CENTER, W, maxi(11, int(14 * hs)), Color(0.7, 0.6, 0.39))

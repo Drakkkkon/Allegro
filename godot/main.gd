@@ -1116,7 +1116,8 @@ func _launch(song: Dictionary, chart: Array, title: String, n: int, eff: Diction
 	root.add_child(game)
 	game.setup(song, chart, {"lanes": n, "fall": _fall_time(), "latency": data.latency,
 		"rule": RULE_ID.get(str(data.rule), LaneLayout.Rule.TABLE), "tolerance": float(data.tol), "debug": bool(data.debug), "sampler": sampler, "title": title, "view": data.view, "fade": data.fade,
-		"f_serif": f_serif, "f_serif_i": f_serif_i, "f_body": f_body, "track": track, "exact": bool(eff.get("exact", false))})
+		"f_serif": f_serif, "f_serif_i": f_serif_i, "f_body": f_body, "track": track, "exact": bool(eff.get("exact", false)), "lives": 2 if (cur_rec.is_empty() and str(data.mode) == "master") else -1})
+	game.failed.connect(_on_fail)
 	game.finished.connect(func(st): _result(eff, st))
 	stack.append("game")
 	var pb := _btn("II", func(): _pause_menu())
@@ -1143,6 +1144,16 @@ func _start_rec(t: Dictionary) -> void:
 	var title := "%s · %s" % [str(t.title), RecLib.DIFF_NAME[diff]]
 	_launch({"music": []}, chart, title, int(data.lanes), {"id": "rec_%d" % id, "title": title, "diff": diff,
 		"exact": RecLib.has_real(id)}, stream)
+
+## «Мастер»: лимит ошибок исчерпан — песня начинается заново.
+func _on_fail() -> void:
+	if game:
+		game.queue_free()
+		game = null
+	sampler.stop_all()
+	if stack.size() > 0 and stack[-1] == "game":
+		stack.pop_back()
+	_retry()
 
 func _retry() -> void:
 	if cur_rec.is_empty():
