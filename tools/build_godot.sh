@@ -19,6 +19,20 @@ if [ -n "$PIANISTA_PACK" ] && [ -d "$PIANISTA_PACK/audio" ]; then
     [ -f "$PIANISTA_PACK/audio/$id.ogg" ] && cp "$PIANISTA_PACK/audio/$id.ogg" godot/data/pianista/audio/
   done
 fi
+# Без пака Pianista (публичная сборка) — открытые записи из pianista_open/: свои .ogg, свои карты и подписи исполнителей
+if [ -z "$PIANISTA_PACK" ] && [ -d pianista_open/audio ]; then
+  cp pianista_open/audio/*.ogg godot/data/pianista/audio/
+  cp pianista_open/charts/*.json godot/data/pianista/charts/
+  python3 -I - <<'PY'
+import json
+t=json.load(open('pianista/tracks.json',encoding='utf-8'))
+o={x['id']:x for x in json.load(open('pianista_open/tracks.json',encoding='utf-8'))}
+for x in t:
+    if x['id'] in o:
+        x['length_ms']=o[x['id']]['length_ms']; x['credit']='%s · %s'%(o[x['id']]['performer'],o[x['id']]['license'])
+json.dump(t,open('godot/data/pianista/tracks.json','w',encoding='utf-8'),ensure_ascii=False)
+PY
+fi
 echo "Pianista: карт $(ls godot/data/pianista/charts | wc -l), записей $(ls godot/data/pianista/audio | wc -l)"
 case "${1:-data}" in
   apk) (cd godot && $G --headless --import >/dev/null 2>&1; mkdir -p ../build && $G --headless --export-release Android ../build/Allegro_godot.apk) ;;

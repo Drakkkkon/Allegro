@@ -495,6 +495,8 @@ def build_one(s):
 
 def _job(s):
     item = build_one(s)
+    from grid_convert import convert_song   # новая механика нот: сетка из 11 позиций
+    convert_song(item)
     with open(os.path.join(ROOT, 'songs', s['id'] + '.json'), 'w', encoding='utf-8') as f:
         json.dump(item, f, ensure_ascii=False, separators=(',', ':'))
     return s['id']
