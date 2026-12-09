@@ -13,8 +13,8 @@ const GOOD := 0.12      # ±120 мс
 const CATCH := 0.14
 const PA := 2.4
 
-const GOLD := Color(0.91, 0.75, 0.45)
-const IVORY := Color(0.97, 0.93, 0.84)
+const GOLD := Color("d9a441")
+const IVORY := Color("efe8d2")
 const BETWEEN := Color(0.66, 0.86, 1.0)
 const SLIDE_C := Color(1.0, 0.88, 0.58)
 

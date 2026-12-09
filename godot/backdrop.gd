@@ -13,7 +13,7 @@ func _init() -> void:
 func _ready() -> void:
 	var g := Gradient.new()
 	g.offsets = PackedFloat32Array([0.0, 0.52, 1.0])
-	g.colors = PackedColorArray([Color("4a3519"), Color("18110a"), Color("070605")])
+	g.colors = PackedColorArray([Color("2b3a2e"), Color("1f2a22"), Color("0c120e")])
 	grad = GradientTexture2D.new()
 	grad.gradient = g
 	grad.fill = GradientTexture2D.FILL_RADIAL

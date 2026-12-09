@@ -32,7 +32,7 @@ var cloud_msg := ""
 var customs: Array = []
 var status_text := ""
 const CUSTOM_DIR := "user://custom"
-const GOLD := Color("e8c073")
+const GOLD := Color("d9a441")
 const IVORY := Color("f3e6c8")
 const DIM := Color("b39a63")
 const INK := Color("0a0807")
@@ -147,7 +147,7 @@ func _save() -> void:
 		f.store_string(JSON.stringify(data))
 
 # ---------- общие элементы ----------
-func _style(bg: Color, border: Color, r := 20, bw := 1) -> StyleBoxFlat:
+func _style(bg: Color, border: Color, r := 3, bw := 1) -> StyleBoxFlat:
 	var sb := StyleBoxFlat.new()
 	sb.bg_color = bg
 	sb.set_corner_radius_all(r)
@@ -245,8 +245,8 @@ func _mute(n: Node) -> void:
 ## Карточка-строка: содержимое + прозрачная кнопка поверх; золотая рамка при наведении
 func _card(content: Control, cb: Callable, gold := false) -> PanelContainer:
 	var p := PanelContainer.new()
-	var normal := _style(Color(1, 0.93, 0.75, 0.06 if not gold else 0.14), Color(GOLD, 0.28 if not gold else 0.7), 18)
-	var hover := _style(Color(1, 0.93, 0.75, 0.12), GOLD, 18)
+	var normal := _style(Color(1, 0.93, 0.75, 0.06 if not gold else 0.14), Color(GOLD, 0.28 if not gold else 0.7), 3)
+	var hover := _style(Color(1, 0.93, 0.75, 0.12), GOLD, 3)
 	normal.content_margin_top = 10
 	normal.content_margin_bottom = 10
 	hover.content_margin_top = 10
@@ -514,13 +514,6 @@ func _rec() -> void:
 	if real_n > 0:
 		hint += " Настоящие карты Pianista всех трёх сложностей: %d." % real_n
 	v.add_child(_label(hint, 19, DIM))
-	var hd := HBoxContainer.new()
-	hd.add_theme_constant_override("separation", 8)
-	for d in RecLib.DIFFS:
-		var db := _btn(RecLib.DIFF_NAME[d], func(): data.rec_diff = d; _save(); _render("rec"), false, str(data.rec_diff) == d)
-		db.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		hd.add_child(db)
-	v.add_child(hd)
 	if have == 0:
 		v.add_child(_label("Записей в этой сборке нет: соберите игру с PIANISTA_PACK=<папка import_pack> (см. README).", 19, Color(0.9, 0.6, 0.5)))
 	if rec_msg != "":
@@ -538,10 +531,21 @@ func _rec() -> void:
 		list.add_child(_label(c, 30, GOLD, true))
 		for t in by[c]:
 			var ok := RecLib.has_audio(int(t.id))
-			var best := int(data.best.get("rec_%d.rec.%s" % [int(t.id), str(data.rec_diff)], 0))
-			var b := _btn(str(t.title) + ("   ·   рекорд %d" % best if best > 0 else ""), func(): _start_rec(t))
-			b.modulate.a = 1.0 if ok else 0.4
-			list.add_child(b)
+			var row := VBoxContainer.new()
+			row.add_theme_constant_override("separation", 4)
+			row.modulate.a = 1.0 if ok else 0.4
+			row.add_child(_label(str(t.title), 26, IVORY, true))
+			var dr := HBoxContainer.new()
+			dr.add_theme_constant_override("separation", 8)
+			for d in RecLib.DIFFS:
+				var best := int(data.best.get("rec_%d.rec.%s" % [int(t.id), d], 0))
+				var txt: String = RecLib.DIFF_NAME[d] + ("\n%d" % best if best > 0 else "")
+				var db := _btn(txt, func(): data.rec_diff = d; _save(); _start_rec(t))
+				db.add_theme_font_size_override("font_size", 19)
+				db.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+				dr.add_child(db)
+			row.add_child(dr)
+			list.add_child(row)
 			if ok and str(t.get("credit", "")) != "":
 				list.add_child(_label("Запись: " + str(t.credit), 16, DIM))
 	_stagger(list, 0.015, 12)
