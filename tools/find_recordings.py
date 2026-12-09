@@ -81,7 +81,7 @@ def fetch(res, out):
         dst = os.path.join(out, "src", sid + os.path.splitext(v["file"])[1])
         if not os.path.exists(dst) or os.path.getsize(dst) < 1000:
             try:
-                curl(f"{IA}/download/{v['item']}/{urllib.parse.quote(v['file'])}", dst)
+                curl(f"{IA}/download/{v['item']}/{urllib.parse.quote(v['file'], safe="/")}", dst)
             except Exception as e:
                 print("ошибка загрузки", sid, e); continue
         v["src"] = dst
@@ -166,13 +166,13 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("step", choices=["find", "all"])
     ap.add_argument("--composer", default="Шопен")
-    ap.add_argument("--prefix", default="")
+    ap.add_argument("--map", default="", help="JSON {id: {item, file}} — готовое соответствие (tools/recording_map.json)")
     ap.add_argument("--out", default="/tmp/rec")
     ap.add_argument("--limit", type=int, default=0)
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
-    res = find(a.composer, a.out)
-    if a.step == "find":
+    res = json.load(open(a.map, encoding="utf-8")) if a.map else find(a.composer, a.out)
+    if a.step == "find" and not a.map:
         return
     items = [(k, v) for k, v in res.items() if v["file"]]
     if a.limit:

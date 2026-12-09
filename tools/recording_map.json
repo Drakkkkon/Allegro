@@ -1,0 +1,218 @@
+{
+ "moonlight1": {
+  "title": "moonlight1",
+  "item": "BeethovenPianoSonataNo.14moonlightrubinstein",
+  "file": "04Beethoven_PianoSonata14InCSharpMinorOp.27_2_moonlight_-1.AdagioSostenuto.mp3",
+  "cands": [
+   "04Beethoven_PianoSonata14InCSharpMinorOp.27_2_moonlight_-1.AdagioSostenuto.mp3"
+  ]
+ },
+ "moonlight2": {
+  "title": "moonlight2",
+  "item": "BeethovenPianoSonataNo.14moonlightrubinstein",
+  "file": "05Beethoven_PianoSonata14InCSharpMinorOp.27_2_moonlight_-2.Allegretto.mp3",
+  "cands": [
+   "05Beethoven_PianoSonata14InCSharpMinorOp.27_2_moonlight_-2.Allegretto.mp3"
+  ]
+ },
+ "pm_moon3": {
+  "title": "pm_moon3",
+  "item": "BeethovenPianoSonataNo.14moonlightrubinstein",
+  "file": "06Beethoven_PianoSonata14InCSharpMinorOp.27_2_moonlight_-3.PrestoAgitato.mp3",
+  "cands": [
+   "06Beethoven_PianoSonata14InCSharpMinorOp.27_2_moonlight_-3.PrestoAgitato.mp3"
+  ]
+ },
+ "pathetique1": {
+  "title": "pathetique1",
+  "item": "SonataNo.8PathetiqueOp.13",
+  "file": "PianoSonataNo.8PathetiqueOp.13-I.Grave.allegroDiMoltoEConBrio.mp3",
+  "cands": [
+   "PianoSonataNo.8PathetiqueOp.13-I.Grave.allegroDiMoltoEConBrio.mp3"
+  ]
+ },
+ "pathetique2": {
+  "title": "pathetique2",
+  "item": "SonataNo.8PathetiqueOp.13",
+  "file": "PianoSonataNo.8PathetiqueOp.13-Ii.AdagioCantabile.mp3",
+  "cands": [
+   "PianoSonataNo.8PathetiqueOp.13-Ii.AdagioCantabile.mp3"
+  ]
+ },
+ "pathetique3": {
+  "title": "pathetique3",
+  "item": "SonataNo.8PathetiqueOp.13",
+  "file": "PianoSonataNo.8PathetiqueOp.13-Iii.Rondo.Allegro.mp3",
+  "cands": [
+   "PianoSonataNo.8PathetiqueOp.13-Iii.Rondo.Allegro.mp3"
+  ]
+ },
+ "clairdelune": {
+  "title": "clairdelune",
+  "item": "SuiteBergamasque-ClairDeLunedebussy",
+  "file": "ClairdeluneDebussy.mp3",
+  "cands": [
+   "ClairdeluneDebussy.mp3"
+  ]
+ },
+ "maple": {
+  "title": "maple",
+  "item": "MapleLeafRag",
+  "file": "MapleLeafRag.mp3",
+  "cands": [
+   "MapleLeafRag.mp3"
+  ]
+ },
+ "entertainer": {
+  "title": "entertainer",
+  "item": "ScottJoplinRagtime",
+  "file": "ScottJoplinTheEntertainer.mp3",
+  "cands": [
+   "ScottJoplinTheEntertainer.mp3"
+  ]
+ },
+ "traumerei": {
+  "title": "traumerei",
+  "item": "SchumannKinderszenenOp.15Traumereihorowitz1962",
+  "file": "2-14Schumann_KinderszenenOp.15-7.TrumereistudioRecording.mp3",
+  "cands": [
+   "2-14Schumann_KinderszenenOp.15-7.TrumereistudioRecording.mp3"
+  ]
+ },
+ "pm_scn15_7": {
+  "title": "pm_scn15_7",
+  "item": "SchumannKinderszenenOp.15Traumereihorowitz1962",
+  "file": "2-14Schumann_KinderszenenOp.15-7.TrumereistudioRecording.mp3",
+  "cands": [
+   "2-14Schumann_KinderszenenOp.15-7.TrumereistudioRecording.mp3"
+  ]
+ },
+ "pm_schumm_1": {
+  "title": "pm_schumm_1",
+  "item": "SchubertMomentsMusicaux1-6",
+  "file": "01_no.1InCMajor.mp3",
+  "cands": [
+   "01_no.1InCMajor.mp3"
+  ]
+ },
+ "pm_schumm_2": {
+  "title": "pm_schumm_2",
+  "item": "SchubertMomentsMusicaux1-6",
+  "file": "02_no.2InAFlatMajor.mp3",
+  "cands": [
+   "02_no.2InAFlatMajor.mp3"
+  ]
+ },
+ "moment3": {
+  "title": "moment3",
+  "item": "SchubertMomentsMusicaux1-6",
+  "file": "03_no.3InFMinor.mp3",
+  "cands": [
+   "03_no.3InFMinor.mp3"
+  ]
+ },
+ "pm_schumm_4": {
+  "title": "pm_schumm_4",
+  "item": "SchubertMomentsMusicaux1-6",
+  "file": "04_no.4InCSharpMinor.mp3",
+  "cands": [
+   "04_no.4InCSharpMinor.mp3"
+  ]
+ },
+ "pm_schumm_5": {
+  "title": "pm_schumm_5",
+  "item": "SchubertMomentsMusicaux1-6",
+  "file": "05_no.5InFMinor.mp3",
+  "cands": [
+   "05_no.5InFMinor.mp3"
+  ]
+ },
+ "pm_schumm_6": {
+  "title": "pm_schumm_6",
+  "item": "SchubertMomentsMusicaux1-6",
+  "file": "06_no.6InAFlatMajor.mp3",
+  "cands": [
+   "06_no.6InAFlatMajor.mp3"
+  ]
+ },
+ "full_cl_36_1": {
+  "title": "full_cl_36_1",
+  "item": "clementi-6-piano-sonatinas-op.-36-sidney-foster-dvg",
+  "file": "(1) Clementi - Sonatina  in C major, Op. 36 no. 1.mp3",
+  "cands": [
+   "(1) Clementi - Sonatina  in C major, Op. 36 no. 1.mp3"
+  ]
+ },
+ "full_cl_36_2": {
+  "title": "full_cl_36_2",
+  "item": "clementi-6-piano-sonatinas-op.-36-sidney-foster-dvg",
+  "file": "(2) Clementi - Sonatina in G major, Op. 36 no. 2.mp3",
+  "cands": [
+   "(2) Clementi - Sonatina in G major, Op. 36 no. 2.mp3"
+  ]
+ },
+ "full_cl_36_3": {
+  "title": "full_cl_36_3",
+  "item": "clementi-6-piano-sonatinas-op.-36-sidney-foster-dvg",
+  "file": "(3) Clementi - Sonatina in C major, Op. 36 no. 3.mp3",
+  "cands": [
+   "(3) Clementi - Sonatina in C major, Op. 36 no. 3.mp3"
+  ]
+ },
+ "full_cl_36_4": {
+  "title": "full_cl_36_4",
+  "item": "clementi-6-piano-sonatinas-op.-36-sidney-foster-dvg",
+  "file": "(4) Clementi - Sonatina in F major, Op. 36 no. 4.mp3",
+  "cands": [
+   "(4) Clementi - Sonatina in F major, Op. 36 no. 4.mp3"
+  ]
+ },
+ "full_cl_36_5": {
+  "title": "full_cl_36_5",
+  "item": "clementi-6-piano-sonatinas-op.-36-sidney-foster-dvg",
+  "file": "(5) Clementi - Sonatina in G major, Op. 36 no. 5.mp3",
+  "cands": [
+   "(5) Clementi - Sonatina in G major, Op. 36 no. 5.mp3"
+  ]
+ },
+ "full_cl_36_6": {
+  "title": "full_cl_36_6",
+  "item": "clementi-6-piano-sonatinas-op.-36-sidney-foster-dvg",
+  "file": "(6) Clementi - Sonatina in D major, Op. 36 no. 6.mp3",
+  "cands": [
+   "(6) Clementi - Sonatina in D major, Op. 36 no. 6.mp3"
+  ]
+ },
+ "pm_schu_143_1": {
+  "title": "pm_schu_143_1",
+  "item": "MusopenCollectionAsFlac",
+  "file": "Schubert_SonataInAMinorD.784/FranzSchubert-SonataInAMinorD.784-01-AllegroGiusto.ogg",
+  "cands": [
+   "Schubert_SonataInAMinorD.784/FranzSchubert-SonataInAMinorD.784-01-AllegroGiusto.ogg"
+  ]
+ },
+ "pm_schu_143_2": {
+  "title": "pm_schu_143_2",
+  "item": "MusopenCollectionAsFlac",
+  "file": "Schubert_SonataInAMinorD.784/FranzSchubert-SonataInAMinorD.784-02-Andante.ogg",
+  "cands": [
+   "Schubert_SonataInAMinorD.784/FranzSchubert-SonataInAMinorD.784-02-Andante.ogg"
+  ]
+ },
+ "pm_schu_143_3": {
+  "title": "pm_schu_143_3",
+  "item": "MusopenCollectionAsFlac",
+  "file": "Schubert_SonataInAMinorD.784/FranzSchubert-SonataInAMinorD.784-03-AllegroVivace.ogg",
+  "cands": [
+   "Schubert_SonataInAMinorD.784/FranzSchubert-SonataInAMinorD.784-03-AllegroVivace.ogg"
+  ]
+ },
+ "full_b_son27": {
+  "title": "full_b_son27",
+  "item": "BeethovenPianoSonataNo.27",
+  "file": "BeethovenPianoSonata27.mp3",
+  "cands": [
+   "BeethovenPianoSonata27.mp3"
+  ]
+ }
+}
