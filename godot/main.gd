@@ -8,14 +8,10 @@ const FIXED_FALL := 1.2
 const FALL_SLOWEST := 2.2
 const FALL_FASTEST := 0.44
 const GAME_W_MAX := 900.0   # ширина игрового поля в горизонтали
-const KEYSETS := {
-	4: [KEY_D, KEY_F, KEY_J, KEY_K],
-	6: [KEY_S, KEY_D, KEY_F, KEY_J, KEY_K, KEY_L],
-	7: [KEY_S, KEY_D, KEY_F, KEY_SPACE, KEY_J, KEY_K, KEY_L],
-}
-const KEYNAMES := {4: ["D", "F", "J", "K"], 6: ["S", "D", "F", "J", "K", "L"], 7: ["S", "D", "F", "␣", "J", "K", "L"]}
+const RULES := [["between", "Между клавишами"], ["nearest", "Ближайшая"], ["direct", "Прямо"]]
+const RULE_ID := {"between": LaneLayout.Rule.BETWEEN, "nearest": LaneLayout.Rule.NEAREST, "direct": LaneLayout.Rule.DIRECT}
 
-var data := {"view": "stage", "fade": "off", "voice": "grand", "lanes": 6, "fingers": 2, "latency": 0, "speed": 2, "speed_mode": "fixed", "speed_level": 5, "mode": "normal", "best": {}, "stars": {}}
+var data := {"view": "stage", "fade": "off", "voice": "grand", "lanes": 6, "rule": "between", "tol": 0.2, "debug": false, "fingers": 2, "latency": 0, "speed": 2, "speed_mode": "fixed", "speed_level": 5, "mode": "normal", "best": {}, "stars": {}}
 var songs: Array = []
 var sampler: Sampler
 var root: Control
@@ -27,6 +23,7 @@ var vol_full := false
 var open_groups := {}
 var cur_comp := ""
 var game: GameView
+var rebind := -1             # клавиша, ожидающая новую привязку (экран настроек)
 var preview := {"id": "", "notes": [], "i": 0, "t0": 0.0, "on": false}
 var query := ""
 var bounds := {}
@@ -63,6 +60,7 @@ func _init_ui() -> void:
 
 func _ready() -> void:
 	get_tree().set_auto_accept_quit(false)
+	InputConfig.setup()
 	_init_ui()
 	_load()
 	var idx = JSON.parse_string(FileAccess.get_file_as_string(Cloud.data_path("songs/index.json")))
@@ -93,6 +91,24 @@ func _notification(what: int) -> void:
 		else:
 			get_tree().quit()
 
+func _input(e: InputEvent) -> void:
+	if rebind < 0:
+		return
+	var ok: bool = (e is InputEventKey and e.pressed and not e.echo and e.keycode != KEY_ESCAPE) \
+		or (e is InputEventJoypadButton and e.pressed) \
+		or (e is InputEventJoypadMotion and absf(e.axis_value) > InputConfig.TRIGGER_DEADZONE)
+	if e is InputEventKey and e.pressed and e.keycode == KEY_ESCAPE:
+		rebind = -1
+		get_viewport().set_input_as_handled()
+		_render("settings")
+		return
+	if ok:
+		InputConfig.rebind(int(data.lanes), rebind, e)
+		InputConfig.save_bindings()
+		rebind = -1
+		get_viewport().set_input_as_handled()
+		_render("settings")
+
 func _unhandled_key_input(e: InputEvent) -> void:
 	if e is InputEventKey and e.pressed and e.keycode == KEY_ESCAPE:
 		if game and game.running:
@@ -116,7 +132,12 @@ func _load() -> void:
 	data.mode = Core.MODE_OLD.get(str(data.mode), str(data.mode))
 	if not Core.MODES.has(data.mode):
 		data.mode = "normal"
-	data.lanes = Core.LANES
+	# с 2.3.0: сетка из 11 позиций, режимы 4 / 6 / 11 клавиш
+	if not InputConfig.MODES.has(int(data.lanes)):
+		data.lanes = 6
+	data.lanes = int(data.lanes)
+	if not RULE_ID.has(str(data.rule)):
+		data.rule = "between"
 
 func _save() -> void:
 	var f := FileAccess.open(SAVE, FileAccess.WRITE)
@@ -505,6 +526,8 @@ func _rec() -> void:
 			var b := _btn(str(t.title) + ("   ·   рекорд %d" % best if best > 0 else ""), func(): _start_rec(t))
 			b.modulate.a = 1.0 if ok else 0.4
 			list.add_child(b)
+			if ok and str(t.get("credit", "")) != "":
+				list.add_child(_label("Запись: " + str(t.credit), 16, DIM))
 	_stagger(list, 0.015, 12)
 
 func _pianista() -> void:
@@ -680,8 +703,45 @@ func _settings() -> void:
 		var nm: String = "Рояль" if id == "grand" else Sampler.SYN[id].name
 		fl.add_child(_btn(nm, func(): data.voice = id; _save(); sampler.set_voice(id); sampler.note(60, 0.6, 90); _render("settings"), false, data.voice == id))
 	v.add_child(fl)
-	v.add_child(_label("Дорожки: 6, как в Pianista", 24, Color(1, 1, 1, 0.5)))
-	v.add_child(_label("Клавиши: " + " ".join(KEYNAMES[Core.LANES]), 22, Color(1, 1, 1, 0.5)))
+	v.add_child(_label("Клавиши", 24, Color(1, 1, 1, 0.5)))
+	var hk := HBoxContainer.new()
+	hk.add_theme_constant_override("separation", 8)
+	for n in InputConfig.MODES:
+		var b := _btn("%d" % n, func(): data.lanes = n; rebind = -1; _save(); _render("settings"), false, int(data.lanes) == n)
+		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		hk.add_child(b)
+	v.add_child(hk)
+	v.add_child(_label("Ноты стоят на сетке из 11 позиций. При 6 клавишах нечётные позиции — между клавишами: такую ноту берёт любая из двух соседних.", 19, Color(1, 1, 1, 0.4)))
+	v.add_child(_label("Позиции между клавишами", 24, Color(1, 1, 1, 0.5)))
+	var hr := HBoxContainer.new()
+	hr.add_theme_constant_override("separation", 8)
+	for pair in RULES:
+		var b := _btn(pair[1], func(): data.rule = pair[0]; _save(); _render("settings"), false, str(data.rule) == pair[0])
+		b.add_theme_font_size_override("font_size", 20)
+		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		hr.add_child(b)
+	v.add_child(hr)
+	v.add_child(_label("Допуск центра: %d%%" % int(round(float(data.tol) * 100)), 20, Color(1, 1, 1, 0.45)))
+	var ts := HSlider.new()
+	ts.min_value = 0
+	ts.max_value = 45
+	ts.step = 5
+	ts.value = float(data.tol) * 100
+	ts.custom_minimum_size = Vector2(0, 44)
+	ts.drag_ended.connect(func(_c): data.tol = ts.value / 100.0; _save(); _render("settings"))
+	v.add_child(ts)
+	v.add_child(_label("Привязки (клавиатура и геймпад) — нажмите, затем нужную кнопку", 20, Color(1, 1, 1, 0.45)))
+	var kf := HFlowContainer.new()
+	kf.add_theme_constant_override("h_separation", 6)
+	kf.add_theme_constant_override("v_separation", 6)
+	for i in int(data.lanes):
+		var txt := "…" if rebind == i else InputConfig.label(int(data.lanes), i)
+		var b := _btn("%d: %s" % [i + 1, txt], func(): rebind = i; _render("settings"), false, rebind == i)
+		b.add_theme_font_size_override("font_size", 18)
+		kf.add_child(b)
+	v.add_child(kf)
+	v.add_child(_btn("Сбросить привязки", func(): InputConfig.reset_defaults(); InputConfig.save_bindings(); rebind = -1; _render("settings")))
+	v.add_child(_btn("Сетка отладки: " + ("вкл" if data.debug else "выкл"), func(): data.debug = not data.debug; _save(); _render("settings"), false, bool(data.debug)))
 	v.add_child(_label("Пальцы", 24, Color(1, 1, 1, 0.5)))
 	var h2 := HBoxContainer.new()
 	h2.add_theme_constant_override("separation", 8)
@@ -951,9 +1011,9 @@ func _start() -> void:
 	var song := _load_song(eff.id)
 	if song.is_empty():
 		return
-	var chart := Core.chart(song, data.mode, int(data.fingers), Core.LANES)
+	var chart := Core.chart(song, data.mode, int(data.fingers), int(data.lanes))
 	cur_rec = {}
-	_launch(song, chart, eff.title, Core.LANES, eff)
+	_launch(song, chart, eff.title, int(data.lanes), eff)
 
 ## Общий запуск игрового поля. track — запись для режима Pianista (иначе ноты играет сэмплер).
 func _launch(song: Dictionary, chart: Array, title: String, n: int, eff: Dictionary, track: AudioStream = null) -> void:
@@ -967,8 +1027,8 @@ func _launch(song: Dictionary, chart: Array, title: String, n: int, eff: Diction
 	game.offset_right = 0
 	game.clip_contents = true
 	root.add_child(game)
-	game.setup(song, chart, {"lanes": n, "fall": _fall_time(), "latency": data.latency, "key_names": [],
-		"keycodes": KEYSETS[n], "sampler": sampler, "title": title, "view": data.view, "fade": data.fade,
+	game.setup(song, chart, {"lanes": n, "fall": _fall_time(), "latency": data.latency,
+		"rule": RULE_ID.get(str(data.rule), LaneLayout.Rule.BETWEEN), "tolerance": float(data.tol), "debug": bool(data.debug), "sampler": sampler, "title": title, "view": data.view, "fade": data.fade,
 		"f_serif": f_serif, "f_serif_i": f_serif_i, "f_body": f_body, "track": track})
 	game.finished.connect(func(st): _result(eff, st))
 	stack.append("game")
@@ -979,7 +1039,7 @@ func _launch(song: Dictionary, chart: Array, title: String, n: int, eff: Diction
 	pb.add_theme_font_size_override("font_size", 24)
 	game.add_child(pb)
 
-## Режим «Pianista · записи»: запись + автокарта, 6 дорожек (S D F J K L), как в основной игре.
+## Режим «Pianista · записи»: запись + автокарта, сетка из 11 позиций, как в основной игре.
 func _start_rec(t: Dictionary) -> void:
 	_stop_preview()
 	var id := int(t.id)
@@ -990,7 +1050,7 @@ func _start_rec(t: Dictionary) -> void:
 		return
 	var chart := RecLib.load_chart(id, int(t.get("length_ms", 0)))
 	cur_rec = t
-	_launch({"music": []}, chart, str(t.title), Core.LANES, {"id": "rec_%d" % id, "title": str(t.title)}, stream)
+	_launch({"music": []}, chart, str(t.title), int(data.lanes), {"id": "rec_%d" % id, "title": str(t.title)}, stream)
 
 func _retry() -> void:
 	if cur_rec.is_empty():

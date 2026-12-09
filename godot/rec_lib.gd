@@ -40,7 +40,7 @@ static func load_audio(id: int) -> AudioStream:
 		return AudioStreamOggVorbis.load_from_file(p)
 	return null
 
-## Карта в формате Аллегро: [t_сек, дорожка 0..5, тип, длительность]. Типы как в Pianista
+## Карта в формате Аллегро 2.3: [t_сек, позиция 0..10, тип, длительность]. Типы как в Pianista
 ## (тап / длинная / глиссандо) расставляет Core.stylize. Нет файла или он пуст — простая запасная карта.
 static func load_chart(id: int, length_ms: int) -> Array:
 	var raw: Array = []
@@ -60,12 +60,12 @@ static func load_chart(id: int, length_ms: int) -> Array:
 	if raw.is_empty():
 		raw = _fallback(length_ms)
 	raw.sort_custom(Core._sort_t)
-	return Core.stylize(_to6(raw), "normal")
+	return Core.stylize(_to_grid(raw), "normal")
 
-## Файлы карт рассчитаны на 4 дорожки (по высоте звука). Разносим их на 6: у каждой из четырёх
-## две соседние позиции, повтор той же дорожки подряд уходит на соседнюю — порядок «ниже/выше» сохраняется.
-const SPREAD := [[0, 1], [2, 1], [3, 4], [5, 4]]
-static func _to6(raw: Array) -> Array:
+## Файлы карт рассчитаны на 4 дорожки (по высоте звука). Разносим их по сетке из 11 позиций: у каждой
+## из четырёх две соседние позиции, повтор той же дорожки подряд уходит на соседнюю (в т.ч. между клавишами).
+const SPREAD := [[0, 2], [4, 3], [6, 7], [10, 8]]
+static func _to_grid(raw: Array) -> Array:
 	var out: Array = []
 	var last_l4 := -1
 	var last_t := -9.0
