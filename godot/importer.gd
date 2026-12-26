@@ -308,6 +308,11 @@ static func finish_levels(item: Dictionary, bounds: Dictionary) -> void:
 	for m in ["easy", "hard", "virt"]:
 		item.level[m] = to_level(bounds, m, raw_level(item[m], float(item.duration) - LEAD))
 	item["easyN"] = item.easy.size()
+	# с 2.3.0 уровни хранятся сразу на сетке из 11 позиций
+	if int(item.get("grid", Core.OLD_LANES)) != Core.GRID:
+		for m in ["easy", "hard", "virt"]:
+			item[m] = Core.to_grid(item[m])
+		item["grid"] = Core.GRID
 
 static func build(parsed: Dictionary, opts: Dictionary, bounds: Dictionary) -> Dictionary:
 	var tracks := []

@@ -5,6 +5,8 @@ const DUST := 18
 var grad: GradientTexture2D
 var dust := []
 var t0 := 0.0
+var dark := false
+var paper: GradientTexture2D
 
 func _init() -> void:
 	set_anchors_preset(Control.PRESET_FULL_RECT)
@@ -13,7 +15,7 @@ func _init() -> void:
 func _ready() -> void:
 	var g := Gradient.new()
 	g.offsets = PackedFloat32Array([0.0, 0.52, 1.0])
-	g.colors = PackedColorArray([Color("4a3519"), Color("18110a"), Color("070605")])
+	g.colors = PackedColorArray([Color("2b3a2e"), Color("1f2a22"), Color("0c120e")])
 	grad = GradientTexture2D.new()
 	grad.gradient = g
 	grad.fill = GradientTexture2D.FILL_RADIAL
@@ -26,7 +28,8 @@ func _ready() -> void:
 	t0 = Time.get_ticks_msec() / 1000.0
 
 func _process(_d: float) -> void:
-	queue_redraw()
+	if dark:
+		queue_redraw()
 
 func _beam(cx: float, ang: float, len: float, half: float) -> void:
 	var apex := Vector2(cx, -40.0)
@@ -36,6 +39,20 @@ func _beam(cx: float, ang: float, len: float, half: float) -> void:
 	draw_polygon(PackedVector2Array([apex, b + side * half, b - side * half]), PackedColorArray([Color(1, 0.88, 0.63, 0.20), Color(1, 0.88, 0.63, 0.0), Color(1, 0.88, 0.63, 0.0)]))
 
 func _draw() -> void:
+	if not dark:
+		if paper == null:
+			var pg := Gradient.new()
+			pg.offsets = PackedFloat32Array([0.0, 1.0])
+			pg.colors = PackedColorArray([Color("efe8d2"), Color("e4dcc3")])
+			paper = GradientTexture2D.new()
+			paper.gradient = pg
+			paper.fill = GradientTexture2D.FILL_RADIAL
+			paper.fill_from = Vector2(0.5, 0.35)
+			paper.fill_to = Vector2(1.0, 1.0)
+			paper.width = 64
+			paper.height = 128
+		draw_texture_rect(paper, Rect2(Vector2.ZERO, size), false)
+		return
 	var t := Time.get_ticks_msec() / 1000.0 - t0
 	draw_texture_rect(grad, Rect2(Vector2.ZERO, size), false)
 	_beam(size.x * 0.28, sin(t * 0.45) * 0.24, size.y * 0.92, 110.0)

@@ -50,7 +50,7 @@ func _tbtn(text: String, cb: Callable) -> Button:
 	b.add_theme_font_size_override("font_size", 22)
 	b.custom_minimum_size = Vector2(0, 64)
 	b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	b.pressed.connect(cb)
+	b.pressed.connect(TouchScroll.guard(cb))
 	return b
 
 func setup(s: Sampler, bnd: Dictionary) -> void:
@@ -180,14 +180,23 @@ func _hit(b: float, l: int) -> int:
 			return i
 	return -1
 
+var _grid_ms := 0
+
+## Нота ставится при отпускании, если палец не тянул прокрутку (иначе листание сетки ставило бы ноты).
 func _grid_input(e: InputEvent) -> void:
 	var pos := Vector2.ZERO
-	if e is InputEventScreenTouch and e.pressed:
+	if e is InputEventScreenTouch and not e.pressed:
 		pos = e.position
-	elif e is InputEventMouseButton and e.pressed and e.button_index == MOUSE_BUTTON_LEFT:
+	elif e is InputEventMouseButton and not e.pressed and e.button_index == MOUSE_BUTTON_LEFT:
 		pos = e.position
 	else:
 		return
+	if TouchScroll.dragged:
+		return
+	var now := Time.get_ticks_msec()
+	if now - _grid_ms < 60:      # касание приходит и как касание, и как эмулированная мышь
+		return
+	_grid_ms = now
 	var l := int(floorf((pos.x - PAD) / _col_w()))
 	if l < 0 or l >= LANES:
 		return
